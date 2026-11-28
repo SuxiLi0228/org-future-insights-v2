@@ -14,17 +14,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-sakana-ai-8217-s-ceo-says-its-homegrown-models-are-about-mor-1795874400000",
-    "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
-    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "id": "news-iran-reportedly-used-starlink-in-military-operations-against-1795904881000",
+    "title": "Iran reportedly used Starlink in military operations against U.S.",
+    "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
     "publishedAt": "2026-11-28",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai",
-      "strategy"
+      "ai"
     ]
   },
   {
@@ -42,10 +41,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-8192-285b-32-1795875170000",
-    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-    "link": "https://www.qbitai.com/2026/11/513535.html",
-    "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+    "id": "news-200-ai-1795876736000",
+    "title": "200亿美元…史上最贵AI自媒体",
+    "link": "https://www.qbitai.com/2026/11/513577.html",
+    "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
     "publishedAt": "2026-11-28",
     "source": "量子位",
     "tags": [
@@ -55,16 +54,17 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795875623000",
-    "title": " 消失的鬼字，降临的诡异世界 ",
-    "link": "https://www.huxiu.com/article/4909229.html?f=rss",
-    "summary": "本文来自微信公众号： 一点人间见识 ，作者：无梦生 最近狂刷红果短剧，连续刷到几部诡异规则怪谈类的剧目。 大概套路是如下：主角被丢进一个有诡异的世界，上了一辆神秘的公交车，车上贴着几条规则。守规则就能活，不遵守规则就会被嘎。 在这类世界里，诡异是一种单独的生物，有自己的习性和禁忌。 我之前只看修真和历史类的网文，真没接触过这类小说，所以一度刷起来很是上头。但看着看着，总觉得有点别扭。这个剧里人挂在嘴上的\"诡异\"，好像就是我们平时说的鬼。 又继续刷了几部后，发现这类短剧的设定其实很完整：世界上有人，也有诡异，两种东西并存；诡异拥有的有各种功能的物品叫\"诡物\"。 看到这里，我基本可以确定，这个诡，就是鬼神的鬼。 想通了这个代换，很多原来觉得别扭的地方一下就通了。 但我还是好奇，为什么这些故事里没有神仙、没有道士、也没有超度，主角活命不靠法术，全靠观察和推理？为什么通篇都在写灵异，偏偏“鬼”字几乎绝迹？ 顺着这条线往回查，我才发现这不是哪个人心血来潮的写法，而是一场剧烈却又没什么人在意的改变。 过去七年里，网文里的\"鬼\"被一点点换成了\"诡\"；换着换着，变成了一个今天的诡异流。 ▍一没有大纲的考试 2018年7月，佛前献花开始连载《神秘复苏》，当时它还叫《恐怖复苏》。 书里立了三条规则：鬼无法被杀死；能对付鬼的只有鬼；每只鬼都有近乎固定的触发条件和杀人规律。 这套设定像极了一段程序，有触发",
+    "id": "news--1795906802000",
+    "title": " 一代人有一代人的文化垃圾 ",
+    "link": "https://www.huxiu.com/article/4908688.html?f=rss",
+    "summary": "出品 | 虎嗅青年文化组 作者 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那个NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 &ldquo;比起捕获猎物本身，人们更喜欢狩猎。&rdquo; &mdash;&mdash;帕斯卡《思想录&middot;消遣》 最近，有些中国家长心情不太好。 好不容易把孩子的手机收了，校门口的文具店又开始卖纸质版短剧。 一块钱一本，巴掌大小，拉开半米长，里面印着AI短剧的截图和对白。孩子倒是听话，确实没玩手机，正低头读《隐婚老公是大佬》。 孩子看多了会不会变傻？这玩意儿摆在小学门口，到底会不会毒害小青苗？这样的问题引发了互联网的新一波大探讨。 论起对下一代精神食粮的担忧，中美两国的家长倒是很有共同语言。 早在1962年，八岁的美国男孩伯尼&middot;默茨就懂得一个道理，有些东西要想留住，最好别让亲妈看见。中国孩子藏起来的是颇具匠心的短剧连环画，而他当年藏起来的是一套叫《Mars Attacks!》的卡牌。 这套卡牌当年5美分一包，Topps用55张画片讲完了火星人入侵地球的全过程，画面相当刺激，比如白宫被炸塌了、金门大桥沉了、火星人用大蜘蛛吃人了以及一个小男孩眼睁睁看着火星人用射线枪烧死了他的狗。 后来，他跟同龄人聊起这些收藏，结局跟今天的短剧连环画大差不差： &ldquo;我妈看见了，",
     "publishedAt": "2026-11-28",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
@@ -94,11 +94,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-nvidia-hits-pause-on-chip-shipments-to-southeast-asia-1795723434000",
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-    "publishedAt": "2026-11-26",
+    "id": "news-anthropic-denies-that-claude-is-trained-to-sabotage-work-1795898700000",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "publishedAt": "2026-11-28",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -121,10 +121,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-xai-90-1795870382000",
-    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-    "link": "https://www.qbitai.com/2026/11/513507.html",
-    "summary": "这还只是热身",
+    "id": "news-tibo-gemini-4-neon-1795876155000",
+    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+    "link": "https://www.qbitai.com/2026/11/513555.html",
+    "summary": "这两天转投Gemini的有福了！",
     "publishedAt": "2026-11-28",
     "source": "量子位",
     "tags": [
@@ -134,17 +134,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-deepseek-1795873164000",
-    "title": " DeepSeek 给免费对话标了价，谁先赚到钱 ",
-    "link": "https://www.huxiu.com/article/4909181.html?f=rss",
-    "summary": "出品｜虎嗅科技组 作者｜陈伊凡 编辑｜苗正卿 头图｜视觉中国 一句&ldquo;你好&rdquo;，0.000528&nbsp;元。 近日，用户发现，DeepSeek&nbsp;安卓&nbsp;App&nbsp;更新到&nbsp;2.10.0&nbsp;版后，可以点开面板，查看一轮对话用了多少&nbsp;Token，按开发者调用模型的价格折算，又值多少钱。当然，用户并没有实质支付费用。 比这张价签更早影响用户的，是另一条提示。11&nbsp;月中旬，DeepSeek&nbsp;免费端单次输入上限已缩至约&nbsp;4&nbsp;万字，每日使用有了额度，超过七天没有活跃交互的长对话也无法直接接续。 这两条提示说的是两件事：一条告诉用户，同样的对话走开发者接口值多少钱；另一条告诉用户，免费服务能用到什么程度。DeepSeek&nbsp;还没有公布普通用户的收费方案。但从聊天走到替人干活，AI&nbsp;要做的计算越来越多。多出来的算力，谁来买单？ 便宜的&nbsp;Token，更贵的账单 目前，基础模型厂商主要通过两种方式向客户收费。一种是&nbsp;API&nbsp;按量计费：企业或开发者把模型接进自己的产品，处理了多少输入、生成了多少输出，就按对应的&nbsp;Token&nbsp;单价结算。对于流量波动大的应用，这笔钱会随着调用量一起变化；调用越频繁，企业越需要留意模型选择、缓存",
+    "id": "news--1795886215000",
+    "title": " 阿富汗女性，连拥有一个名字都要抗争 ",
+    "link": "https://www.huxiu.com/article/4909242.html?f=rss",
+    "summary": "本文来自微信公众号： 高恒说 ，作者：高恒说 平时，我很少就这类事件公开表态，但看到阿富汗女性的处境，还是深感震惊。为此，我查阅了大量资料，试图还原事情的来龙去脉，也希望更多人能够了解她们正在经历什么。 以下为正文： 在阿富汗北部的巴尔赫省，一个女人去医院看病，医生开具的处方上，可能不再出现她的名字。 11月12日，阿富汗独立媒体Zan Times与英国《卫报》发布联合调查称，当地塔利班道德监管部门要求医疗机构以“Bibi”代替女性患者的真实姓名。这原本是当地对女性的一种传统尊称，如今却被要求用于替代女性的个人姓名，甚至医疗处方也不例外。 六年前，阿富汗女性曾为自己的名字赢得过一次胜利。2020年9月，在女性权益倡导者持续多年的努力下，阿富汗前政府批准修改法律，允许母亲的名字出现在子女的身份证明文件上。 然而，随着2021年塔利班重新掌权，女性的教育、就业、出行、公共表达等权利相继受到限制。曾经走进大学、医院、政府机构的女性，被逐步排除在公共生活之外。如今，在阿富汗部分地区，连姓名的公共使用也成为限制对象。 从争取让自己的名字出现在孩子的身份证件上，到不能以自己的名字出现在一张医疗处方上，阿富汗女性究竟经历了什么？ 更值得追问的是，一个社会已经取得的文明成果，为什么能够在短短几年内被如此迅速地逆转？ PART.01 一个女人的名字，为什么不能公开？ 早在塔利班重新掌权之前，阿富汗女",
     "publishedAt": "2026-11-28",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
@@ -174,11 +173,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-is-alice-huang-a-spy-or-not-1795723200000",
-    "title": "Is Alice Huang a spy or not?",
-    "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-    "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-    "publishedAt": "2026-11-26",
+    "id": "news-openai-s-new-countersuit-accuses-apple-of-unlawfully-pressur-1795888007000",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "publishedAt": "2026-11-28",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -201,10 +200,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795869757000",
-    "title": "最新：黎曼猜想证明通过独立验证！",
-    "link": "https://www.qbitai.com/2026/11/513484.html",
-    "summary": "六种检查全通过",
+    "id": "news-8192-285b-32-1795875170000",
+    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+    "link": "https://www.qbitai.com/2026/11/513535.html",
+    "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
     "publishedAt": "2026-11-28",
     "source": "量子位",
     "tags": [
@@ -214,10 +213,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-deepseek-1795871011000",
-    "title": " 李开复：黄仁勋曾到DeepSeek请教 ",
-    "link": "https://www.huxiu.com/article/4909224.html?f=rss",
-    "summary": "本文来自微信公众号： 大橘财经 ，作者：汤普济 近日，创新工场董事长、零一万物创始人李开复在与《大西洋月刊》CEO尼古拉斯·汤普森对谈时表示，DeepSeek的模型能力与美国前沿模型相比，可能落后约一成，但成本可能只有对方的5%至10%。 李开复认为，成本差距给了DeepSeek定价的余地。DeepSeek即便提价，仍有机会同时留住价格优势和利润，也可以借助融资继续维持低价，把用户规模做大。不过，他并不知道DeepSeek最终会怎么选。 今年9月，DeepSeek推出V4.1 Flash时就曾表示，新架构降低了模型的运行成本，公司也相应下调了Flash系列的API价格。以空闲时段每百万词元（token）计，缓存命中的输入价格由0.05元降至0.02元，降幅最大，达60%。缓存未命中的输入价格由1.5元降至1元，下降约33%。输出价格由4.5元降至4元，下降约11%。高峰时段各项单价均为空闲时段的两倍。 李开复把这支团队对运行速度的重视追溯回幻方量化。2023年创办DeepSeek之前，梁文锋旗下的幻方量化就已利用人工智能模型分析市场数据、作出投资决策。 李开复指出，量化交易对速度极为敏感，工程师会为缩短几微秒反复优化系统。在他看来，这种做法延续到了DeepSeek，团队从设计模型之初就考虑怎样让它跑得更快，并从代码、模型架构、固件和硬件等环节着手优化。 幻方曾在2022年英伟达GT",
+    "id": "news-x5-1795883864000",
+    "title": " 宝马新X5为什么没有把车身铸成一整块？ ",
+    "link": "https://www.huxiu.com/article/4909241.html?f=rss",
+    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 10月下旬，德国EuroCarBody 2026汽车车身技术大会上，宝马展示了第五代X5的车身结构。最引人注意的部分在后底板。 宝马用两根大型铝合金压铸纵梁，搭配四种后底板模块，组成一套能适配五种动力系统的车身结构。 两根纵梁由墨西哥汽车零部件巨头Nemak生产，使用布勒6100吨级压铸设备和双型腔模具，技术资料披露的减重效果约为11公斤。 同一年，行业里的主流做法是把后底板整块铸出来。 2026年4月量产的沃尔沃EX60，用一件大型铝铸件替代了约100个传统零部件，瑞典托斯兰达工厂为此装了两套8400吨级压铸单元。 图注：沃尔沃的EX60巨型铸造机在托斯兰达全天候运转，图片来源：Bühler Group（布勒集团）。 福特也在为下一代电动皮卡开发新方案，计划把146个车身结构件整合成两件。国内新势力的压铸机吨位则普遍推到了9000吨以上，小米用的就是9100吨设备。 压铸机越做越大，零件越并越多，几乎成了衡量一家车企制造能力的标准。 宝马手里有大型压铸技术，但只用在了两根纵梁上，中间最大的一块底板还是留给了模块化设计。 这个选择，直接指向了一个很现实的问题：一辆车到底需要多大的铸件。 一、11公斤背后 第五代X5整备质量超过2吨，减重11公斤，占比不到0.5%。如果只是为了轻量化，专门上一套6100吨压铸产线，投入产出比并不",
     "publishedAt": "2026-11-28",
     "source": "虎嗅",
     "tags": [
@@ -253,11 +252,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-x-finally-gets-parental-controls-after-20-years-1795721510000",
-    "title": "X finally gets parental controls after 20 years",
-    "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-    "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
-    "publishedAt": "2026-11-26",
+    "id": "news-this-new-sports-app-is-designed-specifically-for-women-s-spo-1795884219000",
+    "title": "This new sports app is designed specifically for women’s sports",
+    "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+    "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+    "publishedAt": "2026-11-28",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -280,10 +279,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-claude-90-1795868748000",
-    "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-    "link": "https://www.qbitai.com/2026/11/513463.html",
-    "summary": "为了证明黎曼猜想，他已经准备了十几年",
+    "id": "news-xai-90-1795870382000",
+    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+    "link": "https://www.qbitai.com/2026/11/513507.html",
+    "summary": "这还只是热身",
     "publishedAt": "2026-11-28",
     "source": "量子位",
     "tags": [
@@ -293,10 +292,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-30-1795870991000",
-    "title": " 掉队的乐乐茶全线降价超30%，存量厮杀中再掀价格战？ ",
-    "link": "https://www.huxiu.com/article/4909223.html?f=rss",
-    "summary": "本文来自微信公众号： 大橘财经 ，作者：汤普济 茶咖赛道有段时间未打价格战，“初代网红新茶饮”乐乐茶打破了这种平静。11月27日，乐乐茶在品牌十周年之际下调小程序全线产品价格，称新价格可“立省30%”，自提和外卖同步执行。 原价23元的招牌黑糖波霸脏脏茶降至12.9元起，按起售价计算降幅约44%。鲜打柠檬水从17元降至5.9元，降幅约65%。草莓桃子、杨枝甘露等四款饮品也从22元降至12.9元。 部分商品在小程序里仍标着“限时特价”，但乐乐茶在调价说明中表示，新价格不设时限，消费者打开小程序即可按新价下单，无需领券、凑单或开通会员。品牌同时表示，原料和配方照旧。 这一调价力度，放在行业里也是较为“激进”的。至此，乐乐茶主力产品已落入古茗、茶百道、CoCo等同行长期争夺的价格带。 古茗在招股材料中披露，其产品价格通常在10元至18元之间。如今，同样是十几元一杯，但与乐乐茶的门店规模相差悬殊。 窄门餐眼数据显示，乐乐茶11月有418家在营门店，过去一年关店超过140家，但门店总数较去年净增18家。 作为参照，截至今年6月底，古茗在中国有14351家门店，茶百道在中国内地有8791家门店，奈雪的茶品牌有1685家门店。按窄门餐眼11月统计的全国约36.4万家奶茶饮品门店粗算，乐乐茶约占千分之一。 乐乐茶2016年创立于上海，靠脏脏包和脏脏茶走红，曾与喜茶、奈雪处于同一竞争梯队。窄门餐眼数",
+    "id": "news--1795883589000",
+    "title": " 最会拍肥皂剧的拉美，被土耳其剧抄了后院 ",
+    "link": "https://www.huxiu.com/article/4909240.html?f=rss",
+    "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 11月6日，Netflix宣布，将在2026年至2028年间向土耳其影视制作领域投入100亿土耳其里拉。过去十年，这家平台已经把90多部土耳其影视作品送向全球，其中不少进入过90多个国家的收视榜前十。 这笔预算公布前不到两个月，9月17日，土耳其悬疑剧《Not a Stranger》上线Netflix。开播第二周，它拿下970万次观看、6570万小时观看时长，登顶全球非英语剧集榜，并连续两周排在第一。 前五周累计观看量达到2470万次，成为Netflix迄今表现最好的土耳其原创剧集之一。 除了在巴西、阿根廷、沙特和埃及这些老市场照例登顶，它还冲进了核心英语市场，在美国和加拿大的单日电视节目榜最高排到第三，在英国和澳大利亚最高排到第四。 再往前十来天，9月6日，另一部土耳其剧《Sins and Roses》在西班牙Antena 3电视台黄金档开播，首播收视份额达到12.5%，刷新了西班牙商业电视台一年多以来的电视剧首播纪录。 21世纪初，土耳其电视剧的年出口额还只有1000万美元左右。如今，这个数字已经超过10亿美元，覆盖190个国家和地区、超过10亿观众，排在全球三大电视剧出口国之列。 01土剧为什么能能打进拉美肥皂剧腹地？ 土耳其电视剧的全球化，有一个标志性的事件。 2014年，智利电视台Mega引进了一部名叫《一千",
     "publishedAt": "2026-11-28",
     "source": "虎嗅",
     "tags": [
@@ -332,16 +331,17 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone-1795712400000",
-    "title": "A month with the iPhone Duo has changed how I use my phone",
-    "link": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-    "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-    "publishedAt": "2026-11-26",
+    "id": "news-sakana-ai-8217-s-ceo-says-its-homegrown-models-are-about-mor-1795874400000",
+    "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
+    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "publishedAt": "2026-11-28",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai"
+      "ai",
+      "strategy"
     ]
   },
   {
@@ -359,10 +359,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-claude-1795845286000",
-    "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-    "link": "https://www.qbitai.com/2026/11/513428.html",
-    "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+    "id": "news--1795869757000",
+    "title": "最新：黎曼猜想证明通过独立验证！",
+    "link": "https://www.qbitai.com/2026/11/513484.html",
+    "summary": "六种检查全通过",
     "publishedAt": "2026-11-28",
     "source": "量子位",
     "tags": [
@@ -372,10 +372,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-spacex-1795870800000",
-    "title": " SpaceX：太空算力拿到“准生证”，成本账算得平吗？ ",
-    "link": "https://www.huxiu.com/article/4909221.html?f=rss",
-    "summary": "本文来自微信公众号： 海豚研究 ，作者：海豚君，头图来自：AI生成 11/25美股盘中，美国联邦通信委员会（FCC）主席Brendan Carr宣布，有条件批准部署最多100万颗卫星的&ldquo;Starmind&rdquo;轨道数据中心星座。这是美国首次给太空数据中心星座发放许可。 但条件不少：首颗卫星须在2033年11月25日前入轨运营，2035、2038、2040年分别部署10%、50%和100%，任一节点未达标即失效；送入600公里以上轨道前，还须先交最终的碎片处置方案。 海豚君在深度 《SpaceX：太空算力，马斯克新饼，还是真未来？》 中，把太空数据中心定义为SpaceX估值里最大的一块&ldquo;期权&rdquo;；上周的 《SpaceX：飞船&ldquo;接住&rdquo;了，股价为何没接住？》 又提到，星舰降本是这份期权&ldquo;行权&rdquo;的前提。现在，监管这一关先过了。 但市场反应很克制：当天纳指100一度跌4.7%，SPCX盘中最深跌9.4%，收盘反涨1.3%至127.44美元，市值约1.7万亿美元，较10月中旬高点回撤约22%，但仍高于海豚君的中性估值。 监管上已经通过，股价却只涨了1.3%，这张许可到底值多少钱？下面海豚君来详细说说几个问题： 1）FCC到底批了什么？ 2）太空算力的经济账，算得过来吗？ 3）这张许可对SpaceX估值意味着",
+    "id": "news--1795882501000",
+    "title": " 当治理也成为一种需要增长的能力 ",
+    "link": "https://www.huxiu.com/article/4909239.html?f=rss",
+    "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹 从近期全球AI治理实践，看人工智能、安全科学与制度建设的三种速度 -- 2026年11月22日，OpenAI首席科学家Jakub Pachocki发表了一篇题为《Perplexity and Intelligence》（困惑度与智能）的文章。 有两个不太寻常的细节： 第一，OpenAI主动公开了一部分长期用于衡量内部预训练进展的数据。这些数据具有相当的商业敏感性，因为它们能够帮助竞争对手更加准确地判断OpenAI的技术发展水平。 第二，Pachocki提议，全球前沿模型开发者应该共同建立一套可比较的测量标准，并在此基础上约定某种开发上限。在人类理解和监控人工智能行为的能力达到明确的技术里程碑之前，各家实验室承诺不跨越这一上限。 一家以推动人工智能能力增长为核心使命的企业，为什么开始认真讨论如何约束能力增长本身？ Pachocki所担忧的，是两种能力的发展速度可能不再匹配：一种是人工智能获得新能力的速度，另一种是人类理解、测量和控制这些能力的速度。 而在他发表文章前后的十几天里，世界各地恰好发生了一系列值得放在一起观察的人工智能治理事件。 这些事件让我逐渐意识到，我们可能需要重新理解治理这件事情。 过去，我们更多地把治理理解为制定规则、划定边界、配置权力以及明确责任的过程。我们往往默认，治理者已经拥有实施治理所需要的能力，剩下的",
     "publishedAt": "2026-11-28",
     "source": "虎嗅",
     "tags": [
@@ -906,4 +906,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-11-28T14:58:57.113Z';
+export const dataFetchedAt = '2026-11-28T23:18:40.392Z';
