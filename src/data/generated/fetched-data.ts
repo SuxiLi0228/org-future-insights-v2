@@ -14,11 +14,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-iran-reportedly-used-starlink-in-military-operations-against-1795904881000",
-    "title": "Iran reportedly used Starlink in military operations against U.S.",
-    "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-    "publishedAt": "2026-11-28",
+    "id": "news-from-smart-contact-lenses-to-smart-bandages-tech-is-getting--1795989297000",
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "publishedAt": "2026-11-29",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -41,9 +41,88 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-workbuddy-1795934934000",
-    "title": "腾讯AI赛马：WorkBuddy已立",
-    "link": "https://www.qbitai.com/2026/11/513721.html",
+    "id": "news-o1-ai-1795962447000",
+    "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+    "link": "https://www.qbitai.com/2026/11/513767.html",
+    "summary": "辍学并加入AI实验室",
+    "publishedAt": "2026-11-29",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1795994062000",
+    "title": " 哪有那么多弯道超车、营销制胜的奇迹 ",
+    "link": "https://www.huxiu.com/article/4909364.html?f=rss",
+    "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “长期来讲，低成本是靠不住的，差异化最重要，专一是产生差异化的基本点....差异化是用户需要但其他竞争对手满足不了的某些东西，能够长期维持的差异化就是护城河。不是随便搞出一点不一样，那种不算差异化。” ——段永平 说起来也有趣，写完《长城跟格力做的都是同质化生意》后，有朋友“盛赞”了格力董总的战略能力，理由是董明珠还能给魏建军提很具体的建议（下图）：其一，长城有成熟的动力、底盘制造能力，可以考虑进军农业装备赛道，比如研发拖拉机；其二，在个性化产品上多做探索，发挥自身制造优势。” 硅谷有一句给科技创业者的话：“千万不要听那些接触你项目只有30分钟的投资人的建议”。 这是董这类企业家的性格，用现在年轻人的话叫“登味”，你都不了解长城的根本问题，给什么建议呢？还想造拖拉机，难道拖拉机就不卷了吗？ 不过也正常，格力自己就是如此，咖啡机他也造，以钛酸锂电池为动力的新能源客车也造，只是销量排在十名开外，她也不承认有什么错误，错都是市场的错，反正我没见过她认错。 2026年上半年长城国内累计销量28.67万辆，同比下滑22.53%，海外累计销售28.90万辆，同比大增45.46%，海外销量规模首次小幅超过国内，占总销量比重接近50%。值得注意的是，长城汽车2026年的总销量目标为不低于180万辆，但上半年仅完成年度目标的32%。 从2021年到",
+    "publishedAt": "2026-11-29",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-80-11-30-spacex-1795994400000",
+    "title": "【钛晨报】证监会：会同有关方面抓紧研究出台相关增量政策；融资保证金比例下限降低至80%，11月30日起实施；马斯克抛出“百万倍市值”设想，SpaceX与特斯拉合并提速",
+    "link": "https://www.tmtpost.com/8221967.html",
+    "summary": "娃哈哈下沙基地多条生产线暂停；OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作；国常会定调后，资本市场持续回暖有望获支撑；中国加快构建汽车行业智能制造标准体系；央行：研究建立在特定情景下向非银机构提供流动性的机制性安排，发挥好两项支持资本市场的货币政策工具作用；今年以来沪深两市新增披露近千单回购计划，预计回购金额上限超3000亿元；港股IPO全年募资料超4300亿港元，“A+H”与科技企业成主力；恒大汽车：联交所上市委员会已决定取消本公司的上市地位；崔东树：1-10月汽车行业利润率3.2%、收入增1.9%、成本增3.2%、利润降26%",
+    "publishedAt": "2026-11-29",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-our-2027-innovators-under-35-competition-is-now-open-1795776527000",
+    "title": "Our 2027 Innovators Under 35 competition is now open",
+    "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+    "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.&#160; We’re on the hunt for researchers and founders who are engineering solutions to some of&#8230;",
+    "publishedAt": "2026-11-27",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-whatever-you-do-with-ai-don-t-use-it-to-secretly-record-your-1795987771000",
+    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+    "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+    "publishedAt": "2026-11-29",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-employers-expect-new-hires-to-have-a-willingness-to-learn-1795629960000",
+    "title": "Employers expect new hires to have a ‘willingness to learn’",
+    "link": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/",
+    "summary": "While a growing number of organizations want to upskill existing employees, more than a third say they&rsquo;re looking for employees with &ldquo;expertise in new areas.&rdquo;",
+    "publishedAt": "2026-11-25",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "organization"
+    ]
+  },
+  {
+    "id": "news-agent-manifold-ai-robodojo-ai-1795962434000",
+    "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+    "link": "https://www.qbitai.com/2026/11/513753.html",
     "summary": "",
     "publishedAt": "2026-11-29",
     "source": "量子位",
@@ -54,10 +133,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795963621000",
-    "title": " 中国短剧，席卷海外市场 ",
-    "link": "https://www.huxiu.com/article/4909346.html?f=rss",
-    "summary": "本文来自微信公众号： 财联社 ，作者：王彦琳 中国短剧的工业化产能正外溢至全球市场。新加坡研究机构Media Partners Asia（MPA）预计，2026年中国以外微短剧市场规模约36亿美元，到2031年预计进一步达到95亿美元，五年复合增速约21%。这其中，中国厂商拿走了绝大多数市场份额。 但这背后，一个更现实的问题浮出水面：AI把制作成本打了下来，投流获客却越来越贵；App端流水在涨，钱却没赚到。出海下半场，盈利拐点何时出现？增量空间在哪里？行业格局将如何演变？ 财联社采访多位业内人士获悉，目前国内短剧出海虽未实现全面盈利，但经过前期的重资产投入、沉淀自有用户，头部企业的海外短剧基础设施建设初步建成，完整产业生态基本成型；未来行业比拼的将是包括内容、成本管控、用户黏性在内的综合能力。 区域市场增长逻辑分化，头部企业全面布局 去年以来，海外短剧市场竞争开始白热化。市场盘子虽在快速变大，入局者暴增，AI降低了制作门槛后，供给呈爆发式增长，买量成本和竞争强度持续攀升，占据主导地位的中国厂商内卷严重。 MPA数据显示，2026年，枫叶互动旗下ReelShort预计以约29%的市场份额居于首位，点众科技旗下DramaBox约21%，昆仑万维（300418.SZ）旗下的DramaWave约13%，麦芽旗下NetShort约10%，新阅时代旗下GoodShort约6%。前五家合计占据7",
+    "id": "news--1795993951000",
+    "title": " 他们站在人类之外的另一个主体的角度来凝视人类 ",
+    "link": "https://www.huxiu.com/article/4909363.html?f=rss",
+    "summary": "本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起，原文标题：《孙立平｜他们站在人类之外的另一个主体的角度来凝视人类》 重新回顾一下那一幕 2026年2月，美国旧金山一家很独特的独立AI研究实验室Midjourney创始人举办了一场特殊的私密聚会。 有人是这样描述的：房间的空气中弥漫着一种近乎宗教般的崇拜气息。一群三十岁上下的年轻人围拢过来，其中不乏OpenAI高管、新右翼理论家，还有马斯克的前女友Grimes，彼得・蒂尔同样现身会场。 这位被众人簇拥的，并非风头正盛的科技新贵，而是一位被主流学术界放逐长达三十年的英国哲学家尼克・兰德。 为什么突然扯出这个人来？有人说，在硅谷精英中，兰德文集几乎人手一册。这也许有些夸张，但其中一些人将其作为自己思想上的守护神，则是不争的事实。也正因为如此，才有前面所说的空气中弥漫的宗教般的崇拜气息。 而尼克・兰德身上最醒目的标签，就是后人类主义哲学。 所以了解尼克・兰德对于理解硅谷的这批精英甚至理解这场人工智能革命都非常重要。 兰德的后人类主义哲学：人类作为非人进程的临时宿主 兰德的后人类主义哲学，也许可以用一句很通俗的话来理解：将人类从宇宙中的中心位置挪开。具体说，又可以具体体现为三个递进层次的哲学推演。 第一，破除人类的自恋，现实不是为人类准备的。兰德哲学的起点，是对传统人文主义和启蒙理性的彻底颠覆。他认为，首先必须打破的，就是理性的牢笼。兰",
     "publishedAt": "2026-11-29",
     "source": "虎嗅",
     "tags": [
@@ -82,10 +161,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-our-2027-innovators-under-35-competition-is-now-open-1795776527000",
-    "title": "Our 2027 Innovators Under 35 competition is now open",
-    "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-    "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.&#160; We’re on the hunt for researchers and founders who are engineering solutions to some of&#8230;",
+    "id": "news-how-cutting-edge-prosthetics-can-help-probe-the-human-mind-1795773600000",
+    "title": "How cutting-edge prosthetics can help probe the human mind",
+    "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
+    "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking&#8230;",
     "publishedAt": "2026-11-27",
     "source": "MIT Technology Review",
     "tags": [
@@ -94,11 +173,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-anthropic-denies-that-claude-is-trained-to-sabotage-work-1795898700000",
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-    "publishedAt": "2026-11-28",
+    "id": "news-is-the-newsletter-business-slowing-down-1795983612000",
+    "title": "Is the newsletter business slowing down?",
+    "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+    "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+    "publishedAt": "2026-11-29",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -107,23 +186,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-employers-expect-new-hires-to-have-a-willingness-to-learn-1795629960000",
-    "title": "Employers expect new hires to have a ‘willingness to learn’",
-    "link": "https://www.hrdive.com/news/employers-expect-new-hires-to-have-a-willingness-to-learn/875747/",
-    "summary": "While a growing number of organizations want to upskill existing employees, more than a third say they&rsquo;re looking for employees with &ldquo;expertise in new areas.&rdquo;",
+    "id": "news-collective-action-rights-under-flsa-are-not-waivable-without-1795629960000",
+    "title": "Collective action rights under FLSA are not waivable without an arbitration agreement, judge rules",
+    "link": "https://www.hrdive.com/news/collective-action-rights-under-flsa-are-not-waivable-without-an-arbitration/875623/",
+    "summary": "The plaintiff&rsquo;s lawyer called the order &ldquo;an important decision for every worker who has been handed paperwork and told to sign away their rights before they can get a job.&rdquo;",
     "publishedAt": "2026-11-25",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
       "workforce",
-      "organization"
+      "ai"
     ]
   },
   {
-    "id": "news-ai-167-a-1795934267000",
-    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-    "link": "https://www.qbitai.com/2026/11/513695.html",
+    "id": "news-ai-workbuddy-1795934934000",
+    "title": "腾讯AI赛马：WorkBuddy已立",
+    "link": "https://www.qbitai.com/2026/11/513721.html",
     "summary": "",
     "publishedAt": "2026-11-29",
     "source": "量子位",
@@ -134,10 +213,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-wps-1795963429000",
-    "title": " WPS大卖，金山软件的游戏却拉垮了 ",
-    "link": "https://www.huxiu.com/article/4909345.html?f=rss",
-    "summary": "本文来自微信公众号： 大橘财经 ，作者：万肇生 尽管WPS卖得飞起，但游戏业务的持续萎缩，带动金山软件整体营收增长陷入了停滞。 近日，金山软件发布2026年第三季度财报。其中，办公软件及服务收入17.66亿元，同比增长16%；网络游戏及其他业务收入6.72亿元，同比下降25.1%，环比下降17.1%。 金山软件2026年三季报 游戏业务已大幅抵消了办公业务带来的收入增量。第三季度，金山软件实现营业收入24.39亿元，同比增长仅0.8%；母公司拥有人应占亏损2.04亿元，上年同期为溢利2.13亿元；经调整母公司拥有人应占净利润3.01亿元，同比增长12%。 一边是持续增长的金山办公，一边是连续六个季度同比下滑的游戏业务。曾经贡献了近六成营收利润的支柱，如今已成为拖累金山软件整体收入增长的主要因素。 六个季度连跌，游戏营收水平退回疫情前 目前，金山软件围绕办公、游戏和云三大业务展开布局。 其中，已在A股上市的金山办公为其控股子公司，纳入集团合并财报。在港股及美股上市的金山云为其联营公司，不直接纳入集团合并营收。游戏业务则主要由西山居和金山世游承担，收入体现在金山软件财报中。 早在2024年底三季度，金山软件网络游戏及其他业务收入曾达到17.08亿元，占集团总收入的58.6%。彼时古风角色扮演游戏《剑网3》的移动端《剑网3无界》上线，在打开移动端赛道的同时，带来了超预期的玩家回流，游戏收",
+    "id": "news--1795993831000",
+    "title": " 秦朔：从财富高增长到人生高质量 ",
+    "link": "https://www.huxiu.com/article/4909362.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：秦朔，原文标题：《秦朔：从财富高增长到人生高质量 || 大视野》 最近有两周时间我在耶鲁大学参加一个创新学者的课程，目的是在这个充满风险与不确定的时代，通过重拾通识学习，更清楚地认识世界，希望心定而致远。 虽然身在课堂，真要心定，并不容易。 由于美股、A股都在调整，有同学平均每天“不见”了上千万，两周下来就是一个多小目标，“不知道每天是怎么过来的”。 他说：“还好，我做长期投资，会回来的。但一个朋友加杠杆爆了仓，就直接亏掉了大几个亿。” 当然，也有同学视下跌为机遇，两倍做空英伟达，有一天的收益率就达到26%。 财富波动加剧，人心也在波动。有做海外资管、家办等服务的同学说，这些年见了不少上市公司实控人，发现焦虑者不少。有的是婚姻家庭出了问题，有的因担心被追究“历史问题”不回内地。人是出去了，身份也换了，但心里并没有可以长期停泊的锚。 现在，可能是高净值人士多年来过得最不安的时候。 人在海外的，面临着837号令（《国务院关于对外投资的规定》）、841号令（《国务院关于出境入境管理的规定》）、CRS2.0（国际税务信息自动交换新标准）、信托新规、金税四期等多重监管要求。 人在内地的，又面临着税务、社保等不断抬升的压力。 这些真实的案例，让我想到了一个新命题，就是“从财富高增长到人生高质量”。我和同学们做了一些分享，有人说，你应该写出来，让更多人看",
     "publishedAt": "2026-11-29",
     "source": "虎嗅",
     "tags": [
@@ -161,86 +240,6 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-how-cutting-edge-prosthetics-can-help-probe-the-human-mind-1795773600000",
-    "title": "How cutting-edge prosthetics can help probe the human mind",
-    "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-    "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking&#8230;",
-    "publishedAt": "2026-11-27",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-openai-s-new-countersuit-accuses-apple-of-unlawfully-pressur-1795888007000",
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "publishedAt": "2026-11-28",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-collective-action-rights-under-flsa-are-not-waivable-without-1795629960000",
-    "title": "Collective action rights under FLSA are not waivable without an arbitration agreement, judge rules",
-    "link": "https://www.hrdive.com/news/collective-action-rights-under-flsa-are-not-waivable-without-an-arbitration/875623/",
-    "summary": "The plaintiff&rsquo;s lawyer called the order &ldquo;an important decision for every worker who has been handed paperwork and told to sign away their rights before they can get a job.&rdquo;",
-    "publishedAt": "2026-11-25",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news--1795928028000",
-    "title": "机器人也有“三折叠”了！明年量产进家庭",
-    "link": "https://www.qbitai.com/2026/11/513654.html",
-    "summary": "",
-    "publishedAt": "2026-11-29",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1795959805000",
-    "title": " 运动户外品牌为什么集体给硬壳“消音”？ ",
-    "link": "https://www.huxiu.com/article/4909339.html?f=rss",
-    "summary": "本文来自微信公众号： 懒熊体育 ，作者：王闪，原文标题：《运动户外品牌为什么集体给硬壳“消音”？| BrandBeat》 三四年前，没有人会把硬壳冲锋衣走起路来发出的唰唰声当成一个问题，如今抱怨这个声音的人多了起来，给硬壳降噪，居然也成了户外运动品牌争着讲的卖点。 硬壳的响声来自面料。它靠中间一层防水膜挡雨，膜的两侧各压着一层材料，外层要经得住磨，就得做得更厚更密，而厚和密本身，多少就意味着硬。这样一来，衣服一动，摩擦声也就跟着出来了。不使用防水膜的软壳没有这个问题，它不具备专业的户外防水功能，但因为柔软，不会产生声音。此前，部分消费者会习惯依靠响声来判断这件衣服够不够专业。 这两年，给自家产品降噪的品牌明显多了起来。2026年秋冬，迪桑特ALLTERRAIN线的CREAS硬壳在产品页面上注明，面料用的是Dermizax，有自然弹力、手感柔软，所以活动时的噪音更小；lululemon近日发售了品牌旗下首个GORE-TEX系列，干脆把安静用在了产品系列名字里，就叫Silent Type™，产品介绍里，防水、防风、透气之后写的是刷毛内里，让贴身一侧摸起来更柔软，最后一句是尽可能安静。Marmot的GTX Nika Jacket II也采用了GORE-TEX PACLITE两层结构，日本官网的介绍里写着不仅轻量，穿着时的噪音也有所减轻。同样的思路也出现在别的品类里，Under Armou",
-    "publishedAt": "2026-11-29",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology",
-      "ai"
-    ]
-  },
-  {
-    "id": "news--1795939719000",
-    "title": "具身智能的终局玩家，可能不是机器人公司",
-    "link": "https://www.tmtpost.com/8221832.html",
-    "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
-    "publishedAt": "2026-11-29",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
     "id": "news-the-download-better-bionic-hands-and-ai-s-natural-gas-boom-1795698600000",
     "title": "The Download: Better bionic hands and AI’s natural-gas boom",
     "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
@@ -253,11 +252,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-this-new-sports-app-is-designed-specifically-for-women-s-spo-1795884219000",
-    "title": "This new sports app is designed specifically for women’s sports",
-    "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-    "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-    "publishedAt": "2026-11-28",
+    "id": "news-spacex-denies-that-starlink-was-used-by-iranian-military-aga-1795981619000",
+    "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+    "link": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+    "publishedAt": "2026-11-29",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -280,10 +279,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-98-2-0-2-360-acl-8217-26-1795926203000",
-    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL&#8217;26",
-    "link": "https://www.qbitai.com/2026/11/513642.html",
-    "summary": "让安全训练持续获得新的挑战与反馈",
+    "id": "news-ai-167-a-1795934267000",
+    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "link": "https://www.qbitai.com/2026/11/513695.html",
+    "summary": "",
     "publishedAt": "2026-11-29",
     "source": "量子位",
     "tags": [
@@ -293,10 +292,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795959457000",
-    "title": " 当大家都在找狼，我们离真实更近了吗？ ",
-    "link": "https://www.huxiu.com/article/4909338.html?f=rss",
-    "summary": "本文来自微信公众号： 知著网 ，作者：卢思 「追求真实，不是为了获得一种全知的视角，而是为了保留面对未知、修正自己和重新认识世界的能力。」 &gt;&gt;&gt; 一件衣服的变化、一只水杯的位置、一段被剪掉的对话、一个镜头里一闪而过的背影…… 一切细节都可能成为拼凑事件真相的线索。 我们将不同期的内容反复对照、逐帧分析画面、把零散的路透信息串联起来，只为还原镜头之外发生的事情。 在节目中寻找“狼人”，似乎已经成为我们观看节目的一部分。 （网友对综艺节目的逐帧分析） 而“找狼”的现象，更是有着比一档节目更为长久的生命力。 2015年播出的第十一季《变形计》里，那个在冬日还穿着穿着凉鞋，走在机场里手足无措的农村女孩小李勒优，大概是节目播出多年后，仍然被观众记挂着的少数主人公之一。 在面对为自己心疼落泪的城市妈妈“晋妈（吴丽）”时，一岁半就失去了母亲的小勒优，喊出口的“妈妈”终于有人回应，就是这样真情流露的一幕，让无数观众感到揪心。节目结束后，这段关系并没有落幕，借助互联网短视频平台，观众能够继续关注这段特殊的亲情。 但在2026年，这个同样寒冷的冬天，李勒优宣布拿回曾与晋妈共同运营的大号，同时做出切割商业关系的决定，这段曾经被视为温情范本的关系产生了裂痕，再次引发了大众的讨论。 （微博#李勒优大号自己弄回来了#讨论） 无论是两边站队，讨论孰是孰非，还是认为这只是这对母女引流的剧本，网",
+    "id": "news-30-6730-1795993631000",
+    "title": " 米粉店月销30万，月底一算账，只赚6730元 ",
+    "link": "https://www.huxiu.com/article/4909361.html?f=rss",
+    "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕 9月初，有餐饮投资人晒出了一家炒米粉店的账单： 整个8月，店里卖出了8243单外卖，营业额297503元。线上成本中占比最大的，不是抽佣，是他们承担的各种活动补贴，总计140331元，这相当于营业额的47%。 客单价36元，其中包含约17元的各类促销补贴、4元配送费、9毛多的佣金，接近9毛钱的推广费。 扣除以上线上成本，炒米粉店近30万元的月营业额，只剩下108830元；再扣除线下成本（食材、工资、房租、水电等开支），这位老板最终剩下6730元。 平均每卖出一单炒米粉，他能赚8毛多钱。那外卖平台又能赚多少钱？ 11月27日，美团公布了2026年第三季度业绩，核心本地商业的经营利润57亿元；去年同期，这项业务亏损了141亿元。 一年之间，经营利润改善了近200亿元。 11月19日，阿里巴巴公布业绩，电商集团经调整EBITA达到389亿元，同比增长243%。阿里CFO徐宏说，这主要得益于即时零售业务大幅减亏。 经历了去年的激烈竞争之后，外卖平台正在恢复盈利能力。 王兴和蒋凡都提到了客单价 在11月27日的业绩会上，王兴提到，外卖行业在第三季度迎来了一个拐点（inflection point）。 他列举了三个信号：平均客单价同比明显回升，低价订单占比继续下降，夏季促销结束之后，行业补贴趋于理性。 阿里巴巴电商集团CEO蒋凡也观察到了类似的变化",
     "publishedAt": "2026-11-29",
     "source": "虎嗅",
     "tags": [
@@ -306,10 +305,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795935280000",
-    "title": "当车企疯狂造大车，零跑却在小车上寻找增量",
-    "link": "https://www.tmtpost.com/8221679.html",
-    "summary": "从家庭用车到个性化消费，零跑试图通过Lafa5打开精品车市场。",
+    "id": "news--1795939719000",
+    "title": "具身智能的终局玩家，可能不是机器人公司",
+    "link": "https://www.tmtpost.com/8221832.html",
+    "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
     "publishedAt": "2026-11-29",
     "source": "钛媒体",
     "tags": [
@@ -332,17 +331,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-sakana-ai-8217-s-ceo-says-its-homegrown-models-are-about-mor-1795874400000",
-    "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
-    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-    "publishedAt": "2026-11-28",
+    "id": "news-trump-backed-crypto-token-takes-another-dive-1795977529000",
+    "title": "Trump-backed crypto token takes another dive",
+    "link": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+    "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+    "publishedAt": "2026-11-29",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai",
-      "strategy"
+      "ai"
     ]
   },
   {
@@ -360,10 +358,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-claude-1795926003000",
-    "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-    "link": "https://www.qbitai.com/2026/11/513627.html",
-    "summary": "怕是要被Claude给搅黄了",
+    "id": "news--1795928028000",
+    "title": "机器人也有“三折叠”了！明年量产进家庭",
+    "link": "https://www.qbitai.com/2026/11/513654.html",
+    "summary": "",
     "publishedAt": "2026-11-29",
     "source": "量子位",
     "tags": [
@@ -373,10 +371,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795957012000",
-    "title": " 明天起，两融新变化 ",
-    "link": "https://www.huxiu.com/article/4909334.html?f=rss",
-    "summary": "本文来自微信公众号： 财联社 ，作者：王晨 同样是100万元保证金，明日起，投资者最多可以多融资买入25万元证券。 11月30日，沪深北交易所将融资保证金比例下限由100%调回80%，100万元可用保证金对应的最高融资买入额将从100万元增至125万元。目前，各家证券公司已做好准备，包括中信证券、广发证券、银河证券等已发布相关公告。 11月以来稳市政策接连出台，11月2日部署优化两项结构性货币政策工具，到6日国常会定调“完善稳市机制”，再到22日三大举措落地，27日国常会研究深化资本市场投融资综合改革，要求落实存量政策、谋划增量政策，加力发挥“国家队”稳市作用，优化中央汇金类“平准基金”功能，稳市政策已连成一套组合拳。 融资保证金比例下调会给市场带来什么？记者采访了招商证券、国投证券、中金公司、国泰海通等多家券商分析师。 稳市正从“阶段性应对”转向“长期制度安排” 多家券商不约而同地，把这次下调放到更长的时间坐标里去理解。招商证券研究发展中心负责人谢亚轩表示，稳市机制正从阶段性应对向长期制度性安排转变。 一是应对外部冲击能力增强：从中央汇金等战略力量到两项结构性货币政策工具，多层次稳市体系已逐步建立；回购增持再贷款转为长期制度，利率由1.25%降至1%，互换便利扩大参与机构范围。11月2日三部门座谈会也写明，将增加参与机构数量、适当降低费率。 二是更注重发挥市场主体作用、形成内生稳",
+    "id": "news-6-1795992919000",
+    "title": " 6折具身老股，没人接 ",
+    "link": "https://www.huxiu.com/article/4909288.html?f=rss",
+    "summary": "本文来自微信公众号： 投中网 ，作者：黎曼，编辑：王庆武，题图来自：视觉中国 &ldquo;谈具身色变&rdquo;正在成为近三个月市场对具身赛道的一种微妙情绪。比如我在工作中接触的一些企业PR，正在迅速删去公司材料里关于具身的表述，做&ldquo;去具身化&rdquo;处理。 这种情绪蔓延背后，是具身智能经历了一场快速&ldquo;滑铁卢&rdquo;。 二级市场，宇树股价震荡式起伏、梅卡曼德破发&hellip;&hellip;资金如孩童变卦般撤出。 融资上，综合市场数据统计：2026年9月国内具身智能融资笔数、金额为60起、110.28亿元，6月则为55起、308.92亿元；事件数多了5起，融资额却减少约64%。单笔融资规模明显塌缩。 老股报价沿着二级市场的传导链逐级下探。8月之前，头部机器人公司的老股九折就能出手，几乎是分分钟的事。到了10月，市面上开始出现五折报价，有一个更集中的区间：6.5折到8折，标的包括头部企业。 和我聊起老股的林川，手上也有一笔具身老股，前一阵挂到六折以下，还没人接。 他不算亏。此前他早期以较低估值投进去。10月，这家公司对外报出的估值早已超过百亿元。他的挂出价格等于主动打了对折，但账面上仍有4倍。挂了两个月，问的人不少，真出价的还没有。 我另外了解到，一家深圳估值40亿元的具身公司，原本计划按80亿元融新一轮。最后对外说估值没降，但新股搭着老股一起",
     "publishedAt": "2026-11-29",
     "source": "虎嗅",
     "tags": [
@@ -386,10 +384,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-a-1795929330000",
-    "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
-    "link": "https://www.tmtpost.com/8219944.html",
-    "summary": "直至2026年4月底启动IPO辅导前半年，逸祥科技才首次引入外部融资，投资方为黑蚁资本与铭耀资本。",
+    "id": "news--1795935280000",
+    "title": "当车企疯狂造大车，零跑却在小车上寻找增量",
+    "link": "https://www.tmtpost.com/8221679.html",
+    "summary": "从家庭用车到个性化消费，零跑试图通过Lafa5打开精品车市场。",
     "publishedAt": "2026-11-29",
     "source": "钛媒体",
     "tags": [
@@ -931,4 +929,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-11-29T14:58:49.491Z';
+export const dataFetchedAt = '2026-11-29T23:39:45.417Z';
