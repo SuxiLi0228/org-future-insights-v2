@@ -41,11 +41,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-200-ai-1795876736000",
-    "title": "200亿美元…史上最贵AI自媒体",
-    "link": "https://www.qbitai.com/2026/11/513577.html",
-    "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-    "publishedAt": "2026-11-28",
+    "id": "news-98-2-0-2-360-acl-8217-26-1795926203000",
+    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL&#8217;26",
+    "link": "https://www.qbitai.com/2026/11/513642.html",
+    "summary": "让安全训练持续获得新的挑战与反馈",
+    "publishedAt": "2026-11-29",
     "source": "量子位",
     "tags": [
       "china",
@@ -54,11 +54,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795906802000",
-    "title": " 一代人有一代人的文化垃圾 ",
-    "link": "https://www.huxiu.com/article/4908688.html?f=rss",
-    "summary": "出品 | 虎嗅青年文化组 作者 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那个NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 &ldquo;比起捕获猎物本身，人们更喜欢狩猎。&rdquo; &mdash;&mdash;帕斯卡《思想录&middot;消遣》 最近，有些中国家长心情不太好。 好不容易把孩子的手机收了，校门口的文具店又开始卖纸质版短剧。 一块钱一本，巴掌大小，拉开半米长，里面印着AI短剧的截图和对白。孩子倒是听话，确实没玩手机，正低头读《隐婚老公是大佬》。 孩子看多了会不会变傻？这玩意儿摆在小学门口，到底会不会毒害小青苗？这样的问题引发了互联网的新一波大探讨。 论起对下一代精神食粮的担忧，中美两国的家长倒是很有共同语言。 早在1962年，八岁的美国男孩伯尼&middot;默茨就懂得一个道理，有些东西要想留住，最好别让亲妈看见。中国孩子藏起来的是颇具匠心的短剧连环画，而他当年藏起来的是一套叫《Mars Attacks!》的卡牌。 这套卡牌当年5美分一包，Topps用55张画片讲完了火星人入侵地球的全过程，画面相当刺激，比如白宫被炸塌了、金门大桥沉了、火星人用大蜘蛛吃人了以及一个小男孩眼睁睁看着火星人用射线枪烧死了他的狗。 后来，他跟同龄人聊起这些收藏，结局跟今天的短剧连环画大差不差： &ldquo;我妈看见了，",
-    "publishedAt": "2026-11-28",
+    "id": "news-deepseek-1795928012000",
+    "title": " DeepSeek成了知乎的答案 ",
+    "link": "https://www.huxiu.com/article/4909273.html?f=rss",
+    "summary": "本文来自微信公众号： 字母榜 ，作者：彦飞 知乎，连续押中了DeepSeek。 11月23日，知乎在港交所发布公告称，此前入股的天津砺思星深股权投资合伙企业，已通过投资主体，间接投资杭州深度求索人工智能基础技术研究有限公司（即DeepSeek）。 知乎没有披露间接持有多少DeepSeek股权，仅表示为“低个位数百分比”。据36氪测算，股权穿透后，知乎持股比例约为0.25%。 四天后，知乎又在内容层面与DeepSeek达成合作。知乎将通过数据开放平台，为DeepSeek提供社区问答、文章、热榜与话题讨论等内容的检索能力。 与DeepSeek产生股权和业务关联，让知乎股价迎来一波大涨。 11月23日至今，知乎港股股价四个交易日累计上涨约28%，市值从14.2亿港元增值18.1亿港元。美股在大盘回暖的背景下，累计涨幅更是达到34.5%。 知乎股价长期低迷，如今虽然距离52周高点仍然有约四成差距，但也总算有了改观。 知乎很早就在布局AI，效果却不算理想。如今，DeepSeek俨然成为知乎的“全场希望”，而后者的AI战略又一次悄然转变。 为了入股DeepSeek，知乎设计了一条弯弯绕绕的路径。 它先是通过一家全资子公司出资15亿元，成为砺思星深的第一大LP，占比接近20%。随后，砺思星深作为31家出资方之一，进入DeepSeek第二轮融资的持股平台杭州程砚。 最后，杭州程砚持有杭州深度求索1",
+    "publishedAt": "2026-11-29",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -68,11 +68,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1795871691000",
-    "title": "美团每年砸百亿做AI，王兴不想只做外卖生意",
-    "link": "https://www.tmtpost.com/8220970.html",
-    "summary": "外卖竞争降温后，美团的利润开始修复，AI投入也到了需要进一步检验成效的时候。",
-    "publishedAt": "2026-11-28",
+    "id": "news-a-1795929330000",
+    "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
+    "link": "https://www.tmtpost.com/8219944.html",
+    "summary": "直至2026年4月底启动IPO辅导前半年，逸祥科技才首次引入外部融资，投资方为黑蚁资本与铭耀资本。",
+    "publishedAt": "2026-11-29",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -121,11 +121,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-tibo-gemini-4-neon-1795876155000",
-    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-    "link": "https://www.qbitai.com/2026/11/513555.html",
-    "summary": "这两天转投Gemini的有福了！",
-    "publishedAt": "2026-11-28",
+    "id": "news-claude-1795926003000",
+    "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+    "link": "https://www.qbitai.com/2026/11/513627.html",
+    "summary": "怕是要被Claude给搅黄了",
+    "publishedAt": "2026-11-29",
     "source": "量子位",
     "tags": [
       "china",
@@ -134,11 +134,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795886215000",
-    "title": " 阿富汗女性，连拥有一个名字都要抗争 ",
-    "link": "https://www.huxiu.com/article/4909242.html?f=rss",
-    "summary": "本文来自微信公众号： 高恒说 ，作者：高恒说 平时，我很少就这类事件公开表态，但看到阿富汗女性的处境，还是深感震惊。为此，我查阅了大量资料，试图还原事情的来龙去脉，也希望更多人能够了解她们正在经历什么。 以下为正文： 在阿富汗北部的巴尔赫省，一个女人去医院看病，医生开具的处方上，可能不再出现她的名字。 11月12日，阿富汗独立媒体Zan Times与英国《卫报》发布联合调查称，当地塔利班道德监管部门要求医疗机构以“Bibi”代替女性患者的真实姓名。这原本是当地对女性的一种传统尊称，如今却被要求用于替代女性的个人姓名，甚至医疗处方也不例外。 六年前，阿富汗女性曾为自己的名字赢得过一次胜利。2020年9月，在女性权益倡导者持续多年的努力下，阿富汗前政府批准修改法律，允许母亲的名字出现在子女的身份证明文件上。 然而，随着2021年塔利班重新掌权，女性的教育、就业、出行、公共表达等权利相继受到限制。曾经走进大学、医院、政府机构的女性，被逐步排除在公共生活之外。如今，在阿富汗部分地区，连姓名的公共使用也成为限制对象。 从争取让自己的名字出现在孩子的身份证件上，到不能以自己的名字出现在一张医疗处方上，阿富汗女性究竟经历了什么？ 更值得追问的是，一个社会已经取得的文明成果，为什么能够在短短几年内被如此迅速地逆转？ PART.01 一个女人的名字，为什么不能公开？ 早在塔利班重新掌权之前，阿富汗女",
-    "publishedAt": "2026-11-28",
+    "id": "news--1795924402000",
+    "title": " 淘宝京东们，挡住了美国“穷鬼折扣店”入华收割 ",
+    "link": "https://www.huxiu.com/article/4909268.html?f=rss",
+    "summary": "本文来自微信公众号： 木禾商业财经 ，作者：何文顾 CK衣服两折、拉夫劳伦衬衫三折、古驰围巾五折……今年8月，美国最大的“软折扣大牌零售商”TJX宣布将加速全球开店，目标是使存量+新增店铺达到7500家（目前5000多家），重点开拓欧洲、北美、澳洲，但计划里暂时没有折扣经济正迎来风口的中国。 原因之一被分析为，中国电商竞争太激烈，中国消费者已对“天天持续的打折”心生麻痹。 霉霉也爱来这里“捡垃圾” 无论是国内的小红书，还是海外的社交媒体，TJX集团旗下、知名度最高的软折扣零售店T.J.Maxx，是一个热门的购物打卡地。 这里集满轻奢手袋、服饰、家居大牌新品尾货或库存。据说国内时下被称为中产三宝之一的拉夫劳伦，TJX也是它尾货最大的清仓基地，另外“两个宝”，是始祖鸟和LuLulemon。 这里被中产们称为“快乐老家”，他们把在这里淘便宜货的过程，称为“捡垃圾”，把在这里买到的特价产品称为“美国特产”。 在这里没有复杂的满减规则、没有宽松精致的陈列、只有朴素的折扣低价。连泰勒・斯威夫特（霉霉）也经常来。 T.J.Maxx第一家店诞生于1977年，开在美国马萨诸塞州。首位负责人是一位职业买手。 作为大牌折扣店，它和中国消费者更熟悉的“奥特莱斯”不一样。 奥特莱斯，由品牌方主导货源与定价，是一种品牌官方清货渠道。但即便衣服和正价款同款，有时用料也会差一些，走的是低价亲民路线。 T.J.Ma",
+    "publishedAt": "2026-11-29",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -147,11 +147,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-q3-1795870761000",
-    "title": "美团Q3扭亏：利润回来了，但“边界”问题没有",
-    "link": "https://www.tmtpost.com/8220533.html",
-    "summary": "美团Q3扭亏，利润修复下仍存长期增长待解问题。",
-    "publishedAt": "2026-11-28",
+    "id": "news-2026-21-6-1795929315000",
+    "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
+    "link": "https://www.tmtpost.com/8221620.html",
+    "summary": "“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。”",
+    "publishedAt": "2026-11-29",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -200,11 +200,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-8192-285b-32-1795875170000",
-    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-    "link": "https://www.qbitai.com/2026/11/513535.html",
-    "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-    "publishedAt": "2026-11-28",
+    "id": "news-a-ai-claude-1795923012000",
+    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "link": "https://www.qbitai.com/2026/11/513611.html",
+    "summary": "马斯克：亟需反内鬼机制",
+    "publishedAt": "2026-11-29",
     "source": "量子位",
     "tags": [
       "china",
@@ -213,24 +213,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-x5-1795883864000",
-    "title": " 宝马新X5为什么没有把车身铸成一整块？ ",
-    "link": "https://www.huxiu.com/article/4909241.html?f=rss",
-    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 10月下旬，德国EuroCarBody 2026汽车车身技术大会上，宝马展示了第五代X5的车身结构。最引人注意的部分在后底板。 宝马用两根大型铝合金压铸纵梁，搭配四种后底板模块，组成一套能适配五种动力系统的车身结构。 两根纵梁由墨西哥汽车零部件巨头Nemak生产，使用布勒6100吨级压铸设备和双型腔模具，技术资料披露的减重效果约为11公斤。 同一年，行业里的主流做法是把后底板整块铸出来。 2026年4月量产的沃尔沃EX60，用一件大型铝铸件替代了约100个传统零部件，瑞典托斯兰达工厂为此装了两套8400吨级压铸单元。 图注：沃尔沃的EX60巨型铸造机在托斯兰达全天候运转，图片来源：Bühler Group（布勒集团）。 福特也在为下一代电动皮卡开发新方案，计划把146个车身结构件整合成两件。国内新势力的压铸机吨位则普遍推到了9000吨以上，小米用的就是9100吨设备。 压铸机越做越大，零件越并越多，几乎成了衡量一家车企制造能力的标准。 宝马手里有大型压铸技术，但只用在了两根纵梁上，中间最大的一块底板还是留给了模块化设计。 这个选择，直接指向了一个很现实的问题：一辆车到底需要多大的铸件。 一、11公斤背后 第五代X5整备质量超过2吨，减重11公斤，占比不到0.5%。如果只是为了轻量化，专门上一套6100吨压铸产线，投入产出比并不",
-    "publishedAt": "2026-11-28",
+    "id": "news-ai-1795924057000",
+    "title": " AI进工厂，具体解决什么问题？ ",
+    "link": "https://www.huxiu.com/article/4909267.html?f=rss",
+    "summary": "本文来自微信公众号： 曼谈AI ，作者：曼谈AI，原文标题：《AI进工厂，具体解决什么问题？｜融资周报（11.22—11.28）》 本周（11.22-11.28）追踪到78条融资记录，其中60条与AI产业链相关（76.9%）。排产、切削、配料，这些生产现场的日常问题，正在成为AI创业公司的业务入口。本期先看AI怎样改善现有生产，再看机器人从哪些任务获得收入，以及消费者为什么需要一件新的AI硬件。 层级 定义 本周覆盖 能源 AI运行的电力与能源供给 特种数字电源、液冷散热 芯片 把能源高效转化为算力的处理器 光源与光互连、封装材料、检测与测试、芯片设计 基础设施 把处理器编排成AI工厂的系统 推理部署、模型接入调度、训练数据与仿真 模型 理解多种信息的AI模型 机器人动作模型 应用 AI技术服务终端场景的产品与服务 决策与工艺优化、机器人、科研、消费硬件与创作工具 本周三个关键洞察 1.AI深入生产环节，制造业提效吸引资本 工厂里，订单怎么排、刀具何时该换、原料变化后配方怎么调，都会影响成本和交付。本周融资名单里的杉数科技、友机技术、素源矩阵和清皓普众，分别从这些具体问题切入。它们提供了一个观察制造业AI的角度：机会可以来自改善现有产线，让已有设备和原料发挥更大价值。 公司 做什么 解决什么问题 杉数科技 数学优化求解器及行业决策方案 用于生产排程、库存分配和资源调度等 友机技术 ",
+    "publishedAt": "2026-11-29",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-ai-1795870515000",
-    "title": "资本泡沫破了，AI应用与中国公司的机会就来了",
-    "link": "https://www.tmtpost.com/8221264.html",
-    "summary": "算力便宜了，机会轮到应用。",
-    "publishedAt": "2026-11-28",
+    "id": "news-2026-1795929293000",
+    "title": "2026中美创投：狂热与冷酷",
+    "link": "https://www.tmtpost.com/8221624.html",
+    "summary": "钱到底流向了哪里，押在了什么人身上，押在了什么事上，而它们终将面对怎样的退出环境。",
+    "publishedAt": "2026-11-29",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -279,10 +280,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-xai-90-1795870382000",
-    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-    "link": "https://www.qbitai.com/2026/11/513507.html",
-    "summary": "这还只是热身",
+    "id": "news-200-ai-1795876736000",
+    "title": "200亿美元…史上最贵AI自媒体",
+    "link": "https://www.qbitai.com/2026/11/513577.html",
+    "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
     "publishedAt": "2026-11-28",
     "source": "量子位",
     "tags": [
@@ -292,11 +293,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795883589000",
-    "title": " 最会拍肥皂剧的拉美，被土耳其剧抄了后院 ",
-    "link": "https://www.huxiu.com/article/4909240.html?f=rss",
-    "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 11月6日，Netflix宣布，将在2026年至2028年间向土耳其影视制作领域投入100亿土耳其里拉。过去十年，这家平台已经把90多部土耳其影视作品送向全球，其中不少进入过90多个国家的收视榜前十。 这笔预算公布前不到两个月，9月17日，土耳其悬疑剧《Not a Stranger》上线Netflix。开播第二周，它拿下970万次观看、6570万小时观看时长，登顶全球非英语剧集榜，并连续两周排在第一。 前五周累计观看量达到2470万次，成为Netflix迄今表现最好的土耳其原创剧集之一。 除了在巴西、阿根廷、沙特和埃及这些老市场照例登顶，它还冲进了核心英语市场，在美国和加拿大的单日电视节目榜最高排到第三，在英国和澳大利亚最高排到第四。 再往前十来天，9月6日，另一部土耳其剧《Sins and Roses》在西班牙Antena 3电视台黄金档开播，首播收视份额达到12.5%，刷新了西班牙商业电视台一年多以来的电视剧首播纪录。 21世纪初，土耳其电视剧的年出口额还只有1000万美元左右。如今，这个数字已经超过10亿美元，覆盖190个国家和地区、超过10亿观众，排在全球三大电视剧出口国之列。 01土剧为什么能能打进拉美肥皂剧腹地？ 土耳其电视剧的全球化，有一个标志性的事件。 2014年，智利电视台Mega引进了一部名叫《一千",
-    "publishedAt": "2026-11-28",
+    "id": "news--1795923200000",
+    "title": " 真人秀正在成为当下最重要的社会文本？ ",
+    "link": "https://www.huxiu.com/article/4909255.html?f=rss",
+    "summary": "本文来自微信公众号： 界面文化 ，作者：界面文化组，主持人：王鹏凯，本期嘉宾：李欣媛、丁欣雨、侯嘉煜、王鹏凯， 题图来自：视觉中国 过去几年，从《后会友期》《再见爱人》到《花儿与少年》，再到海外的《换乘恋爱》《思想验证区域》，社会讨论好像总会被这些现象级真人秀占据，又或者是张家齐、房主任等在某期真人秀中因争议出圈的公共人物，人们乐此不疲地考察节目细节，争论亲密关系、阶级乃至人性的种种问题。真人秀似乎或主动、或被动地被赋予了这样的责任和期待，并成为了当下最重要的社会文本。 本期节目从过去几年引发过剧烈社会讨论的真人秀出发，探讨为什么真人秀会成为人们讨论公共问题的中心。相比于电影、电视剧、纪录片、新闻节目这些其它文化产品，真人秀有着哪些前者所不具有的特质？当下的人们是如何观看真人秀的？它已经不只是对节目本身的观看，也关联着对嘉宾幕后生活细节的一系列连续考察，以及由此衍生的网络讨论。这背后反映了怎样的文化心理？在这样的重量之下，真人秀是否真的承载起了社会讨论的位置？其中是否存在观看伦理的反思空间？ 《后会友期》剧照（图片来源：豆瓣） 嗑CP，做判官 李欣媛：我之前采访过一位综艺导演，TA说，明星一直是一档综艺制作的大头，我记得当时占比能达到70%。像《爸爸去哪儿》《极限挑战》这些早期综艺，明星效应非常重要，观众会对每一期的嘉宾阵容感兴趣，进而去观看。现在的真人秀更关注的是社会议题，比如《",
+    "publishedAt": "2026-11-29",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -305,11 +306,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795870505000",
-    "title": "每日优鲜消失后，我在小象超市买不到“对味”",
-    "link": "https://www.tmtpost.com/8220757.html",
-    "summary": "生鲜赛道巨头收割，平价好货成为过往。",
-    "publishedAt": "2026-11-28",
+    "id": "news--1795925591000",
+    "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
+    "link": "https://www.tmtpost.com/8221763.html",
+    "summary": "一个真正成熟的商业社会，应该让人们把聪明才智用在研究问题上，而不是研究比自己更有权力的人",
+    "publishedAt": "2026-11-29",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -359,10 +360,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795869757000",
-    "title": "最新：黎曼猜想证明通过独立验证！",
-    "link": "https://www.qbitai.com/2026/11/513484.html",
-    "summary": "六种检查全通过",
+    "id": "news-tibo-gemini-4-neon-1795876155000",
+    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+    "link": "https://www.qbitai.com/2026/11/513555.html",
+    "summary": "这两天转投Gemini的有福了！",
     "publishedAt": "2026-11-28",
     "source": "量子位",
     "tags": [
@@ -372,25 +373,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1795882501000",
-    "title": " 当治理也成为一种需要增长的能力 ",
-    "link": "https://www.huxiu.com/article/4909239.html?f=rss",
-    "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹 从近期全球AI治理实践，看人工智能、安全科学与制度建设的三种速度 -- 2026年11月22日，OpenAI首席科学家Jakub Pachocki发表了一篇题为《Perplexity and Intelligence》（困惑度与智能）的文章。 有两个不太寻常的细节： 第一，OpenAI主动公开了一部分长期用于衡量内部预训练进展的数据。这些数据具有相当的商业敏感性，因为它们能够帮助竞争对手更加准确地判断OpenAI的技术发展水平。 第二，Pachocki提议，全球前沿模型开发者应该共同建立一套可比较的测量标准，并在此基础上约定某种开发上限。在人类理解和监控人工智能行为的能力达到明确的技术里程碑之前，各家实验室承诺不跨越这一上限。 一家以推动人工智能能力增长为核心使命的企业，为什么开始认真讨论如何约束能力增长本身？ Pachocki所担忧的，是两种能力的发展速度可能不再匹配：一种是人工智能获得新能力的速度，另一种是人类理解、测量和控制这些能力的速度。 而在他发表文章前后的十几天里，世界各地恰好发生了一系列值得放在一起观察的人工智能治理事件。 这些事件让我逐渐意识到，我们可能需要重新理解治理这件事情。 过去，我们更多地把治理理解为制定规则、划定边界、配置权力以及明确责任的过程。我们往往默认，治理者已经拥有实施治理所需要的能力，剩下的",
-    "publishedAt": "2026-11-28",
+    "id": "news--1795923009000",
+    "title": " 董明珠的一杯咖啡，喝出了中国式“懂事”的代价 ",
+    "link": "https://www.huxiu.com/article/4909265.html?f=rss",
+    "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 职场有时像一场猜谜游戏：领导不出题，员工得答对；答错了，还要被批评不机灵。题目藏在一个眼神、一句“你看着办”里，答案只有领导知道。 最近董明珠和魏建军直播，就把这门隐形课程搬到了镜头前。 体验格力咖啡机器人时，员工提前备好了咖啡。董明珠发现没有现场演示制作过程，当场破防爆了粗口。有人开始替董总解释：老板明显是想展示机器，员工却只想着给客人准备咖啡，没领会“真正的任务”，没有“眼力见”。 这套逻辑并不陌生。 小时候，长辈教我们要懂事、有眼力见、会察言观色；长大后，职场把它包装成主动性、情商和职业素养。可企业一边要求员工揣摩领导，一边又要求他们独立判断、有创造力。 我们花了十几年教一个人看别人的脸色，进入职场后，却希望他突然学会按照自己的判断做事。 这两种能力，真能自然长在同一个人身上吗？ 我们从小就在学习如何识别权力 回想小时候的家庭聚会。 家里来了客人，父母不一定提前告诉你要做什么，但你最好主动倒茶、拿水果、招呼客人。做了，长辈说你懂事；没做，就可能被提醒没有眼力见。 这种训练并没有随着年龄增长而结束。亲戚聚餐时，晚辈要知道谁该坐主位、什么时候该敬酒；到了学校，要判断老师什么时候愿意听意见；进入职场，又要琢磨领导说“再考虑考虑”，究竟是让你继续完善，还是委婉地否定方案。 有些话更有意思。领导说“你自己看着办”，你最好别真的完全按自",
+    "publishedAt": "2026-11-29",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-5-309-1795869628000",
-    "title": "有人进门就点名宁德时代，有人甩出5亿欧元清单，309家海外采购团挤爆深圳",
-    "link": "https://www.tmtpost.com/8221377.html",
-    "summary": "光储充出海买家多极化，但各地采购逻辑分化，中国企业须匹配差异化能力而非仅追求订单量。",
-    "publishedAt": "2026-11-28",
+    "id": "news-ai-1795925589000",
+    "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
+    "link": "https://www.tmtpost.com/8221788.html",
+    "summary": "答案泛滥的时代，好问题最值钱",
+    "publishedAt": "2026-11-29",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -791,6 +791,69 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1138249",
+    "title": "Principal AI translation architect 200 languages Rust",
+    "company": "Travoom",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Company Description Build the AI that replaces search with conversation",
+      "AskOle is building something fundamentally different from todayâs ticket exchanges, online travel agencies, and search engines",
+      "Today, users do all the work",
+      "They search, filter, compare, open dozens of tabs, read reviews, ch"
+    ],
+    "skills": [
+      "LLM",
+      "RAG",
+      "Agent",
+      "OpenAI"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249",
+    "postedAt": "2026-11-28",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138245",
+    "title": "Senior Research Director, Customer Success",
+    "company": "NielsenIQ",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Company Description This aÂ REMOTEÂ position for candidates currently based in the United States"
+    ],
+    "skills": [
+      "Agent",
+      "AWS"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245",
+    "postedAt": "2026-11-28",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138232",
+    "title": "Data Scientist, Enterprise Analytics",
+    "company": "GitLab",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "GitLab is the intelligent orchestration platform for DevSecOps",
+      "GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation",
+      "More than 50 million registered users and more than 50% of the"
+    ],
+    "skills": [
+      "Python",
+      "Agent",
+      "SQL",
+      "MLOps"
+    ],
+    "location": "UK Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
+    "postedAt": "2026-11-27",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1138221",
     "title": "Director, Sales - Retail Merchandising Analytics",
     "company": "NielsenIQ",
@@ -865,45 +928,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-paid-media-manager-remote-silverback-strategies-1138165",
     "postedAt": "2026-11-26",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138128",
-    "title": "Senior Paid Media Manager (Remote)",
-    "company": "Silverback Strategies",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Silverback Strategies is a performance marketing agency built to help marketers grow and capitalize on change",
-      "Ad Age, Inc Magazine, The Washington Post, The Washingtonian, and The Washington Business Journal have recognized Silverback as one of the best places to work",
-      "We hire the best and help the"
-    ],
-    "skills": [
-      "RAG"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-paid-media-manager-remote-silverback-strategies-1138128",
-    "postedAt": "2026-11-25",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138126",
-    "title": "Paid Media Specialist",
-    "company": "Kinsta",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Kinsta is one of the top providers of managed hosting for WordPress, with a growing club of 230,000+ businesses including startups, universities, and Fortune 500 firms",
-      "We're motivated by excellent quality and proud to have received a 97% satisfaction rating from our customers",
-      "That's because, to us"
-    ],
-    "skills": [
-      "AWS"
-    ],
-    "location": "UK Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-kinsta-1138126",
-    "postedAt": "2026-11-25",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-11-28T23:18:40.392Z';
+export const dataFetchedAt = '2026-11-29T05:26:15.683Z';
