@@ -2,6 +2,139 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-01-auto",
+    "date": "2026-12-01",
+    "session": "auto",
+    "title": "2026-12-01 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-01-auto-1",
+        "emoji": "⚠️",
+        "title": "AI has helped crack the No. 1 problem in math. What now?",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
+        "detail": "来源: MIT Technology Review。This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+      },
+      {
+        "id": "sig-2026-12-01-auto-2",
+        "emoji": "💡",
+        "title": "UK says cyberattack on welfare department was &#8216;AI-enabled&#8217;",
+        "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+        "detail": "来源: TechCrunch。British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+      },
+      {
+        "id": "sig-2026-12-01-auto-3",
+        "emoji": "💡",
+        "title": "Edward Jones to pay $23M over alleged salary history queries, gender pay gap",
+        "summary": "Pay history disclosures, voluntary or otherwise, can be a thorny compliance issue depending on the jurisdiction.",
+        "detail": "来源: HR Dive。Pay history disclosures, voluntary or otherwise, can be a thorny compliance issue depending on the jurisdiction.",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/edward-jones-pays-nearly-23m-over-alleged-reliance-on-pay-history/875844/"
+      },
+      {
+        "id": "sig-2026-12-01-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World ...",
+        "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for",
+        "detail": "作者: Sohee Yang, Selcuk Gun, Nora Kassner。As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We presen",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2611.37957v1"
+      },
+      {
+        "id": "sig-2026-12-01-auto-5",
+        "emoji": "💼",
+        "title": "Travoom 正在招募 Principal AI translation architect 200 languages Rust",
+        "summary": "岗位类型：业务+AI 复合岗。Company Description Build the AI that replaces search with conversation",
+        "detail": "技能要求: LLM, RAG, Agent, OpenAI。Company Description Build the AI that replaces search with conversation AskOle is building something fundamentally different from todayâs ticket exchanges, online travel agencies, and search engines Today, users do all the work They search, filter, compare, open dozens of tabs, read reviews, ch",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "Travoom"
+        ],
+        "sourceType": "tech",
+        "sourceName": "Travoom",
+        "link": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-01-1",
+        "priority": "medium",
+        "action": "关注「AI has helped crack the No. 1 problem in」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-01-2",
+        "priority": "low",
+        "action": "关注「UK says cyberattack on welfare departmen」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-01-3",
+        "priority": "low",
+        "action": "关注「Edward Jones to pay $23M over alleged sa」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-01-4",
+        "priority": "medium",
+        "action": "关注「研究速递：MultiVerse: A Trustworthy Tool-Use 」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-01-5",
+        "priority": "medium",
+        "action": "关注「Travoom 正在招募 Principal AI translation ar」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "Travoom"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 57,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-01 生成，聚合了 30 条新闻、20 篇论文、7 个岗位。",
+    "fetchWindow": "2026-12-01 00:00 - 2026-12-01 23:59"
+  },
+  {
     "id": "report-2026-11-30-auto",
     "date": "2026-11-30",
     "session": "auto",
