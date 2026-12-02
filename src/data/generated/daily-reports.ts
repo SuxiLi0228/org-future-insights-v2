@@ -2,6 +2,140 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-02-auto",
+    "date": "2026-12-02",
+    "session": "auto",
+    "title": "2026-12-02 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-02-auto-1",
+        "emoji": "⚠️",
+        "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;",
+        "detail": "来源: MIT Technology Review。This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
+      },
+      {
+        "id": "sig-2026-12-02-auto-2",
+        "emoji": "💡",
+        "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+        "summary": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+        "detail": "来源: TechCrunch。Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/"
+      },
+      {
+        "id": "sig-2026-12-02-auto-3",
+        "emoji": "⚠️",
+        "title": "What do companies need from new hires now?",
+        "summary": "While critical thinking is highly valued, almost half of hiring managers said it was hard to find entry-level workers who excelled in that area.",
+        "detail": "来源: HR Dive。While critical thinking is highly valued, almost half of hiring managers said it was hard to find entry-level workers who excelled in that area.",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "ai-hr"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/what-do-companies-need-from-new-hires-now/876029/"
+      },
+      {
+        "id": "sig-2026-12-02-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：Knowing Where Is Not Enough: Evaluating Multimodal Evidence ...",
+        "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures aft",
+        "detail": "作者: John Lau, Ziheng Tan, Chenyu Lu。Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language models (LLMs) and agent harnesses and inspect selected trajectories for acquisition failures. Our analysis shows that agents can reach the right resource yet fail to inspect the views or moments needed to answer the question. These findings point to evidence selection and observation coverage as practi",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.02456v1"
+      },
+      {
+        "id": "sig-2026-12-02-auto-5",
+        "emoji": "💼",
+        "title": "HighLevel 正在招募 Staff Data Scientist - Core Revenue Retention",
+        "summary": "岗位类型：业务+AI 复合岗。About HighLevel: HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale",
+        "detail": "技能要求: Python, RAG, SQL。About HighLevel: HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes To date, business",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "HighLevel"
+        ],
+        "sourceType": "tech",
+        "sourceName": "HighLevel",
+        "link": "https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-02-1",
+        "priority": "medium",
+        "action": "关注「The Download: Nvidia’s chip smuggling ad」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-02-2",
+        "priority": "low",
+        "action": "关注「Uber rival Bolt to acquire Bird and Spin」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-02-3",
+        "priority": "medium",
+        "action": "关注「What do companies need from new hires no」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-02-4",
+        "priority": "medium",
+        "action": "关注「研究速递：Knowing Where Is Not Enough: Evalua」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-02-5",
+        "priority": "medium",
+        "action": "关注「HighLevel 正在招募 Staff Data Scientist - Co」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "HighLevel"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 59,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-02 生成，聚合了 30 条新闻、20 篇论文、9 个岗位。",
+    "fetchWindow": "2026-12-02 00:00 - 2026-12-02 23:59"
+  },
+  {
     "id": "report-2026-12-01-auto",
     "date": "2026-12-01",
     "session": "auto",
