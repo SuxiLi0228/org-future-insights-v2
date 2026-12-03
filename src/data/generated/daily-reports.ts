@@ -2,6 +2,142 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-04-auto",
+    "date": "2026-12-04",
+    "session": "auto",
+    "title": "2026-12-04 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-04-auto-1",
+        "emoji": "💡",
+        "title": "Rethinking governance for AI at scale",
+        "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+        "detail": "来源: MIT Technology Review。The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+      },
+      {
+        "id": "sig-2026-12-04-auto-2",
+        "emoji": "💡",
+        "title": "YouTube TV&#8217;s base plan price is increasing by $7",
+        "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+        "detail": "来源: TechCrunch。The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/"
+      },
+      {
+        "id": "sig-2026-12-04-auto-3",
+        "emoji": "💡",
+        "title": "Caregiving affects half your workforce: What employers need to know",
+        "summary": "Creating a caregiver-inclusive workplace is not just a perk for employees; it is a competitive advantage for employers, write Bank of America directors.",
+        "detail": "来源: HR Dive。Creating a caregiver-inclusive workplace is not just a perk for employees; it is a competitive advantage for employers, write Bank of America directors.",
+        "priority": "low",
+        "tags": [
+          "ai-hr",
+          "strategy"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/"
+      },
+      {
+        "id": "sig-2026-12-04-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：EgoCo: From Egocentric Perception to Object-Centric Collabor...",
+        "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking",
+        "detail": "作者: Qixin Xiao, Zhengjie Xu, Ye Li。Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot communication. A situation-centric planner selects object waypoints from egocentric perception through privileged imitation and reinforcement learning, without requiring a prior map or route. For coordination, Kinematic-Consensus RL combines object-motion proposals and uses rigid-body kinematics to derive compatible robot commands, with learned corrections for slippage and tracking errors. A low-level",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.04361v1"
+      },
+      {
+        "id": "sig-2026-12-04-auto-5",
+        "emoji": "💼",
+        "title": "Spotify 正在招募 Senior Machine Learning Engineer, Personalization",
+        "summary": "岗位类型：纯 AI 岗。We are looking for a Senior Machine Learning Engineer to join the Deepend team within Personalization",
+        "detail": "技能要求: Python, PyTorch, TensorFlow, LLM, RAG, Deep Learning。We are looking for a Senior Machine Learning Engineer to join the Deepend team within Personalization Our team is working at the forefront of machine learning innovation, leveraging cutting-edge large language models (LLMs) and advanced deep learning techniques to shape the future of personalizatio",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "Spotify"
+        ],
+        "sourceType": "tech",
+        "sourceName": "Spotify",
+        "link": "https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-04-1",
+        "priority": "low",
+        "action": "关注「Rethinking governance for AI at scale」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-04-2",
+        "priority": "low",
+        "action": "关注「YouTube TV&#8217;s base plan price is in」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-04-3",
+        "priority": "low",
+        "action": "关注「Caregiving affects half your workforce: 」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-04-4",
+        "priority": "medium",
+        "action": "关注「研究速递：EgoCo: From Egocentric Perception t」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-04-5",
+        "priority": "medium",
+        "action": "关注「Spotify 正在招募 Senior Machine Learning Eng」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "Spotify"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 59,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-04 生成，聚合了 28 条新闻、20 篇论文、11 个岗位。",
+    "fetchWindow": "2026-12-04 00:00 - 2026-12-04 23:59"
+  },
+  {
     "id": "report-2026-12-02-auto",
     "date": "2026-12-02",
     "session": "auto",
