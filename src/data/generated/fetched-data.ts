@@ -2,6 +2,85 @@ import type { NewsItem, ArxivPaper, JobPosting } from '@/types';
 
 export const generatedNews: NewsItem[] = [
   {
+    "id": "news-the-download-air-breathing-satellites-and-ai-8217-s-drug-ind-1796389800000",
+    "title": "The Download: Air-breathing satellites and AI&#8217;s drug industry takeover",
+    "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s&#8230;",
+    "publishedAt": "2026-12-04",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-openai-8217-s-annualized-revenue-reportedly-hovers-at-50b-1796429687000",
+    "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "publishedAt": "2026-12-05",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-week-in-review-welcome-to-the-new-zero-labor-market-1796416860000",
+    "title": "Week in review: ‘Welcome to the new zero’ labor market",
+    "link": "https://www.hrdive.com/news/welcome-to-the-new-zero-labor-market/876455/",
+    "summary": "We&rsquo;re rounding up last week&rsquo;s top news, including an unexpected drop in total nonfarm payroll in November.",
+    "publishedAt": "2026-12-04",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce"
+    ]
+  },
+  {
+    "id": "news-grok-build-gpt-6-1796366267000",
+    "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+    "link": "https://www.qbitai.com/2026/12/515018.html",
+    "summary": "",
+    "publishedAt": "2026-12-04",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1796429952000",
+    "title": " 中国汽车卖向全球，谁赚走了海运的钱？ ",
+    "link": "https://www.huxiu.com/article/4911098.html?f=rss",
+    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 今年10月，在包括欧盟、英国及欧洲自由贸易联盟在内的欧洲市场，比亚迪和奇瑞集团的新车注册量分别达到3.88万辆和3.45万辆，双双超过现代品牌。 欧洲汽车制造商协会公布的数据显示，当月现代品牌注册量同比下降18.8%至3.32万辆；同期起亚增长15.7%至4.68万辆，现代汽车集团整体注册量约8万辆，同比下降1.7%。 在欧洲市场正面遭遇中国车企竞争的同时，现代汽车集团旗下的物流公司现代格罗唯视（Hyundai Glovis）却在海运业务上保持了较快扩张。 今年三季度，现代汽车和起亚从韩国本土出口的整车数量同比减少了3.2万辆，格罗唯视的整车海运收入反而同比增长38.5%，达到1.37万亿韩元。 拉动格罗唯视运量扩张的重要来源之一是中国始发货源。今年三季度，中国始发汽车已占其汽车海运总量的25%，涵盖中国自主品牌以及上海特斯拉等外资品牌在华生产的出口车辆。 2023年至2025年，格罗唯视在中国始发的汽车承运量从26万辆增长至51万辆。 据格罗唯视披露，今年前九个月，公司已拿下中国始发汽车滚装运输市场12.2%的份额，位居第一。 11月25日，格罗唯视CEO李圭福在广州南沙召开了公司成立25年来的首次记者会。 按照格罗唯视采用的估算口径，中国汽车出口量在2025年约为710万辆，2026年最高可能达到1200万辆，2027年最",
+    "publishedAt": "2026-12-05",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news--1796390651000",
+    "title": "字节何以多女将",
+    "link": "https://www.tmtpost.com/8227972.html",
+    "summary": "一家企业能够成就一两个杰出人物，或许有时代和机遇的因素；能够持续产生一批突破年龄、性别和资历限制的管理者，则体现了某种组织能力。",
+    "publishedAt": "2026-12-04",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
     "id": "news-here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside-1796378400000",
     "title": "Here’s how AI is hijacking the drug industry from the inside",
     "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
@@ -14,10 +93,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-a-former-textile-factory-in-lithuania-aims-to-become-europe--1796374243000",
-    "title": "A former textile factory in Lithuania aims to become Europe&#8217;s largest tech campus",
-    "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-    "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+    "id": "news-yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun-1796422933000",
+    "title": "Yo is back to remind us of a time when the internet was fun",
+    "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+    "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
     "publishedAt": "2026-12-04",
     "source": "TechCrunch",
     "tags": [
@@ -27,11 +106,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-h-1796331780000",
-    "title": "Democrats lament crumbling bipartisanship of EEOC at Zandi hearing",
-    "link": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/",
-    "summary": "Senators also pressed nominee Matthew Zandi on diversity and inclusion, Bostock and the Pregnant Workers Fairness Act.",
-    "publishedAt": "2026-12-03",
+    "id": "news-nexstar-prevails-in-fmla-case-despite-director-s-awkward-tex-1796416800000",
+    "title": "Nexstar prevails in FMLA case despite director’s awkward text message",
+    "link": "https://www.hrdive.com/news/nexstar-prevails-in-fmla-case-despite-directors-awkward-text-message/876478/",
+    "summary": "The misdirected message allegedly mused that the company had made the plaintiff &ldquo;uncomfortable enough&rdquo; that she would quit.",
+    "publishedAt": "2026-12-04",
     "source": "HR Dive",
     "tags": [
       "hr",
@@ -41,16 +120,30 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-9-20-1796387956000",
-    "title": " 9次加息，标普和黄金却涨了20%：常识错在哪？ ",
-    "link": "https://www.huxiu.com/article/4911050.html?f=rss",
-    "summary": "本文来自微信公众号： 思想钢印 ，作者：思想钢印 美联储看跌期权 1 市场有个流行的赌法：赌美联储不敢看股市崩盘，总在最后一刻出手相救。这个信念叫\"美联储看跌期权\"。 这个策略有点道理，美联储既是放火的人，也是救火的人，但把救市当成理所当然时，往往最危险，有看跌期权，就会有“看涨期权”，把你的收益给打没了。 上一轮2022~2023年的加息周期比较近，今天先跳过去，看一看再上一轮的加息周期。 这是2015-2018年的加息周期，一共加了9次，每次25个bp，把联邦利率从零利率加到2.5%，可谓小步慢走。 投资中有很多错误的说法，大部分投资者都不假思索的接受了，比如“加息无牛市”，事实上，从第一次到最后一次加息的这三年，标普500涨了20%，黄金刚好也涨了20%。 为什么呢？实际上，这次其实是两轮加息周期碰到一起，跟2022年的那一轮暴力加息不是一回事。 2 2015-2018年的加息周期看起来很长，实际上是两轮目标完全不同的加息周期碰到一起。 2015年12月，美联储进行了金融危机后的第一次加息，将利率从0—0.25%提高到0.25%—0.5%，退出宽松政策。 美联储原本希望逐渐加息，却发现外部环境并不配合。当时，作为全球经济唯一发动机的中国经济增速放缓，2016年初的股灾3.0及人民币汇率波动引发全球市场担忧，到了2016年6月，又发生了英国脱欧公投。 此时原油在经历一轮暴跌后在",
+    "id": "news-ai-1796365835000",
+    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+    "link": "https://www.qbitai.com/2026/12/514978.html",
+    "summary": "全组共用一个AI同事，超丝滑！",
     "publishedAt": "2026-12-04",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-openai-anthropic-ai-1796429421000",
+    "title": " OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药 ",
+    "link": "https://www.huxiu.com/article/4911096.html?f=rss",
+    "summary": "本文来自微信公众号： 动脉网 ，作者：陈鹏 12月3日，OpenAI被曝出11月年化收入约500亿美元，与两个月前几乎持平，比第四季度内部预期低了近20%，仍未扭转公司巨亏。在此之前，据《华尔街日报》查阅的内部投资人文件，OpenAI第三季度经调整营业亏损达109亿美元。 无独有偶。OpenAI最大的竞争对手Anthropic的境遇也没好到哪里去。11月19日，Anthropic登陆纳斯达克，IPO募资约810亿美元、发行估值约1.5万亿美元，上市第四个交易日盘中即跌破83美元的发行价。虽然已有反弹，但距离上市前的预期仍有较大差距。 然而，同期AI制药赛道则是另一番景象。11月中，Isomorphic Labs完成50亿美元C轮融资，创下全球AI制药单笔融资纪录。全年来看，AI制药企业累计拿到232亿美元，创下历史新高。 AI在退潮，AI制药却在涨潮？这轮涨潮，会被AI退潮大势拖下水吗？ 01 AI制药的热钱从哪来 先看钱是从哪里涨进来的。 流进AI制药的钱，还是融资、授权合作和并购三条老路。过去六周，这三条路同时给出纪录级的数字。通用AI的失速，还没有传染到这里。 一级市场给出的数字最大。 Isomorphic Labs的50亿美元C轮创下历史纪录。20个月里，这家公司的融资从6亿美元、21亿美元一路加到50亿美元，累计77亿美元，彭博给出约500亿美元的估值。明星公司之外，初创",
+    "publishedAt": "2026-12-05",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
@@ -81,10 +174,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-t-rowe-price-raises-880m-for-late-stage-startups-1796344736000",
-    "title": "T. Rowe Price raises $880M for late-stage startups",
-    "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-    "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+    "id": "news-tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirst-1796422055000",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
     "publishedAt": "2026-12-04",
     "source": "TechCrunch",
     "tags": [
@@ -94,11 +187,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-all-employees-want-for-the-holidays-is-a-bonus-not-a-party-1796331720000",
-    "title": "All employees want for the holidays is a bonus — not a party",
-    "link": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/",
-    "summary": "Although company-wide events may be designed to create camaraderie, many workers see attendance as a chore, according to a report from Monster.",
-    "publishedAt": "2026-12-03",
+    "id": "news-employees-are-staying-at-their-jobs-longer-as-hiring-and-qui-1796416800000",
+    "title": "Employees are staying at their jobs longer as hiring and quitting slow",
+    "link": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/",
+    "summary": "The &ldquo;low hire, low fire&rdquo; employment market is affecting tenure rates but that may not indicate job satisfaction, according to a new report.",
+    "publishedAt": "2026-12-04",
     "source": "HR Dive",
     "tags": [
       "hr",
@@ -107,10 +200,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796387485000",
-    "title": " “听劝”变成“劝退”，品牌签下厉娜的“经济损失”谁买单？ ",
-    "link": "https://www.huxiu.com/article/4911046.html?f=rss",
-    "summary": "本文来自微信公众号： TopMarketing ，作者：TOP君 最近，《后会友期》最新一期——“雪山对谈”正片播出。但播出后，让所有人出乎意料的是：10月底还被网友当逗号用的翻红艺人厉娜，口碑大反转。 当年超女关系很好的厉娜和许飞，由于厉娜认定自己接私活、打算跳槽的私事是被许飞传到公司，导致自己被雪藏多年随后二人关系破裂；后来在雪山对谈里当面求证，厉娜拿不出实据、只强调自己损失，舆论就此反转了。 原本因为快速签下厉娜做代言人、被网友一边倒夸听劝的品牌也收到牵连，奈雪的茶、绝味鸭脖、五谷磨房、沪上阿姨的评论区被“不换人就不买”“我怕被霸凌”刷屏，抵制厉娜的言论从评论区烧到客服和售后。 一个月前被夸“动作快”的品牌，一个月后却成了网友不满情绪的出口。这场舆论反转里，最大的受害者竟是品牌方？ 品牌集体追热点，错了吗？ 先说结论：追热点本身不错，错的是追的方式——是冲着人去的，还是冲着热度去的。 品牌追热点，初衷是想借现成的情绪，用更低的成本卖货。 可不同追热点的方式风险也大不相同。 第一种：先签了人，热点才来。 潘展乐夺冠那几小时，农夫山泉的“品牌大使”广告火速传开——其实年初就定了，可公众不管，冲进评论区刷“娃哈哈”，把一次正常的商业选择读成了站队。这类合作的风险相对可控——品牌签约时面对的是一个具体的人，了解他的作品、口碑和边界；热点只是赶上了。 第二种：看见热点，才去签人。 这是",
+    "id": "news-superlink-2026-124-1796365790000",
+    "title": "SuperLink 2026&#124;千位一线投资人齐聚北京，链接创投生态新机遇",
+    "link": "https://www.qbitai.com/2026/12/514970.html",
+    "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+    "publishedAt": "2026-12-04",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-13-gta6-1796427746000",
+    "title": " 等了13年，原来GTA6是来劝我谈恋爱的 ",
+    "link": "https://www.huxiu.com/article/4910974.html?f=rss",
+    "summary": "出品 | 虎嗅青年文化组 作者 | 黄瓜汽水 编辑 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那個NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 时隔13年，《那个游戏》回归了。 GTA6一上线，全世界才懂什么叫绝无争议的&ldquo;世一游&rdquo;。多少人为了一款游戏恨不得旷工回家，全勤奖都不要了。 但与此同时，它也孕育了游戏史上最幽默的场面：骂的人和夸的人，都喷对方懂个毛的GTA。 你终于等到了GTA6，但那个遥远的梦境也破碎了&mdash;&mdash;你的青年时代，在通关那一刻宣告结束。 GTA6刚上线那几天，国内的游戏主播们都快应激了： 顶着被当场拿下的风险，也要咬牙直播五分钟。你在游戏里老老实实走路，镜头一转，撞见一个甩着生殖器的老头，喜提封号。 没办法，GTA就是可以让人一边握着游戏手柄，一边给R星跪着当孝子。 人类至今无法知晓，GTA6那小小的200G里面到底塞了多少雷霆内容。 这游戏现在已经真实到让人有点恐怖谷效应了，到底要手搓到什么地步才能成角儿啊？ 男主杰森健身之后，T恤上的汗慢慢会洇开一片，起身甚至还有点发晕，汗渍也会随着太阳照射消失，据说最近还修复了一个永久流汗的bug。 疑似R星端出了史上建模最顶的游戏男主企图蒙混过关 在午后的强光折射下，能清楚看到杰森手机屏幕上留下的油渍和指纹。车停",
     "publishedAt": "2026-12-04",
     "source": "虎嗅",
     "tags": [
@@ -146,10 +252,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-nvidia-ceo-jensen-huang-s-credibility-takes-a-beating-in-the-1796344552000",
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "id": "news-openai-is-restricting-its-independent-evaluators-apollo-rese-1796418162000",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
     "publishedAt": "2026-12-04",
     "source": "TechCrunch",
     "tags": [
@@ -159,11 +265,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-bill-that-would-codify-direct-and-immediate-joint-employment-1796331720000",
-    "title": "Bill that would codify ‘direct and immediate’ joint employment standard passes the House",
-    "link": "https://www.hrdive.com/news/american-franchise-act-passes-in-house/876319/",
-    "summary": "Supporters of the bill called it &ldquo;a win for Main Street,&rdquo; while critics said it would strip workers of the ability to control employer abuses.",
-    "publishedAt": "2026-12-03",
+    "id": "news-nvidia-partners-with-colleges-universities-to-develop-traini-1796416800000",
+    "title": "Nvidia partners with colleges, universities to develop training courses",
+    "link": "https://www.hrdive.com/news/nvidia-partners-with-colleges-universities-to-develop-training-courses/876407/",
+    "summary": "The classes aim to train people in trade careers such as electrician and maintenance as the company and its suppliers build out the U.S. chip supply chain.",
+    "publishedAt": "2026-12-04",
     "source": "HR Dive",
     "tags": [
       "hr",
@@ -173,16 +279,30 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-9-9-1796387427000",
-    "title": " 9.9元三个，正新鸡排开汉堡店，要当“价格屠夫”？ ",
-    "link": "https://www.huxiu.com/article/4911045.html?f=rss",
-    "summary": "本文来自微信公众号： 职业餐饮网 ，作者：程三月 正新鸡排也开汉堡店了！ 最近，正新鸡排在海口雅居乐开出一家全新直营旗舰店。 不同于以往十几平米的档口店，这家店有近100㎡，而且其中近一半面积做成了开放式明档，所有商品现做。 产品主打5款汉堡，砍掉了烤串类的产品。性价比仍是杀手锏，鸡排汉堡9.9元三个。 据品牌披露的开业当日统计，该旗舰店首日售出汉堡2343个，营业额26786元，汉堡品类贡献超过七成。 正新做汉堡，并非临时起意。此前，汉堡系列就已经在门店试水，这次又开出汉堡专门店。 那在各路玩家扎堆抢汉堡生意的当下，依托鸡排基因的正新，这套精简SKU、平价汉堡的新店型，能不能跑出规模化？ 职餐记者实地探了探。 9.9元三个汉堡，正新鸡排正式杀入汉堡界！ 新开的这家店，选址在海口国兴CBD雅居乐中心雅乐里。 这个商圈聚集学校、写字楼、精品商业与多个连锁快餐品牌，是海口白领简餐的核心战场。 1、门店近100㎡，明档占近一半，两名员工定岗 门店位于沿街位置，60平方米的超大门头很显眼，并且直接打出了“主打平价汉堡”的横幅。 门店整体面积近100㎡，和传统正新鸡排十几二十平的街边档口不同，这家店把将近一半面积做成了开放式明档操作区，后厨为开放式。 消费者站在点单区，就能看到后厨炸制、出餐的全过程。 后厨名单上还注明了“所有商品均为现做”。 人力配置上，门店仅两名员工定岗：一人专职后厨炸制",
+    "id": "news--1796365442000",
+    "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+    "link": "https://www.qbitai.com/2026/12/514935.html",
+    "summary": "2026企业家博鳌论坛系列活动在海南博鳌举行",
+    "publishedAt": "2026-12-04",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1796425742000",
+    "title": " 谷歌开始夺回主导权 ",
+    "link": "https://www.huxiu.com/article/4911094.html?f=rss",
+    "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “谷歌商业模式和企业文化都不错。FB（Facebook）企业文化似乎有点问题，商业模式我没那么懂。” ——段永平（2022年，ChatGPT发布前，今日谷歌的商业模式已经变了，一个是搜索谷歌，另一个是云谷歌） 12月4日，《华尔街日报》援引匿名知情人士消息，OpenAI的ARR（年化营收运行率指标）截至11月底约500亿美元，较其第四季度内部预期低近20%，原因指向GPT‑6.2反响平淡。 Anthropic跟OpenAI是AI产业链的“链主”，往上接云计算公司、GPU、晶圆制造、光刻机、蚀刻机、光刻胶、光模块...往下接各类AI应用公司，包括各大互联网巨头、无人驾驶汽车、具身智能等等。 什么叫“链主”？牵一发动全身，支撑美债继续往前滚的唯一可能性是美国经济继续繁荣，因为美国GDP的25%是政府税收，税收的20%用来还美债利息（降费已然不可能，马斯克亲测失败），那支撑如此多百倍PE的AI公司市值的原因则是“链主”们要高增长。 长期看，AI肯定是科技革命，这毋庸置疑，但过程是曲折反复的，25岁的“AI股神”李波（Leopold）同学已经一年之内连踩2次大坑，1次在7月，1次在11月，年轻人确实年轻气盛，华尔街没有胆大的老人，大概说的就是这个道理，7年一周期，没经过好几轮周期都会低估市场的疯狂。 马斯克也评论到：“李波的说法是正确的，",
     "publishedAt": "2026-12-04",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
@@ -212,10 +332,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-jensen-huang-lied-to-congress-and-should-be-prosecuted-warre-1796343252000",
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "id": "news-india-gives-global-startup-investors-a-clearer-tax-playbook--1796417466000",
+    "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+    "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+    "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
     "publishedAt": "2026-12-04",
     "source": "TechCrunch",
     "tags": [
@@ -225,10 +345,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-10-distinctly-human-skills-are-needed-for-working-with-ai-re-1796331720000",
-    "title": "10 distinctly human skills are needed for working with AI, Resume Now finds",
-    "link": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/",
-    "summary": "Oral and written comprehension and expression top the list, alongside the ability to recognize if something is likely to go wrong, according to an analysis of DOL data.",
+    "id": "news-democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-h-1796331780000",
+    "title": "Democrats lament crumbling bipartisanship of EEOC at Zandi hearing",
+    "link": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/",
+    "summary": "Senators also pressed nominee Matthew Zandi on diversity and inclusion, Bostock and the Pregnant Workers Fairness Act.",
     "publishedAt": "2026-12-03",
     "source": "HR Dive",
     "tags": [
@@ -239,16 +359,30 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796386321000",
-    "title": " 警惕，流感持续攀升，三种毒株同时活跃 ",
-    "link": "https://www.huxiu.com/article/4911042.html?f=rss",
-    "summary": "本文来自微信公众号： 医学界 ，责编：汪航，作者：科学·专业·善良，原文标题：《警惕！流感持续攀升，三种毒株同时活跃》 最新监测显示，流感阳性率继续上升，流感活动整体进入中流行水平。 哪些人更易重症？何时用药？如何预防？本文结合专家观点与指南带来深度解读。 我国已进入呼吸道传染病高发季，流感活动仍在上升。 12月3日，中国疾控中心发布第48周（11月23日—29日）全国急性呼吸道传染病哨点监测情况。216家开展多病原监测的哨点医院中，门急诊流感样病例呼吸道样本的流感病毒阳性率升至32.8％，较前一周增加4.3个百分点。 同期发布的中国流感监测周报显示，南、北方省份流感病毒检测阳性率均继续上升，全国一周报告299起流感样病例暴发疫情。甲型H1N1占流感阳性样本的73.8％，是当前主要流行的亚型。 这一轮流感中，学龄儿童的感染情况值得关注。多种流感病毒共同流行，也让“刚得过流感，为什么又发烧”“错过48小时还能不能治疗”等问题，再次进入大众视野。 第48周呼吸道样本病原体检测结果。来源：中国疾控中心。 阳性率继续上升，学龄儿童更集中 门急诊里，流感已经明显超过其他受监测的呼吸道病原体。 在上述216家哨点医院的门急诊流感样病例样本中，流感病毒阳性率约为第二位鼻病毒（7.4％）的4.4倍。住院严重急性呼吸道感染病例样本中，流感病毒阳性率为15.5％，也位居首位，较前一周上升2.7个百分点",
+    "id": "news-d-1796365068000",
+    "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+    "link": "https://www.qbitai.com/2026/12/514932.html",
+    "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+    "publishedAt": "2026-12-04",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-71-1796409122000",
+    "title": " 美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里 ",
+    "link": "https://www.huxiu.com/article/4911093.html?f=rss",
+    "summary": "本文来自微信公众号： 爱中 谭 ，作者：爱中谭，原文标题：《美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里》 12月3日，Cloudflare首席执行官马修·普林斯在X上说，别忽视这件事，也别低估它。同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文八家联署，呼吁尽快迁到后量子密码标准。此前一天，美国国家安全局的公告已经发出，要求国家安全系统的运营方立即加速。 威胁叙事已经很多。过去一周，中文平台上的报道多在讲同一件事：AI让破译密码的时间表提前了，换锁不能再等。这些稿子讲的是谁在推动迁移，没有讲成本记在谁的账上。 还有一本账没人算：换锁的钱从哪来，记在谁的预算表上，什么时候付。 美国行政管理和预算局2024年7月给过一个数：联邦民事优先系统在2025到2035年完成迁移，大约需要71亿美元，按2024年美元计。这笔钱分五类支出，其中换硬件这一项最容易被低估。而硬件换不换，取决于2026年的采购单怎么写。 一、12月1日那份公告里，最贵的一句话 国家安全局12月1日的公告，多数报道只引了“立即加速”四个字。 真正的成本埋在另一段：固件签名和硬件信任根里的密码算法，在设备的整个使用周期里可能难以更新，甚至无法更新。采购阶段如果没有把抗量子要求写进合同，最后可能只能整机更换。 拆开看，这句话说的是两类东西。 固件签名，是设备启动",
     "publishedAt": "2026-12-04",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
@@ -256,72 +390,6 @@ export const generatedNews: NewsItem[] = [
     "title": "雪榕生物4500万跨界增资、标的成立刚“满月”，董事会3:2投票撕开内部分歧",
     "link": "https://www.tmtpost.com/8229452.html",
     "summary": "新旧阵营的又一次公开对撞。",
-    "publishedAt": "2026-12-04",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-the-download-a-renewables-power-couple-and-encryption-alarm--1796303400000",
-    "title": "The Download: A renewables power couple and encryption alarm bells",
-    "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;",
-    "publishedAt": "2026-12-03",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-inference-startup-baseten-raises-3b-at-30b-valuation-1796341786000",
-    "title": "Inference startup Baseten raises $3B at $30B valuation",
-    "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-    "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-    "publishedAt": "2026-12-03",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-caregiving-affects-half-your-workforce-what-employers-need-t-1796316660000",
-    "title": "Caregiving affects half your workforce: What employers need to know",
-    "link": "https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/",
-    "summary": "Creating a caregiver-inclusive workplace is not just a perk for employees; it is a competitive advantage for employers, write Bank of America directors.",
-    "publishedAt": "2026-12-03",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "strategy"
-    ]
-  },
-  {
-    "id": "news-bis-1796386238000",
-    "title": " 地平线硬扛BIS新规 ",
-    "link": "https://www.huxiu.com/article/4911034.html?f=rss",
-    "summary": "本文来自微信公众号： 数智奔流 ，作者：白芨 面对BIS新规，地平线正在自降身价。 2026年11月生效的BIS新规，取消了国内企业设计芯片在海外代工厂的一条免审通道。部分特定的16纳米及以下的先进制程芯片须事先申请，否则无法合规生产。 12月1日，地平线创始人余凯发文解释了BIS条款问题。核心观点是公司三年前就从直接卖芯片转向卖IP授权的AA模式，客户可以拿着地平线的IP自己找台积电、三星，或者是国产工厂流片，所以地平线供应链比同行更有韧性。 但从BIS新规条款看，核心的改动针对的是设计者或最终母公司。只要这些主体在中国，其芯片产品在限制范围内，晶圆厂不能再靠清点晶体管数量自行放行，必须看到美国许可才能出货。 同行的动作比地平线要快。黑芝麻的A2000早在2025年底就通过了BIS相关审查，获准在全球销售。创始人单记章透露，黑芝麻的技术澄清做了11个月，2025年底已经拿到许可，BIS新规生效后，已有许可的型号继续出货，反而保障了旗舰产品安全。 再如星宸科技强调，其先进制程芯片均已取得ECCN分类许可，新产品申请也在同步进行，无合规风险。 余凯强调，地平线有库存作为缓冲，部分芯片的备货可供4个月，部分可供6个月，也有芯片仍在出货，部分产品的BIS审批也进入最后阶段，因为地平线芯片达不到BIS重点限制的数据中心大算力芯片级别，所以审批大概率不是问题，预计1到3个月就能获批。 这意味",
-    "publishedAt": "2026-12-04",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-11-gmv-105-1-2027-1796381693000",
-    "title": "吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考",
-    "link": "https://www.tmtpost.com/8229216.html",
-    "summary": "一文看遍本周大公司出海动态。",
     "publishedAt": "2026-12-04",
     "source": "钛媒体",
     "tags": [
@@ -713,26 +781,6 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
-    "id": "job-remoteok-1138518",
-    "title": "Director, Sales - Retail Analytics/Retail Media",
-    "company": "NielsenIQ",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Company Description R26_0027946 Location:Â Remote; must be in US at time of application to be considered",
-      "Job Description About this job We are seeking an ambitious and results-oriented Director of Sales to join our Retail Merchandising Analytics team",
-      "In this individual contributor role, you will d"
-    ],
-    "skills": [
-      "RAG",
-      "AWS"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-director-sales-retail-analytics-retail-media-nielseniq-1138518",
-    "postedAt": "2026-12-03",
-    "isNew": true
-  },
-  {
     "id": "job-remoteok-1138515",
     "title": "Applied Scientist",
     "company": "ONE",
@@ -794,29 +842,6 @@ export const generatedJobs: JobPosting[] = [
     "location": "Remote",
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
-    "postedAt": "2026-12-03",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138496",
-    "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
-    "company": "Grafana Labs",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Built on open source and open standards and designed for interoperability across any"
-    ],
-    "skills": [
-      "LLM",
-      "RAG",
-      "Agent",
-      "Kubernetes",
-      "AWS",
-      "GCP",
-      "OpenAI"
-    ],
-    "location": "Europe",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496",
     "postedAt": "2026-12-03",
     "isNew": true
   },
@@ -937,4 +962,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-04T12:48:39.154Z';
+export const dataFetchedAt = '2026-12-05T00:35:22.533Z';
