@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-8217-s-annualized-revenue-reportedly-hovers-at-50b-1796429687000",
-    "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "id": "news-in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-prob-1796434148000",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
     "publishedAt": "2026-12-05",
     "source": "TechCrunch",
     "tags": [
@@ -40,11 +40,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-grok-build-gpt-6-1796366267000",
-    "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
-    "link": "https://www.qbitai.com/2026/12/515018.html",
-    "summary": "",
-    "publishedAt": "2026-12-04",
+    "id": "news-deepseek-transformer-4-gpu-8-1796462579000",
+    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+    "link": "https://www.qbitai.com/2026/12/515552.html",
+    "summary": "循环放进编码器，真的更有用吗？",
+    "publishedAt": "2026-12-05",
     "source": "量子位",
     "tags": [
       "china",
@@ -53,10 +53,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796429952000",
-    "title": " 中国汽车卖向全球，谁赚走了海运的钱？ ",
-    "link": "https://www.huxiu.com/article/4911098.html?f=rss",
-    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 今年10月，在包括欧盟、英国及欧洲自由贸易联盟在内的欧洲市场，比亚迪和奇瑞集团的新车注册量分别达到3.88万辆和3.45万辆，双双超过现代品牌。 欧洲汽车制造商协会公布的数据显示，当月现代品牌注册量同比下降18.8%至3.32万辆；同期起亚增长15.7%至4.68万辆，现代汽车集团整体注册量约8万辆，同比下降1.7%。 在欧洲市场正面遭遇中国车企竞争的同时，现代汽车集团旗下的物流公司现代格罗唯视（Hyundai Glovis）却在海运业务上保持了较快扩张。 今年三季度，现代汽车和起亚从韩国本土出口的整车数量同比减少了3.2万辆，格罗唯视的整车海运收入反而同比增长38.5%，达到1.37万亿韩元。 拉动格罗唯视运量扩张的重要来源之一是中国始发货源。今年三季度，中国始发汽车已占其汽车海运总量的25%，涵盖中国自主品牌以及上海特斯拉等外资品牌在华生产的出口车辆。 2023年至2025年，格罗唯视在中国始发的汽车承运量从26万辆增长至51万辆。 据格罗唯视披露，今年前九个月，公司已拿下中国始发汽车滚装运输市场12.2%的份额，位居第一。 11月25日，格罗唯视CEO李圭福在广州南沙召开了公司成立25年来的首次记者会。 按照格罗唯视采用的估算口径，中国汽车出口量在2025年约为710万辆，2026年最高可能达到1200万辆，2027年最",
+    "id": "news--1796479918000",
+    "title": " 老美生物医药大跃进，竟被猴子卡脖子？ ",
+    "link": "https://www.huxiu.com/article/4911214.html?f=rss",
+    "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 01：猴子狂响曲 AI能一夜之间设计出成千上万种候选新药，但药要进入人体试验，往往得先在猴子身上过一遍。 是的，芯片被光刻机卡脖子、AI算力被储存卡脖子，没想如今美国许多新药研发的进度居然被“猴子”卡了脖子。 这里的“猴子”可不是啥神秘代号或者学科黑话，真就是花果山上跑来跑去的那种...... 咱们国家同样进入了“猴周期” 我们先来浅看一组数据，根据美国投资银行Evercore的分析师估算，Charles River Laboratories（查尔斯河实验室）供应的研究用猴价格，已从2019年的约2,500美元上涨至2022年的约25,000美元，短短三年上涨近十倍！ 至于实验猴在美国的最新报价，肯定是只涨不跌。 首先，咱们得先明确一点。实验用猴的价格通常是一对一议价，没有公开定价，所以大部分预估报价都是通过部分公开价格的交易估算而来，而此前供应商普遍报价在约2.7万美元以上（折合人民币18.06万）每只。 PS：食蟹猴别名就是“长尾猕猴” 对于大多人而言，这确实反常识，一只猴子居然能卖这么贵？ 但这价格是真能被验证的，并非空穴来风，因为不光前面老美卖得贵，咱们国内照样也涨价。 2026年7月中国政府采购网的招标结果显示，在今年6月16日，国家食品药品检定研究院的实验用猕猴的招标成交价是17.8万人民币/只，共采购40只。 然而",
     "publishedAt": "2026-12-05",
     "source": "虎嗅",
     "tags": [
@@ -67,11 +67,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796390651000",
-    "title": "字节何以多女将",
-    "link": "https://www.tmtpost.com/8227972.html",
-    "summary": "一家企业能够成就一两个杰出人物，或许有时代和机遇的因素；能够持续产生一批突破年龄、性别和资历限制的管理者，则体现了某种组织能力。",
-    "publishedAt": "2026-12-04",
+    "id": "news-50-4-3-1796468148000",
+    "title": "50万人一夜爆仓！比特币跌破4.3万美元",
+    "link": "https://www.tmtpost.com/8230137.html",
+    "summary": "AI砸出来的坑，谁来填?",
+    "publishedAt": "2026-12-05",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -93,11 +93,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun-1796422933000",
-    "title": "Yo is back to remind us of a time when the internet was fun",
-    "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-    "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-    "publishedAt": "2026-12-04",
+    "id": "news-openai-8217-s-annualized-revenue-reportedly-hovers-at-50b-1796429687000",
+    "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
+    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "publishedAt": "2026-12-05",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -120,11 +120,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1796365835000",
-    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
-    "link": "https://www.qbitai.com/2026/12/514978.html",
-    "summary": "全组共用一个AI同事，超丝滑！",
-    "publishedAt": "2026-12-04",
+    "id": "news-claude-loss-1796462374000",
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "link": "https://www.qbitai.com/2026/12/515539.html",
+    "summary": "Anthropic公开历代Claude训练底牌",
+    "publishedAt": "2026-12-05",
     "source": "量子位",
     "tags": [
       "china",
@@ -133,25 +133,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-anthropic-ai-1796429421000",
-    "title": " OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药 ",
-    "link": "https://www.huxiu.com/article/4911096.html?f=rss",
-    "summary": "本文来自微信公众号： 动脉网 ，作者：陈鹏 12月3日，OpenAI被曝出11月年化收入约500亿美元，与两个月前几乎持平，比第四季度内部预期低了近20%，仍未扭转公司巨亏。在此之前，据《华尔街日报》查阅的内部投资人文件，OpenAI第三季度经调整营业亏损达109亿美元。 无独有偶。OpenAI最大的竞争对手Anthropic的境遇也没好到哪里去。11月19日，Anthropic登陆纳斯达克，IPO募资约810亿美元、发行估值约1.5万亿美元，上市第四个交易日盘中即跌破83美元的发行价。虽然已有反弹，但距离上市前的预期仍有较大差距。 然而，同期AI制药赛道则是另一番景象。11月中，Isomorphic Labs完成50亿美元C轮融资，创下全球AI制药单笔融资纪录。全年来看，AI制药企业累计拿到232亿美元，创下历史新高。 AI在退潮，AI制药却在涨潮？这轮涨潮，会被AI退潮大势拖下水吗？ 01 AI制药的热钱从哪来 先看钱是从哪里涨进来的。 流进AI制药的钱，还是融资、授权合作和并购三条老路。过去六周，这三条路同时给出纪录级的数字。通用AI的失速，还没有传染到这里。 一级市场给出的数字最大。 Isomorphic Labs的50亿美元C轮创下历史纪录。20个月里，这家公司的融资从6亿美元、21亿美元一路加到50亿美元，累计77亿美元，彭博给出约500亿美元的估值。明星公司之外，初创",
+    "id": "news-4-50-1796476158000",
+    "title": " 销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密 ",
+    "link": "https://www.huxiu.com/article/4911212.html?f=rss",
+    "summary": "本文来自微信公众号： 懒熊体育 ，作者：农诗祺，原文标题：《销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密｜CASE》 2024-25赛季，仍在征战英甲联赛的雷克瑟姆卖出了近10万件球迷版球衣，其中约一半由北威尔士的俱乐部商店发往海外。而在好莱坞明星入主之前，这家位于威尔士东北部、当时身处英格兰第五级别联赛的俱乐部，每赛季只能卖出约2000件球衣。 作为对比，英国老牌俱乐部诺维奇城在2022-23英冠赛季售出3.3万件球衣，创下其自身征战EFL期间的赛季销量纪录。另一只老牌俱乐部伊普斯维奇，则在同一赛季征战英甲时售出5万件球衣——当然有一部分功劳在于英国歌手Ed Sheeran参与了球队第三球衣的设计。 今年，雷克瑟姆又出现在一份特别的榜单上。2026年6月，英国机场集团MAG公布旗下三座机场的JD Sports门店的球衣销售数据，雷克瑟姆在俱乐部球衣销量中排名第三，仅次于利物浦和曼联。 这三座机场每年旅客吞吐量合计超过6600万人次，也侧面反映出雷克瑟姆球衣已经具备了在俱乐部自营渠道之外与英超豪门竞争的能力。 新球衣发布的地点也在发生变化。2025年，雷克瑟姆在本地、纽约和墨尔本同步发布新赛季球衣；2026年7月，球队又在赴美巡回赛期间将新赛季主场球衣的发布放在纽约。 一支尚未踢上英超的球队，如何已做到能将球衣卖到世界各地？ 2021年，演员瑞安·雷诺兹（Ryan Rey",
     "publishedAt": "2026-12-05",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news--1796387489000",
-    "title": "孙洁掌舵十年，携程不要诸侯了",
-    "link": "https://www.tmtpost.com/8228276.html",
-    "summary": "给梁建章搭的增长机器换零件。",
-    "publishedAt": "2026-12-04",
+    "id": "news--1796467478000",
+    "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
+    "link": "https://www.tmtpost.com/8230048.html",
+    "summary": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？本文梳理中美十几年的拉新激励，讲清\"动作\"和\"行为\"的区别，以及怎样用对照组算出每个真新增的价格。",
+    "publishedAt": "2026-12-05",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -174,10 +173,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirst-1796422055000",
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+    "id": "news-yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun-1796422933000",
+    "title": "Yo is back to remind us of a time when the internet was fun",
+    "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+    "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
     "publishedAt": "2026-12-04",
     "source": "TechCrunch",
     "tags": [
@@ -200,11 +199,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-superlink-2026-124-1796365790000",
-    "title": "SuperLink 2026&#124;千位一线投资人齐聚北京，链接创投生态新机遇",
-    "link": "https://www.qbitai.com/2026/12/514970.html",
-    "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
-    "publishedAt": "2026-12-04",
+    "id": "news-agent-ai-1796461999000",
+    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+    "link": "https://www.qbitai.com/2026/12/515519.html",
+    "summary": "1999年，Agent就得有记忆了",
+    "publishedAt": "2026-12-05",
     "source": "量子位",
     "tags": [
       "china",
@@ -213,11 +212,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-13-gta6-1796427746000",
-    "title": " 等了13年，原来GTA6是来劝我谈恋爱的 ",
-    "link": "https://www.huxiu.com/article/4910974.html?f=rss",
-    "summary": "出品 | 虎嗅青年文化组 作者 | 黄瓜汽水 编辑 | 渣渣郡 本文首发于虎嗅年轻内容公众号&ldquo;那個NG&rdquo;（ID：huxiu4youth）。在这里，我们呈现当下年轻人的面貌、故事和态度。 时隔13年，《那个游戏》回归了。 GTA6一上线，全世界才懂什么叫绝无争议的&ldquo;世一游&rdquo;。多少人为了一款游戏恨不得旷工回家，全勤奖都不要了。 但与此同时，它也孕育了游戏史上最幽默的场面：骂的人和夸的人，都喷对方懂个毛的GTA。 你终于等到了GTA6，但那个遥远的梦境也破碎了&mdash;&mdash;你的青年时代，在通关那一刻宣告结束。 GTA6刚上线那几天，国内的游戏主播们都快应激了： 顶着被当场拿下的风险，也要咬牙直播五分钟。你在游戏里老老实实走路，镜头一转，撞见一个甩着生殖器的老头，喜提封号。 没办法，GTA就是可以让人一边握着游戏手柄，一边给R星跪着当孝子。 人类至今无法知晓，GTA6那小小的200G里面到底塞了多少雷霆内容。 这游戏现在已经真实到让人有点恐怖谷效应了，到底要手搓到什么地步才能成角儿啊？ 男主杰森健身之后，T恤上的汗慢慢会洇开一片，起身甚至还有点发晕，汗渍也会随着太阳照射消失，据说最近还修复了一个永久流汗的bug。 疑似R星端出了史上建模最顶的游戏男主企图蒙混过关 在午后的强光折射下，能清楚看到杰森手机屏幕上留下的油渍和指纹。车停",
-    "publishedAt": "2026-12-04",
+    "id": "news-5-23-1796474572000",
+    "title": " 美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易，亚洲资金成争夺焦点，港交所、日交所坐不住了 ",
+    "link": "https://www.huxiu.com/article/4911211.html?f=rss",
+    "summary": "本文来自微信公众号： 每经头条 ，编辑：金冥羽高涵易启江，作者：每经记者，原文标题：《美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易！亚洲资金成争夺焦点，港交所、日交所坐不住了》 对于亚洲投资者来说，交易美股很快就不用熬夜盯盘了。 北京时间12月7日上午10点，纳斯达克等五家美国证券交易所计划正式启动“23/5”交易制度：每日交易时间延长至23小时，每周交易5天，全天仅保留1小时休市窗口。港交所、日本交易所等亚洲交易所也在加速布局。 这场改革瞄准的是快速增长的隔夜市场，以及日益旺盛的亚洲投资需求。美国证券交易委员会（SEC）的数据显示，今年8月，隔夜交易约占美股总成交额的0.8%。美国存管信托与清算公司（DTCC）与安永联合发布的研究报告显示，到2028年，美股隔夜成交量占全天成交量的比例最高可能达到10%。 《每日经济新闻》记者（以下简称每经记者）据此测算：若夜盘占比提升至10%，美股夜盘的年化成交额将达到23.47万亿美元，较根据8月数据计算的年化成交额（1.85万亿美元）增加21.62万亿美元，其中外国账户的隔夜年化成交额将增加约5.19万亿美元。 每天只休市1小时 全球交易所开始“卷时长” “除纳斯达克外，纽交所Arca、Cboe旗下EDGX、MEMX及24X四家交易所也获准自当地时间12月6日起开展23小时交易。”纳斯达克原高级副总裁、美国股票隔夜交易平",
+    "publishedAt": "2026-12-05",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -226,11 +225,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-fsd-6-4-1796387315000",
-    "title": "特斯拉FSD在华开推，6.4万元的生意还好做吗？",
-    "link": "https://www.tmtpost.com/8229695.html",
-    "summary": "传闻已久的特斯拉FSD入华，随着新版辅助驾驶开启推送，终于迎来实质性进展。",
-    "publishedAt": "2026-12-04",
+    "id": "news--1796467156000",
+    "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
+    "link": "https://www.tmtpost.com/8229966.html",
+    "summary": "人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性",
+    "publishedAt": "2026-12-05",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -252,10 +251,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-is-restricting-its-independent-evaluators-apollo-rese-1796418162000",
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "id": "news-tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirst-1796422055000",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
     "publishedAt": "2026-12-04",
     "source": "TechCrunch",
     "tags": [
@@ -279,11 +278,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796365442000",
-    "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
-    "link": "https://www.qbitai.com/2026/12/514935.html",
-    "summary": "2026企业家博鳌论坛系列活动在海南博鳌举行",
-    "publishedAt": "2026-12-04",
+    "id": "news-openai-1796461518000",
+    "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+    "link": "https://www.qbitai.com/2026/12/515507.html",
+    "summary": "两条技术路线，寻找四维空间的反例",
+    "publishedAt": "2026-12-05",
     "source": "量子位",
     "tags": [
       "china",
@@ -292,11 +291,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796425742000",
-    "title": " 谷歌开始夺回主导权 ",
-    "link": "https://www.huxiu.com/article/4911094.html?f=rss",
-    "summary": "本文来自微信公众号： 方伟看十年 ，作者：投资向善 “谷歌商业模式和企业文化都不错。FB（Facebook）企业文化似乎有点问题，商业模式我没那么懂。” ——段永平（2022年，ChatGPT发布前，今日谷歌的商业模式已经变了，一个是搜索谷歌，另一个是云谷歌） 12月4日，《华尔街日报》援引匿名知情人士消息，OpenAI的ARR（年化营收运行率指标）截至11月底约500亿美元，较其第四季度内部预期低近20%，原因指向GPT‑6.2反响平淡。 Anthropic跟OpenAI是AI产业链的“链主”，往上接云计算公司、GPU、晶圆制造、光刻机、蚀刻机、光刻胶、光模块...往下接各类AI应用公司，包括各大互联网巨头、无人驾驶汽车、具身智能等等。 什么叫“链主”？牵一发动全身，支撑美债继续往前滚的唯一可能性是美国经济继续繁荣，因为美国GDP的25%是政府税收，税收的20%用来还美债利息（降费已然不可能，马斯克亲测失败），那支撑如此多百倍PE的AI公司市值的原因则是“链主”们要高增长。 长期看，AI肯定是科技革命，这毋庸置疑，但过程是曲折反复的，25岁的“AI股神”李波（Leopold）同学已经一年之内连踩2次大坑，1次在7月，1次在11月，年轻人确实年轻气盛，华尔街没有胆大的老人，大概说的就是这个道理，7年一周期，没经过好几轮周期都会低估市场的疯狂。 马斯克也评论到：“李波的说法是正确的，",
-    "publishedAt": "2026-12-04",
+    "id": "news-openai-1796471660000",
+    "title": " OpenAI被困在增长里 ",
+    "link": "https://www.huxiu.com/article/4911150.html?f=rss",
+    "summary": "本文来自微信公众号： 字母AI ，作者：袁心玥，编辑：王靖，题图来自：视觉中国 短短三天，OpenAI接连传出三个坏消息。 据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留在500亿美元左右，已经连续两个月基本持平，较第四季度的内部预期低近20%。 就在12月2日，OpenAI刚刚宣布，ChatGPT的付费用户数量突破了1亿。 放眼整个互联网行业，能将付费用户做到上亿规模的公司也屈指可数，但对OpenAI而言，这似乎远远不够。按照OpenAI最新的财务预测，明年它还将消耗400亿美元的现金。 眼下，OpenAI正处于新一轮私募融资和筹备2027年上半年首次公开募股 （IPO） 的关键阶段，投资人却已经开始对它的增长能力产生疑虑。 过去的高速增长给了OpenAI大举扩张的底气，但现在，支撑其高速扩张的条件却在恶化，激烈的市场竞争也不允许OpenAI轻易放慢扩张的脚步。 对于OpenAI而言，增长不足已经成了一个相当严重的问题。 新模型没带来新增长 11月17日，OpenAI发布了GPT-6.2 Astra和GPT-6.2 Sol。 新模型发布当天，最先在社区里传开的，是来自提前测试用户的负面评价。 AI创业者、投资人Matt Shumer",
+    "publishedAt": "2026-12-05",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -306,11 +305,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-10-1796387241000",
-    "title": "剑桥科技光芯片“保供”代价：并购标的一年估值涨逾10倍，遭上交所闪电问询 | 并购一线",
-    "link": "https://www.tmtpost.com/8229664.html",
-    "summary": "2026年前8个月营收不足5000万的苏州鼎芯，2027年的营收目标是12亿。",
-    "publishedAt": "2026-12-04",
+    "id": "news-250-1796467117000",
+    "title": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？",
+    "link": "https://www.tmtpost.com/8230083.html",
+    "summary": "电网又要花一笔大钱了。",
+    "publishedAt": "2026-12-05",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -332,10 +331,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-india-gives-global-startup-investors-a-clearer-tax-playbook--1796417466000",
-    "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-    "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-    "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+    "id": "news-openai-is-restricting-its-independent-evaluators-apollo-rese-1796418162000",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
     "publishedAt": "2026-12-04",
     "source": "TechCrunch",
     "tags": [
@@ -359,11 +358,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-d-1796365068000",
-    "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
-    "link": "https://www.qbitai.com/2026/12/514932.html",
-    "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
-    "publishedAt": "2026-12-04",
+    "id": "news-15b-1796456594000",
+    "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+    "link": "https://www.qbitai.com/2026/12/515458.html",
+    "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+    "publishedAt": "2026-12-05",
     "source": "量子位",
     "tags": [
       "china",
@@ -372,11 +371,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-71-1796409122000",
-    "title": " 美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里 ",
-    "link": "https://www.huxiu.com/article/4911093.html?f=rss",
-    "summary": "本文来自微信公众号： 爱中 谭 ，作者：爱中谭，原文标题：《美国联邦民事系统换密码：71 亿美元，真正的账单在采购单里》 12月3日，Cloudflare首席执行官马修·普林斯在X上说，别忽视这件事，也别低估它。同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文八家联署，呼吁尽快迁到后量子密码标准。此前一天，美国国家安全局的公告已经发出，要求国家安全系统的运营方立即加速。 威胁叙事已经很多。过去一周，中文平台上的报道多在讲同一件事：AI让破译密码的时间表提前了，换锁不能再等。这些稿子讲的是谁在推动迁移，没有讲成本记在谁的账上。 还有一本账没人算：换锁的钱从哪来，记在谁的预算表上，什么时候付。 美国行政管理和预算局2024年7月给过一个数：联邦民事优先系统在2025到2035年完成迁移，大约需要71亿美元，按2024年美元计。这笔钱分五类支出，其中换硬件这一项最容易被低估。而硬件换不换，取决于2026年的采购单怎么写。 一、12月1日那份公告里，最贵的一句话 国家安全局12月1日的公告，多数报道只引了“立即加速”四个字。 真正的成本埋在另一段：固件签名和硬件信任根里的密码算法，在设备的整个使用周期里可能难以更新，甚至无法更新。采购阶段如果没有把抗量子要求写进合同，最后可能只能整机更换。 拆开看，这句话说的是两类东西。 固件签名，是设备启动",
-    "publishedAt": "2026-12-04",
+    "id": "news--1796469745000",
+    "title": " 花上万元找“求职教练”，我被坑惨了 ",
+    "link": "https://www.huxiu.com/article/4911101.html?f=rss",
+    "summary": "本文来自微信公众号： 定焦One ，作者：金玙璠、王璐、李梦冉、陈丹、王汉星，编辑：李梦冉，题图来自：AI生成 继升学、考研之后，找工作也有了专门的&ldquo;辅导班&rdquo;。 11月19日，教育部公布的数据显示，2027届全国普通高校毕业生规模预计达1299万人，较上一届增加29万人，再创新高。于是，一些年轻人开始花钱请人帮自己找工作，&ldquo;求职陪跑&rdquo;随之走热。 所谓求职陪跑，是指由专业机构或个人教练为求职者提供阶段性或全流程的求职指导。一些机构宣传，与传统的简历修改、面试培训等单项服务不同，求职陪跑主打&ldquo;一对一&rdquo;和&ldquo;全流程&rdquo;，从确定求职方向、筛选岗位、投递简历，到面试辅导、薪资谈判，教练会持续跟进求职者的进度，部分服务甚至延续至求职者入职。 目前，市面上的求职陪跑服务收费从几百元到数万元不等。为了吸引求职者，一些机构还将大厂在职导师、企业内部招聘渠道、名企实习项目作为卖点，甚至打出&ldquo;保Offer&rdquo;&ldquo;保年薪&rdquo;等宣传口号。 对于缺乏求职经验、急于找到一份好工作的年轻人来说，花钱买资源、买经验、买一个确定性，似乎是一笔划算的买卖。 但钱花了，工作就能找到吗？ 我们和几位购买过求职陪跑服务的年轻人聊了聊。他们中，有人花了近2万元，买来的内推码在网上就能免费找到；有",
+    "publishedAt": "2026-12-05",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -386,11 +385,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-4500-3-2-1796385521000",
-    "title": "雪榕生物4500万跨界增资、标的成立刚“满月”，董事会3:2投票撕开内部分歧",
-    "link": "https://www.tmtpost.com/8229452.html",
-    "summary": "新旧阵营的又一次公开对撞。",
-    "publishedAt": "2026-12-04",
+    "id": "news--1796467114000",
+    "title": "花上万元找“求职教练”，我被坑惨了",
+    "link": "https://www.tmtpost.com/8230129.html",
+    "summary": "求职路上的另一笔学费。",
+    "publishedAt": "2026-12-05",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -781,6 +780,87 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1138561",
+    "title": "Junior Performance Marketer (Remote - Ukraine)",
+    "company": "EverAI",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "With 60 million u"
+    ],
+    "skills": [
+      "LLM",
+      "AWS",
+      "Hugging Face"
+    ],
+    "location": "Europe",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
+    "postedAt": "2026-12-04",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138560",
+    "title": "Device Fingerprint - Researcher",
+    "company": "Sardine",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Who we are: Sardine is the leading agentic risk platform for fighting financial crime",
+      "Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations",
+      "Sardine’s platform is strengthened by one of"
+    ],
+    "skills": [
+      "Python",
+      "RAG",
+      "Agent"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-device-fingerprint-researcher-sardine-1138560",
+    "postedAt": "2026-12-04",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138552",
+    "title": "Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply",
+    "company": "Hopper",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Ã propos du poste L'inventaire d'approvisionnement voyage d'Hopper, soit les hÃ´tels, les hÃ©bergements et les voitures, parvient Ã nos partenaires mondiaux pa"
+    ],
+    "skills": [
+      "Python",
+      "RAG",
+      "Agent",
+      "SQL"
+    ],
+    "location": "Canada Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-gestionnaire-de-comptes-techniques-principale-approvisionnement-voyage-senior-technical-account-manager-travel-supply-hopper-1138552",
+    "postedAt": "2026-12-04",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138547",
+    "title": "Senior Data Scientist, Platform",
+    "company": "Coinbase",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Ready to do the most impactful work of your career",
+      "The bar is high and the"
+    ],
+    "skills": [
+      "Python",
+      "Agent",
+      "AWS",
+      "SQL"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547",
+    "postedAt": "2026-12-04",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1138515",
     "title": "Applied Scientist",
     "company": "ONE",
@@ -886,80 +966,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-retail-e-commerce-coordinator-crossfit-1138446",
     "postedAt": "2026-12-02",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138443",
-    "title": "Version2.ai Business Development Representative",
-    "company": "Givzey",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "About Givzey and Version2.ai Join one of the fastest-growing companies in AI",
-      "Givzey is a B2B SaaS technology company serving the nonprofit sector, with a mission to unlock more generosity through AI-powered donor engagement",
-      "At the center of that work is Version2.ai, home of the Virtual Engagement"
-    ],
-    "skills": [],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443",
-    "postedAt": "2026-12-02",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138437",
-    "title": "Paid Media Strategist: Google & LI",
-    "company": "ProperExpression",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Overview Are you a hands-on paid media strategist who turns ad spend into pipeline you can prove",
-      "Have you personally run $50k+ per month budgets on a single channel, and scaled them without the numbers falling apart",
-      "Do you have 5+ years of hands-on SEM experience and a strong command of Google Ads"
-    ],
-    "skills": [],
-    "location": "Worldwide",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-paid-media-strategist-google-li-properexpression-1138437",
-    "postedAt": "2026-12-02",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138420",
-    "title": "Engagement Manager, Medicaid Analytics",
-    "company": "Arcadia",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Arcadia is the most trusted healthcare platform powering outcomes"
-    ],
-    "skills": [
-      "RAG",
-      "SQL"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-engagement-manager-medicaid-analytics-arcadia-1138420",
-    "postedAt": "2026-12-01",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138381",
-    "title": "Staff Data Scientist - Core Revenue Retention",
-    "company": "HighLevel",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "About HighLevel: HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale",
-      "Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes",
-      "To date, business"
-    ],
-    "skills": [
-      "Python",
-      "RAG",
-      "SQL"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-data-scientist-core-revenue-retention-highlevel-1138381",
-    "postedAt": "2026-12-01",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-05T00:35:22.533Z';
+export const dataFetchedAt = '2026-12-05T15:09:27.037Z';
