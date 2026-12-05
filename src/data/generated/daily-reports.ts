@@ -2,6 +2,140 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-06-auto",
+    "date": "2026-12-06",
+    "session": "auto",
+    "title": "2026-12-06 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-06-auto-1",
+        "emoji": "⚠️",
+        "title": "The Download: Air-breathing satellites and AI&#8217;s drug industry takeover",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s&#8230;",
+        "detail": "来源: MIT Technology Review。This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+      },
+      {
+        "id": "sig-2026-12-06-auto-2",
+        "emoji": "⚠️",
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+        "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "detail": "来源: TechCrunch。OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "ai-hr"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      },
+      {
+        "id": "sig-2026-12-06-auto-3",
+        "emoji": "⚠️",
+        "title": "Week in review: ‘Welcome to the new zero’ labor market",
+        "summary": "We&rsquo;re rounding up last week&rsquo;s top news, including an unexpected drop in total nonfarm payroll in November.",
+        "detail": "来源: HR Dive。We&rsquo;re rounding up last week&rsquo;s top news, including an unexpected drop in total nonfarm payroll in November.",
+        "priority": "medium",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/welcome-to-the-new-zero-labor-market/876455/"
+      },
+      {
+        "id": "sig-2026-12-06-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：Agentic Geometric Perception...",
+        "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore",
+        "detail": "作者: Seokju Cho, Chan Hee Song, Abhishek Badki。AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formu",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.06322v1"
+      },
+      {
+        "id": "sig-2026-12-06-auto-5",
+        "emoji": "💼",
+        "title": "EverAI 正在招募 Junior Performance Marketer (Remote - Ukraine)",
+        "summary": "岗位类型：业务+AI 复合岗。With 60 million u",
+        "detail": "技能要求: LLM, AWS, Hugging Face。With 60 million u",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "EverAI"
+        ],
+        "sourceType": "tech",
+        "sourceName": "EverAI",
+        "link": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-06-1",
+        "priority": "medium",
+        "action": "关注「The Download: Air-breathing satellites a」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-06-2",
+        "priority": "medium",
+        "action": "关注「OpenAI and Anthropic say newfound crypto」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-06-3",
+        "priority": "medium",
+        "action": "关注「Week in review: ‘Welcome to the new zero」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-06-4",
+        "priority": "medium",
+        "action": "关注「研究速递：Agentic Geometric Perception...」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-06-5",
+        "priority": "medium",
+        "action": "关注「EverAI 正在招募 Junior Performance Marketer 」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "EverAI"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 59,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-06 生成，聚合了 30 条新闻、20 篇论文、9 个岗位。",
+    "fetchWindow": "2026-12-06 00:00 - 2026-12-06 23:59"
+  },
+  {
     "id": "report-2026-12-05-auto",
     "date": "2026-12-05",
     "session": "auto",

@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-prob-1796434148000",
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "id": "news-openai-and-anthropic-say-newfound-cryptography-vulnerabiliti-1796502160000",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
     "publishedAt": "2026-12-05",
     "source": "TechCrunch",
     "tags": [
@@ -53,17 +53,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796479918000",
-    "title": " 老美生物医药大跃进，竟被猴子卡脖子？ ",
-    "link": "https://www.huxiu.com/article/4911214.html?f=rss",
-    "summary": "本文来自微信公众号： 酷玩实验室 ，作者：酷玩实验室 01：猴子狂响曲 AI能一夜之间设计出成千上万种候选新药，但药要进入人体试验，往往得先在猴子身上过一遍。 是的，芯片被光刻机卡脖子、AI算力被储存卡脖子，没想如今美国许多新药研发的进度居然被“猴子”卡了脖子。 这里的“猴子”可不是啥神秘代号或者学科黑话，真就是花果山上跑来跑去的那种...... 咱们国家同样进入了“猴周期” 我们先来浅看一组数据，根据美国投资银行Evercore的分析师估算，Charles River Laboratories（查尔斯河实验室）供应的研究用猴价格，已从2019年的约2,500美元上涨至2022年的约25,000美元，短短三年上涨近十倍！ 至于实验猴在美国的最新报价，肯定是只涨不跌。 首先，咱们得先明确一点。实验用猴的价格通常是一对一议价，没有公开定价，所以大部分预估报价都是通过部分公开价格的交易估算而来，而此前供应商普遍报价在约2.7万美元以上（折合人民币18.06万）每只。 PS：食蟹猴别名就是“长尾猕猴” 对于大多人而言，这确实反常识，一只猴子居然能卖这么贵？ 但这价格是真能被验证的，并非空穴来风，因为不光前面老美卖得贵，咱们国内照样也涨价。 2026年7月中国政府采购网的招标结果显示，在今年6月16日，国家食品药品检定研究院的实验用猕猴的招标成交价是17.8万人民币/只，共采购40只。 然而",
+    "id": "news--1796513599000",
+    "title": " 池州把长江用成了一条传送带：只往外送石头，不往里带订单 ",
+    "link": "https://www.huxiu.com/article/4911239.html?f=rss",
+    "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明「城市产业资本观察」每期看一座城市：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。 池州港的石灰石装船是封闭作业，矿石从矿山那头一路走皮带廊道，直接落到船仓口，卸下去的时候带起一层白灰，风一吹能飘到半条街外。装完一船，船顺着水往下游开，去芜湖、去南京、去上海的工地，回来的时候多半是空的。 2025年，池州港吞进吐出16073万吨货，比上年多了7.5%；同一年，这个港的集装箱吞吐量是18537标箱，摊到每天，不到五十一个。 一头是按亿吨算的散货，一头是按万箱算的箱子。这两个数放在一起，能看出这座城把长江用成了什么，也能看出它还没用成什么。 这座城的核，是江和石头 池州在长江南岸，江水流到这里拐了个弯，弯道外侧水深够了，万吨级的船能靠上来；岸上是山，山下是矿，矿和江之间隔着一条几公里长的皮带廊道，石头不用上车，直接就上了船。安徽沿江五个市从西到东排开，池州排第二，上游接安庆，下游连铜陵，谁家的矿都能从这里下水。 方解石保有储量5.40亿吨，占全国的三成、全省的九成四；石灰岩保有19.68亿吨，潜在资源量335亿吨；白云岩12.48亿吨，含镁不低于21%。这三样东西主要压在青阳、贵池、东至三个县区，一条江把它们串起来，也把它们送出去。 水运的便宜是结构性的。一条万吨船装的东西，要两百辆重卡才拉",
     "publishedAt": "2026-12-05",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
@@ -93,10 +92,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-8217-s-annualized-revenue-reportedly-hovers-at-50b-1796429687000",
-    "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "id": "news-youtube-says-it-s-cutting-off-fully-ai-tracks-from-subscript-1796496663000",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
     "publishedAt": "2026-12-05",
     "source": "TechCrunch",
     "tags": [
@@ -133,10 +132,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-4-50-1796476158000",
-    "title": " 销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密 ",
-    "link": "https://www.huxiu.com/article/4911212.html?f=rss",
-    "summary": "本文来自微信公众号： 懒熊体育 ，作者：农诗祺，原文标题：《销量4年涨了50倍，一支低级别俱乐部球衣卖遍全球的秘密｜CASE》 2024-25赛季，仍在征战英甲联赛的雷克瑟姆卖出了近10万件球迷版球衣，其中约一半由北威尔士的俱乐部商店发往海外。而在好莱坞明星入主之前，这家位于威尔士东北部、当时身处英格兰第五级别联赛的俱乐部，每赛季只能卖出约2000件球衣。 作为对比，英国老牌俱乐部诺维奇城在2022-23英冠赛季售出3.3万件球衣，创下其自身征战EFL期间的赛季销量纪录。另一只老牌俱乐部伊普斯维奇，则在同一赛季征战英甲时售出5万件球衣——当然有一部分功劳在于英国歌手Ed Sheeran参与了球队第三球衣的设计。 今年，雷克瑟姆又出现在一份特别的榜单上。2026年6月，英国机场集团MAG公布旗下三座机场的JD Sports门店的球衣销售数据，雷克瑟姆在俱乐部球衣销量中排名第三，仅次于利物浦和曼联。 这三座机场每年旅客吞吐量合计超过6600万人次，也侧面反映出雷克瑟姆球衣已经具备了在俱乐部自营渠道之外与英超豪门竞争的能力。 新球衣发布的地点也在发生变化。2025年，雷克瑟姆在本地、纽约和墨尔本同步发布新赛季球衣；2026年7月，球队又在赴美巡回赛期间将新赛季主场球衣的发布放在纽约。 一支尚未踢上英超的球队，如何已做到能将球衣卖到世界各地？ 2021年，演员瑞安·雷诺兹（Ryan Rey",
+    "id": "news--1796513370000",
+    "title": " 巴菲特：半生鳄鱼，半生管家 ",
+    "link": "https://www.huxiu.com/article/4911238.html?f=rss",
+    "summary": "本文来自微信公众号： 穷奇商业 ，作者：穷奇 2026年11月16日，沃伦·巴菲特把6,150股伯克希尔·哈撒韦A类股转换为9,225,000股B类股，捐给四家与家人有关的基金会。 按11月13日收盘价估算，这批股票约合55亿美元。SEC文件显示，捐赠完成后，他仍持有182,140股A类股和1,162股B类股。 他在公告中表示，剩余股份最终也会在2034年12月31日前捐给这四家基金会。他希望每年的拨款越来越多，但能否做到，要看股市情况。 十五天后，2026年12月1日，巴菲特去世，享年96岁。 从1956年亲友交到他手上的10.5万美元，到晚年那笔千亿美元级的股票，他用七十年聚起一笔财富，又在后半程为它安排出路。 沿着这条路走一遍，会经过内布拉斯加的农具厂、一家地图公司、马萨诸塞的纺织厂，再经过保险公司、高盛和美国银行，最后抵达四家基金会。 每一站都有人出钱，有人决定钱怎么用，也有人承担决定的后果。 他这一生换过三次钱包。 第一次换掉的是别人的钱，第二次换掉的是会跑的钱，第三次换掉的是自己的钱。 前半生，他像鳄鱼：耐心潜伏，看准了就下口。后半生，他更像管家：守着一份越来越大的家业，也盘算它该交给谁。这并非某一年忽然换了个人，鳄鱼的本事，他一直没丢。 奥马哈来的管钱人 1930年，他生于内布拉斯加州奥马哈。父亲做过证券经纪人，后来当选美国国会议员。他少年时送过报、卖过可乐，11岁买",
     "publishedAt": "2026-12-05",
     "source": "虎嗅",
     "tags": [
@@ -173,11 +172,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun-1796422933000",
-    "title": "Yo is back to remind us of a time when the internet was fun",
-    "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-    "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-    "publishedAt": "2026-12-04",
+    "id": "news-xgimi-elfin-flip-4k-projector-review-impressive-picture-qual-1796490000000",
+    "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+    "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+    "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+    "publishedAt": "2026-12-05",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -212,10 +211,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-5-23-1796474572000",
-    "title": " 美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易，亚洲资金成争夺焦点，港交所、日交所坐不住了 ",
-    "link": "https://www.huxiu.com/article/4911211.html?f=rss",
-    "summary": "本文来自微信公众号： 每经头条 ，编辑：金冥羽高涵易启江，作者：每经记者，原文标题：《美股要“通宵”了：下周一起，纳斯达克等5家交易所全天23小时交易！亚洲资金成争夺焦点，港交所、日交所坐不住了》 对于亚洲投资者来说，交易美股很快就不用熬夜盯盘了。 北京时间12月7日上午10点，纳斯达克等五家美国证券交易所计划正式启动“23/5”交易制度：每日交易时间延长至23小时，每周交易5天，全天仅保留1小时休市窗口。港交所、日本交易所等亚洲交易所也在加速布局。 这场改革瞄准的是快速增长的隔夜市场，以及日益旺盛的亚洲投资需求。美国证券交易委员会（SEC）的数据显示，今年8月，隔夜交易约占美股总成交额的0.8%。美国存管信托与清算公司（DTCC）与安永联合发布的研究报告显示，到2028年，美股隔夜成交量占全天成交量的比例最高可能达到10%。 《每日经济新闻》记者（以下简称每经记者）据此测算：若夜盘占比提升至10%，美股夜盘的年化成交额将达到23.47万亿美元，较根据8月数据计算的年化成交额（1.85万亿美元）增加21.62万亿美元，其中外国账户的隔夜年化成交额将增加约5.19万亿美元。 每天只休市1小时 全球交易所开始“卷时长” “除纳斯达克外，纽交所Arca、Cboe旗下EDGX、MEMX及24X四家交易所也获准自当地时间12月6日起开展23小时交易。”纳斯达克原高级副总裁、美国股票隔夜交易平",
+    "id": "news--1796513355000",
+    "title": " 这座城把铜炼到世界第一，加工费归零，上半年固投也降了三成 ",
+    "link": "https://www.huxiu.com/article/4911237.html?f=rss",
+    "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明「城市产业资本观察」每期看一座城市：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。 长江南岸的铜陵港，抓斗是闭合式的，一斗下去抓起来的是湿漉漉的铜精矿，从秘鲁、智利、印尼的船上卸下来，落进料仓。这些矿石含铜两成到三成，颜色发暗，看着像湿沙。它们进闪速炉，出阳极铜，再进电解槽，出阴极铜，一船矿变成一垛铜，前后十来天。 2025年，本地那家铜企炼出195.48万吨阴极铜，产能突破220万吨，登顶世界第一；全国铜产业营收的10.8%，落在这三千平方公里的地方。 另一头是另一个数：2026年上半年，铜陵固定资产投资同比下降32.0%，增速在全省16个市里排最后一名，工业投资下降36.1%。 这两个数同时为真，但它们是两本账：一个记的是生产，一个记的是投资。先看冶炼这头，下一节说清楚。 世界第一，是在没有矿的地方炼出来的 铜陵的铜史有三千年，金牛洞古采矿遗址里的木支护还留在原地，那是两三千年前的采铜人留下的；1952年6月，新中国第一座自行设计建设的大型铜矿在这里出矿，1953年5月1日，第一炉铜水在这里浇出来。这座城市今天只有三千零八平方公里、一县三区，是安徽面积第二小、人口最少的地级市，可它的炉子从没停过。 但地下的东西是有数的。铜陵2009年被列入国家资源枯竭城市，本地矿石早就喂不饱这么大的",
     "publishedAt": "2026-12-05",
     "source": "虎嗅",
     "tags": [
@@ -251,11 +250,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirst-1796422055000",
-    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-    "publishedAt": "2026-12-04",
+    "id": "news-jensen-huang-does-not-recall-1796489111000",
+    "title": "Jensen Huang does not recall",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "publishedAt": "2026-12-05",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -291,17 +290,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-1796471660000",
-    "title": " OpenAI被困在增长里 ",
-    "link": "https://www.huxiu.com/article/4911150.html?f=rss",
-    "summary": "本文来自微信公众号： 字母AI ，作者：袁心玥，编辑：王靖，题图来自：视觉中国 短短三天，OpenAI接连传出三个坏消息。 据多家外媒报道，OpenAI今年预计将消耗450亿美元的现金，超出年初预期80%；最新一轮融资的目标金额从300亿美元下调至200亿美元，融资仍然受阻；截至11月底，OpenAI的年化营收仍然停留在500亿美元左右，已经连续两个月基本持平，较第四季度的内部预期低近20%。 就在12月2日，OpenAI刚刚宣布，ChatGPT的付费用户数量突破了1亿。 放眼整个互联网行业，能将付费用户做到上亿规模的公司也屈指可数，但对OpenAI而言，这似乎远远不够。按照OpenAI最新的财务预测，明年它还将消耗400亿美元的现金。 眼下，OpenAI正处于新一轮私募融资和筹备2027年上半年首次公开募股 （IPO） 的关键阶段，投资人却已经开始对它的增长能力产生疑虑。 过去的高速增长给了OpenAI大举扩张的底气，但现在，支撑其高速扩张的条件却在恶化，激烈的市场竞争也不允许OpenAI轻易放慢扩张的脚步。 对于OpenAI而言，增长不足已经成了一个相当严重的问题。 新模型没带来新增长 11月17日，OpenAI发布了GPT-6.2 Astra和GPT-6.2 Sol。 新模型发布当天，最先在社区里传开的，是来自提前测试用户的负面评价。 AI创业者、投资人Matt Shumer",
+    "id": "news--1796511732000",
+    "title": " 具身公司的桌子要被掀翻了 ",
+    "link": "https://www.huxiu.com/article/4910294.html?f=rss",
+    "summary": "出品｜虎嗅科技组 作者｜易玉琴 编辑｜苗正卿 头图｜视觉中国 &ldquo;凛冬将至。&rdquo; 11月9日，在美国机器人学习大会（CoRL）上，英伟达机器人研究负责人Jim Fan调侃道。 他借用心理学中的&ldquo;悲伤五阶段&rdquo;，形容机器人研究者面对GPT-6 Astra时的心态变化：从否认、愤怒，到讨价还价、沮丧，最后接受现实。 玩笑背后，是具身智能行业真实的焦虑。今年9月，Astra展现出直接操控机器人的能力，打乱了具身智能行业原有的技术节奏。 而就在Jim Fan发表演讲的同一天，Anthropic又给行业带来了一点震撼。 其最新发布的Claude Fable 5.2，在RoboDojo双臂机器人仿真操作评测中取得64.9%的成功率，是GPT-6 Astra的两倍多，甚至超过了大部分专门为机器人训练的模型。 在Anthropic公布的演示视频中，Claude已经能够指挥机器人拧瓶盖、解魔方，甚至画出一幅机器人的画像，其中一些任务并未经过专门训练。 此前，大量创业公司相信，机器人需要一套独立于通用大语言模型的智能体系。为此，它们投入大量资金建设数据采集中心、训练具身基础模型。过去一年，国内也诞生了多家估值高达百亿元的具身模型公司。 按照目前流行的技术架构，机器人智能大致分为三层：负责理解和任务规划的S2、负责动作生成和任务执行的S1，以及负责底层运动控制的",
     "publishedAt": "2026-12-05",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
@@ -331,11 +329,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-is-restricting-its-independent-evaluators-apollo-rese-1796418162000",
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-    "publishedAt": "2026-12-04",
+    "id": "news-pebble-s-75-ring-puts-ai-agents-at-your-fingertips-1796487300000",
+    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+    "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+    "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+    "publishedAt": "2026-12-05",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -371,17 +369,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796469745000",
-    "title": " 花上万元找“求职教练”，我被坑惨了 ",
-    "link": "https://www.huxiu.com/article/4911101.html?f=rss",
-    "summary": "本文来自微信公众号： 定焦One ，作者：金玙璠、王璐、李梦冉、陈丹、王汉星，编辑：李梦冉，题图来自：AI生成 继升学、考研之后，找工作也有了专门的&ldquo;辅导班&rdquo;。 11月19日，教育部公布的数据显示，2027届全国普通高校毕业生规模预计达1299万人，较上一届增加29万人，再创新高。于是，一些年轻人开始花钱请人帮自己找工作，&ldquo;求职陪跑&rdquo;随之走热。 所谓求职陪跑，是指由专业机构或个人教练为求职者提供阶段性或全流程的求职指导。一些机构宣传，与传统的简历修改、面试培训等单项服务不同，求职陪跑主打&ldquo;一对一&rdquo;和&ldquo;全流程&rdquo;，从确定求职方向、筛选岗位、投递简历，到面试辅导、薪资谈判，教练会持续跟进求职者的进度，部分服务甚至延续至求职者入职。 目前，市面上的求职陪跑服务收费从几百元到数万元不等。为了吸引求职者，一些机构还将大厂在职导师、企业内部招聘渠道、名企实习项目作为卖点，甚至打出&ldquo;保Offer&rdquo;&ldquo;保年薪&rdquo;等宣传口号。 对于缺乏求职经验、急于找到一份好工作的年轻人来说，花钱买资源、买经验、买一个确定性，似乎是一笔划算的买卖。 但钱花了，工作就能找到吗？ 我们和几位购买过求职陪跑服务的年轻人聊了聊。他们中，有人花了近2万元，买来的内推码在网上就能免费找到；有",
+    "id": "news-1-75-1-42-1796510482000",
+    "title": " 合肥都市圈 1.75 万亿，合肥一个市就占了 1.42 万亿 ",
+    "link": "https://www.huxiu.com/article/4911236.html?f=rss",
+    "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官，原文标题：《合肥都市圈 1.75 万亿，合肥一个市就占了 1.42 万亿》 栏目说明“城市产业资本观察”每期看一座城市或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。 一个工厂，一半在合肥，一半在淮南。 蔚来电驱动二期在新桥机场旁边，厂房横跨市界，一侧在合肥经开区，一侧在淮南寿县，墙正好压在市界上。这个项目总投资51.6亿元，已经建成投产。用地大到规划范围越过了合肥市域：淮南那边把建设用地调整出来，政务服务交给合肥对接，免得一家企业跑两个衙门。 收益怎么算，两地签了字：GDP、投资等发展收益，以及教育、医疗、生态等公共服务的建设成本，按5∶5分担共享。2024年，这个叫合淮合作区的园区，被国家发展改革委列入全国现代化都市圈培育案例。 这是合肥都市圈里，把“跨市”两个字最实在地落到账本上的一个地方。 厂房压在市界上 跨市共建园区，安徽不是第一家。苏皖边界上，浦和产业合作示范区2025年规上工业总产值54.19亿元、增长105.4%，也是一路跑出来的。 合淮不一样的地方在于，它不是“共建一个园”，是“共建一个厂”。一条电驱动的产线拆在两个行政区里，产值要在两个市的统计口径里切开，这在省内的重大产业项目里是头一回。 切开就得有规矩：双方定的是五五分成，收益和成本都按这个比例走。合淮合作区还做",
     "publishedAt": "2026-12-05",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
@@ -969,4 +966,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-05T15:09:27.037Z';
+export const dataFetchedAt = '2026-12-05T23:47:15.572Z';
