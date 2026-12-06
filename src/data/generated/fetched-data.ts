@@ -40,11 +40,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-deepseek-transformer-4-gpu-8-1796462579000",
-    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-    "link": "https://www.qbitai.com/2026/12/515552.html",
-    "summary": "循环放进编码器，真的更有用吗？",
-    "publishedAt": "2026-12-05",
+    "id": "news-msra-agent-bash-harness-1796530404000",
+    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+    "link": "https://www.qbitai.com/2026/12/515599.html",
+    "summary": "Agent框架也有苦涩的教训",
+    "publishedAt": "2026-12-06",
     "source": "量子位",
     "tags": [
       "china",
@@ -53,11 +53,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796513599000",
-    "title": " 池州把长江用成了一条传送带：只往外送石头，不往里带订单 ",
-    "link": "https://www.huxiu.com/article/4911239.html?f=rss",
-    "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明「城市产业资本观察」每期看一座城市：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。 池州港的石灰石装船是封闭作业，矿石从矿山那头一路走皮带廊道，直接落到船仓口，卸下去的时候带起一层白灰，风一吹能飘到半条街外。装完一船，船顺着水往下游开，去芜湖、去南京、去上海的工地，回来的时候多半是空的。 2025年，池州港吞进吐出16073万吨货，比上年多了7.5%；同一年，这个港的集装箱吞吐量是18537标箱，摊到每天，不到五十一个。 一头是按亿吨算的散货，一头是按万箱算的箱子。这两个数放在一起，能看出这座城把长江用成了什么，也能看出它还没用成什么。 这座城的核，是江和石头 池州在长江南岸，江水流到这里拐了个弯，弯道外侧水深够了，万吨级的船能靠上来；岸上是山，山下是矿，矿和江之间隔着一条几公里长的皮带廊道，石头不用上车，直接就上了船。安徽沿江五个市从西到东排开，池州排第二，上游接安庆，下游连铜陵，谁家的矿都能从这里下水。 方解石保有储量5.40亿吨，占全国的三成、全省的九成四；石灰岩保有19.68亿吨，潜在资源量335亿吨；白云岩12.48亿吨，含镁不低于21%。这三样东西主要压在青阳、贵池、东至三个县区，一条江把它们串起来，也把它们送出去。 水运的便宜是结构性的。一条万吨船装的东西，要两百辆重卡才拉",
-    "publishedAt": "2026-12-05",
+    "id": "news--1796534224000",
+    "title": " 低生育率背后，藏着人类最成功的一次经济革命 ",
+    "link": "https://www.huxiu.com/article/4911273.html?f=rss",
+    "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 和家里的老人聊起生孩子，难免会有一点代际矛盾。祖辈住的是土坯房，穿的是补丁衣服，一家几个孩子，也就这么拉扯大了。今天的年轻人有空调、洗衣机、自来水，还有过去难以想象的医疗条件，却要反复计算自己有没有能力再养一个孩子。 2025年的经济数据给出了一个挺有意思的对照：中国年末人口比上年减少339万，全年出生792万人，死亡1131万人；同一年，人均GDP达到99665元，实际增长5.1%。人少了，人均产出却在增加。放在今天，这两件事同时发生，已经没有多少人觉得奇怪。 可如果把时间往前拨几百年，这组数据恐怕会让当时的经济学家感到困惑。在他们熟悉的世界里，粮食增产、生活改善，接下来往往就是人口增长。人类用了几千年想办法养活更多的人，为什么到了真正有能力养活更多人的时候，反而开始少生孩子了？ 为什么我们的祖先很难真正富起来？ 假设几百年前有个村庄，100个人靠1000亩土地生活。有一年，村里引进了一项新农技，粮食产量翻了一倍。按照今天的理解，这个村庄应该从此过上好日子。以前只能喝稀粥，现在可以顿顿吃干饭；只要技术不退步，日子总该比以前强。 但粮食多了，还会发生另一件事：饿死的人少了，孩子夭折的概率降低，原来没有条件成家的人也可能组建家庭。几代人之后，土地还是1000亩，人口却可能增加到200人。村庄的粮食总产量翻了一倍，每个人平均分到的粮食",
+    "publishedAt": "2026-12-06",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -66,11 +66,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-50-4-3-1796468148000",
-    "title": "50万人一夜爆仓！比特币跌破4.3万美元",
-    "link": "https://www.tmtpost.com/8230137.html",
-    "summary": "AI砸出来的坑，谁来填?",
-    "publishedAt": "2026-12-05",
+    "id": "news-rsi-agi-1796530603000",
+    "title": "RSI来了，AGI还远吗？",
+    "link": "https://www.tmtpost.com/8223773.html",
+    "summary": "RSI正在成为AI创业的新风口。",
+    "publishedAt": "2026-12-06",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -119,11 +119,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-claude-loss-1796462374000",
-    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-    "link": "https://www.qbitai.com/2026/12/515539.html",
-    "summary": "Anthropic公开历代Claude训练底牌",
-    "publishedAt": "2026-12-05",
+    "id": "news-ceo-1796529702000",
+    "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+    "link": "https://www.qbitai.com/2026/12/515585.html",
+    "summary": "皮衣换成了夹克，没变的是面临的危机。",
+    "publishedAt": "2026-12-06",
     "source": "量子位",
     "tags": [
       "china",
@@ -132,11 +132,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796513370000",
-    "title": " 巴菲特：半生鳄鱼，半生管家 ",
-    "link": "https://www.huxiu.com/article/4911238.html?f=rss",
-    "summary": "本文来自微信公众号： 穷奇商业 ，作者：穷奇 2026年11月16日，沃伦·巴菲特把6,150股伯克希尔·哈撒韦A类股转换为9,225,000股B类股，捐给四家与家人有关的基金会。 按11月13日收盘价估算，这批股票约合55亿美元。SEC文件显示，捐赠完成后，他仍持有182,140股A类股和1,162股B类股。 他在公告中表示，剩余股份最终也会在2034年12月31日前捐给这四家基金会。他希望每年的拨款越来越多，但能否做到，要看股市情况。 十五天后，2026年12月1日，巴菲特去世，享年96岁。 从1956年亲友交到他手上的10.5万美元，到晚年那笔千亿美元级的股票，他用七十年聚起一笔财富，又在后半程为它安排出路。 沿着这条路走一遍，会经过内布拉斯加的农具厂、一家地图公司、马萨诸塞的纺织厂，再经过保险公司、高盛和美国银行，最后抵达四家基金会。 每一站都有人出钱，有人决定钱怎么用，也有人承担决定的后果。 他这一生换过三次钱包。 第一次换掉的是别人的钱，第二次换掉的是会跑的钱，第三次换掉的是自己的钱。 前半生，他像鳄鱼：耐心潜伏，看准了就下口。后半生，他更像管家：守着一份越来越大的家业，也盘算它该交给谁。这并非某一年忽然换了个人，鳄鱼的本事，他一直没丢。 奥马哈来的管钱人 1930年，他生于内布拉斯加州奥马哈。父亲做过证券经纪人，后来当选美国国会议员。他少年时送过报、卖过可乐，11岁买",
-    "publishedAt": "2026-12-05",
+    "id": "news--1796531207000",
+    "title": " 喧嚣之下的太空算力，商业航天的双面生意 ",
+    "link": "https://www.huxiu.com/article/4911272.html?f=rss",
+    "summary": "本文来自微信公众号： 太空可达 ，作者：SpaceCodex 2026年11月，登陆港交所的国星宇航在二十天里先后交出了两份文件，其间暴露的数字反差，指向了一个商业错位。 11月25日的公告引述第三方测试数据，称第二组星座在单一轨道内完成了连续全参数训练，星座中的一颗卫星完成了大模型在轨训练与推理验证。 这类在轨验证极易让人联想到“按算力使用收费”，账面上记的却是整星销售。按11月5日刊发的招股章程，公司为客户设计研制卫星，收入主要在整星或项目经客户验收后一次性确认；按确认时间分，超过99%的收入在交付的“时间点”一次性确认。 类似的消息叠在一起，错觉在行业内反复出现。11月底，加拿大卫星公司开普勒通信宣布完成4.3亿美元融资，用途涵盖在轨计算、光学数据中继与监视传感器。12月1日，英伟达发布与SpaceX联合设计的太空机架级计算平台Kyber Galaxy。这极易让人以为，太空算力正在整体走向“天上建机房、地上收租金”。 既然卫星已经在轨完成了大模型训练与推理验证，为何收入进报表的方式依然是单次交付的装备销售？ 拆开底层商业逻辑，答案在于“太空算力”其实是两门面对不同客户、替代不同对象的生意。一门生意是让卫星在轨处理自身传感器采集的数据，不对外出租通用算力，其真实的商业参照是卫星部件供应与遥感数据服务。另一门生意则是建设轨道机房承接地面通用的计算负载，这才是真正对标地面算力基础设",
+    "publishedAt": "2026-12-06",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -145,11 +145,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796467478000",
-    "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
-    "link": "https://www.tmtpost.com/8230048.html",
-    "summary": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？本文梳理中美十几年的拉新激励，讲清\"动作\"和\"行为\"的区别，以及怎样用对照组算出每个真新增的价格。",
-    "publishedAt": "2026-12-05",
+    "id": "news-edge-ai-daily-12-6-1796521621000",
+    "title": "Edge AI Daily 早报（12月6日）",
+    "link": "https://www.tmtpost.com/8230339.html",
+    "summary": "前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达保留调查裁量。",
+    "publishedAt": "2026-12-06",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -198,10 +198,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-agent-ai-1796461999000",
-    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-    "link": "https://www.qbitai.com/2026/12/515519.html",
-    "summary": "1999年，Agent就得有记忆了",
+    "id": "news-deepseek-transformer-4-gpu-8-1796462579000",
+    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+    "link": "https://www.qbitai.com/2026/12/515552.html",
+    "summary": "循环放进编码器，真的更有用吗？",
     "publishedAt": "2026-12-05",
     "source": "量子位",
     "tags": [
@@ -211,11 +211,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796513355000",
-    "title": " 这座城把铜炼到世界第一，加工费归零，上半年固投也降了三成 ",
-    "link": "https://www.huxiu.com/article/4911237.html?f=rss",
-    "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官 栏目说明「城市产业资本观察」每期看一座城市：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。 长江南岸的铜陵港，抓斗是闭合式的，一斗下去抓起来的是湿漉漉的铜精矿，从秘鲁、智利、印尼的船上卸下来，落进料仓。这些矿石含铜两成到三成，颜色发暗，看着像湿沙。它们进闪速炉，出阳极铜，再进电解槽，出阴极铜，一船矿变成一垛铜，前后十来天。 2025年，本地那家铜企炼出195.48万吨阴极铜，产能突破220万吨，登顶世界第一；全国铜产业营收的10.8%，落在这三千平方公里的地方。 另一头是另一个数：2026年上半年，铜陵固定资产投资同比下降32.0%，增速在全省16个市里排最后一名，工业投资下降36.1%。 这两个数同时为真，但它们是两本账：一个记的是生产，一个记的是投资。先看冶炼这头，下一节说清楚。 世界第一，是在没有矿的地方炼出来的 铜陵的铜史有三千年，金牛洞古采矿遗址里的木支护还留在原地，那是两三千年前的采铜人留下的；1952年6月，新中国第一座自行设计建设的大型铜矿在这里出矿，1953年5月1日，第一炉铜水在这里浇出来。这座城市今天只有三千零八平方公里、一县三区，是安徽面积第二小、人口最少的地级市，可它的炉子从没停过。 但地下的东西是有数的。铜陵2009年被列入国家资源枯竭城市，本地矿石早就喂不饱这么大的",
-    "publishedAt": "2026-12-05",
+    "id": "news--1796530850000",
+    "title": " “负非农”，难逆加息剧本 ",
+    "link": "https://www.huxiu.com/article/4911271.html?f=rss",
+    "summary": "本文来自微信公众号： 财联社 ，作者：潇湘 业内专家指出，尽管近期美股走低且非农就业数据表现不及预期，但这均不足以阻止美联储在未来数月内继续加息，包括下周即将举行的12月议息会议。 他们的想法是：一次疲软的非农就业数据并不代表整体趋势，尤其是在考虑到本周一系列亮眼的初请及劳动力流动调查(JOLTS)数据，依然表明劳动力市场持续处于“低招聘、低解雇”状态的情况下。而与此同时，美联储官员认定必须为通胀降温，因此即便外界日益担忧过度收紧货币政策可能导致政策失误，他们仍将坚持既定紧缩路径。 目前，业内普遍预期美联储下周三将加息25个基点，这是继9月份自2023年以来首次加息之后的又一次加息。由于加息预期已被市场消化，市场关注的焦点将完全集中在美联储2027年的计划前景上。 不少投资者希望下周结束前，2027年的利率前景能够更加明朗，这或许能够安抚目前仍然紧张的股市。 美联储下周加完明年还得接着加？ 数年来，美联储一直在努力推动通胀率回落至2%的目标。近期的经济数据表明物价依然高企，而动荡不安的市场走势则让美联储的决策环境更加复杂。 野村证券首席美国经济学家Jeremy Schwartz在接受采访时表示，即便是立场最鹰派的美联储官员，也将目前的加息规划视为“微调”，而非会重创经济或引发劳动力市场明显松弛的“全面加息周期”。 Schwartz预计，美联储将连续三次加息——下周、1月和3月各加息",
+    "publishedAt": "2026-12-06",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -224,11 +224,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796467156000",
-    "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
-    "link": "https://www.tmtpost.com/8229966.html",
-    "summary": "人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性",
-    "publishedAt": "2026-12-05",
+    "id": "news-28-1796521140000",
+    "title": "从追问垄断到自证忠诚：六场听证里的硅谷28年",
+    "link": "https://www.tmtpost.com/8229054.html",
+    "summary": "一部科技权力交接史。",
+    "publishedAt": "2026-12-06",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -277,10 +277,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-1796461518000",
-    "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-    "link": "https://www.qbitai.com/2026/12/515507.html",
-    "summary": "两条技术路线，寻找四维空间的反例",
+    "id": "news-claude-loss-1796462374000",
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "link": "https://www.qbitai.com/2026/12/515539.html",
+    "summary": "Anthropic公开历代Claude训练底牌",
     "publishedAt": "2026-12-05",
     "source": "量子位",
     "tags": [
@@ -290,11 +290,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796511732000",
-    "title": " 具身公司的桌子要被掀翻了 ",
-    "link": "https://www.huxiu.com/article/4910294.html?f=rss",
-    "summary": "出品｜虎嗅科技组 作者｜易玉琴 编辑｜苗正卿 头图｜视觉中国 &ldquo;凛冬将至。&rdquo; 11月9日，在美国机器人学习大会（CoRL）上，英伟达机器人研究负责人Jim Fan调侃道。 他借用心理学中的&ldquo;悲伤五阶段&rdquo;，形容机器人研究者面对GPT-6 Astra时的心态变化：从否认、愤怒，到讨价还价、沮丧，最后接受现实。 玩笑背后，是具身智能行业真实的焦虑。今年9月，Astra展现出直接操控机器人的能力，打乱了具身智能行业原有的技术节奏。 而就在Jim Fan发表演讲的同一天，Anthropic又给行业带来了一点震撼。 其最新发布的Claude Fable 5.2，在RoboDojo双臂机器人仿真操作评测中取得64.9%的成功率，是GPT-6 Astra的两倍多，甚至超过了大部分专门为机器人训练的模型。 在Anthropic公布的演示视频中，Claude已经能够指挥机器人拧瓶盖、解魔方，甚至画出一幅机器人的画像，其中一些任务并未经过专门训练。 此前，大量创业公司相信，机器人需要一套独立于通用大语言模型的智能体系。为此，它们投入大量资金建设数据采集中心、训练具身基础模型。过去一年，国内也诞生了多家估值高达百亿元的具身模型公司。 按照目前流行的技术架构，机器人智能大致分为三层：负责理解和任务规划的S2、负责动作生成和任务执行的S1，以及负责底层运动控制的",
-    "publishedAt": "2026-12-05",
+    "id": "news-2-64-1796530341000",
+    "title": " 花2.64亿元，绝味食品为何“添双筷子”吃“鸡”？ ",
+    "link": "https://www.huxiu.com/article/4911270.html?f=rss",
+    "summary": "本文来自微信公众号： 中国证券报 ，作者：杨梓岩 吃鸭货，戴上手套，边追剧边啃；吃凉拌菜，拿起筷子，就着米饭给晚餐加个菜。 一副手套，一双筷子，背后是两种不同的餐饮消费场景，如今被一笔约2.64亿元的资本交易联系在了一起。 近年来，绝味食品营收连续下滑，廖记食品则连年亏损，两家企业的日子都不算好过。也正因如此，双方为何选在此时“走到一起”，这桩收购又能否如愿拿下双赢的“大结果”，成为市场关注的焦点。 廖记食品：小熟食的大生意 1993年，三个来自四川农村的年轻人，带着从雅安荥经学来的棒棒鸡制作手艺，来到成都创业。 煮熟的鸡肉，经木棒敲打等传统工序处理，佐以红油、花椒等调料，麻辣鲜香。三兄弟以自家姓氏为招牌，将这道地方小吃命名为“廖记棒棒鸡”，靠着街边的一个小货柜做起了熟食生意。 据廖记食品官网介绍，公司创业不到一年，产品便供不应求。2001年，“廖记棒棒鸡”获评成都名菜。 彼时，如何将成都人熟悉的味道卖到更远的地方，是三兄弟面临的一道难题。 早年接受媒体采访时，创始人之一的廖钦勇曾谈及，当时的冷链物流技术尚不成熟，企业需要在产品品质与扩张速度之间作出取舍。 随着冷链物流等基础设施逐渐完善，廖记食品的生意越做越大。2012年，廖记食品完成股份制改造，同年进驻昆明市场，逐步走出四川。 不过，近年来，廖记食品的生意并不好做。 绝味食品12月3日披露的《关于收购参股公司股权暨部分构成关联交",
+    "publishedAt": "2026-12-06",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -303,11 +303,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-250-1796467117000",
-    "title": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？",
-    "link": "https://www.tmtpost.com/8230083.html",
-    "summary": "电网又要花一笔大钱了。",
-    "publishedAt": "2026-12-05",
+    "id": "news--1796520349000",
+    "title": "关店潮之后：摸索三年，超市是否摸出一条新路？",
+    "link": "https://www.tmtpost.com/8230211.html",
+    "summary": "三年出清，超市走出低谷。这不是行情回暖，而是盈利范式换轨——从场地租金生意转向商品价值生意。会员店、硬折扣、生鲜熟食、平台店各认一种活法；复苏是结构性而非普涨。商业地产招商，须从看面积转向看商品力。",
+    "publishedAt": "2026-12-06",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -356,10 +356,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-15b-1796456594000",
-    "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-    "link": "https://www.qbitai.com/2026/12/515458.html",
-    "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+    "id": "news-agent-ai-1796461999000",
+    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+    "link": "https://www.qbitai.com/2026/12/515519.html",
+    "summary": "1999年，Agent就得有记忆了",
     "publishedAt": "2026-12-05",
     "source": "量子位",
     "tags": [
@@ -369,11 +369,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-1-75-1-42-1796510482000",
-    "title": " 合肥都市圈 1.75 万亿，合肥一个市就占了 1.42 万亿 ",
-    "link": "https://www.huxiu.com/article/4911236.html?f=rss",
-    "summary": "本文来自微信公众号： 投融湾智库 ，作者：核位产业官，原文标题：《合肥都市圈 1.75 万亿，合肥一个市就占了 1.42 万亿》 栏目说明“城市产业资本观察”每期看一座城市或一个区域：它的核是什么，位守不守得住，代价落在谁身上。不写招商成绩单，只写这笔账划不划算。 一个工厂，一半在合肥，一半在淮南。 蔚来电驱动二期在新桥机场旁边，厂房横跨市界，一侧在合肥经开区，一侧在淮南寿县，墙正好压在市界上。这个项目总投资51.6亿元，已经建成投产。用地大到规划范围越过了合肥市域：淮南那边把建设用地调整出来，政务服务交给合肥对接，免得一家企业跑两个衙门。 收益怎么算，两地签了字：GDP、投资等发展收益，以及教育、医疗、生态等公共服务的建设成本，按5∶5分担共享。2024年，这个叫合淮合作区的园区，被国家发展改革委列入全国现代化都市圈培育案例。 这是合肥都市圈里，把“跨市”两个字最实在地落到账本上的一个地方。 厂房压在市界上 跨市共建园区，安徽不是第一家。苏皖边界上，浦和产业合作示范区2025年规上工业总产值54.19亿元、增长105.4%，也是一路跑出来的。 合淮不一样的地方在于，它不是“共建一个园”，是“共建一个厂”。一条电驱动的产线拆在两个行政区里，产值要在两个市的统计口径里切开，这在省内的重大产业项目里是头一回。 切开就得有规矩：双方定的是五五分成，收益和成本都按这个比例走。合淮合作区还做",
-    "publishedAt": "2026-12-05",
+    "id": "news--1796529599000",
+    "title": " 台积电没确认的一千亿美元，才是芯片业的新账单 ",
+    "link": "https://www.huxiu.com/article/4911268.html?f=rss",
+    "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 12月4日，台积电第五座亚利桑那晶圆厂动工。魏哲家对到场客户说：“我没有更多晶圆可以分给你们了。”苏姿丰随后上台，仍当面向他多要晶圆。道贺与催货发生在同一个舞台上，这比任何扩产口号都更接近芯片业的现实。（台积电亚利桑那扩产仪式现场发言，TIKR整理） 更反常的是账单。白宫把台积电这轮美国投资写成3650亿美元，台积电官网却仍列2650亿美元。（白宫新闻稿、台积电亚利桑那官网）白宫、台积电公司又通过邮件向路透社确认没有上调，魏哲家当天提到的1000亿美元早已在7月披露。（路透社） 我的判断是：这不只是简报口径出错，而是台积电拒绝让政治宣示替自己决定资本开支节奏。它正在把“美国制造”从一项高成本义务，改造成按地点、技术和交付能力定价的确定性产品。客户若仍拿新闻标题里的总投资推算未来供给，会算错整笔账。 多出来的一千亿美元，不是现货产能 白宫和台积电其实在说两种语言。前者需要证明制造回流取得了多大规模的成果，后者要对股东、员工和客户解释钱何时花、厂何时开、产品何时合格。台积电自己的动工新闻稿只写“数千亿美元级”，没有把3650亿美元写进去，这更像刻意保留承诺边界，而非漏写一个数字。（台积电2026年12月4日新闻稿） 对芯片买家来说，投资金额与可用产能之间至少隔着设备进场、工艺验证、良率爬坡和客户认证。台积电官网显示，亚利桑那第二座厂的目标是",
+    "publishedAt": "2026-12-06",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -382,11 +382,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796467114000",
-    "title": "花上万元找“求职教练”，我被坑惨了",
-    "link": "https://www.tmtpost.com/8230129.html",
-    "summary": "求职路上的另一笔学费。",
-    "publishedAt": "2026-12-05",
+    "id": "news--1796520344000",
+    "title": "短剧放慢，不是惩罚，是补考",
+    "link": "https://www.tmtpost.com/8230254.html",
+    "summary": "广电整治之后，短剧还是字节的天下。",
+    "publishedAt": "2026-12-06",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -777,6 +777,23 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1138584",
+    "title": "Head of Global Campaigns",
+    "company": "Asana",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "We're hiring a Head of Global Campaigns to own Asana's global pipeline engine"
+    ],
+    "skills": [
+      "Agent"
+    ],
+    "location": "Worldwide",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-head-of-global-campaigns-asana-1138584",
+    "postedAt": "2026-12-05",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1138561",
     "title": "Junior Performance Marketer (Remote - Ukraine)",
     "company": "EverAI",
@@ -921,49 +938,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
     "postedAt": "2026-12-03",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138452",
-    "title": "Senior Machine Learning Engineer, Personalization",
-    "company": "Spotify",
-    "category": "pure_ai",
-    "responsibilities": [
-      "We are looking for a Senior Machine Learning Engineer to join the Deepend team within Personalization",
-      "Our team is working at the forefront of machine learning innovation, leveraging cutting-edge large language models (LLMs) and advanced deep learning techniques to shape the future of personalizatio"
-    ],
-    "skills": [
-      "Python",
-      "PyTorch",
-      "TensorFlow",
-      "LLM",
-      "RAG",
-      "Deep Learning"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452",
-    "postedAt": "2026-12-02",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138446",
-    "title": "Retail & E-Commerce Coordinator",
-    "company": "CrossFit",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "CrossFit is looking to hire a Retail &amp; E-Commerce Coordinator to support the day-to-day operations of its global retail business",
-      "Working closely with the Director of Retail, this role coordinates e-commerce updates, merchandising, inventory tracking, marketing campaigns, content production and"
-    ],
-    "skills": [
-      "LLM",
-      "RAG"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-retail-e-commerce-coordinator-crossfit-1138446",
-    "postedAt": "2026-12-02",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-05T23:47:15.572Z';
+export const dataFetchedAt = '2026-12-06T05:39:09.182Z';
