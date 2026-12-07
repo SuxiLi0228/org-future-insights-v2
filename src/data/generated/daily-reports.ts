@@ -2,6 +2,141 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-08-auto",
+    "date": "2026-12-08",
+    "session": "auto",
+    "title": "2026-12-08 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-08-auto-1",
+        "emoji": "⚠️",
+        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
+        "detail": "来源: MIT Technology Review。This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+      },
+      {
+        "id": "sig-2026-12-08-auto-2",
+        "emoji": "⚠️",
+        "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+        "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+        "detail": "来源: TechCrunch。Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+      },
+      {
+        "id": "sig-2026-12-08-auto-3",
+        "emoji": "💡",
+        "title": "Settled: 5 lawsuits employers resolved in November",
+        "summary": "A major aerospace and defense contractor paid millions to settle federal claims that it discriminated against White employees.",
+        "detail": "来源: HR Dive。A major aerospace and defense contractor paid millions to settle federal claims that it discriminated against White employees.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/settled-5-lawsuits-employers-resolved-in-november/876551/"
+      },
+      {
+        "id": "sig-2026-12-08-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：Predicting Final Model Behavior with Function Coordinates is...",
+        "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l",
+        "detail": "作者: George Stoica, Yashas Samaga, Ali Farhadi。Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs com",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.07984v1"
+      },
+      {
+        "id": "sig-2026-12-08-auto-5",
+        "emoji": "💼",
+        "title": "SimSpace Corporation 正在招募 Senior Security Engineer AI and Cloud",
+        "summary": "岗位类型：业务+AI 复合岗。The only way to achieve this is to simulate fut",
+        "detail": "技能要求: LLM, RAG, Agent, Kubernetes, AWS, GCP。The only way to achieve this is to simulate fut",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "SimSpace Corporation"
+        ],
+        "sourceType": "tech",
+        "sourceName": "SimSpace Corporation",
+        "link": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-08-1",
+        "priority": "medium",
+        "action": "关注「AI’s cryptography scare exposed a commun」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-08-2",
+        "priority": "medium",
+        "action": "关注「Wing and DoorDash ramp up as drone deliv」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-08-3",
+        "priority": "low",
+        "action": "关注「Settled: 5 lawsuits employers resolved i」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-08-4",
+        "priority": "medium",
+        "action": "关注「研究速递：Predicting Final Model Behavior wit」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-08-5",
+        "priority": "medium",
+        "action": "关注「SimSpace Corporation 正在招募 Senior Securit」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "SimSpace Corporation"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 63,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-08 生成，聚合了 28 条新闻、20 篇论文、15 个岗位。",
+    "fetchWindow": "2026-12-08 00:00 - 2026-12-08 23:59"
+  },
+  {
     "id": "report-2026-12-07-auto",
     "date": "2026-12-07",
     "session": "auto",

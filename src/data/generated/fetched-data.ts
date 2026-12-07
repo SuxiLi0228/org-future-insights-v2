@@ -2,6 +2,244 @@ import type { NewsItem, ArxivPaper, JobPosting } from '@/types';
 
 export const generatedNews: NewsItem[] = [
   {
+    "id": "news-ai-s-cryptography-scare-exposed-a-communication-problem-that-1796668101000",
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
+    "publishedAt": "2026-12-07",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream-1796668749000",
+    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+    "link": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+    "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+    "publishedAt": "2026-12-07",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-settled-5-lawsuits-employers-resolved-in-november-1796662020000",
+    "title": "Settled: 5 lawsuits employers resolved in November",
+    "link": "https://www.hrdive.com/news/settled-5-lawsuits-employers-resolved-in-november/876551/",
+    "summary": "A major aerospace and defense contractor paid millions to settle federal claims that it discriminated against White employees.",
+    "publishedAt": "2026-12-07",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-ai-ai-1796638878000",
+    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+    "link": "https://www.qbitai.com/2026/12/515849.html",
+    "summary": "20万用户验证、覆盖29省招录库",
+    "publishedAt": "2026-12-07",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1796659911000",
+    "title": " 木头姐不是“女版巴菲特” ",
+    "link": "https://www.huxiu.com/article/4911656.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：悟00000空 “女版巴菲特”？ 最近美国科技界、金融界最戏剧性的一幕莫过于黄仁勋辞职又复职，短短11天，英伟达带动科技股、科技股带动美股大盘剧烈波动，从大跌到大涨，有人欢喜有人忧。最戏剧性的“受伤者”莫过于木头姐。 木头姐旗下方舟基金在11月16日至20日在英伟达大跌之际减持了71.23万股英伟达，套现约1.07亿美元，资金主要用于加仓Anthropic以及SpaceX。结果这两只股票都深度回调，木头姐两头踏空。 成立13年，木头姐旗舰基金ARKK（ARK Innovation ETF）业绩像过山车，波动之剧烈令人乍舌。2014年收益率为-1.1%（刚成立两个月的业绩）；2015年为1.5%；2016年为负2%；2017年高达87.34%；2018年3.51%；2019年35.58%；2020年为惊人的152.82%，基金规模飙升，木头姐成为华尔街明星基金经理。 2021年反转，回报率为负23.38%；2022年继续暴跌66.97%，基金规模大幅缩水；2023年大涨67.64%；2024年涨8.40%；2025年上涨35.58%；2026年再度回调。2015～2026年复合年化回报率约13.1%。 相比之下，伯克希尔的回报率平淡得多：2015年为负12.48%；2016年为23.42%；2017年为21.91%；2018年为2.82%；2",
+    "publishedAt": "2026-12-07",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1796647244000",
+    "title": "主业增长疲软，春晖智控押注春晖仪表“并表救业绩”|并购一线",
+    "link": "https://www.tmtpost.com/8231888.html",
+    "summary": "前两次并购表现不佳，此次春晖智控押注春晖仪表",
+    "publishedAt": "2026-12-07",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-the-download-openai-8217-s-chief-scientist-has-an-ai-slowdow-1796649000000",
+    "title": "The Download: OpenAI&#8217;s chief scientist has an AI slowdown plan",
+    "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he&#8230;",
+    "publishedAt": "2026-12-07",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-bezos-8217-blue-origin-raises-10b-from-a-who-8217-s-who-of-s-1796668677000",
+    "title": "Bezos&#8217; Blue Origin raises $10B from a who&#8217;s who of Silicon Valley and Wall Street",
+    "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+    "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+    "publishedAt": "2026-12-07",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-don-t-wait-until-january-build-your-2027-workforce-strategy--1796637600000",
+    "title": "Don’t wait until January: build your 2027 workforce strategy now",
+    "link": "https://www.hrdive.com/spons/dont-wait-until-january-build-your-2027-workforce-strategy-now/876096/",
+    "summary": "Prepare for 2027 by identifying talent gaps and aligning workforce plans with business priorities.",
+    "publishedAt": "2026-12-07",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai",
+      "strategy"
+    ]
+  },
+  {
+    "id": "news--1796635365000",
+    "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+    "link": "https://www.qbitai.com/2026/12/515845.html",
+    "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+    "publishedAt": "2026-12-07",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1796659682000",
+    "title": " 全球近一半的汽车寒区测试，为什么集中在黑河？ ",
+    "link": "https://www.huxiu.com/article/4911654.html?f=rss",
+    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 今年10月9日，吉利汽车第一批试验车辆抵达黑龙江省黑河市，拉开了2026—2027年冬季试车季的序幕。 过去一个冬季，黑河累计接待测试车企超过150家、试验人员超过1.4万人次、试验车辆超过8300台次。 据黑河市政府今年3月披露的数据，这座边境城市拥有14家试验企业、34处试验基地和120多条专业测试道路，寒区测试量占全球的45%。 当地还有一家专门做汽车测试生意的新三板挂牌企业，名叫红河谷。 这家企业在2025年年报中披露，公司拥有黑河地区具备汽车冬季寒区测试条件的80%以上水面的使用权。 其中，红旗水库是上汽大众的专属测试基地，卧牛湖是泛亚汽车技术中心的专属测试基地，孙吴县二门山水库服务于韩国现代摩比斯，象山水库则服务于一汽-大众。 2025年，红河谷实现营业收入9689.7万元，归母净利润1866万元，综合毛利率达到48.45%。 黑河的许多湖泊到了冬天，便成为全球汽车企业的研发基础设施。 在世界地图上，适合汽车寒区测试的地方并不少。加拿大拥有广袤的高寒地区，俄罗斯拥有世界上最寒冷的城市，北欧也拥有数十年的汽车冬测产业历史。 为什么全球如此多的汽车寒区测试需求，会集中到中国东北的一座边境城市？ 01北纬50度的黑河 黑河市区位于北纬50度左右，而欧洲著名的汽车冬测中心、瑞典的阿尔耶普卢格位于北纬66度附近，芬兰的伊瓦洛",
+    "publishedAt": "2026-12-07",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-mini-led-1796641272000",
+    "title": "Mini LED背光技术救不了电视行业",
+    "link": "https://www.tmtpost.com/8231643.html",
+    "summary": "电视越做越好，观众越走越远",
+    "publishedAt": "2026-12-07",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-openai-8217-s-chief-scientist-we-must-establish-a-stopping-p-1796642468000",
+    "title": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
+    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
+    "publishedAt": "2026-12-07",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-dif-1796662803000",
+    "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+    "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+    "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+    "publishedAt": "2026-12-07",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-more-than-half-of-companies-would-train-rather-than-hire-for-1796637600000",
+    "title": "More than half of companies would train rather than hire for AI skills. Their employees have already started.",
+    "link": "https://www.hrdive.com/spons/more-than-half-of-companies-would-train-rather-than-hire-for-ai-skills-the/876384/",
+    "summary": "Approximately 95% of HR professionals say employees use AI daily in roles where it was never part of the job.",
+    "publishedAt": "2026-12-07",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-ai-1796630619000",
+    "title": "评测，正在成为端侧AI的“最后一公里”",
+    "link": "https://www.qbitai.com/2026/12/515814.html",
+    "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+    "publishedAt": "2026-12-07",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-3-1796659585000",
+    "title": " 永远不要在朋友圈分享3件事 ",
+    "link": "https://www.huxiu.com/article/4911655.html?f=rss",
+    "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《永远不要在朋友圈分享 3 件事》 这几年，我观察到一个挺有意思的现象。 身边那些在各自领域拿到结果的人，或者是取得世俗意义上成功的人，他们的朋友圈，往往都有点无聊。 他们不太发计划，也不太发自己的心情，几乎从来不分享家里的事。偶尔更新一条，要么是转发一条新闻，要么是一篇行业文章。 反倒是另一些人，朋友圈很热闹。今天宣布要开始健身，明天暗示有好消息要公布，偶尔深夜，还会发一段意有所指的长文。但过一阵子，你会发现，这些好像都没了下文。 后来我慢慢想明白了。区别不在于发得多还是发得少，而在于发的是什么。后一种人，他们分享的，大多是还没完成的东西。一个还没实现的目标，一种还没消化的情绪，一段还没修复的关系。 我把它们叫做“半成品”。 当然，朋友圈属于私人领地，理论上想发什么就发什么。但人是社会性动物，你发什么，说什么，都不是你自己在看，还有无数双眼睛在盯着。所以，会给你带来意想不到的影响，大多都是负面的。 但这事也不复杂，只要不碰几类内容，就好了。 今天想和你聊的，就是这个：朋友圈到底不太适合分享哪几件事情？ 第一种，还没落地的目标，和还没兑现的好消息。 先说第一种半成品。它有两个常见的版本。 一个是立Flag。比如，刚办了健身卡，就发“今年一定要瘦20斤”。刚买了一门课，就发“三个月拿下这门证书，大",
+    "publishedAt": "2026-12-07",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1796640834000",
+    "title": "人类终于找到红斑狼疮的“命门”",
+    "link": "https://www.tmtpost.com/8231625.html",
+    "summary": "“一成一败”两种结果，被渤健寄予厚望的抗BDCA2单抗Litifilimab交出了一份“尴尬”的成绩单。",
+    "publishedAt": "2026-12-07",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
     "id": "news-the-download-air-breathing-satellites-and-ai-8217-s-drug-ind-1796389800000",
     "title": "The Download: Air-breathing satellites and AI&#8217;s drug industry takeover",
     "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
@@ -14,11 +252,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-1796593369000",
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-    "publishedAt": "2026-12-06",
+    "id": "news-reddit-tightens-teens-8217-access-to-chat-mature-content-and-1796662800000",
+    "title": "Reddit tightens teens&#8217; access to chat, mature content, and more",
+    "link": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+    "summary": "The social platform is disabling teens' access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+    "publishedAt": "2026-12-07",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -40,10 +278,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1796619349000",
-    "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
-    "link": "https://www.qbitai.com/2026/12/515669.html",
-    "summary": "模型、数据、训练框架都开源了",
+    "id": "news-2026-1796629679000",
+    "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+    "link": "https://www.qbitai.com/2026/12/515803.html",
+    "summary": "算力基础设施发展迎来基于RSI的第三次跃迁",
     "publishedAt": "2026-12-07",
     "source": "量子位",
     "tags": [
@@ -53,25 +291,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-vibe-coding-150-ai-1796622586000",
-    "title": " “Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码 ",
-    "link": "https://www.huxiu.com/article/4911470.html?f=rss",
-    "summary": "本文来自微信公众号： InfoQ ，作者：褚杏娟 “Vibe Coding，这行太残酷了。”在Anything宣布停止AI应用构建和托管业务后，有网友发出了这样的感叹。 让用户措手不及的不只是业务关停，还有紧迫的迁移时间表：12月11日关闭编辑器，2027年1月4日关闭托管服务，届时运行在平台上的应用将下线；如果用户没有及时导出或迁移，项目代码、数据库、资源文件和密钥将在2027年3月4日被永久删除。公司建议用户将应用迁移至竞争对手Replit，也可以自行打包导出。 Anything在其网站上宣称拥有150万名开发者。不过，Anything并未宣布整个公司倒闭，而是决定停止AI应用构建业务，称公司将转向新的方向。至于为什么作出这一决定、下一步具体做什么，公司没有回应。 这家公司曾一度是Vibe Coding赛道的明星。Anything由Dhruv Amin和Marcus Lowe创立，总部位于美国旧金山，目标是让没有编程经验的人也能开发自己的软件产品。用户只需用自然语言描述需求，平台就能生成网页或移动应用，并提供数据库、身份认证、文件存储和支付等基础设施。创始人曾把这一目标比作“软件领域的Shopify”。 2025年9月，Anything宣布获得1100万美元融资，投资方包括Footwork、Uncork Capital、Bessemer Venture Partners和M13",
-    "publishedAt": "2026-12-07",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology",
-      "ai",
-      "ecommerce"
-    ]
-  },
-  {
-    "id": "news--1796621250000",
-    "title": "李想拨慢理想汽车换代时钟，蔚来小鹏比亚迪们要不要跟？",
-    "link": "https://www.tmtpost.com/8231160.html",
-    "summary": "脱离成本曲线的提速，终究是动摇了规模经济的根基",
+    "id": "news-ai-1796640832000",
+    "title": "三大门户的AI避险记",
+    "link": "https://www.tmtpost.com/8231640.html",
+    "summary": "26年后，搜狐、网易与新浪彻底走散在AI时代。",
     "publishedAt": "2026-12-07",
     "source": "钛媒体",
     "tags": [
@@ -94,11 +317,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-snl-lampoons-the-bipartisan-whoopass-of-jensen-huang-s-senat-1796591020000",
-    "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-    "summary": "This was probably inevitable.",
-    "publishedAt": "2026-12-06",
+    "id": "news-kindle-books-are-getting-their-own-version-of-a-director-s-c-1796662011000",
+    "title": "Kindle books are getting their own version of a director’s commentary with &#8216;Author Notes&#8217;",
+    "link": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+    "summary": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+    "publishedAt": "2026-12-07",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -121,10 +344,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-looped-loopbench-1796615336000",
-    "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
-    "link": "https://www.qbitai.com/2026/12/515661.html",
-    "summary": "大规模回环DiT视频生成模型即将发布",
+    "id": "news-meet2027-1796628410000",
+    "title": "就在周三！MEET2027就要来了！",
+    "link": "https://www.qbitai.com/2026/12/515731.html",
+    "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
     "publishedAt": "2026-12-07",
     "source": "量子位",
     "tags": [
@@ -134,260 +357,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796621882000",
-    "title": " 一个中国厨师之死，震动美国 ",
-    "link": "https://www.huxiu.com/article/4911467.html?f=rss",
-    "summary": "本文来自微信公众号： 谷雨星球 ，作者：马里奥 大家好，我是马里奥，一名普通家长。 刚刚过去的周末，纽约布鲁克林大桥上人潮涌动，几万人跨越东河，浩浩荡荡，一路走到曼哈顿市政厅，为另一位普通的打工人爸爸发声。 他们有人抱着小孩，有人搀扶着老人，有人牵着狗，有人搀着老友，举着各式各样的标语，为一个生前名不见经传的中国厨师梁杰财先生而来。 当然，也为可能面临同样的命运的自己和家人而来。 我相信很多人都刷到了这条令人悲愤的消息—— 42岁的梁先生4年前来到美国，独身一身在美国赚钱，在中国还有75岁的老母亲、11岁的儿子，以及患有慢性疾病的妻子。 他目前在纽约一家粤菜餐厅当厨师。据家属分享，他每周工作6天，每天工作12至13个小时，下班回家习惯性要用温盐水泡脚。 我在一家专门报道移民社区的纽约独立媒体Documented上，读到了几个令人特别心酸的细节。 梁先生一直在努力学习英语，希望有朝一日能成为美国公民。他和表兄弟已经商量好，明年一起开一辆卖肠粉的流动餐车。他甚至已经买好了12月3日回中国探亲的机票。 但事情就是来得如此突然，11月25日，在结束一天漫长的工作后，乘坐地铁回家的路上，他遭到了无差别的暴力袭击。 ■媒体流出的图，看一次悲愤一次！ 12月4日，经过多日抢救的他，还是离开了人世。一个家庭的顶梁柱倒在了本该回国和家人团聚的日子里。 随后，警方逮捕的3名嫌疑人，是三位孩子，分别是1",
-    "publishedAt": "2026-12-07",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1796621103000",
-    "title": "金融时差消失了，一觉醒来美股已开盘",
-    "link": "https://www.tmtpost.com/8231133.html",
-    "summary": "美股延长至23小时：谁受益，谁被卷？",
-    "publishedAt": "2026-12-07",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-air-breathing-engines-are-in-a-race-for-the-lowest-earth-orb-1796378400000",
-    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-    "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-    "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it&#8230;",
-    "publishedAt": "2026-12-04",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology",
-      "organization"
-    ]
-  },
-  {
-    "id": "news-attorney-general-todd-blanche-doesn-8217-t-think-nvidia-comm-1796588962000",
-    "title": "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes",
-    "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-    "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-    "publishedAt": "2026-12-06",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-employees-are-staying-at-their-jobs-longer-as-hiring-and-qui-1796416800000",
-    "title": "Employees are staying at their jobs longer as hiring and quitting slow",
-    "link": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/",
-    "summary": "The &ldquo;low hire, low fire&rdquo; employment market is affecting tenure rates but that may not indicate job satisfaction, according to a new report.",
-    "publishedAt": "2026-12-04",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce"
-    ]
-  },
-  {
-    "id": "news-token-1796615238000",
-    "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
-    "link": "https://www.qbitai.com/2026/12/515631.html",
-    "summary": "千禧年七大难题在ShoaI开启全网直播",
-    "publishedAt": "2026-12-07",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1796620838000",
-    "title": " 内存涨价下，小米先拿低价机开刀 ",
-    "link": "https://www.huxiu.com/article/4911459.html?f=rss",
-    "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 12月7日，小米18标准版定档12月10日。卢伟冰在预热长文里同时放下两句话：一句是“标准版Pro”，一句是“手机价格接下来还会继续上涨”。前者谈配置，后者预告价格，看似都是新机营销，实则暴露了小米此刻最重要的经营变化。（信源：卢伟冰12月7日社交平台发文、小米手机官方定档信息） 我的判断是，存储涨价对小米最深的影响，不是把同款手机卖贵几百元，而是让它加快放弃“用低价机换规模”的旧算法。所谓“标准版Pro”，首先是产品组合保收入、保毛利的办法，其次才是配置升级。 少卖近三成，收入却几乎没动 小米2026年三季度财报有一组近乎拧巴的数据：手机出货3070万台，同比减少29.1%；平均售价达到1486.1元，同比增长39.8%；手机收入456亿元，只下降0.8%。公告对出货下滑的解释很直白：优化产品组合，减少全球低端手机出货。（信源：小米集团2026年第三季度业绩公告） 这意味着，均价大涨不能简单理解成同款手机普遍提价。低价机卖少了，高价机占比提高，算术上的平均售价自然会上升。把出货结构的变化全记到“涨价”头上，会漏掉小米真正主动做出的选择：它宁愿少出货，也要先守住收入规模。 更值得追问的是，这套办法有没有守住利润。公告披露，三季度手机毛利率为9.2%，上年同期为11.1%。按手机销售成本除以出货量粗略测算，单位销售成本约从944元升至13",
-    "publishedAt": "2026-12-07",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-pico-1796621102000",
-    "title": "PICO赢下苹果，但字节硬件又一次放了空枪",
-    "link": "https://www.tmtpost.com/8231126.html",
-    "summary": "万元PICO，能否撑起字节的硬件梦？",
-    "publishedAt": "2026-12-07",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-rethinking-governance-for-ai-at-scale-1796306400000",
-    "title": "Rethinking governance for AI at scale",
-    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
-    "publishedAt": "2026-12-03",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundai-8217-1796576700000",
-    "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai&#8217;s role in scaling robotaxis",
-    "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-    "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-    "publishedAt": "2026-12-06",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-nvidia-partners-with-colleges-universities-to-develop-traini-1796416800000",
-    "title": "Nvidia partners with colleges, universities to develop training courses",
-    "link": "https://www.hrdive.com/news/nvidia-partners-with-colleges-universities-to-develop-training-courses/876407/",
-    "summary": "The classes aim to train people in trade careers such as electrician and maintenance as the company and its suppliers build out the U.S. chip supply chain.",
-    "publishedAt": "2026-12-04",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-1-8-ai-1796613908000",
-    "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
-    "link": "https://www.qbitai.com/2026/12/515608.html",
-    "summary": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕",
-    "publishedAt": "2026-12-07",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1796619408000",
-    "title": " 商业航天的战略断档 ",
-    "link": "https://www.huxiu.com/article/4911461.html?f=rss",
-    "summary": "本文来自微信公众号： 太空与网络 ，作者：沉怀，原文标题：《商业航天的战略断档 【商业航天发展阶段的反思①】》 《从投资驱动走向2C驱动 ——商业航天发展阶段的反思》专题开篇语 2026年上半年，商业航天领域的两组数据形成了对照。 一组在资本端。上半年国内商业航天披露融资79笔、127.9亿元，同比增长273%。‌资本以更快的速度进入，且集中于少数头部企业‌。同期，超过15家企业启动上市程序，商业航天板块的资本通道已经打开。 一组在收入端。同处一条产业链的五家上市公司，上半年营收分化明显：卫星制造企业增长42.72%，数据服务企业下降61.85%，甚至82.46%。回款情形更值得留意，两家典型的数据服务企业，应收账款分别相当于上年营收的2.3倍和同期营收的3.7倍。 资本进入的速度与收入形成的速度，出现明显背离。 对这一背离，市场上的解释多归因于周期与情绪。在我们看来，这更可能是阶段更替的信号。过去十年，从2015—2025，中国商业航天主要回答“造得出来”：火箭、卫星、发射场、供应链，从近乎空白搭建起来，这一阶段的成果已经有目共睹。接下来的十年，必须回答“如何卖得出去”——谁愿意付费，并愿意持续付费。 阶段更替不会因认识到位而自动完成，它取决于订单结构是否发生实质变化：政府订单与市场化订单各占几成，项目制收入与订阅制收入的比例如何，应收账款账期是缩短还是拉长。这几项指标出现趋势性",
-    "publishedAt": "2026-12-07",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1796620726000",
-    "title": "重构还是消亡，传统商超生存全景研判",
-    "link": "https://www.tmtpost.com/8231091.html",
-    "summary": "同样的传统商超基因，有的持续失血，有的依然业绩优良。",
-    "publishedAt": "2026-12-07",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-building-for-two-complementary-modes-of-ai-work-1796306400000",
-    "title": "Building for two complementary modes of AI work",
-    "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
-    "publishedAt": "2026-12-03",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-in-1796574756000",
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-    "publishedAt": "2026-12-06",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-h-1796331780000",
-    "title": "Democrats lament crumbling bipartisanship of EEOC at Zandi hearing",
-    "link": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/",
-    "summary": "Senators also pressed nominee Matthew Zandi on diversity and inclusion, Bostock and the Pregnant Workers Fairness Act.",
-    "publishedAt": "2026-12-03",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-msra-agent-bash-harness-1796530404000",
-    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-    "link": "https://www.qbitai.com/2026/12/515599.html",
-    "summary": "Agent框架也有苦涩的教训",
-    "publishedAt": "2026-12-06",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1796619381000",
-    "title": " 谁为商业航天付钱 ",
-    "link": "https://www.huxiu.com/article/4911460.html?f=rss",
-    "summary": "本文来自微信公众号： 太空与网络 ，作者：老谭，原文标题：《谁为商业航天付钱 【商业航天发展阶段的反思②】》 《从投资驱动走向2C驱动——商业航天发展阶段的反思》 专题目录 第一部分商业航天的钱是什么钱 1-1商业航天的战略断档：搭台完成之后，生意尚未成立 1-2谁为商业航天付钱 1-3重提“航天+”：老问题为何仍没解决 1-4商业航天第二阶段概念的提出 第二部分商业航天的三条赛道 第三部分我们还要不要星辰大海？ 第四部分解构马斯克 谁为商业航天付钱 文|老谭 投中嘉川CVSource 8月发布数据显示，2026年上半年，中国商业航天披露融资79笔，总额127.9亿元，同比增长273%。同月，两家极具代表性的卫星数据服务公司公布了上半年度财报：中科星图营业收入5.14亿元，同比下降61.85%。航天宏图营业收入 01 127.9亿元是投入，不是收入 融资纪录与收入坠落之间的反差，不是简单的市场情绪分歧，而在于“建设逻辑”与“运营逻辑”之间还横亘着需求市场和付费主体两大根本变量,融资并不能简单转化为收入。 具体案例更能说明这一点。 9月24日，江苏深蓝航天宣布完成两轮融资，总规模近20亿元人民币。地方国资平台里有无锡高新区投控集团、无锡创投和上海自贸区基金，市场化机构有毅达资本、海松资本和卓源资本。公司在研的星云一号和星云二号都是可回收液体火箭，资金指定用于火箭谱系研发和产业化推进。",
-    "publishedAt": "2026-12-07",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1796620572000",
-    "title": "新一代机器人走进了果园",
-    "link": "https://www.tmtpost.com/8231053.html",
-    "summary": "未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。",
+    "id": "news-cxo-1796640229000",
+    "title": "五年前拼命买，现在排队卖：全球CXO集体做减法",
+    "link": "https://www.tmtpost.com/8231518.html",
+    "summary": "瘦身不是退场。",
     "publishedAt": "2026-12-07",
     "source": "钛媒体",
     "tags": [
@@ -772,6 +745,50 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1138681",
+    "title": "Senior Security Engineer AI and Cloud",
+    "company": "SimSpace Corporation",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "The only way to achieve this is to simulate fut"
+    ],
+    "skills": [
+      "LLM",
+      "RAG",
+      "Agent",
+      "Kubernetes",
+      "AWS",
+      "GCP"
+    ],
+    "location": "Remote",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+    "postedAt": "2026-12-06",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138676",
+    "title": "Data Scientist, Equity Research",
+    "company": "CFRA Research",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "CFRA is looking for a Data Scientist to join our equity research technology team in India"
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "AWS",
+      "SQL",
+      "NLP"
+    ],
+    "location": "Asia",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
+    "postedAt": "2026-12-06",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1138647",
     "title": "Solutions Architect, Onchain Compliance - EMEA",
     "company": "TRM Labs",
@@ -1037,33 +1054,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-platform-coinbase-1138547",
     "postedAt": "2026-12-04",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138515",
-    "title": "Applied Scientist",
-    "company": "ONE",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better",
-      "Our financial system is broken",
-      "High fees, low rates, and too few ways to actually grow your money",
-      "We’re fixing it"
-    ],
-    "skills": [
-      "Python",
-      "PyTorch",
-      "LLM",
-      "RAG",
-      "Agent",
-      "AWS",
-      "Deep Learning"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-applied-scientist-one-1138515",
-    "postedAt": "2026-12-03",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-07T05:59:30.431Z';
+export const dataFetchedAt = '2026-12-07T19:00:11.131Z';
