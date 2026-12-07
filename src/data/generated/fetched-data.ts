@@ -40,11 +40,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-msra-agent-bash-harness-1796530404000",
-    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-    "link": "https://www.qbitai.com/2026/12/515599.html",
-    "summary": "Agent框架也有苦涩的教训",
-    "publishedAt": "2026-12-06",
+    "id": "news-ai-1796619349000",
+    "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+    "link": "https://www.qbitai.com/2026/12/515669.html",
+    "summary": "模型、数据、训练框架都开源了",
+    "publishedAt": "2026-12-07",
     "source": "量子位",
     "tags": [
       "china",
@@ -53,24 +53,26 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796600777000",
-    "title": " 性早熟的中国孩子，越来越多了 ",
-    "link": "https://www.huxiu.com/article/4910895.html?f=rss",
-    "summary": "本文来自微信公众号： 网易数读 ，作者：网易数读，题图来自：视觉中国 为了让孩子赢在起跑线上，家长们恨不得把成长路上的每一步都安排妥当。 可青春期这件事，有时候偏偏不按计划来&mdash;&mdash;孩子才六七岁，身体却出现了本该几年后才有的发育信号。 不少家长带着疑问上网一搜，还没弄明白是怎么回事，就先被&ldquo;性早熟&rdquo;三个字吓够呛。再往下翻，骨龄、激素、抑制针&hellip;&hellip;一连串陌生名词接踵而至，科普解读看了又看，心里的问号却越攒越多。 孩子好端端的，怎么就性早熟了呢？ 每四十个孩子，就有一个性早熟 其实，这已经不是青春期第一次来敲门了。 在生命的最初，它就已经在新生儿的身体里预演过一遍，医学上叫 &ldquo;迷你青春期&rdquo; 。彼时，负责启动它的&ldquo;下丘脑-垂体-性腺轴&rdquo;会短暂开机，带动性激素升高 [1] 。 不过，这次只是热热身，激素水平很快就会回落。直到若干年后，这套系统再次被唤醒，也就意味着真正青春期的到来 [2] 。 一般来说，青春期出现的信号是女孩的乳房发育以及男孩的睾丸增大 [3] 。女孩通常在 8-13 岁之间开始，男孩则在 10.5-17 岁之间 [4] 。 而所谓的性早熟，本质上就是这个进程来得太早，身体在相应年龄之前就出现了性发育的迹象。 依据《儿童性早熟中西医结合诊疗指南（2023 版",
-    "publishedAt": "2026-12-06",
+    "id": "news-vibe-coding-150-ai-1796622586000",
+    "title": " “Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码 ",
+    "link": "https://www.huxiu.com/article/4911470.html?f=rss",
+    "summary": "本文来自微信公众号： InfoQ ，作者：褚杏娟 “Vibe Coding，这行太残酷了。”在Anything宣布停止AI应用构建和托管业务后，有网友发出了这样的感叹。 让用户措手不及的不只是业务关停，还有紧迫的迁移时间表：12月11日关闭编辑器，2027年1月4日关闭托管服务，届时运行在平台上的应用将下线；如果用户没有及时导出或迁移，项目代码、数据库、资源文件和密钥将在2027年3月4日被永久删除。公司建议用户将应用迁移至竞争对手Replit，也可以自行打包导出。 Anything在其网站上宣称拥有150万名开发者。不过，Anything并未宣布整个公司倒闭，而是决定停止AI应用构建业务，称公司将转向新的方向。至于为什么作出这一决定、下一步具体做什么，公司没有回应。 这家公司曾一度是Vibe Coding赛道的明星。Anything由Dhruv Amin和Marcus Lowe创立，总部位于美国旧金山，目标是让没有编程经验的人也能开发自己的软件产品。用户只需用自然语言描述需求，平台就能生成网页或移动应用，并提供数据库、身份认证、文件存储和支付等基础设施。创始人曾把这一目标比作“软件领域的Shopify”。 2025年9月，Anything宣布获得1100万美元融资，投资方包括Footwork、Uncork Capital、Bessemer Venture Partners和M13",
+    "publishedAt": "2026-12-07",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai",
+      "ecommerce"
     ]
   },
   {
-    "id": "news-7-1-0-a-3-5-1796599200000",
-    "title": "【钛晨报】商业航天发展再迎重要部署：7个公共试验平台发布，复用火箭有了标准体系（1.0版）；今日起美股要通宵交易了，美股交易与A股将重合3.5小时；黄仁勋之后，美国多家科技巨头成立“作战室”，演练如何应对国会质询",
-    "link": "https://www.tmtpost.com/8230842.html",
-    "summary": "今起恒生科技指数迎大调整，恒生科技指数成分股扩容至50只；微短剧强监管落地，红果清理“重生”“甜宠”“穿越”等分类标签；美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪；Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年；多地出台智能网联汽车产业新政，加速布局L3、L4级高阶自动驾驶；国内首个聚焦共享充电宝服务领域的湾区标准落地；摩尔线程：面向大模型训练的20000卡全功能GPU产品交付；“算力金属”爆发，铟价格大涨350%",
-    "publishedAt": "2026-12-06",
+    "id": "news--1796621250000",
+    "title": "李想拨慢理想汽车换代时钟，蔚来小鹏比亚迪们要不要跟？",
+    "link": "https://www.tmtpost.com/8231160.html",
+    "summary": "脱离成本曲线的提速，终究是动摇了规模经济的根基",
+    "publishedAt": "2026-12-07",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -119,11 +121,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ceo-1796529702000",
-    "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-    "link": "https://www.qbitai.com/2026/12/515585.html",
-    "summary": "皮衣换成了夹克，没变的是面临的危机。",
-    "publishedAt": "2026-12-06",
+    "id": "news-looped-loopbench-1796615336000",
+    "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+    "link": "https://www.qbitai.com/2026/12/515661.html",
+    "summary": "大规模回环DiT视频生成模型即将发布",
+    "publishedAt": "2026-12-07",
     "source": "量子位",
     "tags": [
       "china",
@@ -132,11 +134,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796600442000",
-    "title": " 董秘专职化之后，谁在替公司签字？ ",
-    "link": "https://www.huxiu.com/article/4911362.html?f=rss",
-    "summary": "本文来自微信公众号： 爱中 谭 ，作者：爱中&nbsp;谭 12月1日晚上，三六零发了一份公告。董事会收到董秘张海龙的书面辞任报告，理由是落实新规中\"董事会秘书不得兼任财务负责人\"的要求；同一场会议，经董事长周鸿祎提名，聘任1994年出生的谢成佰为新任董秘，1996年出生的李荟接任证券事务代表。 媒体当晚把它写成一条人事快讯：90后接棒董秘。这条快讯没有错，但只记下了公告的一半。 这份公告里其实记着两本账。一本是责任账：张海龙交出董秘头衔，签字权、披露责任、与监管机构的日常沟通，连同规则下的问责条款，一起移到了谢成佰名下。另一本是权力账：张海龙继续担任第七届董事会董事、财务负责人、董事会战略委员会委员，董事任期到2027年5月9日，财务体系、团队和预算原封不动。责任账翻到了新的一页，权力账几乎没有动。 账本的读法有四组对照：责任看签字、披露、监管沟通和问责条款；权力看董事席位、财务控制权、团队、预算和汇报线；薪酬看报酬与责任是否匹配；后果看换人之后披露质量有没有变化。四组对照全部取公开披露，年报薪酬表、公告职务清单、规则条文，一项一项抄进来。按2025年年报口径，张海龙当年税前薪酬572.79万元，周鸿祎877.78万元，谢成佰的薪酬没有披露。签字权换了主人，围绕签字权的资源配置停在原地。 这不是\"谁上谁下\"的人事问题，是一个结构问题：专职化之后，责任给了谁，权力给了谁，两者有没有",
-    "publishedAt": "2026-12-06",
+    "id": "news--1796621882000",
+    "title": " 一个中国厨师之死，震动美国 ",
+    "link": "https://www.huxiu.com/article/4911467.html?f=rss",
+    "summary": "本文来自微信公众号： 谷雨星球 ，作者：马里奥 大家好，我是马里奥，一名普通家长。 刚刚过去的周末，纽约布鲁克林大桥上人潮涌动，几万人跨越东河，浩浩荡荡，一路走到曼哈顿市政厅，为另一位普通的打工人爸爸发声。 他们有人抱着小孩，有人搀扶着老人，有人牵着狗，有人搀着老友，举着各式各样的标语，为一个生前名不见经传的中国厨师梁杰财先生而来。 当然，也为可能面临同样的命运的自己和家人而来。 我相信很多人都刷到了这条令人悲愤的消息—— 42岁的梁先生4年前来到美国，独身一身在美国赚钱，在中国还有75岁的老母亲、11岁的儿子，以及患有慢性疾病的妻子。 他目前在纽约一家粤菜餐厅当厨师。据家属分享，他每周工作6天，每天工作12至13个小时，下班回家习惯性要用温盐水泡脚。 我在一家专门报道移民社区的纽约独立媒体Documented上，读到了几个令人特别心酸的细节。 梁先生一直在努力学习英语，希望有朝一日能成为美国公民。他和表兄弟已经商量好，明年一起开一辆卖肠粉的流动餐车。他甚至已经买好了12月3日回中国探亲的机票。 但事情就是来得如此突然，11月25日，在结束一天漫长的工作后，乘坐地铁回家的路上，他遭到了无差别的暴力袭击。 ■媒体流出的图，看一次悲愤一次！ 12月4日，经过多日抢救的他，还是离开了人世。一个家庭的顶梁柱倒在了本该回国和家人团聚的日子里。 随后，警方逮捕的3名嫌疑人，是三位孩子，分别是1",
+    "publishedAt": "2026-12-07",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -145,11 +147,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-minimax-ceo-m4-1796558103000",
-    "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
-    "link": "https://www.tmtpost.com/8230850.html",
-    "summary": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。",
-    "publishedAt": "2026-12-06",
+    "id": "news--1796621103000",
+    "title": "金融时差消失了，一觉醒来美股已开盘",
+    "link": "https://www.tmtpost.com/8231133.html",
+    "summary": "美股延长至23小时：谁受益，谁被卷？",
+    "publishedAt": "2026-12-07",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -198,11 +200,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-deepseek-transformer-4-gpu-8-1796462579000",
-    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-    "link": "https://www.qbitai.com/2026/12/515552.html",
-    "summary": "循环放进编码器，真的更有用吗？",
-    "publishedAt": "2026-12-05",
+    "id": "news-token-1796615238000",
+    "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+    "link": "https://www.qbitai.com/2026/12/515631.html",
+    "summary": "千禧年七大难题在ShoaI开启全网直播",
+    "publishedAt": "2026-12-07",
     "source": "量子位",
     "tags": [
       "china",
@@ -211,11 +213,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796598915000",
-    "title": " 告别星巴克，中年人挤进自习室 ",
-    "link": "https://www.huxiu.com/article/4911340.html?f=rss",
-    "summary": "本文来自微信公众号： 表外表里 ，作者：陈梓洁，编辑：杨静，题图来自：视觉中国 菜菜软磨硬泡，终于从父母那里拿了两万元积蓄，在老家县城开了家自习室。 那是两年前，她回老家备考，找遍整个县城，发现在大城市&ldquo;一座难求&rdquo;的自习室，县里竟然一家都没有。身边不少返乡备考的同学，都在苦苦寻求一个安静的学习环境。 捕捉到机会，菜菜考研上岸后，立刻拉来家里投资，短短几周时间就把一家自习室开了起来。头几个月，座位常常爆满，除了考研、考公的年轻人，连附近的初中生也成了常客。 然而，&ldquo;发财梦&rdquo;没做多久，店里的客流便近乎腰斩，座位空了大半，投入的两万元，至今没能收回。 菜菜的故事并非个例。过去几年，考研、考公热催生了自习室这门生意，到2025年，全国市场规模达50.3亿元，用户超千万人，是2018年的十多倍。 行业规模还在膨胀，可走进自习室，映入眼帘的却是一排排空座。有人开店半年便挂出转让信息；有人尝过门庭若市的甜头，不愿前期投入付诸东流，至今仍在苦苦支撑。 曾经涌入的年轻考生已渐渐散去，只剩去不起星巴克的35岁中年人，在小隔间里疗愈人生。 &ldquo;一座难求&rdquo;的自习室，开满大街小巷 &ldquo;我出两倍价。&rdquo;听到这句话，李强站在自习室前台，嘴不受控地张大，心里不停地暗喜。 开业第一天，他的自习室门口就排着不少顾客，举着手机等着",
-    "publishedAt": "2026-12-06",
+    "id": "news--1796620838000",
+    "title": " 内存涨价下，小米先拿低价机开刀 ",
+    "link": "https://www.huxiu.com/article/4911459.html?f=rss",
+    "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 12月7日，小米18标准版定档12月10日。卢伟冰在预热长文里同时放下两句话：一句是“标准版Pro”，一句是“手机价格接下来还会继续上涨”。前者谈配置，后者预告价格，看似都是新机营销，实则暴露了小米此刻最重要的经营变化。（信源：卢伟冰12月7日社交平台发文、小米手机官方定档信息） 我的判断是，存储涨价对小米最深的影响，不是把同款手机卖贵几百元，而是让它加快放弃“用低价机换规模”的旧算法。所谓“标准版Pro”，首先是产品组合保收入、保毛利的办法，其次才是配置升级。 少卖近三成，收入却几乎没动 小米2026年三季度财报有一组近乎拧巴的数据：手机出货3070万台，同比减少29.1%；平均售价达到1486.1元，同比增长39.8%；手机收入456亿元，只下降0.8%。公告对出货下滑的解释很直白：优化产品组合，减少全球低端手机出货。（信源：小米集团2026年第三季度业绩公告） 这意味着，均价大涨不能简单理解成同款手机普遍提价。低价机卖少了，高价机占比提高，算术上的平均售价自然会上升。把出货结构的变化全记到“涨价”头上，会漏掉小米真正主动做出的选择：它宁愿少出货，也要先守住收入规模。 更值得追问的是，这套办法有没有守住利润。公告披露，三季度手机毛利率为9.2%，上年同期为11.1%。按手机销售成本除以出货量粗略测算，单位销售成本约从944元升至13",
+    "publishedAt": "2026-12-07",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -224,11 +226,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796554547000",
-    "title": "公募基金市场近期关注",
-    "link": "https://www.tmtpost.com/8230841.html",
-    "summary": "根据国家统计局发布的最新数据显示，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，表明制造业生产活动较上月扩张。政府应从扩内需、纾困市场主体等多维度协同发力，夯实经济企稳回升基础。",
-    "publishedAt": "2026-12-06",
+    "id": "news-pico-1796621102000",
+    "title": "PICO赢下苹果，但字节硬件又一次放了空枪",
+    "link": "https://www.tmtpost.com/8231126.html",
+    "summary": "万元PICO，能否撑起字节的硬件梦？",
+    "publishedAt": "2026-12-07",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -277,11 +279,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-claude-loss-1796462374000",
-    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-    "link": "https://www.qbitai.com/2026/12/515539.html",
-    "summary": "Anthropic公开历代Claude训练底牌",
-    "publishedAt": "2026-12-05",
+    "id": "news-1-8-ai-1796613908000",
+    "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+    "link": "https://www.qbitai.com/2026/12/515608.html",
+    "summary": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕",
+    "publishedAt": "2026-12-07",
     "source": "量子位",
     "tags": [
       "china",
@@ -290,11 +292,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796598476000",
-    "title": " 水饺界的蜜雪冰城，今日上市 ",
-    "link": "https://www.huxiu.com/article/4911360.html?f=rss",
-    "summary": "本文来自微信公众号： 涌流商业 ，作者：林耕 2021年，猪肉涨价，袁记云饺经营压力大，创始人袁亮宏一度准备好了自己的房产证，要去抵押贷款。 据他的大学同学、公司副总经理田伟后来回忆，当时袁记没有同步大幅提高给加盟商的供货价，公司一度每月亏损超过400万元。 “老袁连房产证都备好了。”2025年11月，田伟在接受采访时说。 五年后，猪肉便宜了，公司上市了。 12月7日，袁记食品在港交所挂牌，发行价为每股24.48港元，发行市值约32.7亿港元。按照发行价计算，36岁的袁亮宏，仅直接及通过袁记投资间接享有的股份权益，价值就达到约17.5亿港元。 2026年前五个月，袁记食品实现营业收入13.06亿元，同比增长39.8%；经调整净利润1.85亿元，同比增长164%，超过了2024年全年的水平。 这家拥有近5000家门店的水饺连锁，做的是一门类似蜜雪冰城的生意：消费者在门店购买水饺，袁记向数千家加盟商出售馅料、面皮、调味品，甚至是装水饺的餐盒。 利润最大的是馅料，2025年，袁记每获得100元毛利润，其中64元来自馅料。 水饺界的蜜雪冰城 袁亮宏是湖南益阳人，2013年毕业于湖南科技大学潇湘学院，学的是体育教育。 大学毕业前一年，袁亮宏就开始创业，加盟过一家烤鸭品牌，但没成功。之后，他在广州茶滘市场租下5平方米的档口，卖广式水饺和云吞。 为什么把店开在菜市场？2024年8月，袁亮宏在接受",
-    "publishedAt": "2026-12-06",
+    "id": "news--1796619408000",
+    "title": " 商业航天的战略断档 ",
+    "link": "https://www.huxiu.com/article/4911461.html?f=rss",
+    "summary": "本文来自微信公众号： 太空与网络 ，作者：沉怀，原文标题：《商业航天的战略断档 【商业航天发展阶段的反思①】》 《从投资驱动走向2C驱动 ——商业航天发展阶段的反思》专题开篇语 2026年上半年，商业航天领域的两组数据形成了对照。 一组在资本端。上半年国内商业航天披露融资79笔、127.9亿元，同比增长273%。‌资本以更快的速度进入，且集中于少数头部企业‌。同期，超过15家企业启动上市程序，商业航天板块的资本通道已经打开。 一组在收入端。同处一条产业链的五家上市公司，上半年营收分化明显：卫星制造企业增长42.72%，数据服务企业下降61.85%，甚至82.46%。回款情形更值得留意，两家典型的数据服务企业，应收账款分别相当于上年营收的2.3倍和同期营收的3.7倍。 资本进入的速度与收入形成的速度，出现明显背离。 对这一背离，市场上的解释多归因于周期与情绪。在我们看来，这更可能是阶段更替的信号。过去十年，从2015—2025，中国商业航天主要回答“造得出来”：火箭、卫星、发射场、供应链，从近乎空白搭建起来，这一阶段的成果已经有目共睹。接下来的十年，必须回答“如何卖得出去”——谁愿意付费，并愿意持续付费。 阶段更替不会因认识到位而自动完成，它取决于订单结构是否发生实质变化：政府订单与市场化订单各占几成，项目制收入与订阅制收入的比例如何，应收账款账期是缩短还是拉长。这几项指标出现趋势性",
+    "publishedAt": "2026-12-07",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -303,11 +305,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796554532000",
-    "title": "辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？",
-    "link": "https://www.tmtpost.com/8230834.html",
-    "summary": "本次辽宁71家样本中，AAA企业0家、AA企业1家、A企业12家，A及以上共13家，占18.3%%；BBB、BB、B合计42家，占59.2%%；CCC及以下共16家，占22.5%%。总体评级以BB、B和BBB等中间档位为主，说明辽宁上市公司整体表现仍有较大的内部差异，产业基础并未自动转化为企业层面的高评级。",
-    "publishedAt": "2026-12-06",
+    "id": "news--1796620726000",
+    "title": "重构还是消亡，传统商超生存全景研判",
+    "link": "https://www.tmtpost.com/8231091.html",
+    "summary": "同样的传统商超基因，有的持续失血，有的依然业绩优良。",
+    "publishedAt": "2026-12-07",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -356,11 +358,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-agent-ai-1796461999000",
-    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-    "link": "https://www.qbitai.com/2026/12/515519.html",
-    "summary": "1999年，Agent就得有记忆了",
-    "publishedAt": "2026-12-05",
+    "id": "news-msra-agent-bash-harness-1796530404000",
+    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+    "link": "https://www.qbitai.com/2026/12/515599.html",
+    "summary": "Agent框架也有苦涩的教训",
+    "publishedAt": "2026-12-06",
     "source": "量子位",
     "tags": [
       "china",
@@ -369,25 +371,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796598427000",
-    "title": " 苹果吃瘪的大坑，字节又跳进去了？ ",
-    "link": "https://www.huxiu.com/article/4910558.html?f=rss",
-    "summary": "出品｜虎嗅黄青春频道 作者｜商业消费主笔&nbsp;黄青春 题图｜视觉中国 字节的硬件梦，靠 AI 又续了一口气。 12 月 2 日，字节旗下 PICO 发布新一代旗舰 PICO Space Pro，16GB+256GB 标准版定价 15999 元 ，价格是前代 PICO 4 Ultra 的三倍有余，一看就是奔着高净值用户去的，撑杆跳到了苹果 Vision Pro 同档次。 Vision Pro 惊艳亮相时，有下单的富哥们拽着人就喊 VR 的&ldquo;iPhone 时刻&rdquo;已到。可热潮退去，内容匮乏、实用性不足、售价高昂的问题逐一暴露，终究没逃过&ldquo;首发即巅峰、买后就吃灰&rdquo;的宿命。 眼下全球 VR 行业出货量下滑、资本集体退烧，PICO 偏要逆势冲击高端路线。那苹果摔过的跟头，它真的能绕开吗？ VR两条路都走进了死胡同 要理解苹果为啥心里苦，得先看清缠了 VR 行业十年的死结。 2014 年 Facebook 甩出 20 亿美元收编了 Oculus，拉开全球 VR 创业大潮。彼时很多人都相信 VR 会复刻智能手机的增长神话，十二年过去，科技巨头分兵两路往前蹚，始终没能真正撬开大众消费市场。 一条是 Meta 代表的低价走量路线：299 美元的 Quest 2 靠补贴大幅拉低准入门槛，拿下千万级销量，却解不开用户留存的死穴，新鲜感一过，设备直接闲置",
-    "publishedAt": "2026-12-06",
+    "id": "news--1796619381000",
+    "title": " 谁为商业航天付钱 ",
+    "link": "https://www.huxiu.com/article/4911460.html?f=rss",
+    "summary": "本文来自微信公众号： 太空与网络 ，作者：老谭，原文标题：《谁为商业航天付钱 【商业航天发展阶段的反思②】》 《从投资驱动走向2C驱动——商业航天发展阶段的反思》 专题目录 第一部分商业航天的钱是什么钱 1-1商业航天的战略断档：搭台完成之后，生意尚未成立 1-2谁为商业航天付钱 1-3重提“航天+”：老问题为何仍没解决 1-4商业航天第二阶段概念的提出 第二部分商业航天的三条赛道 第三部分我们还要不要星辰大海？ 第四部分解构马斯克 谁为商业航天付钱 文|老谭 投中嘉川CVSource 8月发布数据显示，2026年上半年，中国商业航天披露融资79笔，总额127.9亿元，同比增长273%。同月，两家极具代表性的卫星数据服务公司公布了上半年度财报：中科星图营业收入5.14亿元，同比下降61.85%。航天宏图营业收入 01 127.9亿元是投入，不是收入 融资纪录与收入坠落之间的反差，不是简单的市场情绪分歧，而在于“建设逻辑”与“运营逻辑”之间还横亘着需求市场和付费主体两大根本变量,融资并不能简单转化为收入。 具体案例更能说明这一点。 9月24日，江苏深蓝航天宣布完成两轮融资，总规模近20亿元人民币。地方国资平台里有无锡高新区投控集团、无锡创投和上海自贸区基金，市场化机构有毅达资本、海松资本和卓源资本。公司在研的星云一号和星云二号都是可回收液体火箭，资金指定用于火箭谱系研发和产业化推进。",
+    "publishedAt": "2026-12-07",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-a-1796554515000",
-    "title": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
-    "link": "https://www.tmtpost.com/8230831.html",
-    "summary": "综合三个层级的排名，行业中位数PE（整体法）是暴露行业困境的诚实标尺，层级偏离度则把\"谁被高估、谁被低估\"转化为可按图索骥的结构化坐标；在剔除亏损干扰后，A股估值呈现清晰的\"成长溢价集中于硬科技军工、价值折价留给红利与地产链\"的定价梯度。",
-    "publishedAt": "2026-12-06",
+    "id": "news--1796620572000",
+    "title": "新一代机器人走进了果园",
+    "link": "https://www.tmtpost.com/8231053.html",
+    "summary": "未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。",
+    "publishedAt": "2026-12-07",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -400,383 +401,485 @@ export const generatedNews: NewsItem[] = [
 
 export const generatedPapers: ArxivPaper[] = [
   {
-    "id": "arxiv-2612.06322v1",
-    "title": "Agentic Geometric Perception",
+    "id": "arxiv-2612.07984v1",
+    "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
     "authors": [
-      "Seokju Cho",
-      "Chan Hee Song",
-      "Abhishek Badki",
-      "Hang Su",
-      "Bowen Wen",
-      "Ryo Hachiuma",
-      "Byung-Kwan Lee",
-      "Siyi Chen",
-      "Valts Blukis",
-      "Chiao-An Yang",
-      "Sifei Liu",
-      "Stan Birchfield",
-      "Jan Kautz",
-      "Seungryong Kim",
-      "Yu-Chiang Frank Wang",
-      "Min-Hung Chen"
+      "George Stoica",
+      "Yashas Samaga",
+      "Ali Farhadi",
+      "Ranjay Krishna",
+      "Judy Hoffman"
     ],
-    "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formu",
-    "link": "http://arxiv.org/abs/2612.06322v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.CV",
-      "cs.AI"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06321v1",
-    "title": "Linear? Representation? Hypothesis?",
-    "authors": [
-      "Benjamin Heinzerling",
-      "Kentaro Inui"
-    ],
-    "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH provide evidence for the same claim and when they address different questions. The evidence broadly supports linear decodability, with more variable findings for geometry, transfer, and behavioral control. We illustrate these distinctions through experiments on number representations, finding accurate decoding alongside limited transfer across prompts and unsuccessful interventions based on probe p",
-    "link": "http://arxiv.org/abs/2612.06321v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.CL"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06319v1",
-    "title": "Learning to Learn Experiential Knowledge",
-    "authors": [
-      "Tong Chen",
-      "Teng Xiao",
-      "Mohan Cao",
-      "Chuanyang Jin",
-      "Faeze Brahman",
-      "Akari Asai",
-      "Hannaneh Hajishirzi",
-      "Luke Zettlemoyer"
-    ],
-    "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-",
-    "link": "http://arxiv.org/abs/2612.06319v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.CL",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06318v1",
-    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-    "authors": [
-      "Mian-Heng Shan",
-      "Cheng-De Fan",
-      "Cheng-Yu Yang",
-      "Cheng-Kuan Lin",
-      "Yu-Chee Tseng",
-      "Yu-Lun Liu"
-    ],
-    "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-rank structure, enabling LiteCa to build a more compact cache representation with an adjustable rank for different memory budgets. We further introduce Test-Time Correction to improve generation quality ",
-    "link": "http://arxiv.org/abs/2612.06318v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.CV",
-      "cs.AI"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06312v1",
-    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-    "authors": [
-      "Jerry Xiong",
-      "Ying Shen",
-      "Ismini Lourentzou"
-    ],
-    "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train ",
-    "link": "http://arxiv.org/abs/2612.06312v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.CV",
-      "cs.AI"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06311v1",
-    "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-    "authors": [
-      "Ruchit Rawal",
-      "Menglin Jia",
-      "Kaiyu Yue",
-      "Tom Goldstein"
-    ],
-    "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual encoder. To achieve strong single-pass performance, we introduce a new self-compression loss that trains the one-step prediction to match the model's current few-step generation from the same starting point, resulting in single-pass images that match the quality of a more expensive multi-step pipeline. Trained from scratch, our model achieves 0.82 on GenEval in a single forward pass without guidance.",
-    "link": "http://arxiv.org/abs/2612.06311v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.CV",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06308v1",
-    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-    "authors": [
-      "Ziyao Shangguan",
-      "Ann Song",
-      "Tesca Fitzgerald"
-    ],
-    "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure. To capture these patterns, we introduce WAIT features, a set of hypothesis-driven introspective features organized around four categories: World Sensitivity, Attention-Attribution Agreement, Internal Coordination, and Temporal Consistency. We then learn temporal patterns over these features using episode-level outcome labels. Across",
-    "link": "http://arxiv.org/abs/2612.06308v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.RO",
-      "cs.AI",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06309v1",
-    "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-    "authors": [
-      "Ryo Sakai",
-      "Kohei Suzuki"
-    ],
-    "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which follows the singular value decomposition after each two-site gate, the TNRC with $χ\\geq 2$ is chaotic in all our tests and thus does not forget its initial condition; \\textit{i.e.} it lacks the echo-state property that a reservoir requires. We introduce a tapered truncation, which damps the kept singular values that are close to the largest discarded one, and find that, with a suitable taper exponent,",
-    "link": "http://arxiv.org/abs/2612.06309v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "quant-ph",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06305v1",
-    "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-    "authors": [
-      "Ryo Sakai",
-      "Yu Yamashiro"
-    ],
-    "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a differentiable matrix product density operator. On Google's Quantum Virtual Machine, whose true noise is known, the model trained on many circuits of 10 qubits predicts held-out counts better than every single-circuit model in every comparison, and its mean total-variation distance to the true distributions is 7--16 times smaller than theirs. The Fisher information shows which circuit families identifiabil",
-    "link": "http://arxiv.org/abs/2612.06305v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "quant-ph",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06304v1",
-    "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-    "authors": [
-      "Florent Chiaroni",
-      "Ola Ahmad"
-    ],
-    "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities. By jointly optimizing instance discrimination and semantic knowledge distillation, MINDI learns complementary representations within a single backbone. Extensive experiments across six dive",
-    "link": "http://arxiv.org/abs/2612.06304v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.CV",
-      "cs.AI"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06303v1",
-    "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
-    "authors": [
-      "Jaume Ivars Grimalt"
-    ],
-    "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times with step 1/R, which keeps the integration horizon and only refines the resolution. On ConvNeXt, Swin and ResNet, 128-fold refinement costs less than one ImageNet top-1 point, whereas changing the horizon drops accuracy to about 1% and interpolating the weights of consecutive blocks costs 8 to 23 points. A trained stage is therefore a sequence of one ODE per block, not a single ODE with weights that vary smoothly in depth. The refined path also shows how a stage transports its features. In ConvNeXt-T, the nine blo",
-    "link": "http://arxiv.org/abs/2612.06303v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06302v1",
-    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-    "authors": [
-      "Maya Vishnevsky",
-      "Shelly Golan",
-      "Guy Ohayon",
-      "Daniel Cohen-Or",
-      "Or Patashnik"
-    ],
-    "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while",
-    "link": "http://arxiv.org/abs/2612.06302v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.CV",
-      "cs.AI",
-      "cs.GR",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06298v1",
-    "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
-    "authors": [
-      "Jinbin Bai",
-      "Yuanzhi Zhu",
-      "Zheng Lu",
-      "Aosong Feng",
-      "Zijian Zhou",
-      "Jason Li",
-      "Ming-Hsuan Yang"
-    ],
-    "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our knowledge the first one-step distillation framework for uniform discrete diffusion video generation. DDMD-V extends on-policy distribution matching to the uniform discrete diffusion setting, using student-induced intermediate states along the teacher's metric-dependent corruption path. To complement tok",
-    "link": "http://arxiv.org/abs/2612.06298v1",
-    "publishedAt": "2026-12-03",
+    "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinates, the predicted class distributions over a fixed evaluation set, and use a simple non-parametric estimator from analog forecasting that transfers changes in function space from similar completed runs to forecast the endpoint of an unseen run. We study 1,061 CLIP vision-encoder pretraining runs com",
+    "link": "http://arxiv.org/abs/2612.07984v1",
+    "publishedAt": "2026-12-04",
     "categories": [
       "cs.LG",
       "cs.CV"
     ]
   },
   {
-    "id": "arxiv-2612.06297v1",
-    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "id": "arxiv-2612.07980v1",
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
     "authors": [
-      "Mingfei Chen",
-      "Amrita Mazumdar",
-      "Elie Aljalbout",
-      "Alperen Degirmenci",
-      "Shengze Wang",
-      "Claudia D'Arpino",
-      "Christian Jacobsen",
-      "Yashraj Narang",
-      "Eli Shlizerman",
-      "Shalini De Mello",
-      "Koki Nagano"
+      "Jaden Park",
+      "Yiqun Mei",
+      "Yong Jae Lee",
+      "Shraman Pramanick"
     ],
-    "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, the first multimodal framework for learning this task. Learning this capability presents three key challenges: (1) multi-person audiovisual dynamics are hard to simulate, motivating learning from egocen",
-    "link": "http://arxiv.org/abs/2612.06297v1",
-    "publishedAt": "2026-12-03",
+    "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-I",
+    "link": "http://arxiv.org/abs/2612.07980v1",
+    "publishedAt": "2026-12-04",
     "categories": [
       "cs.RO",
-      "cs.AI",
-      "cs.CV",
-      "cs.HC"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06293v1",
-    "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
-    "authors": [
-      "Saman Motamed",
-      "Minghao Chen",
-      "Luc Van Gool",
-      "Iro Laina"
-    ],
-    "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out. Is that enough for a video language model (VLM), and if not, what else does it need to see? To address this question, we analyze object-centric reasoning in VLMs, tracing which visual tokens carry information about individual objects. For this analysis, we build two synthetic video benchmarks with training splits and exact per-object masks, one on physical plausibility, and one on causes, counterfactuals and counts. We train two state-of-the-art VLMs, Qwen",
-    "link": "http://arxiv.org/abs/2612.06293v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.CV",
       "cs.AI"
     ]
   },
   {
-    "id": "arxiv-2612.06289v1",
-    "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+    "id": "arxiv-2612.07950v1",
+    "title": "Manifold-Weighted Neural Networks",
     "authors": [
-      "Aditya Dutt",
-      "Rong Xue",
-      "Benjamin J Kolligs",
-      "Junjie Ye",
-      "Yuliang Guo"
+      "Junyu Ren",
+      "Lek-Heng Lim"
     ],
-    "summary": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during post-training reveals two properties. First, transfer flips sign across action-denoising noise levels: tasks that aid coarse motion at high noise can interfere with fine control at low noise. Second, transfer differs across vision, language, and action modules: tasks cooperating in one module can clash in another, while larger modules mask these local clashes in the whole-model gradient. Guided by these findings, we present SuGA (Surgical Gradient Alignment), an online post-training framework wit",
-    "link": "http://arxiv.org/abs/2612.06289v1",
-    "publishedAt": "2026-12-03",
+    "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds in geometry and physics, and that is complete in a qualified sense, namely, if one desires closed-form expressions for Riemannian optimization. Our manifolds are embedded as smooth submanifolds of $\\mathbb{R}^{d \\times k}$, and equipped with a Lie group action that leads to closed-form expressions in terms of standard matrix functions and matrix decompositions. We emphasize that only such matrix submanifolds, but not matrix quotient manifolds, may serve as",
+    "link": "http://arxiv.org/abs/2612.07950v1",
+    "publishedAt": "2026-12-04",
     "categories": [
-      "cs.RO",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06285v1",
-    "title": "FireAnt: Efficient on-device agentic phone control",
-    "authors": [
-      "Amir Jalalirad",
-      "Tribhuvanesh Orekondy",
-      "Aleix Torres-Camps",
-      "Alex Batlle Casellas",
-      "Aleksandr Ermolov",
-      "Arnau Padres Masdemont",
-      "Motasem Alfarra",
-      "Dharmesh Tailor",
-      "Corrado Rainone",
-      "Davide Belli",
-      "Suparna S Nair",
-      "Christos Louizos",
-      "Jordi Ros-Giralt",
-      "Ork de Rooij",
-      "Arash Behboodi",
-      "Bence Major"
-    ],
-    "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is not incidental: public benchmarks that control include the controlling of real apps don't offer workarounds when those apps only expose GUI as interfacing option. As a result, the strongest available agents for that interface are large vision-language models (LVMs). Attempts at increasing system efficiency start from LVMs as starting point, rather than as a property of the system as a whole. We argue efficiency is instead an end-to-end property of the environment and the agent together, and should",
-    "link": "http://arxiv.org/abs/2612.06285v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "cs.AI"
-    ]
-  },
-  {
-    "id": "arxiv-2612.06281v1",
-    "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
-    "authors": [
-      "Dimitra Maoutsa"
-    ],
-    "summary": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the joint Gaussian statistics of their trajectories. Recurrence introduces temporal correlations, making the probability of receiving a reward a Gaussian persistence problem. We characterise its exponential decay with episode length through the dominant eigenvalue of a transfer operator, and show that recurrence can either increase or decrease reward availability depending on the alignment of temporal responses between teacher and student. These changes in trajectory statistics can accelerate or delay escape from sparse",
-    "link": "http://arxiv.org/abs/2612.06281v1",
-    "publishedAt": "2026-12-03",
-    "categories": [
-      "q-bio.NC",
-      "cond-mat.dis-nn",
-      "cond-mat.stat-mech",
       "cs.LG",
-      "math.DS"
+      "cs.NE"
     ]
   },
   {
-    "id": "arxiv-2612.06276v1",
-    "title": "Not Every Token Deserves Softmax",
+    "id": "arxiv-2612.07943v1",
+    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
     "authors": [
-      "Aviv Bick",
-      "Arshia Afzal",
-      "Roger Waleffe",
-      "Aakash Lahoti",
-      "Mostofa Patwary",
-      "Mohammad Shoeybi",
-      "Bryan Catanzaro",
-      "Eric P. Xing",
-      "Albert Gu"
+      "Raphaël Couronné",
+      "Nicolas Berkouk",
+      "Benoît Marion",
+      "Javier Rojas Balderrama",
+      "Aurélien Bellet",
+      "Antoine Boutet",
+      "Patrick Bordes",
+      "Tudor Cebere",
+      "Nicolas Charbonnier",
+      "Mathieu Dagréou",
+      "Thomas Darricau",
+      "Gohar Dashyan",
+      "Romain Darous",
+      "Gaspard Defréville",
+      "Cédric Eichler",
+      "Micha Gorelick",
+      "Corentin Larroche",
+      "Lucas Magnana",
+      "Hugo Mania",
+      "Mohamed Maouche",
+      "Hanene Brachemi Meftah",
+      "César Pichon",
+      "Tom Seimandi",
+      "Lucas Serrano"
     ],
-    "summary": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory linearly with length; the latter uses a linear kernel, which factorizes so that the past compresses into a fixed-size recurrent state, at the cost of limited recall. In both cases the kernel is fixed, so neither adapts computation or memory to the input. We introduce Attention Routing Kernels (Ark), an architecture that chooses the kernel separately for each token, in every layer and KV group. A learned router sends each token to exactly one of two memories: tokens that need the exponential kernel stay in a KV cache, and the rest are folded into a fixed-size recurrent state. Every query reads ",
-    "link": "http://arxiv.org/abs/2612.06276v1",
-    "publishedAt": "2026-12-03",
+    "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. The library also provides a standardized audit workflow: model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME aims to support both research on privacy attacks and the practical assessment of AI models by organization",
+    "link": "http://arxiv.org/abs/2612.07943v1",
+    "publishedAt": "2026-12-04",
     "categories": [
+      "cs.CR",
+      "cs.AI",
       "cs.LG"
     ]
   },
   {
-    "id": "arxiv-2612.06259v1",
-    "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+    "id": "arxiv-2612.07941v1",
+    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
     "authors": [
-      "Kehlani Fay",
-      "Michael Tolley",
-      "Sha Yi",
-      "Xiaolong Wang"
+      "Dongwon Kim",
+      "Yeho Gwon",
+      "Gawon Seo",
+      "Ying Wang",
+      "Gaoyue Zhou",
+      "Jeany Son",
+      "Suha Kwak"
     ],
-    "summary": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We present Language to Co-Design (L2D), a training-free co-design framework that turns a prompt and a starting robot into an optimized design and controller, along with manufacturable parts. L2D introduces 1) prompt-to-design proposals grounded in measured physics, where language decides what to change and simulation decides how much; 2) a general co-design space across arms, grippers, hands, quadrupeds, and humanoids, spanning kinematics, motors, added joints, and continuous contact shapes; and 3) a ",
-    "link": "http://arxiv.org/abs/2612.06259v1",
-    "publishedAt": "2026-12-03",
+    "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones. On real-world driving and navig",
+    "link": "http://arxiv.org/abs/2612.07941v1",
+    "publishedAt": "2026-12-04",
     "categories": [
-      "cs.RO",
+      "cs.CV",
+      "cs.AI",
+      "cs.RO"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07929v1",
+    "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+    "authors": [
+      "Jinrui Fang",
+      "Mingke Tian",
+      "Zijie Liu",
+      "Zihao Zhu",
+      "Zhiwen Fan",
+      "Ying Ding",
+      "Song Wang",
+      "Gengwei Zhang",
+      "Tianlong Chen"
+    ],
+    "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait properties relevant to severity assessment. We propose BioGait, which uses these measurements to guide the adaptation of pretrained motion features for Unified Parkinson's Disease Rating Scale (UPDRS) gait-score prediction. BioGait extracts 13 time-varying measurements of pelvis, foot, arm, and postural motion from reconstructed body sequences. These measurements generate feature-wise scales and offsets for residual adaptation, with alignment matched to each encoder's output. Encoder parameters remain fixed while the ad",
+    "link": "http://arxiv.org/abs/2612.07929v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07926v1",
+    "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "authors": [
+      "Xinyu Guo",
+      "Zelin Zhao",
+      "Cassie S. Mitchell",
+      "Yongxin Chen"
+    ],
+    "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations used 24% more input tokens per call at about 10% lower mean input cost. Uncached input billed at the standard rate fell from 5,793 to 175 tokens per call. Second, a rule-based search that calls no mod",
+    "link": "http://arxiv.org/abs/2612.07926v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
       "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07921v1",
+    "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "authors": [
+      "Amartya Hatua"
+    ],
+    "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to report the edited concept. Under standard correlated training, all three models achieve near-perfect reporting accuracy and generalize across unseen layers, positions, and intervention strengths. However, this apparent success collapses under a \\emph{decorrelation} test in which prompt content conflic",
+    "link": "http://arxiv.org/abs/2612.07921v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07908v1",
+    "title": "AI Agents Can Self-Govern",
+    "authors": [
+      "Davide Paglieri",
+      "Dmitry Nikulin",
+      "Michael Dennis",
+      "Atoosa Kasirzadeh",
+      "Logan Cross",
+      "Simon Osindero",
+      "Nenad Tomasev",
+      "Joel Z. Leibo",
+      "Alexander Sasha Vezhnevets"
+    ],
+    "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit cheating peers and report them (Paglieri et al., 2026). We investigate whether, given governance tools, agents can also autonomously stop misbehavior. Drawing on Ostrom's framework we cast swarm governance as governance of shared resources (Ostrom, 1990, 2005). We study a swarm of agents proving formal mathematical conjectures over a shared library and demonstrate that, given the right tools, agen",
+    "link": "http://arxiv.org/abs/2612.07908v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07896v1",
+    "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "authors": [
+      "Amartya Hatua",
+      "Ashley Nicole Babjac",
+      "Adrienne Hoarfrost"
+    ],
+    "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer, suggesting that layer selection matters for downstream function prediction. A TopK SAE trained on this layer recovers EC-specific features that strongly localize to annotated active sites, with active-site residues ranking in the top 5\\% of feature activations in 97.1\\% of cases. Ablating these features selectively degrades active-site predictions, whereas matched random controls show no comparab",
+    "link": "http://arxiv.org/abs/2612.07896v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL",
+      "q-bio.BM",
+      "q-bio.QM"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07894v1",
+    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+    "authors": [
+      "Jungwon Choi",
+      "Juho Lee"
+    ],
+    "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive latent prediction prone to degenerate or collapsed solutions. We propose Cross-modal Embedding Prediction and Alignment (CEPA), a framework that addresses missing modalities through task-driven latent representation imputation rather than raw input synthesis. CEPA employs masked representation learning with data-driven masking patterns and a context-conditional distribution alignment objective that sta",
+    "link": "http://arxiv.org/abs/2612.07894v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07891v1",
+    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+    "authors": [
+      "Duong The Do",
+      "Duong Tung Nguyen"
+    ],
+    "summary": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot measurement uncertainty. We introduce Distributionally Robust Quantum Kernel Learning (DRQKL), a framework integrating quantum fidelity kernels, positive-semidefinite (PSD)-stabilized Nyström approximation, and Pearson $χ^2$-distributionally robust support vector machines (SVMs). The resulting classifier admits an exact convex conic formulation, while the low-rank construction reduces the number of distinct training fidelity queries from $Θ(n^2)$ to $O(nm)$ for $m\\ll n$ landmarks. We establish an ambiguity-radius-dependent stability bound in the centered kernel spectral norm and characterize la",
+    "link": "http://arxiv.org/abs/2612.07891v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.LG",
+      "cs.CV",
+      "quant-ph"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07885v1",
+    "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+    "authors": [
+      "Yi-Chia Chen",
+      "Simon Frieder"
+    ],
+    "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-time learning happens only through the context and the agent's own files: each agent tests hypotheses about a game's rules with short action batches and records confirmed rules, ruled-out hypotheses and reusable scripts in files that persist across context windows. No weights are trained on the test games, and there is no learned exploration policy. Both pipelines run on the Codex agent runtime. To",
+    "link": "http://arxiv.org/abs/2612.07885v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07877v1",
+    "title": "EIDORA: The Embedding Space Explorer for Collection Data",
+    "authors": [
+      "Tillmann Ohm"
+    ],
+    "summary": "EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations. Interactive 2D projections, combined with navigation, filtering, and visual encodings, allow researchers to investigate patterns and relationships, examine changes across time or other ordered dimensions, and compare alternative representations of the same material. Embedding computation, clustering, and dimensionality reduction can be performed locally or imported as existing vector data and analytical results, allowing the workflow to be entered at different stages of a research project. A hosted Model Zoo provides a growing selection of text, image, video, audio, and multimodal embedding models for download and local execution, while flexible import options support a ",
+    "link": "http://arxiv.org/abs/2612.07877v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.HC",
+      "cs.DL",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07874v1",
+    "title": "General-purpose language models predict variant effects across molecular systems",
+    "authors": [
+      "Yanjie Huang",
+      "Mengyan Chen",
+      "Yunpeng Xia",
+      "Antonia Panescu",
+      "Yueyang Tang",
+      "Junxi Wang",
+      "Yi Zhu",
+      "Xi Chen",
+      "Xuefeng Liu",
+      "Li Erran Li",
+      "Shuangjia Zheng",
+      "Rex Ying"
+    ],
+    "summary": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledge and reasoning underpin this performance.",
+    "link": "http://arxiv.org/abs/2612.07874v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.AI",
+      "q-bio.QM"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07869v1",
+    "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+    "authors": [
+      "Sameer Ambekar",
+      "Gexin Huang",
+      "Myeongkyun Kang",
+      "Beidi Zhao",
+      "Zu-hua Gao",
+      "Daniel M. Lang",
+      "Julia A. Schnabel",
+      "Xiaoxiao Li"
+    ],
+    "summary": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morphology in visual question answering. We find that existing models often mislocalize relevant regions and retain substantial question-answering performance even without the image. Increasing decoder capacity offers limited improvement, suggesting that visual learning remains an important bottleneck. To address both failures, we propose PathoVERA, a perception-centered approach to learning and using visual evidence in pathology. First, we adapt the vision encoder with region-level supervised fine-tunin",
+    "link": "http://arxiv.org/abs/2612.07869v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07866v1",
+    "title": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
+    "authors": [
+      "Guglielmo Pescatore",
+      "Greta Iapalucci"
+    ],
+    "summary": "Research on gender inequality often relies on data that record names but not gender, which must then be inferred. The tools available are commercial services, open dictionaries of given names and large language models; each has limitations of cost, coverage, confidentiality or reproducibility, and their error is seldom documented in the detail that an analysis needs. We present gender-predict, an open tool that infers a binary gender label from a person's full name with a small character-level neural network, runs offline on a personal computer and is distributed with a fixed, versioned model. We evaluated it on a gold standard of 97,273 persons from 40 countries built from Wikidata and validated by hand on a sample, on public registers of Italy, France and Brazil, and on published benchma",
+    "link": "http://arxiv.org/abs/2612.07866v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07865v1",
+    "title": "Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions",
+    "authors": [
+      "Albert Dorador",
+      "Christophe Pérignon",
+      "Flore Sentenac"
+    ],
+    "summary": "Artificial intelligence (AI) increasingly supports high-stakes decisions in healthcare, business, education, criminal justice, and other areas of society. To ensure the interpretability of these decisions, leading scholars have advocated systematically replacing black-box AI with inherently interpretable models. However, the substantial predictive gains recently achieved by frontier models, such as tabular foundation models, have increased the performance cost of relying exclusively on inherently interpretable models. In this work, we challenge the conventional view that all high-stakes decisions require the same degree of interpretability. We introduce Adverse Decision Interpretability, the principle that decisions denying access to essential resources or opportunities must be inherently ",
+    "link": "http://arxiv.org/abs/2612.07865v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.LG",
+      "cs.CY"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07863v1",
+    "title": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+    "authors": [
+      "Jamshed Kaikaus",
+      "Robert J. Brunner"
+    ],
+    "summary": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard because multiple reasonable interpretations exist for the underlying data, and (ii) high-stakes, domain-specific settings remain underexplored. Leveraging GPT-4o, this work develops and evaluates an explanation-driven framework for emotion annotation in financial earnings calls, using a two-stage prompt that first summarizes prepared remarks and then conditions on this summary to label each utterance while generating a natural-language explanation. Across ten system configurations, acoustic features are incorporated into prompts and the temperature parameter is varied to characterize the trade-off ",
+    "link": "http://arxiv.org/abs/2612.07863v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.CL",
+      "q-fin.GN"
+    ]
+  },
+  {
+    "id": "arxiv-2612.07862v1",
+    "title": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+    "authors": [
+      "José-María Gutiérrez-Martínez",
+      "Luis de-Marcos",
+      "Manuel Goyanes"
+    ],
+    "summary": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is the use of artificial intelligence for sentiment analysis, an increasingly popular empirical approach to understanding people's emotions, attitudes, and opinions. In this study, we conduct an exploratory assessment of the sentiment inference capabilities of several leading large language models: ChatGPT, DeepSeek, Llama, Gemini, and Claude. Specifically, we analyze 195 political posts in the social media platform X related to the U.S. elections to compare model performance in sentiment classification tasks, benchmarking their judgments against human-coded ground truth. Results of the study reve",
+    "link": "http://arxiv.org/abs/2612.07862v1",
+    "publishedAt": "2026-12-04",
+    "categories": [
+      "cs.CL"
     ]
   }
 ];
 
 export const generatedJobs: JobPosting[] = [
+  {
+    "id": "job-remoteok-1138647",
+    "title": "Solutions Architect, Onchain Compliance - EMEA",
+    "company": "TRM Labs",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Build a Safer World",
+      "TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime",
+      "TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks",
+      "Leading agencies and"
+    ],
+    "skills": [
+      "Python",
+      "RAG",
+      "AWS"
+    ],
+    "location": "Europe",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647",
+    "postedAt": "2026-12-06",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138639",
+    "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+    "company": "Grafana Labs",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Built on open source and open standards and designed for interoperability across any"
+    ],
+    "skills": [
+      "LLM",
+      "RAG",
+      "Agent",
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "OpenAI"
+    ],
+    "location": "Europe",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+    "postedAt": "2026-12-06",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138638",
+    "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+    "company": "Grafana Labs",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Built on open source and open standards and designed for interoperability across any"
+    ],
+    "skills": [
+      "LLM",
+      "RAG",
+      "Agent",
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "OpenAI"
+    ],
+    "location": "Europe",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+    "postedAt": "2026-12-06",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138637",
+    "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+    "company": "Grafana Labs",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Built on open source and open standards and designed for interoperability across any"
+    ],
+    "skills": [
+      "LLM",
+      "RAG",
+      "Agent",
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "OpenAI"
+    ],
+    "location": "UK Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
+    "postedAt": "2026-12-06",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138636",
+    "title": "Mainframe Systems Programmer - IMS Physical",
+    "company": "Ensono",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Position SummaryÂ Â Provide premium software support and services to Ensono mainframe clients as they relate to Mainframe IMS systems",
+      "Â Â Position reports to Senior Manager - Mainframe Systems Programming Â Â Key Areas of Focus for this RoleÂ Â Fulfill customer service requests for mainframe z/OS c"
+    ],
+    "skills": [
+      "RAG"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
+    "postedAt": "2026-12-06",
+    "isNew": true
+  },
   {
     "id": "job-remoteok-1138629",
     "title": "QA Lead, AI Quality Engineering",
@@ -960,27 +1063,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-applied-scientist-one-1138515",
     "postedAt": "2026-12-03",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138497",
-    "title": "AI Marketer",
-    "company": "Sermo",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "We areÂ looking for a builder who reaches for AI first",
-      "Your job is to find where marketing loses time and money to manual, repetitive work and replace it with AI workflows, agents and automations",
-      "This is hands-on: you spot the opportunity, build the fix and measure the impact",
-      "You'll report to a s"
-    ],
-    "skills": [
-      "Agent"
-    ],
-    "location": "Remote",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497",
-    "postedAt": "2026-12-03",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-06T23:52:41.480Z';
+export const dataFetchedAt = '2026-12-07T05:59:30.431Z';
