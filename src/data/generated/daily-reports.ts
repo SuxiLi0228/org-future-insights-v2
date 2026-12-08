@@ -2,6 +2,141 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-09-auto",
+    "date": "2026-12-09",
+    "session": "auto",
+    "title": "2026-12-09 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-09-auto-1",
+        "emoji": "💡",
+        "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+        "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
+        "detail": "来源: MIT Technology Review。Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+      },
+      {
+        "id": "sig-2026-12-09-auto-2",
+        "emoji": "💡",
+        "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+        "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+        "detail": "来源: TechCrunch。Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+      },
+      {
+        "id": "sig-2026-12-09-auto-3",
+        "emoji": "💡",
+        "title": "Labcorp settles EEOC findings it denied ADA requests for intermittent leave",
+        "summary": "The company will pay $81,100 to a remote worker and $64,400 to a fund for a class of individuals allegedly denied intermittent leave pursuant to a company policy, EEOC said.",
+        "detail": "来源: HR Dive。The company will pay $81,100 to a remote worker and $64,400 to a fund for a class of individuals allegedly denied intermittent leave pursuant to a company policy, EEOC said.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/labcorp-settles-eeoc-findings-it-denied-ada-requests-for-intermittent-leave/876721/"
+      },
+      {
+        "id": "sig-2026-12-09-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：EVATalk: Accurate and Diverse Speech-driven 3D Facial Animat...",
+        "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ",
+        "detail": "作者: Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik。Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex ",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.11716v1"
+      },
+      {
+        "id": "sig-2026-12-09-auto-5",
+        "emoji": "💼",
+        "title": "Snowflake 正在招募 AI Incubation & Platform Specialist",
+        "summary": "岗位类型：业务+AI 复合岗。At Snowflake, we are powering the era of the agentic enterprise",
+        "detail": "技能要求: Agent。At Snowflake, we are powering the era of the agentic enterprise To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collabora",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "Snowflake"
+        ],
+        "sourceType": "tech",
+        "sourceName": "Snowflake",
+        "link": "https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-09-1",
+        "priority": "low",
+        "action": "关注「The creator of Pokémon Go has built an A」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-09-2",
+        "priority": "low",
+        "action": "关注「Robotics startup Mecka raises $126M at $」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-09-3",
+        "priority": "low",
+        "action": "关注「Labcorp settles EEOC findings it denied 」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-09-4",
+        "priority": "medium",
+        "action": "关注「研究速递：EVATalk: Accurate and Diverse Speec」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-09-5",
+        "priority": "medium",
+        "action": "关注「Snowflake 正在招募 AI Incubation & Platform 」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "Snowflake"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 65,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-09 生成，聚合了 30 条新闻、20 篇论文、15 个岗位。",
+    "fetchWindow": "2026-12-09 00:00 - 2026-12-09 23:59"
+  },
+  {
     "id": "report-2026-12-08-auto",
     "date": "2026-12-08",
     "session": "auto",
