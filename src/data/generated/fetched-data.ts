@@ -2,6 +2,247 @@ import type { NewsItem, ArxivPaper, JobPosting } from '@/types';
 
 export const generatedNews: NewsItem[] = [
   {
+    "id": "news-a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-it--1796828045000",
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+    "publishedAt": "2026-12-09",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-s-1796868000000",
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "publishedAt": "2026-12-10",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-more-than-half-of-gen-z-front-line-workers-say-they-plan-to--1796842920000",
+    "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
+    "link": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/",
+    "summary": "The disconnect between how executives believe artificial intelligence functions and how front-line workers engage with it is leading to burnout, a study said.",
+    "publishedAt": "2026-12-09",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news--1796831370000",
+    "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+    "link": "https://www.qbitai.com/2026/12/516225.html",
+    "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+    "publishedAt": "2026-12-09",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1796868739000",
+    "title": " 孩子少了，教育就会自然变好吗？ ",
+    "link": "https://www.huxiu.com/article/4912356.html?f=rss",
+    "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 一个直觉正在流行：孩子越来越少，学位紧张、大班额和教师不足也会随之缓解，教育终于可以告别“规模崇拜”，转向质量提升。 但最新数据呈现的过程，远没有这么轻松。 教育部《2025年全国教育事业发展统计公报》显示，全国共有幼儿园23.19万所，在园幼儿3225.52万人，学前教育专任教师261.26万人。而2024年，这三项数字分别为25.33万所、3583.99万人和283.19万人。简单相减，一年之内，幼儿园减少2.14万所，在园幼儿减少358.47万人，专任教师减少21.93万人。 如果教育是一家可以根据客流随时开关门店的连锁企业，问题确实容易解决：学生少了，就关校、减员、压缩经费。但学校不是门店，教师不是可以随时调往其他行业的通用劳动力，孩子也不会按照行政区划均匀分布。 少子化不会自动带来教育红利。它只是把教育系统从“扩张压力”推入“重配压力”。最终结果是质量提升，还是城乡差距、通学距离和教师动荡进一步加剧，取决于资源能否跟随人口重新组织。 人口高峰没有消失，只是在向高学段移动 幼儿园最先感受到出生人口下降，但其他学段并不会同步进入收缩。 2025年，全国小学招生1461.74万人，毕业生1860.51万人，入口比出口少398.77万人。这个差额不能直接解释为某一批学生“消失”，因为招生和毕业对应的是不同出生队列；它却清楚显示，较小的",
+    "publishedAt": "2026-12-10",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1796868706000",
+    "title": "智驾要收费了？真正改口的只有一家",
+    "link": "https://www.tmtpost.com/8234690.html",
+    "summary": "但其实真正改变规则的只有小鹏。",
+    "publishedAt": "2026-12-10",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-fraud-prevention-as-a-catalyst-for-growth-1796826133000",
+    "title": "Fraud prevention as a catalyst for growth",
+    "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+    "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring&#8230;",
+    "publishedAt": "2026-12-09",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology",
+      "organization",
+      "strategy"
+    ]
+  },
+  {
+    "id": "news-nvidia-just-issued-a-slew-of-new-warnings-about-problems-wit-1796863094000",
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+    "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+    "publishedAt": "2026-12-10",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-even-if-a-worker-isn-t-fmla-eligible-yet-their-right-to-leav-1796842860000",
+    "title": "Even if a worker isn’t FMLA-eligible yet, their right to leave is protected, 6th Circuit rules",
+    "link": "https://www.hrdive.com/news/rta-worker-fired-hr/876728/",
+    "summary": "The Cincinnati-based appeals court addressed a former HR professional&rsquo;s claim that she was sacked for giving medical leave notice to management.",
+    "publishedAt": "2026-12-09",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-15-2k-2-ai-1-1796829735000",
+    "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+    "link": "https://www.qbitai.com/2026/12/516214.html",
+    "summary": "白菜价满血MiniMax H3",
+    "publishedAt": "2026-12-09",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1796868372000",
+    "title": " 从超长蛋挞、咒语糖葫芦到苹果糖，今年的秋冬爆款，都逃不过“月抛”魔咒？ ",
+    "link": "https://www.huxiu.com/article/4912342.html?f=rss",
+    "summary": "秋冬季爆款单品真的像接力赛一样，一个接着一个来",
+    "publishedAt": "2026-12-10",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-2026-edge-awards-1796868579000",
+    "title": "钛媒体「年度十大投资人」揭榜 | 2026 EDGE AWARDS",
+    "link": "https://www.tmtpost.com/8234922.html",
+    "summary": "退出窗口集中打开，真正拉开差距的，是谁能把早期拿到的账面价值变成真实回报。",
+    "publishedAt": "2026-12-10",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-the-download-ai-maps-the-world-and-reverse-game-theory-1796821800000",
+    "title": "The Download: AI maps the world, and reverse game theory",
+    "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into&#8230;",
+    "publishedAt": "2026-12-09",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-former-product-chief-at-x-launches-trust-infrastructure-star-1796855199000",
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "publishedAt": "2026-12-09",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai",
+      "organization",
+      "strategy"
+    ]
+  },
+  {
+    "id": "news-why-glassdoor-chose-surrender-as-its-word-of-2026-1796836620000",
+    "title": "Why Glassdoor chose ‘surrender’ as its word of 2026",
+    "link": "https://www.hrdive.com/news/why-glassdoor-chose-surrender-as-its-word-of-2026/876716/",
+    "summary": "The company said workers have resigned themselves to their jobs and are disengaged, overwhelmed and burned out.",
+    "publishedAt": "2026-12-09",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-ai4s-meet2027-1796811865000",
+    "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+    "link": "https://www.qbitai.com/2026/12/516191.html",
+    "summary": "技术闭环始终取决于核心业务场景。",
+    "publishedAt": "2026-12-09",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-80-mash-biotech-1796868359000",
+    "title": " 暴跌超80%，MASH热门biotech暴雷 ",
+    "link": "https://www.huxiu.com/article/4912354.html?f=rss",
+    "summary": "本文来自微信公众号： 氨基观察 ，作者：氨基君 12月8日，法国生物制药公司Inventiva发布公告称，由于核心产品lanifibranor的3期临床NATiV3肝脏组织学判读“无法可靠地解读”，原定于2026年第四季度公布的顶线数据被迫推迟，需与FDA重新磋商活检切片的复读方案，顶线数据的时间表要到2027年一季度才会更新。 而Inventiva账面上，现金流仅能支撑到2027年第二季度末。消息一出，Inventiva盘前股价应声暴跌超80%。 一场筹备数年的3期临床，最终竟卡在了“无法读片”上。MASH赛道本就冷暖不均——一边是Rezdiffra已经上市并持续放量、Wegovy拿下MASH适应症，另一边是临床端的接连折戟。这个被反复看好、却始终难走的大市场，又新增了一个失意者。 /01/ 跌倒在“读片”前的泛PPAR明星 在MASH这个曾经被称为“新药研发黑洞”的领域，Inventiva一度是少数握有好牌的玩家。 公司押注的核心管线lanifibranor，是一款口服泛PPAR（过氧化物酶体增殖物激活受体）激动剂。与传统单一亚型激动剂不同，它能够强效激活PPARγ并中度激活PPARα和PPARδ，从而在胰岛素抵抗、脂质代谢、肝脏炎症和纤维化等多个病理环节实现平衡干预。凭借这一差异化机制，lanifibranor早在2020年就拿到了FDA授予的突破性疗法认定。 在2b期临床试",
+    "publishedAt": "2026-12-10",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-libtv-1796868443000",
+    "title": "大厂视频模型卷生卷死，冕神LibTV直接“窃取”大结果",
+    "link": "https://www.tmtpost.com/8234500.html",
+    "summary": "一边降价换频次，一边聚合收租金。",
+    "publishedAt": "2026-12-10",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
     "id": "news-the-creator-of-pok-mon-go-has-built-an-ai-model-that-mirrors-1796749200000",
     "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
     "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
@@ -14,11 +255,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-elon-musk-8217-s-tesla-spacex-mega-merger-was-never-going-to-1796774084000",
-    "title": "Elon Musk&#8217;s Tesla-SpaceX mega-merger was never going to add up",
-    "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-    "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-    "publishedAt": "2026-12-08",
+    "id": "news-ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-c-1796854772000",
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "publishedAt": "2026-12-09",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -41,10 +282,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-minimax-m4-1796806149000",
-    "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-    "link": "https://www.qbitai.com/2026/12/516144.html",
-    "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+    "id": "news-dario-ceo-1796810560000",
+    "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+    "link": "https://www.qbitai.com/2026/12/516185.html",
+    "summary": "构建智能的前沿，以及用智能去构建的前沿",
     "publishedAt": "2026-12-09",
     "source": "量子位",
     "tags": [
@@ -54,24 +295,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796807936000",
-    "title": " 啤酒告别高端普涨时代，下一个增长点在哪？ ",
-    "link": "https://www.huxiu.com/article/4912178.html?f=rss",
-    "summary": "本文来自微信公众号： 酒业家 ，作者：打造酒业第一媒体 多位啤酒经销商认为，行业的利润增长将彻底告别全员共享的提价红利，转而围绕主流价格带的大单品打造、新渠道的提前卡位展开激烈竞争，存量市场中的企业分化还将进一步加剧。 本文由酒业家团队原创 “啤酒的高端化有些乏力了。”近期，酒业家在走访市场时，不止一位啤酒经销商如是表示。 国家统计局数据显示，1-10月全国规上啤酒产量累计‌3059万千升‌，同比下降‌2.9%‌；其中10月‌164.7万千升‌，同比下降‌7.2%‌。结合前三季度财报，啤酒行业‌总量见顶已从趋势变成常态‌。更关键的变化在价格端。过去几年，全行业集体上调吨价，高端化趋势下，全行业普遍受益；如今‌吨价提升带来的毛利增量，已不足以覆盖销量下滑‌。这也意味着，啤酒高端化正式告别“‌普涨时代‌”，行业已从提价驱动转向‌产品驱动‌。与此同时，渠道结构同步松动：夜场、餐饮等‌即饮场景承压‌，‌非即饮与即时零售‌快速崛起，成为新的增量入口。 总量见顶 啤酒告别高端普涨时代 啤酒总产量自2013年见顶以后就逐年下滑，近五年基本维持在3500万千升左右，这意味着行业已经变成了一个存量博弈的市场，啤酒企业利润的增长只能依靠产品结构的提升。 而步入2026年，尽管啤酒的高端化仍然在继续，但高端化的增长瓶颈也开始显现。 从前三季度财报来看，6家上市公司中3家营收正增长、4家净利正增长。单看第",
-    "publishedAt": "2026-12-09",
+    "id": "news--1796867971000",
+    "title": " 梁文锋为何偏爱机器人“胚胎”？ ",
+    "link": "https://www.huxiu.com/article/4912350.html?f=rss",
+    "summary": "本文来自微信公众号： 字母榜 ，作者：薛亚萍 一家成立仅三个多月的机器人公司，因为梁文锋而受到关注。 这家公司名为上海温宇温宇瓦力有限公司。企查查显示，12月3日，DeepSeek参与其天使轮融资，持股比例为1.25%，成为其第七大股东。 目前，温宇瓦力没有公开产品，甚至没有官网。不过，这已经是DeepSeek明确投资的第三家机器人公司。 第一家是宇树。今年8月，DeepSeek以参与配售的形式战略投资宇树；第二家是理格万物，DeepSeek投资了其天使轮。如果算上此前被曝出拟投资的Winverse AI，梁文锋在具身领域的投资布局涉及四家公司。 除了宇树是一家机器人硬件公司，其余三家都偏向机器人大脑，并处于非常早期的阶段：成立时间短，没有公开产品，更谈不上商业化，只有一个创始人和大概方向。 在剧圈，有个词叫“胚胎式追剧”，意思是剧集还处于极早期阶段，可能刚官宣演员、剧本只有一个梗概时，观众就已“入坑”。梁文锋投机器人也赶早，押注那些还处于“胚胎期”的创业团队。 从中也可以看到梁文锋的投资逻辑之一是，专注于投资早期阶段、专攻机器人大脑的团队。 温宇瓦力成立于今年8月，注册资本100万元，位于上海。经营范围涵盖AI软件开发、智能机器人研发和销售等。这意味着，这家公司可能同时做机器人本体和大脑研发。 除此之外，几乎找不到更多公开信息，没有官网，没有联系方式，也没有核心团队介绍。 不过，",
+    "publishedAt": "2026-12-10",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-ai-2026-edge-awards-1796807562000",
-    "title": "钛媒体「最佳AI智能硬件」揭榜｜2026 EDGE AWARDS",
-    "link": "https://www.tmtpost.com/8234239.html",
-    "summary": "作为T-EDGE全球创新大会的核心榜单，EDGE AWARDS 持续追踪全球前沿科技与商业变革脉搏，致力于挖掘兼具技术壁垒与商业潜力的标杆产品与企业。未来，钛媒体将继续见证并记录AI时代下每一次突破边界的硬核创新。",
-    "publishedAt": "2026-12-09",
+    "id": "news-edge-ai-daily-12-10-1796868325000",
+    "title": "Edge AI Daily 早报（12月10日）",
+    "link": "https://www.tmtpost.com/8234772.html",
+    "summary": "谷歌Gemini Minis与OpenAI Dots赋予AI工作身份，Meta因WhatsApp AI入口遭英国CMA审查；Anthropic限制密码分析，微软呼吁高危AI法律刹车；美国算力管制扩围，英伟达Megaspeed案与台积电设备瓶颈重塑交付，AI电力缺口49吉瓦；中国开放模型编程支出升至34%，腾讯阿里字节调整英伟达预算；苹果实时视频模型、谷歌量子AI后量子迁移、OpenAI-Millennium企业落地。",
+    "publishedAt": "2026-12-10",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -93,11 +335,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-microsoft-calls-for-ai-laws-warning-that-agents-are-slipping-1796771211000",
-    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-    "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-    "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-    "publishedAt": "2026-12-08",
+    "id": "news-nvidia-has-reduced-ceo-jensen-huang-8217-s-salary-to-1-1796852936000",
+    "title": "Nvidia has reduced CEO Jensen Huang&#8217;s salary to $1",
+    "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+    "publishedAt": "2026-12-09",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -119,10 +361,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-skywork-ai-skyaudio-1796804780000",
-    "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
-    "link": "https://www.qbitai.com/2026/12/516116.html",
-    "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+    "id": "news-2-neurips-1796810190000",
+    "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+    "link": "https://www.qbitai.com/2026/12/516163.html",
+    "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
     "publishedAt": "2026-12-09",
     "source": "量子位",
     "tags": [
@@ -132,11 +374,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-0-05-1796807904000",
-    "title": " 猎奇智能上市：0.05微米背后的精密运动控制 ",
-    "link": "https://www.huxiu.com/article/4912177.html?f=rss",
-    "summary": "本文来自微信公众号： MIR睿工业 ，作者：MIR 乔亚楠 12月8日，苏州猎奇智能设备股份有限公司（股票代码301661）在深交所创业板挂牌。发行价97.53元，上市首日开盘450元、盘中最高499.98元，收盘461元、涨372.68%，收盘市值253.55亿元，首发募集资金13.41亿元。 这家公司成立于2015年，总部在江苏省苏州市，它不生产光模块，生产的是造光模块的机器：贴片、耦合、老化测试三类设备。据招股说明书数据，2025年其光模块贴片设备全球市场份额为20%（按设备销售数量口径），排名第一；耦合设备份额为23%，排名第二。 市场的热情，不只给了这家设备商，也照出了它背后那条更上游的产业链——运动控制（下称“运控”）。要理解这个链条，得往下看两层：一层是光模块的需求，一层是设备里的运动控制部件。 01 钱先到光模块，再落到设备上 据行业公开信息显示，2026年全球九大云厂商资本开支预计达8300亿美元，同比增长79%。这笔钱大部分变成了GPU和交换机，但服务器之间搬数据，最终要靠光模块——新一代算力平台单块GPU已配到4.5个800G模块。2025年全球光模块市场规模超过230亿美元、同比增长50%，其中数通模块超过180亿美元。 拉动这轮光模块需求的是数据中心内部与数据中心之间的互联，需求再传到设备端，最先出现的信号就是订单。截至2026年6月末，猎奇智能在手订单5",
-    "publishedAt": "2026-12-09",
+    "id": "news--1796866896000",
+    "title": " 万亿美妆的背面：市场大到无法想象 ",
+    "link": "https://www.huxiu.com/article/4912345.html?f=rss",
+    "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 全网都在传美妆行业不好做，怎么的难。那么我们今天通过事实来看一下美妆市场到底有多大有。 先把事实亮出来，不绕。 2025年中国化妆品全渠道交易额11042.45亿元，同比增长2.83%，国货份额57.37%，连续三年站在万亿之上。单看这个数字，确实“大到无法想象”。但同一份数据里还藏着另一行：全年淘汰品牌26941个，占总活跃品牌的41.08%。万亿是真的，出清也是真的。一个市场一边扩容一边把四成活跃品牌扫出去，说明它的“大”从来不是均匀地分给所有人。 这就是我想聊的核心：中国美妆市场的真实容量，不在那个1.1万亿的总量里，而在结构纵深的缝隙里；而绝大多数企业做不下去，不是因为缝隙不够大，是因为企业端在用户研究、视觉、叙事、整合营销这四个环节上，集体漏掉了同一个问题——“与我何干”。代价不在消费者那一侧，消费者划走就行。代价在企业自己的资产负债表上，在接近60%的销售费用率里，在2.69万个消失的品牌名单里。 市场端的“大”是真的，但它只对“结构性切口”成立 人均年化妆品消费785.22元，美国2616元，韩国1833元，日本1622元。这个差距经常被拿来说“还有几倍空间”，但差距本身不产生生意。差距要变成生意，中间必须有一个东西：消费者为什么今天就要多掏这笔钱。人均消费低，不是因为中国人不爱美，是因为大量需求还停在“可有可无”和“",
+    "publishedAt": "2026-12-10",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -145,248 +387,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-2026-edge-awards-1796807022000",
-    "title": "钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS",
-    "link": "https://www.tmtpost.com/8234089.html",
-    "summary": "2026年国产算力实现了跨越，从单芯片算力，到超节点技术，在实现百花齐放的过程中，国产算力也跑出了各自不同的差异化优势，“最佳AI算力与国产芯片”奖项，聚焦AI时代的算力底座与国产芯片突破。",
-    "publishedAt": "2026-12-09",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-the-download-the-retro-tech-revival-and-ai-8217-s-communicat-1796735400000",
-    "title": "The Download: The retro tech revival and AI&#8217;s communication problem",
-    "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,&#8230;",
-    "publishedAt": "2026-12-08",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2--1796770467000",
-    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-    "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-    "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-    "publishedAt": "2026-12-08",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-eeoc-votes-to-end-eeo-1-other-demographic-reporting-1796762348000",
-    "title": "EEOC votes to end EEO-1, other demographic reporting",
-    "link": "https://www.hrdive.com/news/eeoc-votes-to-end-eeo-1-other-demographic-reporting/876738/",
-    "summary": "The 60-year-old programs were unconstitutional and &ldquo;not reasonable, necessary or appropriate for Title VII enforcement,&rdquo; Chair Andrea Lucas said Tuesday.",
-    "publishedAt": "2026-12-08",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-2026-ai-1796798276000",
-    "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
-    "link": "https://www.qbitai.com/2026/12/516096.html",
-    "summary": "MEET2027智能未来大会",
-    "publishedAt": "2026-12-09",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1796807733000",
-    "title": " 叶静：从择优到兜底：美国教育投入逻辑的转变 ",
-    "link": "https://www.huxiu.com/article/4912175.html?f=rss",
-    "summary": "本文来自微信公众号： 读书杂志 ，作者：叶静，原文标题：《《读书》新刊 | 叶静：从择优到兜底：美国教育投入逻辑的转变》 今年丘成桐的“数学科学领域领军人才培养计划”大浪淘沙，清退学生比例达到20%，引来社会热议。这种极端的“择优”模式有必要吗？择优机制会向整个教育体系传递什么信号？长此以往将带来怎样的结果？这一系列的问题都引人深思。回顾二十世纪五六十年代美苏竞争背景下，美国也曾通过立法将教育导入筛选择优的轨道，只是很快又出台了《初等与中等教育法》，为整体人口的基础教育水平兜底。作者通过梳理美国国会听证材料，还原这一策略的转变过程及其背后法律、政治精英的观念变化。在人工智能革命和新的大国竞争局势下，美国教育政策的选择无疑具有启示意义。 从择优到兜底：美国教育投入逻辑的转变 （《读书》2026年12期新刊） 一九五七年苏联成功发射“斯普特尼克”卫星，这一事件对美国在科技和军事领域的领先地位构成了直接挑战。美国迅速将教育问题重新框定为国家安全议题，这为联邦政府进入教育领域提供了一种新的政治正当性。在此之前，尽管美国公立学校存在着校舍紧张、教师待遇偏低等问题，国会也曾多次审议向基础教育提供联邦资助的相关法案，但均因涉及种族、宗教和联邦干涉地方的政治争议而未能通过。而在美苏竞争的背景下，《国防教育法》得以在国会迅速通过，美国总统艾森豪威尔于一九五八年九月签署该法案，使其正式成为法律。 “斯",
-    "publishedAt": "2026-12-09",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-flexion-robotics-1796804927000",
-    "title": "瑞士机器人科技企业Flexion Robotics研发分层式机器人自主软件栈，提升机器人自主作业能力",
-    "link": "https://www.tmtpost.com/8233754.html",
-    "summary": "已适配超过15种机器人平台。",
-    "publishedAt": "2026-12-09",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-why-nostalgia-and-retro-tech-went-mainstream-this-year-1796722815000",
-    "title": "Why nostalgia and retro tech went mainstream this year",
-    "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-    "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.&#160; As befits a streamer whose&#8230;",
-    "publishedAt": "2026-12-08",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-vevo-is-shutting-down-in-2027-1796765195000",
-    "title": "Vevo is shutting down in 2027",
-    "link": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-    "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
-    "publishedAt": "2026-12-08",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-employees-report-little-support-for-learning-even-amid-ai-pr-1796746560000",
-    "title": "Employees report little support for learning even amid AI pressures",
-    "link": "https://www.hrdive.com/news/employees-report-little-support-for-learning-even-amid-ai-pressures/876676/",
-    "summary": "Only 16% of the more than 3,400 full-time workers surveyed said they received effective coaching from their manager, according to the Achievers Workforce Institute.",
-    "publishedAt": "2026-12-08",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-happywan-1796783810000",
-    "title": "千问创作上线HappyWan，首次生成限时免费",
-    "link": "https://www.qbitai.com/2026/12/516091.html",
-    "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
-    "publishedAt": "2026-12-09",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1796807704000",
-    "title": " 李宁投资、好时收购，巨头们盯上了蛋白质生意 ",
-    "link": "https://www.huxiu.com/article/4912174.html?f=rss",
-    "summary": "本文来自微信公众号： 体坛经济观察 ，作者：月半，原文标题：《李宁投资、好时收购，巨头们盯上了蛋白质生意｜行业观察》 万物皆可高蛋白。 继“零糖”之后，蛋白质正在成为食品饮料行业新的消费热词。 12月3日，美国巧克力巨头好时宣布，将以28亿美元现金收购高蛋白零食品牌BUILT。一家靠卖巧克力起家的食品巨头，正在重金押注蛋白质生意。 类似的商业故事也在中国消费市场上演。今年4月，星巴克中国在全国门店推出高蛋白拿铁PRO系列，一杯大杯热拿铁含有约20克蛋白质。到了9月底，瑞幸也推出了高蛋白酸奶饮，并将每杯饮品的蛋白质含量与三个鸡蛋进行类比，作为产品的核心卖点之一。 在消费端之外，体育产业端的资本也都注意到了蛋白质的叙事生意。在今年9月，蒙牛旗下专业运动营养品牌迈胜宣布完成近亿元A+轮融资，李宁公司与非凡领越均出现在本轮融资的投资方名单当中。 从咖啡品牌到巧克力巨头，再到运动品牌，越来越多原本处于不同消费赛道的企业，将目光投向了运动营养与大众功能营养市场。 曾经更多出现在健身房里的蛋白质生意，正在走进咖啡店、便利店和商超货架。而在这场愈演愈烈的高蛋白消费热潮背后，一门新的健康生意正在逐渐浮出水面。 从健身房到咖啡店，高蛋白的消费破圈 在过去很长一段时间里，蛋白粉几乎是健身人群的专属消费品。对于有着增肌需求的健身爱好者而言，在力量训练之余，通过蛋白粉补充蛋白质，促进肌肉的修复与生长，是一种",
-    "publishedAt": "2026-12-09",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-nanobanana3-1796804925000",
-    "title": "NanoBanana3来了：指哪打哪的“顶级牛马”",
-    "link": "https://www.tmtpost.com/8233722.html",
-    "summary": "很专业，但感觉差点想法",
-    "publishedAt": "2026-12-09",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-ai-s-cryptography-scare-exposed-a-communication-problem-that-1796668101000",
-    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-    "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
-    "publishedAt": "2026-12-07",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-making-sense-of-silicon-valley-8217-s-fears-of-broken-web-en-1796764800000",
-    "title": "Making sense of Silicon Valley&#8217;s fears of broken web encryption",
-    "link": "https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/",
-    "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
-    "publishedAt": "2026-12-08",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjec-1796675820000",
-    "title": "EEOC obtains $50K for Black dental assistant allegedly subjected to racial bias",
-    "link": "https://www.hrdive.com/news/eeoc-obtains-50k-for-black-dental-assistant-allegedly-subjected-to-racial/876586/",
-    "summary": "Louisiana-based CASSE Community Health Institute agreed to resolve charges that it created a racially hostile work environment and retaliated against the dental assistant for complaining.",
-    "publishedAt": "2026-12-07",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-95-20-1796744569000",
-    "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-    "link": "https://www.qbitai.com/2026/12/516051.html",
-    "summary": "把中国智算实战经验带向全球",
-    "publishedAt": "2026-12-08",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-olive-young-1796807514000",
-    "title": " 美妆集合店成“韩国必逛”，Olive Young 为何能吸引全球消费者？ ",
-    "link": "https://www.huxiu.com/article/4912173.html?f=rss",
-    "summary": "本文来自微信公众号： 声动活泼 ，编辑：晚晚，作者：声小音，原文标题：《美妆集合店成「韩国必逛」，Olive Young 为何能吸引全球消费者？| 声动早咖啡》 欢迎来到今天的轻解读。1999年，韩国第一家Olive Young门店在首尔开业，这个美妆店的背后其实是一家韩国大型财阀——CJ集团。像是我们比较熟悉的餐饮品牌必品阁，还有制作奥斯卡获奖电影《寄生虫》的娱乐公司，就都属于这个集团。而CJ集团旗下的Olive Young，最初的定位其实是类似于日式的药妆店。但由于当时韩国仍然限制企业经营药房，Olive Young开业不久就遭到了当地药剂师协会的举报，随后Olive Young也开始寻求转型。2002年，CJ集团还和万宁的母公司成立了合资公司，计划通过万宁的经验来改造Olive Young，聚焦保健品和化妆品的销售，主要瞄准二三十岁的年轻女性顾客。 韩国经济日报指出，2010年前后，韩国消费者越来越喜欢货比三家之后再进行购买，这也给Olive Young这样的集合店带来了更多机会。然而，同一时间，占据韩国化妆品市场半壁江山的爱茉莉太平洋和LG生活健康，这两家集团为了集中资源发展自家的零售渠道，决定减少甚至停止向Olive Young供货。两家巨头撤走货品之后，Olive Young的营收增速从之前的15%左右放缓到了2010年年初的4%。很快，面对货架空缺和顾客流失，这个韩国",
-    "publishedAt": "2026-12-09",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-deepseek-harness-1796804923000",
-    "title": "DeepSeek限流：它在卖Harness的“被扩展权”",
-    "link": "https://www.tmtpost.com/8233829.html",
-    "summary": "DeepSeek在把公司从“模型提供方”往“底座提供方”推，限流是保护底座的算力。",
-    "publishedAt": "2026-12-09",
+    "id": "news-ai-2026-t-edge-1796868199000",
+    "title": "峰瑞资本陈石：AI投资，既看谁能“再开一桌”，也看谁能补足瓶颈｜2026 T-EDGE",
+    "link": "https://www.tmtpost.com/8234889.html",
+    "summary": "陈石对当下AI行业作出判断：“有泡沫，也有未来。”不过，行业有未来，并不意味着每一笔投入都能收获回报，关键看云、模型与应用层里的谁能真正跑出规模化结果、实现可持续盈利。",
+    "publishedAt": "2026-12-10",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -612,6 +617,21 @@ export const generatedPapers: ArxivPaper[] = [
     ]
   },
   {
+    "id": "arxiv-2612.13633v1",
+    "title": "Safe Deployment-Time Learning from Untrusted Users",
+    "authors": [
+      "Derda Kaymak",
+      "Bing Liu"
+    ],
+    "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An adversary who names a new class first and steers the LLM gets it absorbed by an existing one without a wrong label, misnaming up to 89.1% of its test images. One that shows only images the VLM accepts under a wrong name gets almost all false labels learned. We propose SafeDTL, where the agent's visual evidence decides: the learner consents before a label joins a known class, an LLM synonym verdict stays a proposal until images under both names look alike, and re",
+    "link": "http://arxiv.org/abs/2612.13633v1",
+    "publishedAt": "2026-12-08",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ]
+  },
+  {
     "id": "arxiv-2612.13634v1",
     "title": "Noise Schedule Tuning for Flow Matching",
     "authors": [
@@ -622,21 +642,6 @@ export const generatedPapers: ArxivPaper[] = [
     ],
     "summary": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates data by transforming a Gaussian distribution into the data distribution through an ordinary differential equation (ODE). A key design choice is the noise schedule, which specifies the path of this transformation, and has a significant effect on performance. While there has been a growing body of work recently on how the noise schedule affects the error incurred by the numerical solver of the ODE, much less is understood about its interaction with training. In this paper, we study an emerging training approach for flow matching that we call train and tune. Under this approach, one first trains a",
     "link": "http://arxiv.org/abs/2612.13634v1",
-    "publishedAt": "2026-12-08",
-    "categories": [
-      "cs.LG",
-      "cs.AI"
-    ]
-  },
-  {
-    "id": "arxiv-2612.13633v1",
-    "title": "Safe Deployment-Time Learning from Untrusted Users",
-    "authors": [
-      "Derda Kaymak",
-      "Bing Liu"
-    ],
-    "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a large language model (LLM) whether a new word is a synonym of a known one. These checks open two attack channels. An adversary who names a new class first and steers the LLM gets it absorbed by an existing one without a wrong label, misnaming up to 89.1% of its test images. One that shows only images the VLM accepts under a wrong name gets almost all false labels learned. We propose SafeDTL, where the agent's visual evidence decides: the learner consents before a label joins a known class, an LLM synonym verdict stays a proposal until images under both names look alike, and re",
-    "link": "http://arxiv.org/abs/2612.13633v1",
     "publishedAt": "2026-12-08",
     "categories": [
       "cs.LG",
@@ -745,6 +750,56 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1138787",
+    "title": "People & Organizational Researcher",
+    "company": "Veeva Systems",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster",
+      "As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead"
+    ],
+    "skills": [
+      "AWS"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787",
+    "postedAt": "2026-12-09",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138780",
+    "title": "Paid Media Specialist",
+    "company": "Noventra Group Europe",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Drive digital growth for Europe's most iconic luxury brands through Meta Ads and Google Ads — as Noventra Group expands across Asia and the Americas",
+      "View Role Brief [Apply for this Role] Compensation $65k – $85k per year · based on experience Location Remote worldwide · all time zones Benefits EU S"
+    ],
+    "skills": [],
+    "location": "Remote",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-paid-media-specialist-noventra-group-europe-1138780",
+    "postedAt": "2026-12-08",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138770",
+    "title": "Entry Level Market Specialist ( Full Training Provide",
+    "company": "HILLSIDE ASSETS LIMITED",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Apply URL* https://hillside-assets.com/work/remoteok HILLSIDE ASSETS LIMITED is an international company working with digital assets, market research, and data-driven trading solutions",
+      "We are building a team of specialists who want to understand how markets operate in practice and develop professio"
+    ],
+    "skills": [],
+    "location": "Remote",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
+    "postedAt": "2026-12-08",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1138753",
     "title": "Rail Systems Design Manager, Southern California",
     "company": "AECOM",
@@ -837,24 +892,6 @@ export const generatedJobs: JobPosting[] = [
     "isNew": true
   },
   {
-    "id": "job-remoteok-1138715",
-    "title": "Equity Research Analyst, Industrials & Materials",
-    "company": "CFRA Research",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "CFRA's global fundamental equity research team produces independent, actionable research trusted by institutional investors, wealth advisors, and regulators worldwide",
-      "We're growing that team and looking for an Equity Research Analyst who brings intellectual curiosity, strong analytical skills, and"
-    ],
-    "skills": [
-      "RAG"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-equity-research-analyst-industrials-materials-cfra-research-1138715",
-    "postedAt": "2026-12-07",
-    "isNew": true
-  },
-  {
     "id": "job-remoteok-1138703",
     "title": "Sr. Product Manager - AI Builder",
     "company": "Intermedia",
@@ -872,29 +909,6 @@ export const generatedJobs: JobPosting[] = [
     "location": "Europe",
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
-    "postedAt": "2026-12-07",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138682",
-    "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
-    "company": "Grafana Labs",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Built on open source and open standards and designed for interoperability across any"
-    ],
-    "skills": [
-      "LLM",
-      "RAG",
-      "Agent",
-      "Kubernetes",
-      "AWS",
-      "GCP",
-      "OpenAI"
-    ],
-    "location": "Europe",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
     "postedAt": "2026-12-07",
     "isNew": true
   },
@@ -965,75 +979,6 @@ export const generatedJobs: JobPosting[] = [
     "isNew": true
   },
   {
-    "id": "job-remoteok-1138639",
-    "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
-    "company": "Grafana Labs",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Built on open source and open standards and designed for interoperability across any"
-    ],
-    "skills": [
-      "LLM",
-      "RAG",
-      "Agent",
-      "Kubernetes",
-      "AWS",
-      "GCP",
-      "OpenAI"
-    ],
-    "location": "Europe",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
-    "postedAt": "2026-12-06",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138638",
-    "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
-    "company": "Grafana Labs",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Built on open source and open standards and designed for interoperability across any"
-    ],
-    "skills": [
-      "LLM",
-      "RAG",
-      "Agent",
-      "Kubernetes",
-      "AWS",
-      "GCP",
-      "OpenAI"
-    ],
-    "location": "Europe",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
-    "postedAt": "2026-12-06",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138637",
-    "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-    "company": "Grafana Labs",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Built on open source and open standards and designed for interoperability across any"
-    ],
-    "skills": [
-      "LLM",
-      "RAG",
-      "Agent",
-      "Kubernetes",
-      "AWS",
-      "GCP",
-      "OpenAI"
-    ],
-    "location": "UK Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
-    "postedAt": "2026-12-06",
-    "isNew": true
-  },
-  {
     "id": "job-remoteok-1138636",
     "title": "Mainframe Systems Programmer - IMS Physical",
     "company": "Ensono",
@@ -1050,67 +995,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-mainframe-systems-programmer-ims-physical-ensono-1138636",
     "postedAt": "2026-12-06",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138629",
-    "title": "QA Lead, AI Quality Engineering",
-    "company": "Urrly",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "QA Lead, AI Quality Engineering Build the test infrastructure behind complex AI-driven workflows"
-    ],
-    "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "Agent"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
-    "postedAt": "2026-12-05",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138625",
-    "title": "Training Specialist/Healthcare Education Trainer (Remote Opportunity)",
-    "company": "Mind Computing",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Mind Computing is seeking a full-time and 100% remote Trainer (Healthcare Education &amp; Training Specialist) to support a project with the Department of Veterans Affairs (VA)",
-      "The ideal candidate will design, develop, and deliver training programs for VA clinicians, administrative staff, and other"
-    ],
-    "skills": [],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-training-specialist-healthcare-education-trainer-remote-opportunity-mind-computing-1138625",
-    "postedAt": "2026-12-05",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138619",
-    "title": "Senior Back-End Java Engineer (CX domain)",
-    "company": "Miratech",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Company Description Miratech helps visionaries change the world",
-      "We are a global IT services and consulting company that brings together enterprise and start-up innovation",
-      "Today, we support digital transformation for some of the world's largest enterprises",
-      "By partnering with both large and small p"
-    ],
-    "skills": [
-      "RAG",
-      "Agent",
-      "Kubernetes",
-      "AWS",
-      "SQL"
-    ],
-    "location": "Canada Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
-    "postedAt": "2026-12-05",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-09T09:25:23.549Z';
+export const dataFetchedAt = '2026-12-10T02:19:09.650Z';

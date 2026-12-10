@@ -2,6 +2,141 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-10-auto",
+    "date": "2026-12-10",
+    "session": "auto",
+    "title": "2026-12-10 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-10-auto-1",
+        "emoji": "💡",
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+        "detail": "来源: MIT Technology Review。In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+      },
+      {
+        "id": "sig-2026-12-10-auto-2",
+        "emoji": "💡",
+        "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+        "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+        "detail": "来源: TechCrunch。Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+      },
+      {
+        "id": "sig-2026-12-10-auto-3",
+        "emoji": "🚨",
+        "title": "More than half of Gen Z front-line workers say they plan to quit over AI frustrations",
+        "summary": "The disconnect between how executives believe artificial intelligence functions and how front-line workers engage with it is leading to burnout, a study said.",
+        "detail": "来源: HR Dive。The disconnect between how executives believe artificial intelligence functions and how front-line workers engage with it is leading to burnout, a study said.",
+        "priority": "high",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/more-than-half-of-gen-z-front-line-workers-say-they-plan-to-quit-over-ai-fr/876832/"
+      },
+      {
+        "id": "sig-2026-12-10-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：AmphionLive: An Open-Source Full-Duplex Voice Interaction Ag...",
+        "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ",
+        "detail": "作者: Jiaqi Li, Yutong Bian, Yanglin Zhang。We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call corrections. EmiliaDuplex provides 55.8k generated hours of multilingual two-channel dialogue. To our knowledge, it is the first public corpus for interaction models with asynchronous delegation. Our AmphionLive-1.0 suite (1.7B, 4B, and 9B) adapts public text LLMs via lightweight single-node LoRA tr",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.13684v1"
+      },
+      {
+        "id": "sig-2026-12-10-auto-5",
+        "emoji": "💼",
+        "title": "Veeva Systems 正在招募 People & Organizational Researcher",
+        "summary": "岗位类型：业务+AI 复合岗。Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster",
+        "detail": "技能要求: AWS。Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "Veeva Systems"
+        ],
+        "sourceType": "tech",
+        "sourceName": "Veeva Systems",
+        "link": "https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-10-1",
+        "priority": "low",
+        "action": "关注「A landmark report forecast AI doom by 20」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-10-2",
+        "priority": "low",
+        "action": "关注「Nothing plans to be more than a challeng」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-10-3",
+        "priority": "high",
+        "action": "关注「More than half of Gen Z front-line worke」对 HR 组织人才的影响",
+        "timeWindow": "本周内",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-10-4",
+        "priority": "medium",
+        "action": "关注「研究速递：AmphionLive: An Open-Source Full-Du」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-10-5",
+        "priority": "medium",
+        "action": "关注「Veeva Systems 正在招募 People & Organization」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "Veeva Systems"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 63,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-10 生成，聚合了 30 条新闻、20 篇论文、13 个岗位。",
+    "fetchWindow": "2026-12-10 00:00 - 2026-12-10 23:59"
+  },
+  {
     "id": "report-2026-12-09-auto",
     "date": "2026-12-09",
     "session": "auto",
