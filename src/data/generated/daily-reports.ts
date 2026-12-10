@@ -2,6 +2,140 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-11-auto",
+    "date": "2026-12-11",
+    "session": "auto",
+    "title": "2026-12-11 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-11-auto-1",
+        "emoji": "⚠️",
+        "title": "The Download: An AI doomsday forecast and the end of gas stations",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;",
+        "detail": "来源: MIT Technology Review。This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+      },
+      {
+        "id": "sig-2026-12-11-auto-2",
+        "emoji": "💡",
+        "title": "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
+        "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+        "detail": "来源: TechCrunch。The embattled Nvidia CEO testified in Congress for the third time this month.",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      },
+      {
+        "id": "sig-2026-12-11-auto-3",
+        "emoji": "💡",
+        "title": "HR should expect capacity to dip as it implements AI, research says",
+        "summary": "&ldquo;HR must first invest time to make time,&rdquo; according to McLean &amp; Co.&nbsp;",
+        "detail": "来源: HR Dive。&ldquo;HR must first invest time to make time,&rdquo; according to McLean &amp; Co.&nbsp;",
+        "priority": "low",
+        "tags": [
+          "ai",
+          "ai-hr"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/"
+      },
+      {
+        "id": "sig-2026-12-11-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：Let's Fail Step by Step: Better Contrastive Distillation wit...",
+        "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Dis",
+        "detail": "作者: Yunjae Won, Hyeonbin Hwang, Minjoon Seo。Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-language description encouraging undesirable behaviors. This removes the need for task-specific RL training while providing a simple and interpretable way to control contrastive rewards. On mathematical reasoning tasks, we show that steering the negative teacher toward incorrect or non-rigorous reasoning s",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.15491v1"
+      },
+      {
+        "id": "sig-2026-12-11-auto-5",
+        "emoji": "💼",
+        "title": "NECSWS 正在招募 Mid Lever User Researcher - 12 week contract",
+        "summary": "岗位类型：业务+AI 复合岗。This is a 3 month contract role, w",
+        "detail": "技能要求: 未标注。This is a 3 month contract role, w",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "NECSWS"
+        ],
+        "sourceType": "tech",
+        "sourceName": "NECSWS",
+        "link": "https://remoteOK.com/remote-jobs/remote-mid-lever-user-researcher-12-week-contract-necsws-1138813"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-11-1",
+        "priority": "medium",
+        "action": "关注「The Download: An AI doomsday forecast an」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-11-2",
+        "priority": "low",
+        "action": "关注「Here is Jensen Huang&#8217;s plan to sto」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-11-3",
+        "priority": "low",
+        "action": "关注「HR should expect capacity to dip as it i」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-11-4",
+        "priority": "medium",
+        "action": "关注「研究速递：Let's Fail Step by Step: Better Con」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-11-5",
+        "priority": "medium",
+        "action": "关注「NECSWS 正在招募 Mid Lever User Researcher - 」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "NECSWS"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 60,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-11 生成，聚合了 28 条新闻、20 篇论文、12 个岗位。",
+    "fetchWindow": "2026-12-11 00:00 - 2026-12-11 23:59"
+  },
+  {
     "id": "report-2026-12-10-auto",
     "date": "2026-12-10",
     "session": "auto",
