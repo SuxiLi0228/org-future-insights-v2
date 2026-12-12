@@ -2,6 +2,138 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-12-auto",
+    "date": "2026-12-12",
+    "session": "auto",
+    "title": "2026-12-12 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-12-auto-1",
+        "emoji": "💡",
+        "title": "Why dim software factories are the way forward",
+        "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
+        "detail": "来源: MIT Technology Review。In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+      },
+      {
+        "id": "sig-2026-12-12-auto-2",
+        "emoji": "⚠️",
+        "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
+        "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+        "detail": "来源: TechCrunch。Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+        "priority": "medium",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+      },
+      {
+        "id": "sig-2026-12-12-auto-3",
+        "emoji": "💡",
+        "title": "Feds finalize increased pay rates for H-1B visa holders, other foreign workers",
+        "summary": "The move is one of several Trump administration initiatives aimed at hiking the cost of hiring workers from abroad, an objective that has met mixed legal success.",
+        "detail": "来源: HR Dive。The move is one of several Trump administration initiatives aimed at hiking the cost of hiring workers from abroad, an objective that has met mixed legal success.",
+        "priority": "low",
+        "tags": [
+          "ai",
+          "ai-hr"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-foreign-workers/877133/"
+      },
+      {
+        "id": "sig-2026-12-12-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：MI-MMSearch: Multi-Image Vision Centric Benchmark for Multim...",
+        "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul",
+        "detail": "作者: Kartik Narayan, Tian Cao, Zhen Yang。Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require ",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.17347v1"
+      },
+      {
+        "id": "sig-2026-12-12-auto-5",
+        "emoji": "💼",
+        "title": "SentiLink 正在招募 Account Executive, Retail",
+        "summary": "岗位类型：业务+AI 复合岗。SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk",
+        "detail": "技能要求: 未标注。SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process The problems we work on are challenging, and solving them takes deep domain expertise, rig",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "SentiLink"
+        ],
+        "sourceType": "tech",
+        "sourceName": "SentiLink",
+        "link": "https://remoteOK.com/remote-jobs/remote-account-executive-retail-sentilink-1138866"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-12-1",
+        "priority": "low",
+        "action": "关注「Why dim software factories are the way f」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-12-2",
+        "priority": "medium",
+        "action": "关注「Zoox co-founder&#8217;s newest project i」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-12-3",
+        "priority": "low",
+        "action": "关注「Feds finalize increased pay rates for H-」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-12-4",
+        "priority": "medium",
+        "action": "关注「研究速递：MI-MMSearch: Multi-Image Vision Cen」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-12-5",
+        "priority": "medium",
+        "action": "关注「SentiLink 正在招募 Account Executive, Retail」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "SentiLink"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 62,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-12 生成，聚合了 30 条新闻、20 篇论文、12 个岗位。",
+    "fetchWindow": "2026-12-12 00:00 - 2026-12-12 23:59"
+  },
+  {
     "id": "report-2026-12-11-auto",
     "date": "2026-12-11",
     "session": "auto",

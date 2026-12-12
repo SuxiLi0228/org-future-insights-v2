@@ -2,6 +2,86 @@ import type { NewsItem, ArxivPaper, JobPosting } from '@/types';
 
 export const generatedNews: NewsItem[] = [
   {
+    "id": "news-why-dim-software-factories-are-the-way-forward-1797013387000",
+    "title": "Why dim software factories are the way forward",
+    "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
+    "publishedAt": "2026-12-11",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-zoox-co-founder-8217-s-newest-project-is-a-shape-shifting-de-1797034281000",
+    "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
+    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "publishedAt": "2026-12-12",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-feds-finalize-increased-pay-rates-for-h-1b-visa-holders-othe-1797022920000",
+    "title": "Feds finalize increased pay rates for H-1B visa holders, other foreign workers",
+    "link": "https://www.hrdive.com/news/feds-finalize-increased-pay-rates-for-h-1b-visa-holders-foreign-workers/877133/",
+    "summary": "The move is one of several Trump administration initiatives aimed at hiking the cost of hiring workers from abroad, an objective that has met mixed legal success.",
+    "publishedAt": "2026-12-11",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-alphafold-deepmind-1796998367000",
+    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+    "link": "https://www.qbitai.com/2026/12/516661.html",
+    "summary": "两款语音模型，一并放送",
+    "publishedAt": "2026-12-11",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-ai-1797064729000",
+    "title": " AI产业，进入“达尔文时刻” ",
+    "link": "https://www.huxiu.com/article/4912985.html?f=rss",
+    "summary": "本文来自微信公众号： 财联社 ，作者：郑远方 过去几年，AI产业经历了一场“军备竞赛”：抢算力、抢内存、抢电力……企业争相扩大算力规模，市场也愿意为宏大的增长蓝图买单。 但随着融资环境收紧，市场开始重新审视还留在场上的AI玩家，现金流与持续融资能力成为了核心拷问点。 正如马斯克最新警告的：AI数据中心债务危机已经到来。 他表示，如果连Meta这样拥有大量广告现金流的公司都面临债务融资压力，那么对于既没有投资级信用评级、又缺乏其他主要收入来源的企业，融资前景将更加严峻。 可以说，AI正迎来自己的“达尔文时刻”——只有那些撑过当前困境的企业，才能进入到下一轮的厮杀。 Nscale的困境和SpaceX的高歌猛进 AI行业中，不同企业获得资金的能力正在迅速拉开差距，资金成本、信用评级和现金流质量等因素正在成为新的竞争壁垒。 当地时间12月10日，英国AI云计算公司Nscale宣布，暂停其位于美国西弗吉尼亚州的Monarch数据中心园区建设，原因在于项目融资尚未落实。 该项目原本是Nscale扩大AI基础设施版图的重要支柱，甚至背靠Nscale与Anthropic最高450亿美元的算力服务合同，但收入兑现取决于相应算力设施的交付和服务可用性，没能救得了Monarch项目的建设进度。 暂停建设只是Nscale面临的困境之一。该公司还取消了价值16.5亿美元的AI软件平台Anyscale收购计划",
+    "publishedAt": "2026-12-12",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news--1797064093000",
+    "title": "从资本造梦到泡沫退潮，低空经济开始重新算账",
+    "link": "https://www.tmtpost.com/8238121.html",
+    "summary": "对于这个行业而言，泡沫退去并不是想象力的终结，而是产业真正开始接受市场检验的起点。",
+    "publishedAt": "2026-12-12",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
     "id": "news-the-download-ai-8217-s-ivf-gamble-and-nvidia-8217-s-anti-smu-1796994600000",
     "title": "The Download: AI&#8217;s IVF gamble and Nvidia&#8217;s anti-smuggling plan",
     "link": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
@@ -14,10 +94,168 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-re-1796974880000",
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "id": "news-spacex-is-building-a-64-foot-wall-around-its-data-center-wil-1797022625000",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "publishedAt": "2026-12-11",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-week-in-review-eeo-1-not-reasonable-for-title-vii-enforcemen-1797022920000",
+    "title": "Week in review: EEO-1 ‘not reasonable’ for Title VII enforcement",
+    "link": "https://www.hrdive.com/news/week-in-review-eeo-1-not-reasonable-for-title-vii-enforcement/877121/",
+    "summary": "We&rsquo;re rounding up last week&rsquo;s stories, including the percentage of front-line workers who said artificial intelligence tools made them feel burned out.",
+    "publishedAt": "2026-12-11",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-ai-24-1-1-1796997228000",
+    "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+    "link": "https://www.qbitai.com/2026/12/516571.html",
+    "summary": "SenseNova Realita",
+    "publishedAt": "2026-12-11",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1797064546000",
+    "title": " 商业航天热，在珠海航展有了直观体现 ",
+    "link": "https://www.huxiu.com/article/4912983.html?f=rss",
+    "summary": "本文来自微信公众号： 甲子光年 ，作者：张麟，编辑：刘景丰，原文标题：《商业航天热，在珠海航展有了直观体现｜甲子光年》 看不见的地方更值得关注。 12月的珠海，阴天下雨，天气闷热，很多飞行表演被迫中断，但即便如此，观众们依然热情。 2026年12月7日~13日，第十六届珠海航展（中国国际航空航天博览会）在珠海举办。任何一届航展上，飞行表演都是最吸引人们注意的活动，但对参展商来说，他们更在乎有没有潜在客户与合作伙伴在自己的展位前停留。 就参展商的数量和占地面积来看，本届航展规模非常大，45万平方米的展览空间汇集了47个国家和地区的1022家企业，境外展商比上届翻了一倍。这其中既有让人兴奋的军用装备，也有商用航天和低空经济等民用领域的大量产品。 尤其是商业航天产业，今年第一次以独立成片的方式出现在展馆动线中。过去商业火箭和卫星公司大多散落在省市展团的格子里，蹭一块展板、摆一个缩比模型，不仔细寻找的话普通观众甚至很容易将这些公司忽略。 然而今年展馆里，火箭企业带来的主力展品几乎都是可重复使用型号，这些火箭的首飞时间表集中压在2026年底至2027年；此外，卫星企业也从过去主打通信、遥感变成今年炙手可热的太空算力和自主智能；当然也有一些服务商，卖的是太空交通管理和在轨保险。 eVTOL同样有明显的变化：大客舱、长航程、混动系统的设计开始成为主流，之前那种一块电池、飞二三十公里的小飞机，退到",
+    "publishedAt": "2026-12-12",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1797058135000",
+    "title": "被挤压的中腰部茶饮：坚守已是胜利",
+    "link": "https://www.tmtpost.com/8237946.html",
+    "summary": "坚持定位、控制规模，也是一种选择。",
+    "publishedAt": "2026-12-12",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-four-not-quite-breakthroughs-that-will-shape-2027-1796983200000",
+    "title": "Four not-quite-breakthroughs that will shape 2027",
+    "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+    "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will&#8230;",
+    "publishedAt": "2026-12-11",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-1797014140000",
+    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+    "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+    "publishedAt": "2026-12-11",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-healthcare-costs-are-expected-to-become-more-volatile-in-202-1797022920000",
+    "title": "Healthcare costs are expected to become more volatile in 2027",
+    "link": "https://www.hrdive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/877107/",
+    "summary": "Employers may need to reassess how they manage their benefits in order to provide plans that meet employees&rsquo; needs while offering some measure of affordability.",
+    "publishedAt": "2026-12-11",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce"
+    ]
+  },
+  {
+    "id": "news-minimax-mim-1796986779000",
+    "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+    "link": "https://www.qbitai.com/2026/12/516558.html",
+    "summary": "“部分前沿研究能力超出预期”",
+    "publishedAt": "2026-12-11",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1797063000000",
+    "title": " 张雪对手宣布破产 ",
+    "link": "https://www.huxiu.com/article/4912980.html?f=rss",
+    "summary": "本文来自微信公众号： 投资界 ，作者：吴琼，头图来自：AI生成 时代的浪潮从不会为任何人停留。 本周，哈雷戴维森旗下电动摩托车公司LiveWire宣布，正式申请破产保护，并计划出售几乎全部资产。没想到，这家顶着百年哈雷的光环、被寄予厚望的电动摩托车黑马最终走向破产命运。 正值此刻，一位摩托车新星冉冉崛起&mdash;&mdash;随着年初在世界级赛事中一战成名，张雪机车成为年度现象级的名字。不久前，张雪机车正式动工建设首座自有工厂，旗下产品开始发往西班牙、法国、英国、波兰等海外市场。 值得一提的是，张雪机车将在明年上市首款电摩。在此之前，竞争对手却率先倒下。命运交错间，一场残酷的产业更迭上演。 背靠机车鼻祖：四年前，风光上市敲钟 机车圈对于哈雷并不陌生。 将时间拨回1903年，美国密尔沃基的两个年轻人&mdash;&mdash;威廉&middot;哈雷和阿瑟&middot;戴维森&mdash;&mdash;在一间小木屋里组装出第一台摩托车。这便是哈雷戴维森的雏形，一个摩托车工业传奇由此拉开序幕。 从一开始，哈雷就上演&ldquo;速度与激情&rdquo;。1906年，公司搬出了小木棚，在后来的Juneau大道建立第一间工厂。此后，随着经销网络铺开和产能扩张，这个密尔沃基小作坊逐渐成长为美国最具代表性的摩托车制造商之一。 那些年里，哈雷经历过资金短缺、技术难题、市场冷遇，但最终在重重",
+    "publishedAt": "2026-12-12",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news--1797058131000",
+    "title": "当字节开始为故事下注",
+    "link": "https://www.tmtpost.com/8238009.html",
+    "summary": "当拍戏的门槛越来越低，另一些成本正在浮出水面。",
+    "publishedAt": "2026-12-12",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-ai-is-infiltrating-ivf-we-don-t-know-if-it-s-actually-helpin-1796983200000",
+    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+    "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+    "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;",
+    "publishedAt": "2026-12-11",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-threads-gets-its-own-version-of-instagram-s-close-friends-1797011113000",
+    "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+    "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+    "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
     "publishedAt": "2026-12-11",
     "source": "TechCrunch",
     "tags": [
@@ -41,11 +279,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-21-ai-300-1796899150000",
-    "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-    "link": "https://www.qbitai.com/2026/12/516410.html",
-    "summary": "激辩Agent时代",
-    "publishedAt": "2026-12-10",
+    "id": "news-ceo-2026-ai-1796978214000",
+    "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+    "link": "https://www.qbitai.com/2026/12/516554.html",
+    "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+    "publishedAt": "2026-12-11",
     "source": "量子位",
     "tags": [
       "china",
@@ -54,11 +292,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796994227000",
-    "title": " 医美不再造“茅” ",
-    "link": "https://www.huxiu.com/article/4912877.html?f=rss",
-    "summary": "本文来自微信公众号： 深蓝观 ，编辑：又一，作者：深蓝观团队 12月11日，爱美客被调出沪深300，降级进入中证500。 这家公司巅峰时市值1722亿元，如今只剩250亿元左右，蒸发超过85%。11月底，股价刚创下上市以来新低。 “医美茅”跌落，跌掉的不只是一家公司的估值，而是一整个行业拿证即躺赢的旧逻辑。 以爱美客的嗨体为例。10年前，嗨体作为国内唯一获批改善颈纹适应症的注射产品，凭借这张独家Ⅲ类证，让爱美客在颈纹修复赛道独占八年。独占的直接结果，是定价权不受竞争约束，嗨体所属溶液类产品毛利率长期稳定在93%以上，爱美客整体毛利率一度超过90%。 彼时，仿制药企受困于集采压力，纷纷考虑转型。创新药投入周期长，而医美兼具高毛利、牌照壁垒、消费属性和现金流快等特点，几乎成了最顺理成章的答案。 后来，一些仿制药企和销售转型企业相继入局，将医美作为转型方向之一。而医美行业本身也发生了变化。 2024年10月，第二张颈纹证获批，爱美客的独家格局被直接打破。此后不到两年，颈纹赛道涌入多家竞争者，2025年嗨体终端价从高峰期的3000元以上跌至部分渠道的数百元，爱美客溶液类注射产品2025年营收约12.65亿元,同比下降27.48%。 中信证券研究预计，上游注册证数量在未来几年仍将快速增加，任一材料都将不再绝对稀缺，且材料间彼此替代性增强。 供给端如此，消费端同样承压。客单价和消费频次下滑，下",
-    "publishedAt": "2026-12-11",
+    "id": "news--1797062438000",
+    "title": " 抖音的续约率，留住客户却不加分 ",
+    "link": "https://www.huxiu.com/article/4912978.html?f=rss",
+    "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中ivan｜泇鸣 12月8日，抖音电商修订了一份关于运营类服务商的规则，给申请结算金额分成能力的服务商加了一道新门槛：过去6个月的T+30续约率，要高于平台当期要求。 消息出来后，大部分研究的说法几乎是一个模子：“平台开始看服务商的持续服务能力”“续约率成了新的入场券”。也有写得更直接的：它衡量的不是服务商能接多少客户，而是客户愿不愿留下来。 这些解读都对，但都漏了一个动作：没人去翻这把尺的分母。抖音在规则原文里把T+30写得清清楚楚。据规则原文，它是“商家解约后30天内再次与服务商达成合作”的比例。分母是已经解约的商家，分子是回头的人。它量的不是“留下来”，是“走了又回来”。 一把尺要看清四处：它的分母是谁，它旁边有没有更直接的尺，它和规则里别的条款是不是咬合，这道门槛会把谁筛出去。四处翻完，尺子量的是什么，基本就藏不住了。 一、这是今年第二次收紧 先把这次改了什么摆清楚。 抖音电商在12月8日修订的是《【运营类服务商】结算金额分成能力（CPS）管理规则》。CPS是商家按订单结算货款、向服务商支付服务费的一种模式。分成比例由双方约定，在0到80%之间，服务费在商家货款结算后的第15天，自动划到服务商账户。 这次修订动了四处：分成范围、分成方式授权、准入条件、能力关闭条件。对准入的改动最实。新增两条：入驻平台要超过365天，申请当期过去6",
+    "publishedAt": "2026-12-12",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -67,11 +305,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-3-14-1796995358000",
-    "title": "池州国资入主后转型提速，三季度刚扭亏，宝利国际3.14亿入局光模块赛道 | 并购一线",
-    "link": "https://www.tmtpost.com/8237630.html",
-    "summary": "宝利国际的第二曲线就在眼前。",
-    "publishedAt": "2026-12-11",
+    "id": "news-9-gpt-6-3-claude-1797058126000",
+    "title": "视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦",
+    "link": "https://www.tmtpost.com/8238012.html",
+    "summary": "派出子Agent骗过自己，GPT-6.3渲染出的视频已经分不清真假了。",
+    "publishedAt": "2026-12-12",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -81,11 +319,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-four-not-quite-breakthroughs-that-will-shape-2027-1796983200000",
-    "title": "Four not-quite-breakthroughs that will shape 2027",
-    "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-    "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrough Technologies will&#8230;",
-    "publishedAt": "2026-12-11",
+    "id": "news-the-download-an-ai-doomsday-forecast-and-the-end-of-gas-stat-1796908200000",
+    "title": "The Download: An AI doomsday forecast and the end of gas stations",
+    "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;",
+    "publishedAt": "2026-12-10",
     "source": "MIT Technology Review",
     "tags": [
       "ai",
@@ -93,10 +331,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ex-special-forces-founders-raise-24-5m-to-bring-military-tac-1796969580000",
-    "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-    "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-    "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+    "id": "news-spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-c-1797005427000",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
     "publishedAt": "2026-12-11",
     "source": "TechCrunch",
     "tags": [
@@ -120,11 +358,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-1-1796893763000",
-    "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-    "link": "https://www.qbitai.com/2026/12/516403.html",
-    "summary": "奖金和新股票也暂停了",
-    "publishedAt": "2026-12-10",
+    "id": "news-ai-pc-1796977906000",
+    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+    "link": "https://www.qbitai.com/2026/12/516549.html",
+    "summary": "攻坚整机推理、端云协同与内生安全三道关",
+    "publishedAt": "2026-12-11",
     "source": "量子位",
     "tags": [
       "china",
@@ -133,11 +371,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796994005000",
-    "title": " 无目的地旅游，国产邮轮的「花式自救」 ",
-    "link": "https://www.huxiu.com/article/4912874.html?f=rss",
-    "summary": "本文来自微信公众号： 旅经BOT ，作者：柴康，编辑：Eric，原文标题：《无目的地旅游，国产邮轮的「花式自救」》 周五傍晚登上邮轮，在公海巡游两晚，周日准时回到出发的码头，没有打卡景点，也没有免税购物。 这种看似「白跑一趟」的旅行，正在成为邮轮公司们抢夺周末旅游的新产品。 12月11日，上海的「爱达·魔都号」和天津的「理想」号均计划开启新一轮无目的地海上游。周五出发、周日返回，三天两晚，全程不靠泊境外港口。 据上海市交通委透露，2027年将全面加密此类航次，推动其从试点转入常态化运营，上海本月三个航次的整体售票率已超过70%，正成为都市中产周末度假的新选项。 而在这一新产品的背后，站着的是一群在变局中承受经营重压、不得不向内寻找自救出路的邮轮运营商。 风浪骤起 「船家」被迫自救 国内邮轮旅游市场，起步自2006年，形成以上海、天津、广州等沿海港口为支点的运营网络。 经过疫情期间的停航与此后的复航，市场客流仍处于恢复阶段。 去年，我国邮轮旅客运输量达到130.1万人次，同比增长25.7%。其中，日韩短途航线一直是热门选择。 地理位置较近，邮轮可以在几天之内串联多个港口，将境外观光、住宿、餐饮和娱乐打包销售，既是消费者时间和预算可控的出境游选择，也为船公司提供了组织航线、吸引客源的便利。 然而，去年11月起，外交部连续发布的「避免前往日本」的提醒内容，国内赴日旅游人数骤减；据日本政府",
-    "publishedAt": "2026-12-11",
+    "id": "news--1797060945000",
+    "title": " 想不起扔在哪的机械硬盘 还有大批人在狂买 ",
+    "link": "https://www.huxiu.com/article/4912976.html?f=rss",
+    "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白，原文标题：《想不起扔在哪的机械硬盘 还有大批人在狂买》 2026年成批采购机械硬盘的大买家集中在数据中心，主要买大容量近线盘。按研究机构最新的全球估计，第三季度机械硬盘出货台数同比多了约6%，出货盘的标称总容量多了约22%。新电脑装系统通常会选固态盘，机房还在为长期要留的资料添盘。备份和媒体素材原本就得留，做模型和生成内容的公司又开始为日后会再取用的数据加购存储。有些云厂商已经给未来几年的扩容预留了供货。 场景示意。 今年一季度，云存储服务商Backblaze在机房新装了10,220块硬盘，其中超过9,400块的容量在20 TB及以上。这家公司通常通过融资租赁取得硬盘和其他机房设备。到年中，两款分别服役将近九年和八年的4 TB和8 TB旧盘退出了机房，20 TB及以上的盘在其统计的盘群中已超过四分之一。近线盘接在机房的存储系统上。拿备份来说，客户可能几个月都没打开过，到要找回旧文件的时候，服务商还得能直接读出来。 截至12月7日，可查的最新全球出货数据是第三季度的。据摩根大通转引日本市场研究机构TSR的估计，当季全球出货约3360万块机械硬盘，其中近线盘约1940万块，接近六成。卖出去的盘标称容量加起来有528 EB，平均单盘容量比上年同期高约15%。存储行业分析师托马斯·科夫林的跟踪也显示，前三季度的全球出货容量一季高过一季，合计",
+    "publishedAt": "2026-12-12",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -146,246 +384,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1796994849000",
-    "title": "告别规模安慰，出行市场进入盈利验证期",
-    "link": "https://www.tmtpost.com/8237674.html",
-    "summary": "2026年出行行业并没有变坏，只是回到了更真实的经营环境。",
-    "publishedAt": "2026-12-11",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-ai-is-infiltrating-ivf-we-don-t-know-if-it-s-actually-helpin-1796983200000",
-    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-    "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-    "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid&#8230;",
-    "publishedAt": "2026-12-11",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-nvidia-8217-s-stock-gives-back-its-huang-bump-entirely-1796950542000",
-    "title": "Nvidia&#8217;s stock gives back its Huang bump entirely",
-    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-    "publishedAt": "2026-12-11",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-the-pregnant-workers-fairness-act-may-be-headed-to-the-supre-1796938560000",
-    "title": "The Pregnant Workers Fairness Act may be headed to the Supreme Court",
-    "link": "https://www.hrdive.com/news/pregnant-workers-fairness-act-5th-circuit-supreme-court/876982/",
-    "summary": "A 5th Circuit decision finding the proxy-voting method of the bill&rsquo;s passage unconstitutional has thrown its future into question.",
-    "publishedAt": "2026-12-10",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-gpt-6-astra-fable-5-2-1796892879000",
-    "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-    "link": "https://www.qbitai.com/2026/12/516393.html",
-    "summary": "触觉训练数据暴涨近10倍",
-    "publishedAt": "2026-12-10",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1796993803000",
-    "title": " 冷车市里的安徽暗流 ",
-    "link": "https://www.huxiu.com/article/4912875.html?f=rss",
-    "summary": "本文来自微信公众号： 经观感知 ，作者：DongX 12月10日，安徽汽车接连亮出两张新牌。 一张指向本土协作。在整车市场同场竞争的蔚来、奇瑞和江淮，准备共同出现在一家新公司的股东名单上，合作范围涉及纯电动车技术研发、供应链管理、工业软件等业务。 另一张伸向国际豪华汽车市场。同一天，斯特兰蒂斯（Stellantis）集团发布玛莎拉蒂全新增长战略，披露与江淮汽车、鸿蒙智行及引望的合作安排，尊界也进入了这家意大利豪华品牌的新产品规划。 江淮出现在了两项合作之中。它一边与省内车企筹划共同研发和产业服务，一边携手中国科技企业、意大利豪华品牌，参与新产品的开发与制造。以江淮、奇瑞和蔚来为代表的安徽车企，正通过越来越密集的合作，扩大各自的业务边界。 密集合作的背后，是安徽逐渐形成的产业规模。据11月21日安徽省新兴产业推介会上披露的数据，今年1—10月，安徽汽车产量302.8万辆，其中新能源汽车174.7万辆；全省集聚7家整车企业、规上零部件企业3600余家。 当工厂、供应商和研发资源逐渐聚集，如何让这些能力在更多企业、更多市场中发挥作用，成为安徽汽车接下来的重要课题。近期接连出现的合作，给出了几种不同的尝试。 本土车企联手 12月10日，上海市市场监督管理局公示“奇瑞汽车股份有限公司与蔚来控股有限公司等经营者新设合营企业案”。根据公示附件，相关方已签署合资协议，拟在中国境内新设合营企业。 交",
-    "publishedAt": "2026-12-11",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-pane-ipo-2027-1796990895000",
-    "title": "全季大观落地一周年；PANE获红杉中国与真格基金投资；坦博尔冲刺港股IPO；雅戈尔集团举办2027品牌发布会｜消研所周报",
-    "link": "https://www.tmtpost.com/8237589.html",
-    "summary": "橘朵携手明星化妆师金鹤龙共创「灵巧」彩妆系列；欧莱雅“一代耀一代”科技女生赋能计划全年成果亮相科学之夜。",
-    "publishedAt": "2026-12-11",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-the-download-an-ai-doomsday-forecast-and-the-end-of-gas-stat-1796908200000",
-    "title": "The Download: An AI doomsday forecast and the end of gas stations",
-    "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;",
-    "publishedAt": "2026-12-10",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-it-shouldn-8217-t-be-this-easy-to-launch-an-online-smear-cam-1796944116000",
-    "title": "It shouldn&#8217;t be this easy to launch an online smear campaign",
-    "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-    "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
-    "publishedAt": "2026-12-10",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-senate-releases-year-end-health-package-1796920440000",
-    "title": "Senate releases year-end health package",
-    "link": "https://www.hrdive.com/news/senate-releases-year-end-health-package/876935/",
-    "summary": "The Senate&rsquo;s multi-trillion-dollar legislation&nbsp;includes a potpourri of reforms to price transparency, prior authorizations and more.",
-    "publishedAt": "2026-12-10",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce"
-    ]
-  },
-  {
-    "id": "news-17-if-2027-1796887425000",
-    "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-    "link": "https://www.qbitai.com/2026/12/516330.html",
-    "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
-    "publishedAt": "2026-12-10",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-app-1796993586000",
-    "title": " 涨价与失速，音乐App 的中场战事 ",
-    "link": "https://www.huxiu.com/article/4912873.html?f=rss",
-    "summary": "本文来自微信公众号： 版面之外 ，作者：画画，原文标题：《涨价与失速，音乐 App 的中场战事》 很长一段时间，用户打开一款音乐App，目的只有一个：找到自己想听的那首歌。 对音乐平台来说，这件事也曾经很简单，足够多的歌，就是留下用户的筹码。 为了抢下听众，平台之间曾展开版权争夺，2018年腾讯音乐以5.7亿元拿下周杰伦三年独家版权，就是最典型的投入。这笔钱买的不只是一批歌曲，也是一批愿意为了周杰伦打开QQ音乐的用户。 如今，腾讯音乐拥有超过2.6亿首曲库，但近期第三方测算显示其在线音乐月活两年累计减少约6400万。歌还在，会员体系也越来越厚，但听众却没有因此留下来。 音乐平台曾经最重要的资产，为什么开始留不住人了？ 一、曲库，曾经就是护城河 腾讯音乐和网易云音乐的版权壁垒，形成于2015年前后。 2015年7月，国家版权局发布《关于责令网络音乐服务商停止未经授权传播音乐作品的通知》，要求各大平台下架未经授权的歌曲。 这项政策让网络音乐市场加快了正版化，也基本结束了数字音乐的免费盗版时代。但行业很快被推进了一场拼版权、拼预算的军备竞赛。 腾讯先后整合QQ音乐、酷狗音乐和酷我音乐，并拿下环球、华纳、索尼等唱片公司的重要版权资源。2016年，腾讯音乐与中国音乐集团合并，进一步扩大了曲库优势，独家曲库资源占比超过80%。网易云音乐则通过采购和转授权合作，努力补齐内容资源。 周杰伦是这场版",
-    "publishedAt": "2026-12-11",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-2027-1796990466000",
-    "title": "系好安全带：年末震荡，或为股市2027平稳行情铺路",
-    "link": "https://www.tmtpost.com/8237621.html",
-    "summary": "随着怪异、艰难又令人困惑的2026年磕磕绊绊地接近尾声，投资者不该指望2027年会更轻松——但只要投资者能挺过波动，股票仍然还有很大的上涨空间。",
-    "publishedAt": "2026-12-11",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-the-ev-transition-is-coming-what-happens-to-gas-stations-1796900400000",
-    "title": "The EV transition is coming. What happens to gas stations?",
-    "link": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-    "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’ll probably be&#8230;",
-    "publishedAt": "2026-12-10",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-strictlyvc-s-going-to-the-googleplex-join-astro-teller-and-g-1796943396000",
-    "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-    "link": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
-    "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
-    "publishedAt": "2026-12-10",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-us-measles-cases-are-at-a-35-year-high-here-s-what-employers-1796920440000",
-    "title": "US measles cases are at a 35-year high. Here’s what employers should know.",
-    "link": "https://www.hrdive.com/news/us-measles-cases-35-year-high-what-employers-should-know/876947/",
-    "summary": "The nation recently lost its measles elimination status, which is a reminder to revisit workplace protocols to prepare for the possibility of disease outbreaks.",
-    "publishedAt": "2026-12-10",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce"
-    ]
-  },
-  {
-    "id": "news-omai-vlx-x1-ai-1796886613000",
-    "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-    "link": "https://www.qbitai.com/2026/12/516326.html",
-    "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
-    "publishedAt": "2026-12-10",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-12-1796993180000",
-    "title": " 12元一份的现炒，前置仓们图什么？ ",
-    "link": "https://www.huxiu.com/article/4912872.html?f=rss",
-    "summary": "本文来自微信公众号： 灵兽 ，作者：十里 前置仓厨房更可能成为极少数高密度城市的防守型配套，而不是一套可以推广开的新模型。 最近有两件事，值得放在一起看。 一件是山姆卖起了9.9元的茉莉鲜乳茶。中产会员超市把茶饮价格压到街边奶茶店的水平，但只在深圳、广州、上海三地门店有售。 另一件是小象超市做起了现制餐饮。小象厨房近日在北京朝阳、昌平一带小范围试点，一荤一素配米饭最低售价12元，满20元起送。卖的是家常小炒、冒菜烫捞，也有包子豆浆和自营咖啡。 两者路径不同，试探的却是同一件事，伸向现制餐饮外卖，以寻找新的增量。 1 前置仓卖饭 小象厨房目前处于试点业务，把小象超市App的定位切到北京昌平，首页会多出一个入口：小象厨房。 点进去，早上卖包子、豆浆，中午和晚上卖家常小炒、冒菜烫捞，也有汉堡和披萨，再加上自营的咖啡和茶饮，可选商品约400款。最便宜的一荤一素配米饭12元，满20元起送，比小象超市39元的起送门槛低了近一半。 一荤一素12元，现做现卖，小象厨房要接的显然是外卖午餐的订单，不是超市卖生鲜的订单。要接外卖午餐，小象不是临时起意。 据梳理，小象超市2026年1月在北京部分区域试点现磨咖啡，3月和6月陆续上线现烤烘焙、现榨果蔬汁和鲜果酸奶杯，12月推出小象厨房。 咖啡、烘焙、果蔬汁先后做起来，小象也就陆续具备了做饮品、烘焙和即食食品的能力。到了厨房这一步，这些业务被放进同一个仓，除",
-    "publishedAt": "2026-12-11",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-alphabet-9-2027-1796990451000",
-    "title": "Alphabet及另外9只，是我们看好的2027年标的",
-    "link": "https://www.tmtpost.com/8237619.html",
-    "summary": "Barron's 2026年的选股通过避开围绕AI的风波，实现了跑赢市场的收益。我们新一批的选股同样具备很强的抗冲击能力。",
-    "publishedAt": "2026-12-11",
+    "id": "news-bat-1797058122000",
+    "title": "百度，成了BAT里最后一个给老板送礼的",
+    "link": "https://www.tmtpost.com/8237990.html",
+    "summary": "AI还没赚明白？先给老板意思一下。",
+    "publishedAt": "2026-12-12",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -788,6 +791,42 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1138866",
+    "title": "Account Executive, Retail",
+    "company": "SentiLink",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk",
+      "Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process",
+      "The problems we work on are challenging, and solving them takes deep domain expertise, rig"
+    ],
+    "skills": [],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-account-executive-retail-sentilink-1138866",
+    "postedAt": "2026-12-11",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138855",
+    "title": "Study Start Up and Regulatory Affairs Specialist/Senior SSU & RA Specialist role- Europe",
+    "company": "Ergomed",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Company Description Medicine moves forward here",
+      "So willÂ you.Â ErgomedÂ is a specialist clinical research organization focused on rareÂ diseaseÂ and select oncology indications",
+      "We focus on the most complexÂ trials,Â the studies where experience, judgement, and rigorous operational accountability m"
+    ],
+    "skills": [
+      "GCP"
+    ],
+    "location": "UK Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-study-start-up-and-regulatory-affairs-specialist-senior-ssu-ra-specialist-role-europe-ergomed-1138855",
+    "postedAt": "2026-12-10",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1138849",
     "title": "Manager Study Start Up and Regulatory Affairs",
     "company": "Ergomed",
@@ -962,47 +1001,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-program-manager-enterprise-technology-ai-gitlab-1138738",
     "postedAt": "2026-12-08",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138719",
-    "title": "AI Incubation & Platform Specialist",
-    "company": "Snowflake",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "At Snowflake, we are powering the era of the agentic enterprise",
-      "To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work",
-      "You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collabora"
-    ],
-    "skills": [
-      "Agent"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-ai-incubation-platform-specialist-snowflake-1138719",
-    "postedAt": "2026-12-07",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138703",
-    "title": "Sr. Product Manager - AI Builder",
-    "company": "Intermedia",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Are you passionate about using the power of communication data to build intelligent, intuitive AI experiences",
-      "Do you thrive on owning a product area – from discovering what customers need to shipping it with your engineering team",
-      "If so, Intermedia’s AI &amp; Data Product Management team is seeking"
-    ],
-    "skills": [
-      "LLM",
-      "RAG",
-      "Agent"
-    ],
-    "location": "Europe",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
-    "postedAt": "2026-12-07",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-11T13:30:44.652Z';
+export const dataFetchedAt = '2026-12-12T09:08:13.172Z';
