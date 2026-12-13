@@ -14,11 +14,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-brooklyn-s-pioneer-works-says-it-s-deeply-sorry-for-hosting--1797113444000",
-    "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-    "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-    "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-    "publishedAt": "2026-12-12",
+    "id": "news-the-best-apps-to-make-new-friends-right-now-1797192000000",
+    "title": "The best apps to make new friends right now",
+    "link": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+    "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+    "publishedAt": "2026-12-13",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -41,11 +41,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-qwen-svg-coding-1797058270000",
-    "title": "Qwen-SVG离大谱，连声音都能Coding了",
-    "link": "https://www.qbitai.com/2026/12/516721.html",
-    "summary": "纯代码Coding出有声视频",
-    "publishedAt": "2026-12-12",
+    "id": "news-2026-ai-1797172854000",
+    "title": "2026年度AI十大趋势发布｜量子位智库",
+    "link": "https://www.qbitai.com/2026/12/516918.html",
+    "summary": "如何组织智能成为关键命题",
+    "publishedAt": "2026-12-13",
     "source": "量子位",
     "tags": [
       "china",
@@ -54,10 +54,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797133137000",
-    "title": " 万亿营收是诱饵，三件事才是正文：华为董事长徐直军致辞解读 ",
-    "link": "https://www.huxiu.com/article/4913099.html?f=rss",
-    "summary": "本文来自微信公众号： ICT解读者 ，作者：ICT解读者 老解，原文标题：《万亿营收是诱饵，三件事才是正文——华为董事长徐直军致辞解读》 12月11日，华为心声社区挂出轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞，电邮讲话【2026】085号。 万亿、百万、10倍增长，三个数字摆得漂亮，很容易被当成一篇报喜稿；但换个角度就明白了：台下坐的不是股民，也不是媒体，是华为的供应商。 对这批人报喜没用，他们需要的只是一句回答：还值不值得跟着华为干。 一、台面上先摆出两个数字 第一个是华为营收“规模有望突破历史最高值，超过万亿人民币”。 华为2020年冲到8914亿的峰值后被摁下去，从2021年开始借助国内5G、鸿蒙智行等增量逐年攀升，但到2025年还回到8809亿的水平；2026年上半年4678.19亿、同比增9.55%，全年达到万亿营收的话，下半年要做到5300多亿，同比要实现17.3%的增长，比上半年9.55%的增速再翻近一倍。 下半年是公司收入确认的重头，只要华为算力与昇腾的交付在四季度集中确认，终端和海外5G不掉链子，这道坎今年大概率迈得过去，所以徐直军在致辞中用的是“有望”，没说“已经”。 台面上没摆的是另一半。 华为2026年半年报显示，归母净利润234.28亿、同比降36.77%，研发费用1213.82亿、占营收25.94%，营业成本涨12.39%、跑得比营收快",
+    "id": "news--1797178161000",
+    "title": " 秦朔：有好客户，才有好经济 ",
+    "link": "https://www.huxiu.com/article/4913174.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：秦朔，原文标题：《秦朔：有好客户，才有好经济 || 大视野》 中国经济规模很大，增速虽有下行，在全球看仍属较快。但为什么很多企业都觉得难？ 一个重要原因是内卷。12月9日至10日举行的中央经济工作会议提出，深入整治“内卷式”竞争，有效解决大企业拖欠中小企业账款问题。这已是中央经济工作会议连续第三年提出整治“内卷式”竞争。 “内卷式”竞争的恶果之一，是对供应商的压榨。在不少行业，大型企业之间习惯“卷价格”，压力则传导给中小供应商——不仅供货价格年年降，还“搞猫腻、玩花样”“卷账期”，挤占供应商的现金流。 政府已经采取了很多措施，国务院办公厅今年专门印发了《关于加强中小企业回款难问题治理有关工作的通知》，有成效，但沉疴要除，尚需时日。 11月我在耶鲁大学管理学院参加“耶鲁创新学者”项目期间，和几位在制造业做供应商的同学有不少交流，基本都是国家级或省级专精特新小巨人企业。他们不约而同谈到了“好客户与不好的客户”的问题。 ｜摄影古衡 他们接谁的订单，把产品交付给谁，向谁收款，谁就是他们的客户。他们的命，很大程度上就维系在客户那里。 通过交流，我想到了一个命题：有好客户，才有好经济；没有好客户，难有好经济。中国不缺能让供应商走量的大客户，但缺能让供应商踏踏实实、稳稳当当赚钱的好客户。 而中国经济要实现高质量发展，太需要好客户来带动了。 什么是好客户？",
     "publishedAt": "2026-12-13",
     "source": "虎嗅",
     "tags": [
@@ -67,10 +67,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797132259000",
-    "title": "张忠谋：在潮汐退去前上岸",
-    "link": "https://www.tmtpost.com/8238575.html",
-    "summary": "当新的风浪在外界涌起时，这位在潮水转向之前完成交棒的创始人，只是站在岸边，平静地看着这一切。",
+    "id": "news-2027-1797156055000",
+    "title": "等等党2027也下不去手买手机电脑了",
+    "link": "https://www.tmtpost.com/8238730.html",
+    "summary": "存储成本推高手机和电脑价格，2027年部分零件或会回落，但整机未必回到旧价；等价格的消费者，还要面对配置、供货与换机成本。",
     "publishedAt": "2026-12-13",
     "source": "钛媒体",
     "tags": [
@@ -93,11 +93,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-google-may-have-paused-its-work-with-data-labeling-startup-m-1797108656000",
-    "title": "Google may have paused its work with data labeling startup Mercor",
-    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-    "publishedAt": "2026-12-12",
+    "id": "news-claude-users-biggest-request-is-ai-safety-1797190397000",
+    "title": "Claude users’ biggest request is AI safety",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "publishedAt": "2026-12-13",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -120,11 +120,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-meet2027-1797049303000",
-    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-    "link": "https://www.qbitai.com/2026/12/516713.html",
-    "summary": "机器人必须及时应对变化",
-    "publishedAt": "2026-12-12",
+    "id": "news-meet2027-1797172532000",
+    "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+    "link": "https://www.qbitai.com/2026/12/516805.html",
+    "summary": "量子计算将以“双指数规律”增长",
+    "publishedAt": "2026-12-13",
     "source": "量子位",
     "tags": [
       "china",
@@ -133,10 +133,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-chinese-lives-matter-1797132673000",
-    "title": " 华人命也是命，Chinese Lives Matter ",
-    "link": "https://www.huxiu.com/article/4913088.html?f=rss",
-    "summary": "本文来自微信公众号： 阜成门六号院 ，作者：BJ王明远，题图来自：视觉中国 美国的亚裔是&ldquo;模范公民&rdquo;，但是也是小绵羊。根据美国人口调查局的数据，2024年亚裔总数为2080万，占总人口的6.5%，而含有亚洲血统总人数为2588万，占总人口的7.3%。 根据同一份调查，亚裔家庭收入中位数为12.63万美元，位居各族裔首位，全美家庭为8.74万美元，而非洲裔家庭仅为5.99万美元。 根据美国司法部2024年的统计，该年全国逮捕了10520名杀人犯，其中白人4110人、黑人6100人，而亚裔仅为160人；该年全国暴力犯罪罪犯400640人，其中白人208590人，黑人175720人，亚裔只有9140人。亚裔每10万人的暴力犯罪率在美国，只有白人的16%或黑人的7%左右，是美国最勤劳、最守法的族裔。 （美国司法部Arrests by offense， race， and age。https://ojjdp.ojp.gov/statistical-briefing-book/crime/faqs/ucr_table_2） （最下方的那条线是亚裔犯罪率，远远低于美国社会平均水平） 但是亚裔的温良恭俭让并未获得好报，反倒越来越被当作软柿子捏。在教育和工作机会平等上，被赤裸裸歧视，美国名校录取中对亚裔最不平等；社会地位较高的工作，亚裔入行门槛也高于其他族裔，并且很容易遇到职",
+    "id": "news--1797177744000",
+    "title": " 为什么国外的中餐厨师都是广东人？ ",
+    "link": "https://www.huxiu.com/article/4913173.html?f=rss",
+    "summary": "本文来自微信公众号： 食味艺文志 ，作者：魏水华 其实不止。 海外的中餐厨师，有三股截然不同的势力：广东帮、福建帮和温州帮。 简单总结，温州人、青田人很多以“房东”的形象出现，兼具贸易商、掮客、小餐馆老板和厨师的多重角色； 福建人依靠宗族抱团，从事餐饮的标准化与在地化改造。中国人看不懂的海外中式连锁快餐，甚至很多日本、韩国料理，背后都是福建人的手艺； 广东人则依靠粤菜老手艺和厨师行业帮会，在北美为代表的英语世界里，占据了中餐的高端地标。 海外的中餐厨师不止广东人，但符合中国人印象的中国菜、中餐大厨的形象，大多是广东人。大多数情况下，广东厨师在烹饪技术上也确实最能打。 01. 广东人是最早把饭摊子铺出国门的。 今天流行的商业模式叫中餐出海，而当年，叫走投无路找活路。 北美中餐的源头，可追溯的最早文献记载的是1849年7月旧金山开张的“广东餐室”。这是早期华工沿着铁路和矿区讨生活的副产品，与“旧金山”这个华语名字有着一样的渊源。 而至今仍在营业的美国最老中餐馆，则是蒙大拿州比尤特市的“北京面馆”。它创立于1911年，由广东江门移民谭氏家族创办，如今已经是第五代人掌勺。 是的，前些天在纽约去世的厨师梁杰财，也是江门人。 20世纪初，白人社会排华情绪高涨，甚至立法禁止白人女性进中餐馆工作的年代，广东移民成群结队来到北美唐人街，他们开设所谓的洗衣店加杂碎馆（Chop Suey），以重油、重糖",
     "publishedAt": "2026-12-13",
     "source": "虎嗅",
     "tags": [
@@ -146,10 +146,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-tob-1797131862000",
-    "title": "时空智能带火了卫星互联网，但安全仍是挑战丨ToB产业观察",
-    "link": "https://www.tmtpost.com/8238176.html",
-    "summary": "未来5~10年，当低空经济市场规模才从1.5万亿元扩张到3.5万亿元的时候，决定这张网能否真正好用的，并不是卫星的数量，而是安全可靠运营的能力。",
+    "id": "news-20min-gpt-6-3-1797155812000",
+    "title": "20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了",
+    "link": "https://www.tmtpost.com/8238721.html",
+    "summary": "GPT-6.3 Astra实测对账：能力达标，成本优势突出",
     "publishedAt": "2026-12-13",
     "source": "钛媒体",
     "tags": [
@@ -172,11 +172,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-done-obsessing-over-spotify-wrapped-meet-the-copycats-1797105600000",
-    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-    "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-    "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-    "publishedAt": "2026-12-12",
+    "id": "news-the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-it-1797187594000",
+    "title": "The quiet DC outfit that helped crack open Megaspeed says it&#8217;s &#8216;just the tip of the iceberg&#8217;",
+    "link": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+    "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+    "publishedAt": "2026-12-13",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -198,11 +198,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797043940000",
-    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-    "link": "https://www.qbitai.com/2026/12/516705.html",
-    "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-    "publishedAt": "2026-12-12",
+    "id": "news-3-meet2027-1797144773000",
+    "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+    "link": "https://www.qbitai.com/2026/12/516849.html",
+    "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+    "publishedAt": "2026-12-13",
     "source": "量子位",
     "tags": [
       "china",
@@ -211,23 +211,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-18-1000-1797132528000",
-    "title": " “这价格为什么不选苹果”：小米18涨的1000元，消费者买账吗？ ",
-    "link": "https://www.huxiu.com/article/4913097.html?f=rss",
-    "summary": "本文来自微信公众号： 剁椒Spicy ，作者：剁椒团队 5499元起售，顶配7499元，小米数字旗舰的标准版也卖到了过去Pro版的价格。 12月10日晚，小米18售价公布后，数码博主“数码闲聊站”随即在微博发问：“小米18，这价格感觉怎么样？”该条微博很快便收获上千条评论。 在社交平台上，围绕小米18定价的争论随即展开。“这个价格我为什么不选苹果？”“以前没钱想买好手机优先想到小米红米，现在只能往二手去想了”。但也有网友表示，如果16GB+512GB版本能够卖到5999元，叠加国补后或许更有吸引力。 相比上一代4499元的起售价，小米18直接涨价1000元，涨幅超过22%，叠加国补后起售价为4999元。而消费者关注度较高的12GB+512GB版本，官方售价为5799元，叠加首销优惠及国补后，到手价为5299元。 配置方面，小米18也将标准版的硬件规格拉到了新的高度：2nm旗舰处理器、徕卡双2亿像素镜头、7250mAh电池、超级像素屏幕。发布会上，小米集团总裁、手机部总裁卢伟冰将其定义为“标准版Pro”，并喊出了“稳稳用五年”的口号。 有意思的是，尽管网上不乏喊贵的声音，小米18的首销表现却超过了上一代。12月11日，卢伟冰宣布，小米18开售4小时的销量已超过上一代开售28小时的销量，但并未公布具体销售台数。 对于Pro系列销量承压的小米而言，这款迟到近三个月的标准版旗舰，显然承担着",
-    "publishedAt": "2026-12-13",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-openai-gpt-6-3-astra-2026-5-10-deepseek-2-ipo-1797131707000",
-    "title": "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件",
-    "link": "https://www.tmtpost.com/8238548.html",
-    "summary": "（12月7日-12日）华为今年营收有望首次突破万亿元；阿里发布新一代视频大模型HappyWan；字节跳动组织调整，打造以产品技术驱动的职能型组织；马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍；Anthropic首席执行官：黄仁勋、扎克伯格不了解AI的复杂性...",
+    "id": "news--1797155809000",
+    "title": "宗馥莉，正在打一场没有赢家的战争",
+    "link": "https://www.tmtpost.com/8238719.html",
+    "summary": "别到最后，双方终于弄明白了娃哈哈究竟属于谁，却发现消费者已经不属于娃哈哈了。",
     "publishedAt": "2026-12-13",
     "source": "钛媒体",
     "tags": [
@@ -250,11 +237,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-can-rivian-s-adventurous-spirit-survive-the-robotaxi-era-1797098777000",
-    "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-    "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-    "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-    "publishedAt": "2026-12-12",
+    "id": "news-techcrunch-mobility-rivian-s-big-autonomy-bet-is-starting-to-1797181500000",
+    "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+    "link": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+    "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+    "publishedAt": "2026-12-13",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -277,11 +264,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-personal-agent-1797043224000",
-    "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-    "link": "https://www.qbitai.com/2026/12/516677.html",
-    "summary": "把自家生态整闭环了…",
-    "publishedAt": "2026-12-12",
+    "id": "news-openai-e-21-1797143406000",
+    "title": "OpenAI证明π与e代数独立，只用21页",
+    "link": "https://www.qbitai.com/2026/12/516837.html",
+    "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+    "publishedAt": "2026-12-13",
     "source": "量子位",
     "tags": [
       "china",
@@ -290,24 +277,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797132463000",
-    "title": " 连王兴兴都看好的太空算力，究竟谁是这个赛道的隐形冠军？ ",
-    "link": "https://www.huxiu.com/article/4913096.html?f=rss",
-    "summary": "本文来自微信公众号： 潮涌AI ，作者：潮涌AI编辑部 宇树科技创始人王兴兴，近期在国际人工智能开放创新会议上表示，个人非常看好太空算力。 他给出的理由超出算力本身：未来可以把纯粹用于计算的火箭或飞船送向更远处，“人类的肉体也许出不去，但文明可以先一步走向星际”。 一家机器人公司的CEO为太空算力站台，背后却是同一个问题：AI扩张正受到电力、土地和散热约束。 国金证券研报称，北美部分数据中心并网周期可达5年甚至更久。地面扩建变慢，轨道计算便开始被认真测算。 但太空算力真正值得关注的，不是又多了多少宏伟星座，而是它能否改变商业航天的收费方式。 商业航天不缺收入，缺的是持续付费 通信、遥感、整星研制和行业解决方案早已形成商业收入，太空算力并不是商业航天的第一种付费逻辑。 它带来的新可能，是把卫星从一次性交付的设备，变成可以持续调用、按服务计费的基础设施。 需求首先来自卫星自身。 科技日报报道中，之江实验室三体计算星座技术总师李超提到，受星地传输带宽、地面站数量和分布限制，约90%的卫星数据没有传回地面。计算前置后，卫星可以在轨处理原始数据，只把结果传回地面，缓解“拍得到、传不下”的矛盾。 中国航天科技集团宣布，“十五五”期间将围绕“天数天算”“地数天算”“天地同算”推进太空数智基础设施布局。中国信通院2026年9月发布的《太空算力发展前瞻研究报告（2026年）》，则将技术演进划分为单星",
-    "publishedAt": "2026-12-13",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-app-1797130102000",
-    "title": "字节收权：App工厂到了交权的时候",
-    "link": "https://www.tmtpost.com/8237823.html",
-    "summary": "字节跳动正在从“App工厂”走向“AI平台型公司”",
+    "id": "news--1797153660000",
+    "title": "读懂中央经济工作会议|中财大副校长李涛：稳楼市股市，重在建长效机制",
+    "link": "https://www.tmtpost.com/8238747.html",
+    "summary": "读懂中央经济工作会议|中财大副校长李涛：稳楼市股市，重在建长效机制",
     "publishedAt": "2026-12-13",
     "source": "钛媒体",
     "tags": [
@@ -330,18 +303,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-1797098400000",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "publishedAt": "2026-12-12",
+    "id": "news-there-8217-s-more-to-the-ai-viking-slop-that-8217-s-circulat-1797177600000",
+    "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "publishedAt": "2026-12-13",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai",
-      "ai-hr",
-      "strategy"
+      "ai"
     ]
   },
   {
@@ -359,11 +330,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-alphafold-deepmind-1796998367000",
-    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-    "link": "https://www.qbitai.com/2026/12/516661.html",
-    "summary": "两款语音模型，一并放送",
-    "publishedAt": "2026-12-11",
+    "id": "news-124-meet2027-1797134417000",
+    "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 &#124; MEET2027",
+    "link": "https://www.qbitai.com/2026/12/516815.html",
+    "summary": "“AI时代的奈飞正在冉冉升起”",
+    "publishedAt": "2026-12-13",
     "source": "量子位",
     "tags": [
       "china",
@@ -372,24 +343,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797132249000",
-    "title": " 存算一体，全球芯片厂商的路线分野 ",
-    "link": "https://www.huxiu.com/article/4913095.html?f=rss",
-    "summary": "本文来自微信公众号： 半导体产业纵横 ，作者：霄萌 面对芯片的“存储墙”和“功耗墙”，黄仁勋曾说，GPU有70%的时间在等待数据。当计算单元大部分时间都在闲置待命，存储芯片就不能只停留在做一个被动仓库的角色。 改变正在发生。近日业内传出消息，SK海力士正在推进下一代HBM芯片的设计研究，计划在基底芯片（Base Die）中集成部分计算功能。这项调整让HBM在提供高带宽传输的同时，具备了分担部分基础运算的能力，从而协助GPU更专注地处理复杂任务。 这种设计选择的根本动因，在于传统冯·诺依曼架构下计算与存储分离带来的结构性瓶颈。随着AI算力不断提升，数据在两者之间频繁搬运所产生的能耗和延迟，已经很难靠单纯提升存储带宽来抵消。存算一体也因此成为业界绕不开的探索方向。 为了应对数据搬运的瓶颈，全球芯片厂商正在沿不同的融合深度展开探索。截至目前，这些方案大致可以归结为三条路线。SK海力士的这项研究，是这一系列融合探索中的一个最新注脚。 01 路线一：计算单元向存储器靠近 将计算单元部署在存储器附近，通过缩短计算芯片和存储芯片之间的物理距离，从而达到减少数据传输之间的能耗和时间，这就是近存计算（Processing Near Memory，PNM）的核心思路。这条路线在逻辑上最为直接，并没有通过实际改变DRAM存储阵列的工作方式，而是通过逻辑芯片集成、芯片堆叠和先进封装等方式，让计算资源更靠近",
-    "publishedAt": "2026-12-13",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-ai-1797130100000",
-    "title": "被丈母娘疯抢的AI从业者，为什么开始不受大厂待见了？",
-    "link": "https://www.tmtpost.com/8238373.html",
-    "summary": "一个被相亲市场放大的误会",
+    "id": "news-b-1797150611000",
+    "title": "B站被约谈：分发出去的东西，谁负责",
+    "link": "https://www.tmtpost.com/8238412.html",
+    "summary": "未成年人在这里停留的时间越长，社区越值钱，风控的代价就越高。",
     "publishedAt": "2026-12-13",
     "source": "钛媒体",
     "tags": [
@@ -793,6 +750,26 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1138898",
+    "title": "Fraud Intelligence Analyst, AML",
+    "company": "SentiLink",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk",
+      "Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process",
+      "The problems we work on are challenging, and solving them takes deep domain expertise, rig"
+    ],
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898",
+    "postedAt": "2026-12-12",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1138896",
     "title": "Staff Software Engineer, Blockchain",
     "company": "Paxos",
@@ -1011,4 +988,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-13T03:51:39.538Z';
+export const dataFetchedAt = '2026-12-13T20:51:27.069Z';
