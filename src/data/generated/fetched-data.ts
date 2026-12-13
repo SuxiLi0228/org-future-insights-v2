@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-zoox-co-founder-8217-s-newest-project-is-a-shape-shifting-de-1797034281000",
-    "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
-    "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+    "id": "news-brooklyn-s-pioneer-works-says-it-s-deeply-sorry-for-hosting--1797113444000",
+    "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+    "link": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+    "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
     "publishedAt": "2026-12-12",
     "source": "TechCrunch",
     "tags": [
@@ -41,11 +41,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-alphafold-deepmind-1796998367000",
-    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-    "link": "https://www.qbitai.com/2026/12/516661.html",
-    "summary": "两款语音模型，一并放送",
-    "publishedAt": "2026-12-11",
+    "id": "news-qwen-svg-coding-1797058270000",
+    "title": "Qwen-SVG离大谱，连声音都能Coding了",
+    "link": "https://www.qbitai.com/2026/12/516721.html",
+    "summary": "纯代码Coding出有声视频",
+    "publishedAt": "2026-12-12",
     "source": "量子位",
     "tags": [
       "china",
@@ -54,25 +54,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1797064729000",
-    "title": " AI产业，进入“达尔文时刻” ",
-    "link": "https://www.huxiu.com/article/4912985.html?f=rss",
-    "summary": "本文来自微信公众号： 财联社 ，作者：郑远方 过去几年，AI产业经历了一场“军备竞赛”：抢算力、抢内存、抢电力……企业争相扩大算力规模，市场也愿意为宏大的增长蓝图买单。 但随着融资环境收紧，市场开始重新审视还留在场上的AI玩家，现金流与持续融资能力成为了核心拷问点。 正如马斯克最新警告的：AI数据中心债务危机已经到来。 他表示，如果连Meta这样拥有大量广告现金流的公司都面临债务融资压力，那么对于既没有投资级信用评级、又缺乏其他主要收入来源的企业，融资前景将更加严峻。 可以说，AI正迎来自己的“达尔文时刻”——只有那些撑过当前困境的企业，才能进入到下一轮的厮杀。 Nscale的困境和SpaceX的高歌猛进 AI行业中，不同企业获得资金的能力正在迅速拉开差距，资金成本、信用评级和现金流质量等因素正在成为新的竞争壁垒。 当地时间12月10日，英国AI云计算公司Nscale宣布，暂停其位于美国西弗吉尼亚州的Monarch数据中心园区建设，原因在于项目融资尚未落实。 该项目原本是Nscale扩大AI基础设施版图的重要支柱，甚至背靠Nscale与Anthropic最高450亿美元的算力服务合同，但收入兑现取决于相应算力设施的交付和服务可用性，没能救得了Monarch项目的建设进度。 暂停建设只是Nscale面临的困境之一。该公司还取消了价值16.5亿美元的AI软件平台Anyscale收购计划",
-    "publishedAt": "2026-12-12",
+    "id": "news--1797133137000",
+    "title": " 万亿营收是诱饵，三件事才是正文：华为董事长徐直军致辞解读 ",
+    "link": "https://www.huxiu.com/article/4913099.html?f=rss",
+    "summary": "本文来自微信公众号： ICT解读者 ，作者：ICT解读者 老解，原文标题：《万亿营收是诱饵，三件事才是正文——华为董事长徐直军致辞解读》 12月11日，华为心声社区挂出轮值董事长徐直军在“2026全球核心供应伙伴大会”上的致辞，电邮讲话【2026】085号。 万亿、百万、10倍增长，三个数字摆得漂亮，很容易被当成一篇报喜稿；但换个角度就明白了：台下坐的不是股民，也不是媒体，是华为的供应商。 对这批人报喜没用，他们需要的只是一句回答：还值不值得跟着华为干。 一、台面上先摆出两个数字 第一个是华为营收“规模有望突破历史最高值，超过万亿人民币”。 华为2020年冲到8914亿的峰值后被摁下去，从2021年开始借助国内5G、鸿蒙智行等增量逐年攀升，但到2025年还回到8809亿的水平；2026年上半年4678.19亿、同比增9.55%，全年达到万亿营收的话，下半年要做到5300多亿，同比要实现17.3%的增长，比上半年9.55%的增速再翻近一倍。 下半年是公司收入确认的重头，只要华为算力与昇腾的交付在四季度集中确认，终端和海外5G不掉链子，这道坎今年大概率迈得过去，所以徐直军在致辞中用的是“有望”，没说“已经”。 台面上没摆的是另一半。 华为2026年半年报显示，归母净利润234.28亿、同比降36.77%，研发费用1213.82亿、占营收25.94%，营业成本涨12.39%、跑得比营收快",
+    "publishedAt": "2026-12-13",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news--1797064093000",
-    "title": "从资本造梦到泡沫退潮，低空经济开始重新算账",
-    "link": "https://www.tmtpost.com/8238121.html",
-    "summary": "对于这个行业而言，泡沫退去并不是想象力的终结，而是产业真正开始接受市场检验的起点。",
-    "publishedAt": "2026-12-12",
+    "id": "news--1797132259000",
+    "title": "张忠谋：在潮汐退去前上岸",
+    "link": "https://www.tmtpost.com/8238575.html",
+    "summary": "当新的风浪在外界涌起时，这位在潮水转向之前完成交棒的创始人，只是站在岸边，平静地看着这一切。",
+    "publishedAt": "2026-12-13",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -94,11 +93,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-spacex-is-building-a-64-foot-wall-around-its-data-center-wil-1797022625000",
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "publishedAt": "2026-12-11",
+    "id": "news-google-may-have-paused-its-work-with-data-labeling-startup-m-1797108656000",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+    "publishedAt": "2026-12-12",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -121,11 +120,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-24-1-1-1796997228000",
-    "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-    "link": "https://www.qbitai.com/2026/12/516571.html",
-    "summary": "SenseNova Realita",
-    "publishedAt": "2026-12-11",
+    "id": "news-meet2027-1797049303000",
+    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+    "link": "https://www.qbitai.com/2026/12/516713.html",
+    "summary": "机器人必须及时应对变化",
+    "publishedAt": "2026-12-12",
     "source": "量子位",
     "tags": [
       "china",
@@ -134,11 +133,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797064546000",
-    "title": " 商业航天热，在珠海航展有了直观体现 ",
-    "link": "https://www.huxiu.com/article/4912983.html?f=rss",
-    "summary": "本文来自微信公众号： 甲子光年 ，作者：张麟，编辑：刘景丰，原文标题：《商业航天热，在珠海航展有了直观体现｜甲子光年》 看不见的地方更值得关注。 12月的珠海，阴天下雨，天气闷热，很多飞行表演被迫中断，但即便如此，观众们依然热情。 2026年12月7日~13日，第十六届珠海航展（中国国际航空航天博览会）在珠海举办。任何一届航展上，飞行表演都是最吸引人们注意的活动，但对参展商来说，他们更在乎有没有潜在客户与合作伙伴在自己的展位前停留。 就参展商的数量和占地面积来看，本届航展规模非常大，45万平方米的展览空间汇集了47个国家和地区的1022家企业，境外展商比上届翻了一倍。这其中既有让人兴奋的军用装备，也有商用航天和低空经济等民用领域的大量产品。 尤其是商业航天产业，今年第一次以独立成片的方式出现在展馆动线中。过去商业火箭和卫星公司大多散落在省市展团的格子里，蹭一块展板、摆一个缩比模型，不仔细寻找的话普通观众甚至很容易将这些公司忽略。 然而今年展馆里，火箭企业带来的主力展品几乎都是可重复使用型号，这些火箭的首飞时间表集中压在2026年底至2027年；此外，卫星企业也从过去主打通信、遥感变成今年炙手可热的太空算力和自主智能；当然也有一些服务商，卖的是太空交通管理和在轨保险。 eVTOL同样有明显的变化：大客舱、长航程、混动系统的设计开始成为主流，之前那种一块电池、飞二三十公里的小飞机，退到",
-    "publishedAt": "2026-12-12",
+    "id": "news-chinese-lives-matter-1797132673000",
+    "title": " 华人命也是命，Chinese Lives Matter ",
+    "link": "https://www.huxiu.com/article/4913088.html?f=rss",
+    "summary": "本文来自微信公众号： 阜成门六号院 ，作者：BJ王明远，题图来自：视觉中国 美国的亚裔是&ldquo;模范公民&rdquo;，但是也是小绵羊。根据美国人口调查局的数据，2024年亚裔总数为2080万，占总人口的6.5%，而含有亚洲血统总人数为2588万，占总人口的7.3%。 根据同一份调查，亚裔家庭收入中位数为12.63万美元，位居各族裔首位，全美家庭为8.74万美元，而非洲裔家庭仅为5.99万美元。 根据美国司法部2024年的统计，该年全国逮捕了10520名杀人犯，其中白人4110人、黑人6100人，而亚裔仅为160人；该年全国暴力犯罪罪犯400640人，其中白人208590人，黑人175720人，亚裔只有9140人。亚裔每10万人的暴力犯罪率在美国，只有白人的16%或黑人的7%左右，是美国最勤劳、最守法的族裔。 （美国司法部Arrests by offense， race， and age。https://ojjdp.ojp.gov/statistical-briefing-book/crime/faqs/ucr_table_2） （最下方的那条线是亚裔犯罪率，远远低于美国社会平均水平） 但是亚裔的温良恭俭让并未获得好报，反倒越来越被当作软柿子捏。在教育和工作机会平等上，被赤裸裸歧视，美国名校录取中对亚裔最不平等；社会地位较高的工作，亚裔入行门槛也高于其他族裔，并且很容易遇到职",
+    "publishedAt": "2026-12-13",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -147,11 +146,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797058135000",
-    "title": "被挤压的中腰部茶饮：坚守已是胜利",
-    "link": "https://www.tmtpost.com/8237946.html",
-    "summary": "坚持定位、控制规模，也是一种选择。",
-    "publishedAt": "2026-12-12",
+    "id": "news-tob-1797131862000",
+    "title": "时空智能带火了卫星互联网，但安全仍是挑战丨ToB产业观察",
+    "link": "https://www.tmtpost.com/8238176.html",
+    "summary": "未来5~10年，当低空经济市场规模才从1.5万亿元扩张到3.5万亿元的时候，决定这张网能否真正好用的，并不是卫星的数量，而是安全可靠运营的能力。",
+    "publishedAt": "2026-12-13",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -173,11 +172,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-1797014140000",
-    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-    "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-    "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-    "publishedAt": "2026-12-11",
+    "id": "news-done-obsessing-over-spotify-wrapped-meet-the-copycats-1797105600000",
+    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+    "link": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+    "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+    "publishedAt": "2026-12-12",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -199,11 +198,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-minimax-mim-1796986779000",
-    "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-    "link": "https://www.qbitai.com/2026/12/516558.html",
-    "summary": "“部分前沿研究能力超出预期”",
-    "publishedAt": "2026-12-11",
+    "id": "news--1797043940000",
+    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+    "link": "https://www.qbitai.com/2026/12/516705.html",
+    "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+    "publishedAt": "2026-12-12",
     "source": "量子位",
     "tags": [
       "china",
@@ -212,25 +211,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797063000000",
-    "title": " 张雪对手宣布破产 ",
-    "link": "https://www.huxiu.com/article/4912980.html?f=rss",
-    "summary": "本文来自微信公众号： 投资界 ，作者：吴琼，头图来自：AI生成 时代的浪潮从不会为任何人停留。 本周，哈雷戴维森旗下电动摩托车公司LiveWire宣布，正式申请破产保护，并计划出售几乎全部资产。没想到，这家顶着百年哈雷的光环、被寄予厚望的电动摩托车黑马最终走向破产命运。 正值此刻，一位摩托车新星冉冉崛起&mdash;&mdash;随着年初在世界级赛事中一战成名，张雪机车成为年度现象级的名字。不久前，张雪机车正式动工建设首座自有工厂，旗下产品开始发往西班牙、法国、英国、波兰等海外市场。 值得一提的是，张雪机车将在明年上市首款电摩。在此之前，竞争对手却率先倒下。命运交错间，一场残酷的产业更迭上演。 背靠机车鼻祖：四年前，风光上市敲钟 机车圈对于哈雷并不陌生。 将时间拨回1903年，美国密尔沃基的两个年轻人&mdash;&mdash;威廉&middot;哈雷和阿瑟&middot;戴维森&mdash;&mdash;在一间小木屋里组装出第一台摩托车。这便是哈雷戴维森的雏形，一个摩托车工业传奇由此拉开序幕。 从一开始，哈雷就上演&ldquo;速度与激情&rdquo;。1906年，公司搬出了小木棚，在后来的Juneau大道建立第一间工厂。此后，随着经销网络铺开和产能扩张，这个密尔沃基小作坊逐渐成长为美国最具代表性的摩托车制造商之一。 那些年里，哈雷经历过资金短缺、技术难题、市场冷遇，但最终在重重",
-    "publishedAt": "2026-12-12",
+    "id": "news-18-1000-1797132528000",
+    "title": " “这价格为什么不选苹果”：小米18涨的1000元，消费者买账吗？ ",
+    "link": "https://www.huxiu.com/article/4913097.html?f=rss",
+    "summary": "本文来自微信公众号： 剁椒Spicy ，作者：剁椒团队 5499元起售，顶配7499元，小米数字旗舰的标准版也卖到了过去Pro版的价格。 12月10日晚，小米18售价公布后，数码博主“数码闲聊站”随即在微博发问：“小米18，这价格感觉怎么样？”该条微博很快便收获上千条评论。 在社交平台上，围绕小米18定价的争论随即展开。“这个价格我为什么不选苹果？”“以前没钱想买好手机优先想到小米红米，现在只能往二手去想了”。但也有网友表示，如果16GB+512GB版本能够卖到5999元，叠加国补后或许更有吸引力。 相比上一代4499元的起售价，小米18直接涨价1000元，涨幅超过22%，叠加国补后起售价为4999元。而消费者关注度较高的12GB+512GB版本，官方售价为5799元，叠加首销优惠及国补后，到手价为5299元。 配置方面，小米18也将标准版的硬件规格拉到了新的高度：2nm旗舰处理器、徕卡双2亿像素镜头、7250mAh电池、超级像素屏幕。发布会上，小米集团总裁、手机部总裁卢伟冰将其定义为“标准版Pro”，并喊出了“稳稳用五年”的口号。 有意思的是，尽管网上不乏喊贵的声音，小米18的首销表现却超过了上一代。12月11日，卢伟冰宣布，小米18开售4小时的销量已超过上一代开售28小时的销量，但并未公布具体销售台数。 对于Pro系列销量承压的小米而言，这款迟到近三个月的标准版旗舰，显然承担着",
+    "publishedAt": "2026-12-13",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news--1797058131000",
-    "title": "当字节开始为故事下注",
-    "link": "https://www.tmtpost.com/8238009.html",
-    "summary": "当拍戏的门槛越来越低，另一些成本正在浮出水面。",
-    "publishedAt": "2026-12-12",
+    "id": "news-openai-gpt-6-3-astra-2026-5-10-deepseek-2-ipo-1797131707000",
+    "title": "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件",
+    "link": "https://www.tmtpost.com/8238548.html",
+    "summary": "（12月7日-12日）华为今年营收有望首次突破万亿元；阿里发布新一代视频大模型HappyWan；字节跳动组织调整，打造以产品技术驱动的职能型组织；马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍；Anthropic首席执行官：黄仁勋、扎克伯格不了解AI的复杂性...",
+    "publishedAt": "2026-12-13",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -252,11 +250,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-threads-gets-its-own-version-of-instagram-s-close-friends-1797011113000",
-    "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-    "link": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-    "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-    "publishedAt": "2026-12-11",
+    "id": "news-can-rivian-s-adventurous-spirit-survive-the-robotaxi-era-1797098777000",
+    "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+    "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+    "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+    "publishedAt": "2026-12-12",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -279,11 +277,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ceo-2026-ai-1796978214000",
-    "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-    "link": "https://www.qbitai.com/2026/12/516554.html",
-    "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-    "publishedAt": "2026-12-11",
+    "id": "news-personal-agent-1797043224000",
+    "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+    "link": "https://www.qbitai.com/2026/12/516677.html",
+    "summary": "把自家生态整闭环了…",
+    "publishedAt": "2026-12-12",
     "source": "量子位",
     "tags": [
       "china",
@@ -292,24 +290,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797062438000",
-    "title": " 抖音的续约率，留住客户却不加分 ",
-    "link": "https://www.huxiu.com/article/4912978.html?f=rss",
-    "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中ivan｜泇鸣 12月8日，抖音电商修订了一份关于运营类服务商的规则，给申请结算金额分成能力的服务商加了一道新门槛：过去6个月的T+30续约率，要高于平台当期要求。 消息出来后，大部分研究的说法几乎是一个模子：“平台开始看服务商的持续服务能力”“续约率成了新的入场券”。也有写得更直接的：它衡量的不是服务商能接多少客户，而是客户愿不愿留下来。 这些解读都对，但都漏了一个动作：没人去翻这把尺的分母。抖音在规则原文里把T+30写得清清楚楚。据规则原文，它是“商家解约后30天内再次与服务商达成合作”的比例。分母是已经解约的商家，分子是回头的人。它量的不是“留下来”，是“走了又回来”。 一把尺要看清四处：它的分母是谁，它旁边有没有更直接的尺，它和规则里别的条款是不是咬合，这道门槛会把谁筛出去。四处翻完，尺子量的是什么，基本就藏不住了。 一、这是今年第二次收紧 先把这次改了什么摆清楚。 抖音电商在12月8日修订的是《【运营类服务商】结算金额分成能力（CPS）管理规则》。CPS是商家按订单结算货款、向服务商支付服务费的一种模式。分成比例由双方约定，在0到80%之间，服务费在商家货款结算后的第15天，自动划到服务商账户。 这次修订动了四处：分成范围、分成方式授权、准入条件、能力关闭条件。对准入的改动最实。新增两条：入驻平台要超过365天，申请当期过去6",
-    "publishedAt": "2026-12-12",
+    "id": "news--1797132463000",
+    "title": " 连王兴兴都看好的太空算力，究竟谁是这个赛道的隐形冠军？ ",
+    "link": "https://www.huxiu.com/article/4913096.html?f=rss",
+    "summary": "本文来自微信公众号： 潮涌AI ，作者：潮涌AI编辑部 宇树科技创始人王兴兴，近期在国际人工智能开放创新会议上表示，个人非常看好太空算力。 他给出的理由超出算力本身：未来可以把纯粹用于计算的火箭或飞船送向更远处，“人类的肉体也许出不去，但文明可以先一步走向星际”。 一家机器人公司的CEO为太空算力站台，背后却是同一个问题：AI扩张正受到电力、土地和散热约束。 国金证券研报称，北美部分数据中心并网周期可达5年甚至更久。地面扩建变慢，轨道计算便开始被认真测算。 但太空算力真正值得关注的，不是又多了多少宏伟星座，而是它能否改变商业航天的收费方式。 商业航天不缺收入，缺的是持续付费 通信、遥感、整星研制和行业解决方案早已形成商业收入，太空算力并不是商业航天的第一种付费逻辑。 它带来的新可能，是把卫星从一次性交付的设备，变成可以持续调用、按服务计费的基础设施。 需求首先来自卫星自身。 科技日报报道中，之江实验室三体计算星座技术总师李超提到，受星地传输带宽、地面站数量和分布限制，约90%的卫星数据没有传回地面。计算前置后，卫星可以在轨处理原始数据，只把结果传回地面，缓解“拍得到、传不下”的矛盾。 中国航天科技集团宣布，“十五五”期间将围绕“天数天算”“地数天算”“天地同算”推进太空数智基础设施布局。中国信通院2026年9月发布的《太空算力发展前瞻研究报告（2026年）》，则将技术演进划分为单星",
+    "publishedAt": "2026-12-13",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-9-gpt-6-3-claude-1797058126000",
-    "title": "视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦",
-    "link": "https://www.tmtpost.com/8238012.html",
-    "summary": "派出子Agent骗过自己，GPT-6.3渲染出的视频已经分不清真假了。",
-    "publishedAt": "2026-12-12",
+    "id": "news-app-1797130102000",
+    "title": "字节收权：App工厂到了交权的时候",
+    "link": "https://www.tmtpost.com/8237823.html",
+    "summary": "字节跳动正在从“App工厂”走向“AI平台型公司”",
+    "publishedAt": "2026-12-13",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -331,16 +330,18 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-c-1797005427000",
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "publishedAt": "2026-12-11",
+    "id": "news-ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-1797098400000",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "publishedAt": "2026-12-12",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai"
+      "ai",
+      "ai-hr",
+      "strategy"
     ]
   },
   {
@@ -358,10 +359,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-pc-1796977906000",
-    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-    "link": "https://www.qbitai.com/2026/12/516549.html",
-    "summary": "攻坚整机推理、端云协同与内生安全三道关",
+    "id": "news-alphafold-deepmind-1796998367000",
+    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+    "link": "https://www.qbitai.com/2026/12/516661.html",
+    "summary": "两款语音模型，一并放送",
     "publishedAt": "2026-12-11",
     "source": "量子位",
     "tags": [
@@ -371,24 +372,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797060945000",
-    "title": " 想不起扔在哪的机械硬盘 还有大批人在狂买 ",
-    "link": "https://www.huxiu.com/article/4912976.html?f=rss",
-    "summary": "本文来自微信公众号： 冯伟冯大白 ，作者：冯大白，原文标题：《想不起扔在哪的机械硬盘 还有大批人在狂买》 2026年成批采购机械硬盘的大买家集中在数据中心，主要买大容量近线盘。按研究机构最新的全球估计，第三季度机械硬盘出货台数同比多了约6%，出货盘的标称总容量多了约22%。新电脑装系统通常会选固态盘，机房还在为长期要留的资料添盘。备份和媒体素材原本就得留，做模型和生成内容的公司又开始为日后会再取用的数据加购存储。有些云厂商已经给未来几年的扩容预留了供货。 场景示意。 今年一季度，云存储服务商Backblaze在机房新装了10,220块硬盘，其中超过9,400块的容量在20 TB及以上。这家公司通常通过融资租赁取得硬盘和其他机房设备。到年中，两款分别服役将近九年和八年的4 TB和8 TB旧盘退出了机房，20 TB及以上的盘在其统计的盘群中已超过四分之一。近线盘接在机房的存储系统上。拿备份来说，客户可能几个月都没打开过，到要找回旧文件的时候，服务商还得能直接读出来。 截至12月7日，可查的最新全球出货数据是第三季度的。据摩根大通转引日本市场研究机构TSR的估计，当季全球出货约3360万块机械硬盘，其中近线盘约1940万块，接近六成。卖出去的盘标称容量加起来有528 EB，平均单盘容量比上年同期高约15%。存储行业分析师托马斯·科夫林的跟踪也显示，前三季度的全球出货容量一季高过一季，合计",
-    "publishedAt": "2026-12-12",
+    "id": "news--1797132249000",
+    "title": " 存算一体，全球芯片厂商的路线分野 ",
+    "link": "https://www.huxiu.com/article/4913095.html?f=rss",
+    "summary": "本文来自微信公众号： 半导体产业纵横 ，作者：霄萌 面对芯片的“存储墙”和“功耗墙”，黄仁勋曾说，GPU有70%的时间在等待数据。当计算单元大部分时间都在闲置待命，存储芯片就不能只停留在做一个被动仓库的角色。 改变正在发生。近日业内传出消息，SK海力士正在推进下一代HBM芯片的设计研究，计划在基底芯片（Base Die）中集成部分计算功能。这项调整让HBM在提供高带宽传输的同时，具备了分担部分基础运算的能力，从而协助GPU更专注地处理复杂任务。 这种设计选择的根本动因，在于传统冯·诺依曼架构下计算与存储分离带来的结构性瓶颈。随着AI算力不断提升，数据在两者之间频繁搬运所产生的能耗和延迟，已经很难靠单纯提升存储带宽来抵消。存算一体也因此成为业界绕不开的探索方向。 为了应对数据搬运的瓶颈，全球芯片厂商正在沿不同的融合深度展开探索。截至目前，这些方案大致可以归结为三条路线。SK海力士的这项研究，是这一系列融合探索中的一个最新注脚。 01 路线一：计算单元向存储器靠近 将计算单元部署在存储器附近，通过缩短计算芯片和存储芯片之间的物理距离，从而达到减少数据传输之间的能耗和时间，这就是近存计算（Processing Near Memory，PNM）的核心思路。这条路线在逻辑上最为直接，并没有通过实际改变DRAM存储阵列的工作方式，而是通过逻辑芯片集成、芯片堆叠和先进封装等方式，让计算资源更靠近",
+    "publishedAt": "2026-12-13",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-bat-1797058122000",
-    "title": "百度，成了BAT里最后一个给老板送礼的",
-    "link": "https://www.tmtpost.com/8237990.html",
-    "summary": "AI还没赚明白？先给老板意思一下。",
-    "publishedAt": "2026-12-12",
+    "id": "news-ai-1797130100000",
+    "title": "被丈母娘疯抢的AI从业者，为什么开始不受大厂待见了？",
+    "link": "https://www.tmtpost.com/8238373.html",
+    "summary": "一个被相亲市场放大的误会",
+    "publishedAt": "2026-12-13",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -791,6 +793,64 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1138896",
+    "title": "Staff Software Engineer, Blockchain",
+    "company": "Paxos",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Applying to Paxos",
+      "Our only careers site is paxos.com/careers , and we only recruit via @ paxos.com email",
+      "Details below",
+      "___ About Paxos Today’s financial infrastructure is archaic, expensive, inefficient and risky — supporting a system that leaves out more people than it lets in"
+    ],
+    "skills": [],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
+    "postedAt": "2026-12-12",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138891",
+    "title": "Senior Product Marketing Manager, Retail",
+    "company": "Qualtrics",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "At Qualtrics, we create software the world's best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love",
+      "But we are more than a platformâwe are the creators and stewards of the Experience Management category serving over 18K clients g"
+    ],
+    "skills": [
+      "RAG",
+      "Agent",
+      "AWS"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891",
+    "postedAt": "2026-12-12",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138890",
+    "title": "Senior Product Marketing Manager, Sports, Media & Entertainment",
+    "company": "Qualtrics",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "At Qualtrics, we create software the world's best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love",
+      "But we are more than a platformâwe are the creators and stewards of the Experience Management category serving over 18K clients g"
+    ],
+    "skills": [
+      "RAG",
+      "Agent",
+      "AWS"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890",
+    "postedAt": "2026-12-12",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1138866",
     "title": "Account Executive, Retail",
     "company": "SentiLink",
@@ -948,60 +1008,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-entry-level-market-specialist-full-training-provide-hillside-assets-limited-1138770",
     "postedAt": "2026-12-08",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138753",
-    "title": "Rail Systems Design Manager, Southern California",
-    "company": "AECOM",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Company Description Work with Us",
-      "Change the World",
-      "At AECOM, we're delivering a better world",
-      "Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive"
-    ],
-    "skills": [],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-rail-systems-design-manager-southern-california-aecom-1138753",
-    "postedAt": "2026-12-08",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138743",
-    "title": "Senior Project Manager, Automation & AI Transformation",
-    "company": "Ensono",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Ensono is a fast-paced, global hybrid IT services provider whose purpose is to be a relentless ally , disrupt the status quo , and unleash clients to do great things",
-      "The Senior Project Manager, Automation &amp; AI Transformation leads cross-functional projects that improve how Ensono operates thro"
-    ],
-    "skills": [
-      "RAG"
-    ],
-    "location": "Europe",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
-    "postedAt": "2026-12-08",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138738",
-    "title": "Senior Program Manager, Enterprise Technology & AI",
-    "company": "GitLab",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "GitLab is the intelligent orchestration platform for DevSecOps",
-      "GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation",
-      "More than 50 million registered users and more than 50% of the"
-    ],
-    "skills": [],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-program-manager-enterprise-technology-ai-gitlab-1138738",
-    "postedAt": "2026-12-08",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-12T09:08:13.172Z';
+export const dataFetchedAt = '2026-12-13T03:51:39.538Z';
