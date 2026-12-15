@@ -2,6 +2,142 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-15-auto",
+    "date": "2026-12-15",
+    "session": "auto",
+    "title": "2026-12-15 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-15-auto-1",
+        "emoji": "⚠️",
+        "title": "The Download: Teaching robots to move and the AI clone economy",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;",
+        "detail": "来源: MIT Technology Review。This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+      },
+      {
+        "id": "sig-2026-12-15-auto-2",
+        "emoji": "💡",
+        "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+        "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+        "detail": "来源: TechCrunch。CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+        "priority": "low",
+        "tags": [
+          "ai",
+          "agent"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+      },
+      {
+        "id": "sig-2026-12-15-auto-3",
+        "emoji": "💡",
+        "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
+        "summary": "The court reversed a decision in favor of the University of Utah, finding that the school fired the plaintiff just a month after the last in a series of harassment complaints.",
+        "detail": "来源: HR Dive。The court reversed a decision in favor of the University of Utah, finding that the school fired the plaintiff just a month after the last in a series of harassment complaints.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/"
+      },
+      {
+        "id": "sig-2026-12-15-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：SuperSafe: Safe Humanoid Whole-Body Control via Constrained ...",
+        "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid con",
+        "detail": "作者: Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu。General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrificed to ensure safety. In the outer problem, we search for the optimal budget. Our experiments show that the proposed method enables a single policy to",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.22962v1"
+      },
+      {
+        "id": "sig-2026-12-15-auto-5",
+        "emoji": "💼",
+        "title": "Medsien 正在招募 Enrollment Outreach Coordinator",
+        "summary": "岗位类型：业务+AI 复合岗。Outreach Coordinator Location: Remote (U.S.) Type: 1099 contractor About Medsien Medsien is transforming how healthcare is delivered beyond the hospital walls",
+        "detail": "技能要求: LLM。Outreach Coordinator Location: Remote (U.S.) Type: 1099 contractor About Medsien Medsien is transforming how healthcare is delivered beyond the hospital walls We are the leading provider of scalable Remote Care Management solutions, blending innovative technology with compassionate human connection",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "Medsien"
+        ],
+        "sourceType": "tech",
+        "sourceName": "Medsien",
+        "link": "https://remoteOK.com/remote-jobs/remote-enrollment-outreach-coordinator-medsien-1138917"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-15-1",
+        "priority": "medium",
+        "action": "关注「The Download: Teaching robots to move an」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-15-2",
+        "priority": "low",
+        "action": "关注「UK&#8217;s CMA orders WhatsApp to allow 」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-15-3",
+        "priority": "low",
+        "action": "关注「Planned restructuring may not be enough 」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-15-4",
+        "priority": "medium",
+        "action": "关注「研究速递：SuperSafe: Safe Humanoid Whole-Body」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-15-5",
+        "priority": "medium",
+        "action": "关注「Medsien 正在招募 Enrollment Outreach Coordin」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "Medsien"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 64,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-15 生成，聚合了 30 条新闻、20 篇论文、14 个岗位。",
+    "fetchWindow": "2026-12-15 00:00 - 2026-12-15 23:59"
+  },
+  {
     "id": "report-2026-12-14-auto",
     "date": "2026-12-14",
     "session": "auto",
