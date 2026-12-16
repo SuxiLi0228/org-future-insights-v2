@@ -2,6 +2,141 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-16-auto",
+    "date": "2026-12-16",
+    "session": "auto",
+    "title": "2026-12-16 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-16-auto-1",
+        "emoji": "⚠️",
+        "title": "The Download: Teaching robots to move and the AI clone economy",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;",
+        "detail": "来源: MIT Technology Review。This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+      },
+      {
+        "id": "sig-2026-12-16-auto-2",
+        "emoji": "💡",
+        "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+        "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+        "detail": "来源: TechCrunch。Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/"
+      },
+      {
+        "id": "sig-2026-12-16-auto-3",
+        "emoji": "💡",
+        "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
+        "summary": "Trane can plausibly argue segregating technicians by gender creates an undue hardship, but the facts of the case need to be weighed, a U.S. district court judge says.&nbsp;",
+        "detail": "来源: HR Dive。Trane can plausibly argue segregating technicians by gender creates an undue hardship, but the facts of the case need to be weighed, a U.S. district court judge says.&nbsp;",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/"
+      },
+      {
+        "id": "sig-2026-12-16-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：ReSight: Agentic Tracking for Referring Video Object Segment...",
+        "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i",
+        "detail": "作者: Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh。Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, m",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.25148v1"
+      },
+      {
+        "id": "sig-2026-12-16-auto-5",
+        "emoji": "💼",
+        "title": "NVIDIA 正在招募 Senior Forward Deployed Engineer, Post-Training",
+        "summary": "岗位类型：业务+AI 复合岗。Do you want to help the world build custom AI",
+        "detail": "技能要求: Python, PyTorch, LLM, Agent, Kubernetes, Hugging Face, Deep Learning。Do you want to help the world build custom AI We're hiring a Senior Forward Deployed Engineer to drive technical engagement with partners and customers across NVIDIA's open model portfolio, including NVIDIA Nemotron and NVIDIA Cosmos The mission is to turn open models into production-ready AI tune",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "NVIDIA"
+        ],
+        "sourceType": "tech",
+        "sourceName": "NVIDIA",
+        "link": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-16-1",
+        "priority": "medium",
+        "action": "关注「The Download: Teaching robots to move an」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-16-2",
+        "priority": "low",
+        "action": "关注「Vanta lays off 16% of staff, CEO says co」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-16-3",
+        "priority": "low",
+        "action": "关注「Lawsuit against Trane for dispatching fe」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-16-4",
+        "priority": "medium",
+        "action": "关注「研究速递：ReSight: Agentic Tracking for Refer」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-16-5",
+        "priority": "medium",
+        "action": "关注「NVIDIA 正在招募 Senior Forward Deployed Engi」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "NVIDIA"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 65,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-16 生成，聚合了 30 条新闻、20 篇论文、15 个岗位。",
+    "fetchWindow": "2026-12-16 00:00 - 2026-12-16 23:59"
+  },
+  {
     "id": "report-2026-12-15-auto",
     "date": "2026-12-15",
     "session": "auto",
