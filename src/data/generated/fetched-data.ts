@@ -2,11 +2,11 @@ import type { NewsItem, ArxivPaper, JobPosting } from '@/types';
 
 export const generatedNews: NewsItem[] = [
   {
-    "id": "news-the-download-teaching-robots-to-move-and-the-ai-clone-econom-1797340200000",
-    "title": "The Download: Teaching robots to move and the AI clone economy",
-    "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;",
-    "publishedAt": "2026-12-15",
+    "id": "news-the-download-the-internet-8217-s-bot-takeover-and-introducin-1797430200000",
+    "title": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
+    "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
+    "publishedAt": "2026-12-16",
     "source": "MIT Technology Review",
     "tags": [
       "ai",
@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-vanta-lays-off-16-of-staff-ceo-says-company-got-more-sluggis-1797403518000",
-    "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-    "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-    "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+    "id": "news-uc-berkeley-professor-launches-platform-to-help-academics-pr-1797453608000",
+    "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+    "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+    "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
     "publishedAt": "2026-12-16",
     "source": "TechCrunch",
     "tags": [
@@ -27,25 +27,26 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-lawsuit-against-trane-for-dispatching-female-technician-can--1797370800000",
-    "title": "Lawsuit against Trane for dispatching female technician can proceed, judge rules",
-    "link": "https://www.hrdive.com/news/lawsuit-against-trane-for-dispatching-female-technician-can-proceed-judge/885928/",
-    "summary": "Trane can plausibly argue segregating technicians by gender creates an undue hardship, but the facts of the case need to be weighed, a U.S. district court judge says.&nbsp;",
-    "publishedAt": "2026-12-15",
+    "id": "news-less-than-a-third-of-employers-say-they-re-prioritizing-pay--1797450900000",
+    "title": "Less than a third of employers say they’re prioritizing pay changes",
+    "link": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/",
+    "summary": "&ldquo;Economic uncertainty and the need to remain competitive will put compensation dollars to the test during year-end pay review,&rdquo; a workforce rewards solutions leader said.",
+    "publishedAt": "2026-12-16",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
       "workforce",
-      "ai"
+      "ai",
+      "strategy"
     ]
   },
   {
-    "id": "news-ai-flash-1797339962000",
-    "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-    "link": "https://www.qbitai.com/2026/12/517454.html",
-    "summary": "商汤SenseNova 6.9 Flash",
-    "publishedAt": "2026-12-15",
+    "id": "news-seedance-2-6-1797417827000",
+    "title": "李连杰，已经在用Seedance 2.6了！",
+    "link": "https://www.qbitai.com/2026/12/517567.html",
+    "summary": "用上了5年前的芯片",
+    "publishedAt": "2026-12-16",
     "source": "量子位",
     "tags": [
       "china",
@@ -54,23 +55,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797408914000",
-    "title": " “限韩令”松动，韩妆回潮：谁能拿到下一个十年的入场券？ ",
-    "link": "https://www.huxiu.com/article/4913987.html?f=rss",
-    "summary": "本文来自微信公众号： 亿邦动力 ，编辑：黄俊峰，作者：张从容 韩妆“二次入华”，新对手，新环境，如何突围？ 韩妆在中国，可能真要迎来第二春了。 11月18日，中韩自贸协定第二阶段实质性结束，中方承诺，在电影、游戏等领域给予韩国“最惠国待遇”，视听节目合作范围从电影扩大到电视剧、动画、综艺、纪录片，合拍作品不受外国片配额限制。而10年前的韩妆，正是伴随电视剧、偶像、音乐等韩流文化“闯中”。 “限韩令”部分松动前，头部韩妆已迫不及待。1月，韩国政府喊话头部美妆集合店Olive Young重返中国，成为中小美妆出海的“容器型”平台；5月，Olive Young参加CBE中国美容博览会，韩国龙头美妆测评平台化解Hwahae，在上海开设亚太首家实体店。 品牌紧随其后。BeginS、Dr.Althea、Lilybyred、SKIN1004、TIRTIR、RoundLab等约20个美妆品牌入驻中国。11月的进博会上，韩国中小企业振兴公团再次参展，其中绝大多数是尚未进入中国市场的美妆品牌。 数据证实韩妆的确已回潮：2026年1到10月，韩国对中国出口化妆品金额约18亿美元，同比增长3.7%，结束了连年下降。 10年前的中国美妆市场，韩国“财阀”激战欧美“资本家”、日本“财团”；韩妆与欧莱雅、雅诗兰黛、宝洁、强生分庭抗礼。如今国货品牌加入战场，占据市场半壁江山，韩妆回潮，如何在群狼环饲中吃到一块蛋糕",
+    "id": "news-ai-1797449366000",
+    "title": " 豆包手机核心功能下线：AI想接管手机，为什么这么难？ ",
+    "link": "https://www.huxiu.com/article/4914137.html?f=rss",
+    "summary": "本文来自微信公众号： 厚雪商业 ，作者：张磊 一年前，豆包手机曾经让整个智能手机行业感到紧张。 用户不需要打开外卖软件，不需要在电商平台之间反复比价，也不需要手动切换不同应用。只要对手机说一句话，AI就能理解需求，自动打开App、识别页面、点击按钮，甚至跨越多个应用完成一项任务。 这让人第一次看到了智能手机交互方式发生变化的可能：过去是人操作手机，未来可能是AI替人操作手机。 但这场变革还没真正开始，就遇到了现实阻力。 12月14日，豆包手机助手团队发布公告称，因功能调整，将于当晚22时下线系统级智能体服务，包括图形界面智能体等功能，涉及努比亚M153和努比亚NaviX Ultra两款机型。豆包App、语音助手等基础功能仍然可以正常使用。 这意味着，豆包手机最有辨识度的能力——让AI直接操作手机、跨应用完成任务——暂时退出了。 12月15日，《每日经济新闻》实测发现，系统级智能体下线后，原本可以自动执行的跨应用任务已经无法完成。例如，让豆包打开京东购买咖啡，助手只能启动应用，后续搜索、选择商品和结算仍需要用户手动操作。不过，屏幕问答等部分能力依然保留。 从一机难求到核心功能下线，豆包手机的经历看起来像一次产品受挫，但它暴露出来的问题远比一款手机的成败复杂。 AI已经能够理解用户想做什么，也越来越有能力替用户执行任务。真正拦住它的，却不是模型，而是手机背后庞大的应用生态。 AI想接管",
     "publishedAt": "2026-12-16",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-m7-1797408274000",
-    "title": "穿越周期，问界新M7全维度进阶，打开增长新局面",
-    "link": "https://www.tmtpost.com/8243106.html",
-    "summary": "正是这套体系能力，支撑了问界每一款新车在产品质量、可靠性和耐久性上的表现",
+    "id": "news-ai-1797430076000",
+    "title": "张忠谋谈 AI：不是泡沫，但要控制",
+    "link": "https://www.tmtpost.com/8242853.html",
+    "summary": "“全球化已死”，如今几乎没有人再否认。",
     "publishedAt": "2026-12-16",
     "source": "钛媒体",
     "tags": [
@@ -81,11 +83,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-taught-robots-to-think-now-they-need-to-learn-to-move-1797323063000",
-    "title": "AI taught robots to think. Now they need to learn to move.",
-    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;",
-    "publishedAt": "2026-12-15",
+    "id": "news-bots-have-taken-over-the-internet-the-data-confirms-it-1797429600000",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
+    "publishedAt": "2026-12-16",
     "source": "MIT Technology Review",
     "tags": [
       "ai",
@@ -93,10 +95,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-meta-brings-muse-to-india-after-forcing-instinct-off-whatsap-1797392520000",
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "summary": "Muse app will be available only on iOS in India at launch",
+    "id": "news-muse-arrives-on-meta-ai-glasses-in-the-us-1797453487000",
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
     "publishedAt": "2026-12-16",
     "source": "TechCrunch",
     "tags": [
@@ -106,11 +108,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-alleged-failure-to-accommodate-christian-nurse-s-beliefs-abo-1797370800000",
-    "title": "Alleged failure to accommodate Christian nurse’s beliefs about gender leads to EEOC charges",
-    "link": "https://www.hrdive.com/news/failure-to-accommodate-christian-nurse-beliefs-about-gender-eeoc-fresenius/885958/",
-    "summary": "In a lawsuit nearing settlement, EEOC alleged an Arkansas-based medical center fired a worker who refused to agree with first-person statements in a training.",
-    "publishedAt": "2026-12-15",
+    "id": "news-front-line-workers-say-they-re-not-empowered-to-help-custome-1797450840000",
+    "title": "Front-line workers say they’re not empowered to help customers",
+    "link": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/",
+    "summary": "Companies focus on training and development but just under 1 in 5 said they felt prepared to effectively deliver on customer service goals, per a new study.",
+    "publishedAt": "2026-12-16",
     "source": "HR Dive",
     "tags": [
       "hr",
@@ -120,11 +122,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-3d-1797332705000",
-    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-    "link": "https://www.qbitai.com/2026/12/517395.html",
-    "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
-    "publishedAt": "2026-12-15",
+    "id": "news-nano-banana-3-1797417752000",
+    "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+    "link": "https://www.qbitai.com/2026/12/517585.html",
+    "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
+    "publishedAt": "2026-12-16",
     "source": "量子位",
     "tags": [
       "china",
@@ -133,23 +135,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797408000000",
-    "title": " 为了造超级工程，中国把水泥研究成了什么样？ ",
-    "link": "https://www.huxiu.com/article/4913660.html?f=rss",
-    "summary": "盖住宅楼需要水泥，盖核电站和大型水坝也需要水泥，同样是这个名字，它们之间有什么不一样？ 今天我们来看看，为了建造看似不可能的超级工程，水泥究竟是怎么扛下来的？",
+    "id": "news-openai-skydive-1797441593000",
+    "title": " 一手实测OpenAI刚发布的Skydive，我第一次觉得自己离失业这么近。 ",
+    "link": "https://www.huxiu.com/article/4914135.html?f=rss",
+    "summary": "本文来自微信公众号： 01Founder ，编辑：Max，作者：一直在路上的Max 大家好，我是Max。 我今天人在上海，来参加字节火山引擎冬季FORCE原动力大会。 这次大会字节一口气发了好几个新模型，连Seedance2.6都掏出来了。 再一次轻松碾压其他的视频生成模型。 搁平时，我早就在各个群里问开了。 「Seedance2.6哪有便宜的渠道能玩？」 但今天我坐在底下，满脑子就一个念头。 怎么还不散会啊。 不知道你们小时候有没有过这种经历。 晚上打游戏，有一关死活过不去。第二天去上学，上着上着课，突然想到，诶，昨天那个地方我要是换个走法，是不是就过去了？ 然后抬头看了一眼课表。 靠，怎么才第二节课，我想回家玩电脑。 我今天就这感觉。 因为昨天晚上，我找朋友借了个账号，把OpenAI的Skydive玩了整整一宿。 前天看完直播，我隔一会儿就得打开ChatGPT，看一眼有没有给我灰度到。 一直到昨天半夜，还没有。 实在等不及了，我去几个群里问了一圈，谁能借我个号玩玩。 凌晨两点二十八分，一位叫「前尘c」的群友加了我微信，说他手头正好有个暂时用不上的Pro 500账号，能用Skydive的Fast模式。 为了顺利借到这个账号，我几乎用上了过去几年做市场、跑商务积累下来的全部谈判技巧。 「爹」 「借我用用」 哈哈哈哈哈哈哈哈。 非常感谢前尘c对中国AI科普事业作出的贡献。 前两天Sk",
     "publishedAt": "2026-12-16",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-7900-23-1797403860000",
-    "title": "估值暴涨7900%，23岁亿万富豪摊上事了",
-    "link": "https://www.tmtpost.com/8242776.html",
-    "summary": "一个“批量制造”年轻亿万富豪的AI赛道。",
+    "id": "news-my-pay-package-shrinks-from-rmb-2-million-to-rmb-600-000-in--1797429488000",
+    "title": "My Pay Package Shrinks From RMB 2 million to RMB 600,000 in a Year",
+    "link": "https://www.tmtpost.com/8243822.html",
+    "summary": "A doctoral degree holder from a top-tier university once received a job offer from ByteDance, with an annual salary of 2 million yuan. After extending her doctoral studies by one year, the only offer she received came from a small autonomous-driving company, with her annual salary dropping to 600,000 yuan. Her experience showed how the industry has changed in just one year.",
     "publishedAt": "2026-12-16",
     "source": "钛媒体",
     "tags": [
@@ -160,22 +163,103 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-we-might-be-easier-to-clone-than-we-think-1797271669000",
-    "title": "We might be easier to clone than we think",
-    "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
-    "publishedAt": "2026-12-14",
+    "id": "news-modernizing-enterprise-infrastructure-for-ai-1797427800000",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+    "publishedAt": "2026-12-16",
     "source": "MIT Technology Review",
     "tags": [
+      "ai",
+      "technology",
+      "organization",
+      "strategy"
+    ]
+  },
+  {
+    "id": "news-making-embarrassing-home-videos-is-fun-again-thanks-to-this--1797452520000",
+    "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+    "link": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+    "summary": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+    "publishedAt": "2026-12-16",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-most-people-say-they-want-to-work-at-companies-that-prioriti-1797436080000",
+    "title": "Most people say they want to work at companies that prioritize DEI",
+    "link": "https://www.hrdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886020/",
+    "summary": "When managers reinforce corporate diversity and inclusion efforts, workers are more likely to feel that the initiatives offer practical solutions, according to The Conference Board.",
+    "publishedAt": "2026-12-16",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce"
+    ]
+  },
+  {
+    "id": "news-ai-eda-1797414208000",
+    "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+    "link": "https://www.qbitai.com/2026/12/517538.html",
+    "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+    "publishedAt": "2026-12-16",
+    "source": "量子位",
+    "tags": [
+      "china",
       "ai",
       "technology"
     ]
   },
   {
-    "id": "news-three-former-sequoia-investors-raise-335m-to-make-20-bets-on-1797381000000",
-    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-    "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-    "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+    "id": "news--1797437428000",
+    "title": " 分享一个能让生活彻底变好的心态 ",
+    "link": "https://www.huxiu.com/article/4914132.html?f=rss",
+    "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston 前些年，我有过很长一段，活得极其紧绷的日子。就是那种，虽然看起来挺努力，生活工作也很顺利，但是内心深处，好像总有一种说不清的疲惫。 自我分析了一下，这种状态源于，我心理好像一直有一台无形的打分机。而我每天最重要的任务，就是拼尽全力，去拿一个及格以上的分数。 直到后来，我完成了一次非常底层的心态切换。坦白说，它没有让我一夜之间变得无所不能，但它实实在在地，让我的焦虑少了一大半。也让我在工作和关系里的底气，肉眼可见地变多了。 今天，我想把这个让我的生活彻底变好的心态，毫无保留地分享给你。 它其实很简单，用一句话来概括，就是建立筛选者心态：把你的心理位置，从“被挑选”，切换到“我选择”。 具体点说，就是停止在工作和关系里，反复追问“他们对我满不满意”，转而问自己：“这符不符合我的标准？我喜不喜欢这样？” 仅仅是换了一个问题，转换了一下心理站位，整个人的状态就会截然不同。 我想用今天这篇文章，一步步把它讲清楚。 很多人活得累，是因为从没走出“考场” 我发现，很多人虽然离开学校很多年，但面对职场机会、面对亲密关系、甚至面对普通社交时，内心深处，仍然保持着一种非常典型的姿态。我把它叫做“应试者心态”。 先想象两个日常场景。 第一个场景，你在面试一份工作。当你带着“应试者心态”走进会议室，你的全部注意力，都会集中在怎么",
+    "publishedAt": "2026-12-16",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1797423958000",
+    "title": "四个月干到行业第一，豆包工作没有什么魔法",
+    "link": "https://www.tmtpost.com/8243539.html",
+    "summary": "没有什么一夜改写行业的奇迹，不过是别人还在PPT里画Agent的终局，豆包工作先弯下腰，替打工人和老板把眼前最烦人的活干了。",
+    "publishedAt": "2026-12-16",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-making-data-security-an-advantage-in-the-ai-era-1797426000000",
+    "title": "Making data security an advantage in the AI era",
+    "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
+    "publishedAt": "2026-12-16",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology",
+      "organization"
+    ]
+  },
+  {
+    "id": "news-cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1797448414000",
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
     "publishedAt": "2026-12-16",
     "source": "TechCrunch",
     "tags": [
@@ -200,11 +284,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797332390000",
-    "title": "国产超节点，“旗舰”来了！",
-    "link": "https://www.qbitai.com/2026/12/517388.html",
-    "summary": "单柜192卡全互连",
-    "publishedAt": "2026-12-15",
+    "id": "news-ai-moss-live-1-1-1797406407000",
+    "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+    "link": "https://www.qbitai.com/2026/12/517531.html",
+    "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+    "publishedAt": "2026-12-16",
     "source": "量子位",
     "tags": [
       "china",
@@ -213,23 +297,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797408000000",
-    "title": " 几片落叶，如何逼停一辆几百吨的火车？ ",
-    "link": "https://www.huxiu.com/article/4913625.html?f=rss",
-    "summary": "几片平平无奇的树叶，被火车反复碾压后，竟能变成比机油还滑的物质，让火车制动失灵。为了搞清楚其中的原理，科学家们研究了快50年。最后，他们竟然从中世纪的墨水里获得了关键线索...",
-    "publishedAt": "2026-12-16",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1797403502000",
-    "title": "“大上下文”时代要来了？",
-    "link": "https://www.tmtpost.com/8242785.html",
-    "summary": "同一个模型，为什么你的Agent就是干不过别人？",
+    "id": "news--1797423454000",
+    "title": "主业见顶、盈利三连降，“榨菜茅”瞄上魔芋赛道",
+    "link": "https://www.tmtpost.com/8243681.html",
+    "summary": "新赛道降温，涪陵榨菜“赶晚集”？",
     "publishedAt": "2026-12-16",
     "source": "钛媒体",
     "tags": [
@@ -240,11 +311,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-download-ai-clones-of-doctors-and-not-quite-breakthrough-1797253800000",
-    "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-    "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;",
-    "publishedAt": "2026-12-14",
+    "id": "news-introducing-ai-work-1797415200000",
+    "title": "Introducing AI @ Work",
+    "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+    "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;",
+    "publishedAt": "2026-12-16",
     "source": "MIT Technology Review",
     "tags": [
       "ai",
@@ -252,10 +323,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-cash-cow-halter-8217-s-smart-collars-now-have-it-valued-at-5-1797380920000",
-    "title": "Cash cow? Halter&#8217;s smart collars now have it valued at $5.3B",
-    "link": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
-    "summary": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+    "id": "news-cognition-acquires-zellic-its-second-cyber-acquisition-in-as-1797444000000",
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
     "publishedAt": "2026-12-16",
     "source": "TechCrunch",
     "tags": [
@@ -265,26 +336,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-leadership-bench-crisis-may-already-be-here-1797352380000",
-    "title": "The leadership bench crisis may already be here",
-    "link": "https://www.hrdive.com/news/the-leadership-bench-crisis-may-already-be-here/877353/",
-    "summary": "Traditional paths to leadership have crumbled in the wake of frequent restructuring, DDI said.",
+    "id": "news-alleged-failure-to-accommodate-christian-nurse-s-beliefs-abo-1797370800000",
+    "title": "Alleged failure to accommodate Christian nurse’s beliefs about gender leads to EEOC charges",
+    "link": "https://www.hrdive.com/news/failure-to-accommodate-christian-nurse-beliefs-about-gender-eeoc-fresenius/885958/",
+    "summary": "In a lawsuit nearing settlement, EEOC alleged an Arkansas-based medical center fired a worker who refused to agree with first-person statements in a training.",
     "publishedAt": "2026-12-15",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
       "workforce",
-      "ai",
-      "organization"
+      "ai"
     ]
   },
   {
-    "id": "news-happyoyster-1-5-1-1797327705000",
-    "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-    "link": "https://www.qbitai.com/2026/12/517377.html",
-    "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
-    "publishedAt": "2026-12-15",
+    "id": "news-ai-1797405440000",
+    "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+    "link": "https://www.qbitai.com/2026/12/517527.html",
+    "summary": "多场景交互AI硬件解决方案发布",
+    "publishedAt": "2026-12-16",
     "source": "量子位",
     "tags": [
       "china",
@@ -293,102 +363,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797407495000",
-    "title": " 豆包开始截流了，可能要颠覆整个电商导购行业 ",
-    "link": "https://www.huxiu.com/article/4913981.html?f=rss",
-    "summary": "本文来自微信公众号： 老胡地盘 ，作者：老胡 昨天写了一篇年终总结，里面提到一个我自己在豆包上购物的小事情，今天单独拿出来跟大家聊聊。 那天早上我打算买一床大豆被，在淘宝上选了半天，好不容易选中了一款，但是不知道现在这个天气盖这种厚度的被子合不合适，于是就随手截了个图发给豆包，让它帮我分析分析。 结果这家伙倒好，给我分析完了以后，顺便又给我推荐了同样的商品，还单独给我发了一张豆包专用优惠券，我一看，算下来居然比我在淘宝上选的还要便宜30块钱。 于是我就直接在豆包上把这床被子给买了。 当时我就觉得这个事情挺有意思的，于是发了个朋友圈，结果一堆朋友在下面给我评论，说他们最近也都遇到了类似的情况。 这一下就引起了我的兴趣，于是从昨天晚上到现在，加班加点写了这篇文章。没想到一写就写了9000多字，这应该也是我近两年来写得最长的一篇行业分析文。 做了快18年的电商CPS营销，我对这种业务模式实在是太熟悉。说白了，这不就是我们以前经常讲的电商订单截流么？ 只不过以前干这个事情的大部分都是我们这些做淘客和CPS流量的，现在居然轮到豆包官方来干了。 现在豆包在一定程度上已经替代了百度的搜索功能。大家想想看，这就相当于当年的百度，利用自己搜索入口的优势，亲自下场来截流电商订单了。 想想还是有点可怕的。 而且仔细想想，这个事情对整个电商行业未来的影响，可能远比我们今天看到的要大得多。 今天这篇文章，咱",
-    "publishedAt": "2026-12-16",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-ipo-1797403495000",
-    "title": "山东母子卖羽绒服，刚刚IPO了",
-    "link": "https://www.tmtpost.com/8242746.html",
-    "summary": "坦博尔IPO了。",
-    "publishedAt": "2026-12-16",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of--1797242400000",
-    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-    "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
-    "publishedAt": "2026-12-14",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-allstate-finally-admits-massive-tech-outage-was-caused-by-ai-1797378521000",
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-    "publishedAt": "2026-12-15",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-planned-restructuring-may-not-be-enough-to-defeat-bias-compl-1797281940000",
-    "title": "Planned restructuring may not be enough to defeat bias complaint, 10th Circuit says",
-    "link": "https://www.hrdive.com/news/planned-restructuring-defend-against-bias-complaint/877275/",
-    "summary": "The court reversed a decision in favor of the University of Utah, finding that the school fired the plaintiff just a month after the last in a series of harassment complaints.",
-    "publishedAt": "2026-12-14",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news--1797324561000",
-    "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-    "link": "https://www.qbitai.com/2026/12/517350.html",
-    "summary": "",
-    "publishedAt": "2026-12-15",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1797407314000",
-    "title": " 北京现代沧州工厂半价没人买 ",
-    "link": "https://www.huxiu.com/article/4913980.html?f=rss",
-    "summary": "本文来自微信公众号： 界面新闻 ，作者：王臻 距离正式投产十周年只差三天，北京现代决定出售河北沧州工厂。 近日，界面新闻查阅北京产权交易所发现，北京现代再次挂牌转让河北沧州工厂的土地使用权、厂房等地上建筑物及相关生产设备，底价为8亿元。与10月15日首次挂牌时的15.85亿元相比，最新底价下降7.85亿元，降幅接近五成。 自10月以来，该项目已挂牌六次。截至发稿，北交所仍在征集意向受让方，尚无公开成交信息。 界面新闻注意到，在公开的资产处置清单中，已经没有一套完整的整车生产设备。2024年1月至3月，北京现代先后挂牌出售两条冲压线的部分设备和发动机工厂设备。2026年，沧州分公司又两次出让部分主要污染物排放权。 此次土地、厂房和剩余配套设施被整体摆上货架，意味着北京现代对这座生产基地的处置已经进入清理厂区主体资产的阶段，其重新投资、改造并恢复生产的可能性大幅降低。 沧州工厂总投资约120亿元，于2016年10月18日投产，规划年产30万辆整车和20万台发动机，是北京现代第一座设在北京以外的整车生产基地。该工厂具体停产时间没有披露。2023年5月，有媒体报道称，沧州工厂计划于当年6月停产。 出售沧州工厂，是北京现代在华产能收缩的一部分。随着燃油车市场持续萎缩，处置闲置工厂，也成为越来越多合资公司需要面对的问题。 沧州工厂建成时，北京现代处于扩张阶段。2016年，北京现代销量达到114",
-    "publishedAt": "2026-12-16",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-ai-1797403488000",
-    "title": "《疍家风云》：跑通AI动画长片流程，但还没找到市场语法",
-    "link": "https://www.tmtpost.com/8242963.html",
-    "summary": "作为一部长达105分钟的长片动画而言，叙事表达很大程度上能够遮盖技术上的问题，反之则会放大技术问题——可惜的是，《疍家风云》的叙事效果更像是后者。",
+    "id": "news-3618-st-1797423016000",
+    "title": "倍轻松一年内再曝实控人占款，3618万未清偿或被ST",
+    "link": "https://www.tmtpost.com/8243649.html",
+    "summary": "倍轻松何时才能够走出亏损泥沼",
     "publishedAt": "2026-12-16",
     "source": "钛媒体",
     "tags": [
@@ -767,6 +745,43 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1139015",
+    "title": "Staff Engineer AI Native Commerce",
+    "company": "Reign",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Reign is the Autonomous Commerce Platform for DTC founders",
+      "We set out to"
+    ],
+    "skills": [
+      "Agent"
+    ],
+    "location": "U.S.",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
+    "postedAt": "2026-12-15",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1138992",
+    "title": "Senior Applied Research Scientist – Computational Geometry and Meshing",
+    "company": "NVIDIA",
+    "category": "pure_ai",
+    "responsibilities": [
+      "Industrial simulation depends on turning product and device geometry into valid, efficient discretizations",
+      "This role will advance computational geometry, meshing, simulation-ready representations, and AI-native algorithms for NVIDIA GPU platforms",
+      "We are looking for an applied researcher who can bu"
+    ],
+    "skills": [
+      "Python"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-applied-research-scientist-computational-geometry-and-meshing-nvidia-1138992",
+    "postedAt": "2026-12-15",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1138990",
     "title": "Senior Forward Deployed Engineer, Post-Training",
     "company": "NVIDIA",
@@ -812,31 +827,6 @@ export const generatedJobs: JobPosting[] = [
     "isNew": true
   },
   {
-    "id": "job-remoteok-1138974",
-    "title": "Engineering - Internal AI Transformation",
-    "company": "ElevenLabs",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology",
-      "We launched in January 2023 with the first human-like AI voice model",
-      "Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D"
-    ],
-    "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "Agent",
-      "Kubernetes",
-      "GCP",
-      "SQL"
-    ],
-    "location": "UK Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
-    "postedAt": "2026-12-15",
-    "isNew": true
-  },
-  {
     "id": "job-remoteok-1138960",
     "title": "Technical Support Manager - Clinical Research Sites",
     "company": "Veeva Systems",
@@ -852,25 +842,6 @@ export const generatedJobs: JobPosting[] = [
     "location": "US Only",
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-technical-support-manager-clinical-research-sites-veeva-systems-1138960",
-    "postedAt": "2026-12-14",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138958",
-    "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
-    "company": "ElevenLabs",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology",
-      "We launched in January 2023 with the first human-like AI voice model",
-      "Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like D"
-    ],
-    "skills": [
-      "Agent"
-    ],
-    "location": "UK Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
     "postedAt": "2026-12-14",
     "isNew": true
   },
@@ -1046,27 +1017,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-manager-study-start-up-and-regulatory-affairs-ergomed-1138849",
     "postedAt": "2026-12-10",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138844",
-    "title": "Senior Security AI Solutions Engineer",
-    "company": "The Nielsen Company",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Our talented, global workforce is dedicated to capturing audience engagement with content - whe"
-    ],
-    "skills": [
-      "Python",
-      "LLM",
-      "AWS",
-      "SQL"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
-    "postedAt": "2026-12-10",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-16T08:21:06.747Z';
+export const dataFetchedAt = '2026-12-16T20:44:45.966Z';

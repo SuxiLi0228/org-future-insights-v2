@@ -2,6 +2,143 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-17-auto",
+    "date": "2026-12-17",
+    "session": "auto",
+    "title": "2026-12-17 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-17-auto-1",
+        "emoji": "⚠️",
+        "title": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
+        "detail": "来源: MIT Technology Review。This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+      },
+      {
+        "id": "sig-2026-12-17-auto-2",
+        "emoji": "⚠️",
+        "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+        "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+        "detail": "来源: TechCrunch。Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/"
+      },
+      {
+        "id": "sig-2026-12-17-auto-3",
+        "emoji": "💡",
+        "title": "Less than a third of employers say they’re prioritizing pay changes",
+        "summary": "&ldquo;Economic uncertainty and the need to remain competitive will put compensation dollars to the test during year-end pay review,&rdquo; a workforce rewards solutions leader said.",
+        "detail": "来源: HR Dive。&ldquo;Economic uncertainty and the need to remain competitive will put compensation dollars to the test during year-end pay review,&rdquo; a workforce rewards solutions leader said.",
+        "priority": "low",
+        "tags": [
+          "ai",
+          "ai-hr",
+          "strategy"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/"
+      },
+      {
+        "id": "sig-2026-12-17-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：ReSight: Agentic Tracking for Referring Video Object Segment...",
+        "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i",
+        "detail": "作者: Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh。Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, m",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.25148v1"
+      },
+      {
+        "id": "sig-2026-12-17-auto-5",
+        "emoji": "💼",
+        "title": "Reign 正在招募 Staff Engineer AI Native Commerce",
+        "summary": "岗位类型：业务+AI 复合岗。Reign is the Autonomous Commerce Platform for DTC founders",
+        "detail": "技能要求: Agent。Reign is the Autonomous Commerce Platform for DTC founders We set out to",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "Reign"
+        ],
+        "sourceType": "tech",
+        "sourceName": "Reign",
+        "link": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-17-1",
+        "priority": "medium",
+        "action": "关注「The Download: The internet&#8217;s bot t」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-17-2",
+        "priority": "medium",
+        "action": "关注「UC Berkeley professor launches platform 」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-17-3",
+        "priority": "low",
+        "action": "关注「Less than a third of employers say they’」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-17-4",
+        "priority": "medium",
+        "action": "关注「研究速递：ReSight: Agentic Tracking for Refer」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-17-5",
+        "priority": "medium",
+        "action": "关注「Reign 正在招募 Staff Engineer AI Native Comm」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "Reign"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 62,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-17 生成，聚合了 28 条新闻、20 篇论文、14 个岗位。",
+    "fetchWindow": "2026-12-17 00:00 - 2026-12-17 23:59"
+  },
+  {
     "id": "report-2026-12-16-auto",
     "date": "2026-12-16",
     "session": "auto",
