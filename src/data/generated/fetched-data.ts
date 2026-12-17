@@ -2,10 +2,10 @@ import type { NewsItem, ArxivPaper, JobPosting } from '@/types';
 
 export const generatedNews: NewsItem[] = [
   {
-    "id": "news-why-is-the-world-so-worried-about-china-s-control-of-rare-ea-1797505200000",
-    "title": "Why is the world so worried about China’s control of rare earths?",
-    "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-    "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides&#8230;",
+    "id": "news-longevity-seekers-are-usually-the-bad-guys-one-couple-wants--1797532217000",
+    "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+    "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+    "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty&#8230;",
     "publishedAt": "2026-12-17",
     "source": "MIT Technology Review",
     "tags": [
@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-how-higgsfield-built-a-fast-growing-business-around-ai-video-1797483204000",
-    "title": "How Higgsfield built a fast-growing business around AI video",
-    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "id": "news-vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the--1797541428000",
+    "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+    "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+    "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
     "publishedAt": "2026-12-17",
     "source": "TechCrunch",
     "tags": [
@@ -27,26 +27,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-less-than-a-third-of-employers-say-they-re-prioritizing-pay--1797450900000",
-    "title": "Less than a third of employers say they’re prioritizing pay changes",
-    "link": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/",
-    "summary": "&ldquo;Economic uncertainty and the need to remain competitive will put compensation dollars to the test during year-end pay review,&rdquo; a workforce rewards solutions leader said.",
-    "publishedAt": "2026-12-16",
+    "id": "news-spouses-working-for-the-same-employer-may-soon-each-have-12--1797540900000",
+    "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+    "link": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/",
+    "summary": "The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president&rsquo;s approval.",
+    "publishedAt": "2026-12-17",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
       "workforce",
-      "ai",
-      "strategy"
+      "ai"
     ]
   },
   {
-    "id": "news-seedance-2-6-1797417827000",
-    "title": "李连杰，已经在用Seedance 2.6了！",
-    "link": "https://www.qbitai.com/2026/12/517567.html",
-    "summary": "用上了5年前的芯片",
-    "publishedAt": "2026-12-16",
+    "id": "news-7-36b-api-1797508219000",
+    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+    "link": "https://www.qbitai.com/2026/12/517829.html",
+    "summary": "跨本体跨任务零样本泛化",
+    "publishedAt": "2026-12-17",
     "source": "量子位",
     "tags": [
       "china",
@@ -55,10 +54,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-4-roblox-1797509338000",
-    "title": " 4个月股价翻倍，Roblox成游戏界的“红果”了？ ",
-    "link": "https://www.huxiu.com/article/4914383.html?f=rss",
-    "summary": "本文来自微信公众号： 硅基观察Pro ，作者：硅基君，原文标题：《4个月股价翻倍！Roblox成游戏界的“红果”了？》 Roblox，可能是最近表现最猛的AI资产了。 从8月到现在，Roblox股价从35.60美元涨至71.62美元，累计涨幅达101%。美银更是一口气将其目标估值倍数从21倍提高至33倍。 然而翻开财报，公司三季度的日活用户和游戏交易额却分别同比下滑了9%和12%。 支撑这场“逆势狂欢”的，并非账面数字的短期回暖，而是AI对Roblox底层增长逻辑的结构性重塑。 截至三季度，平台借助AI工具制作并发布的游戏数量环比激增超过50%；而在游玩时长排名前100的头部作品中，超过八成已将AI嵌入了开发管线。 生产资料的平权，正迅速改写Roblox内部的流量版图。过去那种“全村指望一两款超级爆款续命”的脆弱格局被打破，大批中腰部新游开始接管流量大盘。 美银的追踪数据同样指向了这一趋势。今年11月，Roblox每日热门榜前100名中，上线不足30天的新面孔占比创下历史新高，几乎达到去年6月的两倍。 根据第三方数据平台Rolimon’s的统计，今年7月至11月上线的新游中，并发峰值落在5万至20万区间的共有81款，较去年同期足足翻了一倍。 甚至，由AI主导开发的游戏已经开始登上了热门游戏榜单前列。以《Break and Steal an Egg》为例，其最高同时在线人数一举突破1",
+    "id": "news-8gb-1797527668000",
+    "title": " 内存比处理器还贵，手机厂商开始退回8GB ",
+    "link": "https://www.huxiu.com/article/4914451.html?f=rss",
+    "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 12月15日，《中国电子报》梳理了今年手机行业的一件反常事：OPPO Reno17标准版回到8GB+256GB，REDMI Note 17 Pro焕新版新增6GB+256GB，华为畅享100起步从8GB降到6GB，红魔11S Pro干脆取消了24GB版本。[1] 三年前，一加喊的是“8GB淘汰、12GB起步、16GB普及、24GB引领”；三年后，8GB、6GB重新回到中端机。[1]12月7日，小米集团总裁卢伟冰在微博上写：“这一轮内存涨价远未结束，手机价格接下来还会继续上涨。”12月10日的小米新品发布会上，他又说：“今年手机价格的确也上涨了不少，但每一个手机厂商都在承受巨额亏损。”[2] 这不是手机厂商突然不想堆料了。是AI的算力扩张，先把内存产能抽走了。 图注：AI数据中心的HBM需求挤占DRAM晶圆产能，手机内存成本上涨、厂商降配、终端涨价；国产存储长鑫在窗口期扩产，但高端HBM仍未补位。 一、8GB回来了：先被砍掉的是内存 今年手机新品的内存配置，出现了一条清晰的回退线。 OPPO在11月16日发布的Reno17标准版，起售价3599元，起步配置是8GB+256GB；上一代Reno16的起步是12GB+256GB。[3]REDMI Note 17 Pro焕新版在10月新增6GB+256GB版本，起售价1599元，",
     "publishedAt": "2026-12-17",
     "source": "虎嗅",
     "tags": [
@@ -66,6 +65,86 @@ export const generatedNews: NewsItem[] = [
       "business",
       "technology",
       "ai"
+    ]
+  },
+  {
+    "id": "news-physical-intelligence-fuels-the-satellite-internet-boom-but--1797511748000",
+    "title": "Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain",
+    "link": "https://www.tmtpost.com/8245002.html",
+    "summary": "Over the next 5–10 years, as the low-altitude economy’s market size grows from RMB 1.5 trillion to RMB 3.5 trillion, what will determine whether this network is truly usable won’t be the number of satellites, but the ability to operate it safely and reliably.",
+    "publishedAt": "2026-12-17",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-the-download-ai-8217-s-year-in-10-charts-and-china-8217-s-gr-1797513000000",
+    "title": "The Download: AI&#8217;s year in 10 charts and China&#8217;s grip on rare earths",
+    "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;",
+    "publishedAt": "2026-12-17",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-mercor-acknowledges-customers-paused-projects-after-security-1797541118000",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "publishedAt": "2026-12-17",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-employees-worry-leaders-will-give-ai-the-credit-for-their-wo-1797540900000",
+    "title": "Employees worry leaders will give AI the credit for their work, survey finds",
+    "link": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
+    "summary": "If employees don&rsquo;t know how their skills will be valued, organizations may not be ready for what&rsquo;s next, a Perceptyx leader said.",
+    "publishedAt": "2026-12-17",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai",
+      "organization"
+    ]
+  },
+  {
+    "id": "news-ai-ai-1797508124000",
+    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+    "link": "https://www.qbitai.com/2026/12/517821.html",
+    "summary": "24小时AI自主科研系统，完全开源",
+    "publishedAt": "2026-12-17",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-minimax-1797526259000",
+    "title": " 智谱和 MiniMax ，解禁即定价 ",
+    "link": "https://www.huxiu.com/article/4914450.html?f=rss",
+    "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中ivan｜泇鸣，原文标题：《智谱和 MiniMax ，解禁即定价》 12月17日，港股两只大模型股票又涨了：智谱收475.80港元、涨7.70%，MiniMax收215.20港元、涨5.49%；同一天恒生指数跌0.38%[1]。 今年1月上市时，它们是另外的价：智谱116.20港元，MiniMax 165港元[3][5]。这中间，MiniMax到过1330港元，也到过86.8港元[6]。同一家公司，同一个模型，五个价。差别不在模型，在谁能卖。 图注：图1｜MiniMax上市以来的五个价（口径：各时点盘中或收盘实际成交价，单位港元）：1月9日发行价165港元；首日收盘345港元；3月18日最高1330港元；11月25日最低86.8港元；12月17日收215.20港元。纵轴按对数刻度。 一、五个价，从谈出来到卖出来 先把价按时间排开。1月9日上市，MiniMax发行价165港元；当天收345港元，涨109.09%，市值1067亿港元[5]。3月18日最高1330港元，市值约4100亿港元[6]。7月9日首批股份解禁；10月22日跌破165港元发行价[7]，11月25日跌到86.8港元[6]。12月17日收215.20港元，回到发行价上方30.4%[1][2]。 把最高价和最低价摆在一起：86.8÷1330＝0.065，跌掉93.5%[14]",
+    "publishedAt": "2026-12-17",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
     ]
   },
   {
@@ -83,10 +162,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-these-10-charts-show-what-changed-in-ai-in-2026-1797500409000",
-    "title": "These 10 charts show what changed in AI in 2026",
-    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-    "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+    "id": "news-why-is-the-world-so-worried-about-china-s-control-of-rare-ea-1797505200000",
+    "title": "Why is the world so worried about China’s control of rare earths?",
+    "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+    "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides&#8230;",
     "publishedAt": "2026-12-17",
     "source": "MIT Technology Review",
     "tags": [
@@ -95,39 +174,38 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-apple-8217-s-vision-pro-8220-feels-like-a-dead-product-8221--1797470721000",
-    "title": "Apple&#8217;s Vision Pro &#8220;feels like a dead product&#8221; to its own retail staff",
-    "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-    "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+    "id": "news-lutnick-stands-by-embattled-nvidia-ceo-jensen-huang-1797540749000",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
     "publishedAt": "2026-12-17",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai",
-      "ecommerce"
+      "ai"
     ]
   },
   {
-    "id": "news-front-line-workers-say-they-re-not-empowered-to-help-custome-1797450840000",
-    "title": "Front-line workers say they’re not empowered to help customers",
-    "link": "https://www.hrdive.com/news/front-line-workers-say-theyre-not-empowered-to-help-customers/886044/",
-    "summary": "Companies focus on training and development but just under 1 in 5 said they felt prepared to effectively deliver on customer service goals, per a new study.",
-    "publishedAt": "2026-12-16",
+    "id": "news-6-tips-to-keep-your-hr-team-happy-this-holiday-season-1797540900000",
+    "title": "6 tips to keep your HR team happy this holiday season",
+    "link": "https://www.hrdive.com/news/6-tips-to-keep-your-hr-team-happy-this-holiday-season/886118/",
+    "summary": "Employers should prioritize clear guidelines for PTO, gift giving and more, write attorneys from Jackson Lewis P.C.",
+    "publishedAt": "2026-12-17",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
       "workforce",
-      "ai"
+      "organization"
     ]
   },
   {
-    "id": "news-nano-banana-3-1797417752000",
-    "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-    "link": "https://www.qbitai.com/2026/12/517585.html",
-    "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
-    "publishedAt": "2026-12-16",
+    "id": "news-deepseek-1797504866000",
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "link": "https://www.qbitai.com/2026/12/517805.html",
+    "summary": "国产算力生态迎来新变量",
+    "publishedAt": "2026-12-17",
     "source": "量子位",
     "tags": [
       "china",
@@ -136,10 +214,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-13-gta-1797508870000",
-    "title": " 英伟达芯片一年被偷两次，13亿大劫案比《GTA》还魔幻 ",
-    "link": "https://www.huxiu.com/article/4914380.html?f=rss",
-    "summary": "本文来自微信公众号： 爱范儿 ，作者：郑廷旭，编辑：肖钦鹏，题图来自：AI生成 《GTA》都不敢这么写&hellip;&hellip; 上周，美国加州的一条高速公路上，上演了一场警察追逐卡车的戏码。 警方最终截停了这辆被盗的半挂卡车，逮捕了司机，并在后续调查中找到了另一辆被盗的挂车。 两辆车上装载的货物，是如今科技行业最抢手的商品之一&mdash;&mdash;英伟达的芯片。 据路透社今日报道，警方此次追回的英伟达芯片，估计零售总价值超过 2 亿美元，约合人民币 13 亿元。 而这还不是盗窃团伙的全部目标。警方在接受当地媒体采访时透露，他们还成功阻止了第三批英伟达芯片被盗。 图｜警方追回的货物。丰塔纳警方 / ABC7 根据加州丰塔纳警察局发布的通报，警方在追回第一批货物时，逮捕了 25 岁的卡车司机 Amrinder Singh，随后又在洛杉矶县北部的帕姆代尔市找到了第二辆被盗的挂车，并逮捕了另一名 36 岁的嫌疑人 Partap Rana Bhanu。 丰塔纳警察局警官 Nathan Weiske 在接受当地媒体 ABC7 采访时表示，调查人员怀疑这起案件背后存在一个专业化的犯罪集团。目前，两名嫌疑人均被控重罪盗窃，保释金分别为 10 万美元。 据 ABC News 报道，被盗芯片已经交还给英伟达，不过警方暂未公布这批芯片的具体型号及数量。 图｜两名嫌疑人。丰塔纳警方 / 洛杉",
+    "id": "news-ai-1797525131000",
+    "title": " 英伟达的下一个身份，是 AI 的银行 ",
+    "link": "https://www.huxiu.com/article/4914449.html?f=rss",
+    "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中ivan｜泇鸣，原文标题：《英伟达的下一个身份，是 AI 的银行》 12月16日，彭博社报道，AI算力融资市场出现一笔标志性交易：Anthropic正与黑石、阿波罗、高盛等贷款方谈判，筹资约170亿美元，用于购买英伟达芯片；这是英伟达5000亿美元算力融资平台的第一单。[1][2]按路透社和财联社8月的报道，英伟达可选择对平台交易提供残值支持：单笔按项目成本最高25%，平台总额上限1250亿美元。[3][16]按170亿美元首单测算，拿满25%约42.5亿美元；1250亿美元是整个平台的上限，不是单笔金额。 英伟达不是银行，却开始做银行的事：卖芯片、帮客户找钱、替芯片的残值兜底。英伟达单季营收已经做到1158亿美元，同比增长103%。[4]可是把这套结构搬到中国，主角就变了：给算力公司借钱买卡的，不是芯片厂商，而是金融租赁公司。 11月5日，协创数据公告：与物聚十六号、信智智算二号签下57.2亿元联合融资租赁合同，租期66个月，期满支付2元名义留购价；两家出租方背后是工银金租、华融金租。[5][6]到12月17日，国产算力又传出放量消息：华为昇腾2026年发货量突破百万，摩尔线程向单个智算集群交付2万张卡。[7] 一边是国产算力放量，一边是5年半的租约和12到18个月就换代的GPU。算力租赁的下一道坎，不是买不到卡，是“租约比芯片活得久",
     "publishedAt": "2026-12-17",
     "source": "虎嗅",
     "tags": [
@@ -164,11 +242,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-download-the-internet-8217-s-bot-takeover-and-introducin-1797430200000",
-    "title": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
-    "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
-    "publishedAt": "2026-12-16",
+    "id": "news-these-10-charts-show-what-changed-in-ai-in-2026-1797500409000",
+    "title": "These 10 charts show what changed in AI in 2026",
+    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+    "publishedAt": "2026-12-17",
     "source": "MIT Technology Review",
     "tags": [
       "ai",
@@ -176,10 +254,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-meta-8217-s-muse-can-now-make-images-and-videos-so-brace-for-1797469762000",
-    "title": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
-    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "id": "news-lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-sm-1797537341000",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
     "publishedAt": "2026-12-17",
     "source": "TechCrunch",
     "tags": [
@@ -189,11 +267,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-most-people-say-they-want-to-work-at-companies-that-prioriti-1797436080000",
-    "title": "Most people say they want to work at companies that prioritize DEI",
-    "link": "https://www.hrdive.com/news/most-people-say-they-want-to-work-at-companies-that-prioritize-dei/886020/",
-    "summary": "When managers reinforce corporate diversity and inclusion efforts, workers are more likely to feel that the initiatives offer practical solutions, according to The Conference Board.",
-    "publishedAt": "2026-12-16",
+    "id": "news-what-is-slowing-time-to-hire-1797540840000",
+    "title": "What is slowing time-to-hire?",
+    "link": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/",
+    "summary": "Moving from interview to offer is taking 26% longer now than it did ten years ago, per a new Glassdoor study.",
+    "publishedAt": "2026-12-17",
     "source": "HR Dive",
     "tags": [
       "hr",
@@ -202,11 +280,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-eda-1797414208000",
-    "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-    "link": "https://www.qbitai.com/2026/12/517538.html",
-    "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-    "publishedAt": "2026-12-16",
+    "id": "news-ai-1797501611000",
+    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+    "link": "https://www.qbitai.com/2026/12/517786.html",
+    "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+    "publishedAt": "2026-12-17",
     "source": "量子位",
     "tags": [
       "china",
@@ -215,10 +293,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797508838000",
-    "title": " “私募之王”的下一个地产新猎物是什么？ ",
-    "link": "https://www.huxiu.com/article/4914381.html?f=rss",
-    "summary": "本文来自微信公众号： 每经房产 ，作者：陈荣浩 陈利 ｜10天前刚刚纳入恒大物业。 全文约2600字▼ 12月17日，雅生活服务（03319.HK，股价2.435港元）大涨超30%。 就在前一日深夜，停牌多日的雅生活服务披露易主方案。公告显示，太盟投资集团（PAG）旗下要约人PAGAC IV Holding V(HK)Limited拟以每股3港元发起自愿有条件全面现金要约，并推动雅生活服务撤销上市地位。 《每日经济新闻》记者注意到，此次太盟对雅生活服务的要约给出了较高溢价。停牌前（12月7日），雅生活服务的股价为1.82港元，要约价3港元，溢价约64.84%；若按全部已发行股份静态测算，整体股权价值约42.56亿港元。 就在10天前，太盟刚刚公告完成对恒大物业51.016%股权的收购，总代价约40.26亿港元。两笔交易走向不同：前者计划维持上市地位，后者拟推进私有化、撤销上市地位。同一家机构接连拿下两家头部物企，在物管行业的资本整合中并不多见。 壹 3港元/股，没有还价空间 太盟此次要约收购的价格是3港元，这个价格相比停牌前的1.82港元，溢价接近65%。 雅生活服务在公告中还提到，要约人不会调高要约价，也不保留调高要约价的权利。这也就意味着：价格已没有博弈空间，这是一份刚性承诺。 不过要约并非面向雅居乐持有的全部股权，交易设置了明确边界。 公告设置“雅居乐强制执行事件”安排： 若",
+    "id": "news-4-17-1797524919000",
+    "title": " 被罚4.17亿元，快手的本地生活进退两难 ",
+    "link": "https://www.huxiu.com/article/4914448.html?f=rss",
+    "summary": "本文来自微信公众号： 奇帆商业 ，编辑：陆垚，制图：奇帆商业，作者：钱喆 12月17日晚，市场监管总局公布快手平台“幽灵外卖”案的处罚结果：罚没款4.17亿元，暂停新增网络餐饮外卖店铺业务3个月，平台法定代表人和食品安全总监合计被罚327.29万元。 监管部门查明，快手对3740家入网餐饮店铺未依法履行资质审查义务。快手随后公开致歉。 11月下旬，媒体披露了快手新一轮商家补贴政策，服务商每拓展一家符合动销要求的新店铺，可以获得50元奖励。几天后，快手又被曝撤销生活服务事业部。 快手重新花钱争夺商家还不到一个月，餐饮外卖店铺的招商就受到了监管限制。 01 刚刚重启的招商生意 今年3月，吉林市一位消费者投诉，其在快手购买的牛骨外卖与商家宣传严重不符。执法人员上门调查，发现店铺实际经营情况与平台登记信息存在出入，相关营业证照涉嫌使用伪造公章。 排查范围扩大，更多存在证照问题的店铺被发现。市场监管总局于6月29日正式立案，案件还牵出一个制售假证团伙，6名涉案人员被抓获。 这已经是今年第二批针对互联网平台“幽灵外卖”的处罚。4月17日，拼多多、美团、京东、饿了么、抖音、淘宝、天猫七家平台被市场监管总局合计罚没35.97亿元。 八个月时间，两批案件涉及的平台罚没金额达到40.14亿元。 七家平台被要求暂停新增蛋糕店铺3至9个月，快手被暂停新增的则是网络餐饮外卖店铺，涉及的经营类别更广。 快手刚",
     "publishedAt": "2026-12-17",
     "source": "虎嗅",
     "tags": [
@@ -242,10 +320,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-bots-have-taken-over-the-internet-the-data-confirms-it-1797429600000",
-    "title": "Bots have taken over the internet. The data confirms it",
-    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
+    "id": "news-the-download-the-internet-8217-s-bot-takeover-and-introducin-1797430200000",
+    "title": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
+    "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&#8230;",
     "publishedAt": "2026-12-16",
     "source": "MIT Technology Review",
     "tags": [
@@ -254,58 +332,42 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-former-ai-researchers-allege-openai-and-anthropic-bent-safet-1797466918000",
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+    "id": "news-small-pipes-could-be-a-big-business-if-autofac-can-automate--1797535832000",
+    "title": "Small pipes could be a big business—if Autofac can automate it",
+    "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "summary": "Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries [&#8230;]",
     "publishedAt": "2026-12-17",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai",
-      "ai-hr",
-      "strategy"
+      "ai"
     ]
   },
   {
-    "id": "news-how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-a-1797370800000",
-    "title": "How Urban Outfitters kept holiday hiring moving amid fewer applicants",
-    "link": "https://www.hrdive.com/news/how-urban-outfitters-kept-holiday-hiring-moving-amid-fewer-applicants/885953/",
-    "summary": "The most overlooked pool in retail hiring is the people who have already raised their hand, writes Holly DeMarco of URBN.",
-    "publishedAt": "2026-12-15",
+    "id": "news-is-the-holiday-bonus-disappearing-1797527340000",
+    "title": "Is the holiday bonus disappearing?",
+    "link": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/",
+    "summary": "Glassdoor reviews &ldquo;often juxtapose holiday bonus cuts against record profits or productivity,&rdquo; the company said, pointing to ongoing workforce tension.",
+    "publishedAt": "2026-12-17",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
       "workforce",
-      "ai",
-      "ecommerce"
+      "ai"
     ]
   },
   {
-    "id": "news-ai-moss-live-1-1-1797406407000",
-    "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-    "link": "https://www.qbitai.com/2026/12/517531.html",
-    "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
-    "publishedAt": "2026-12-16",
+    "id": "news-airob-brio-1797500986000",
+    "title": "AIROB消费级四足机器人Brio首次公开亮相",
+    "link": "https://www.qbitai.com/2026/12/517780.html",
+    "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+    "publishedAt": "2026-12-17",
     "source": "量子位",
     "tags": [
       "china",
       "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-g20-18-1797508148000",
-    "title": " G20峰会18年来首次不提气候变化，全球能源转向了？ ",
-    "link": "https://www.huxiu.com/article/4914379.html?f=rss",
-    "summary": "本文来自微信公众号： 环球零碳 ，编辑：小澜，作者：环球零碳研究中心 摘要： G20释放新信号：单纯依靠气候变化，已不足以构建一个能够动员所有国家的全球能源共识。 →这是《环球零碳》的第2245篇原创 今年在美国迈阿密多拉尔召开的G20峰会，于12月15日结束，并通过了《多拉尔宣言》（Doral Declaration）。 这份文件引发国际社会的广泛关注，是它在G20领导人宣言历史上首次没有提及气候变化。 18年前的2008年11月，在美国华盛顿举行的首次G20峰会上，与会者承诺应对气候变化，将其视为人类面临的重大挑战之一。那次会议由时任美国总统乔治·W·布什召集。 此后，应对气候变化问题，一直是G20峰会绕不开的话题。即使在特朗普2017年至2021年的第一任期内，气候行动仍是峰会的突出议题。 在2017年由时任德国总理默克尔主持的汉堡峰会上，最终宣言明确列出了美国与其他成员之间的分歧。特朗普为其退出巴黎气候协定的决定辩护，但其他国家仍宣布该协定不可逆转。 所以，G20宣言不提气候变化，这是18年来的第一次。 另一个变化是，能源转型（Energy Transition）也没有作为明确的政策议题出现在宣言中。 美国作为这次主席国，把沿用多年的\"能源转型\"工作组改成了\"能源富足（Energy Abundance）\"。宣言也没有提出减排或摆脱化石燃料的集体承诺。 对于这些遗漏，巴西总统",
-    "publishedAt": "2026-12-17",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
       "technology"
     ]
   },
@@ -314,88 +376,6 @@ export const generatedNews: NewsItem[] = [
     "title": "月薪13.5万！AI科学家微信被抢疯了",
     "link": "https://www.tmtpost.com/8244507.html",
     "summary": "年薪天花板，每年多一个“0”。",
-    "publishedAt": "2026-12-17",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-modernizing-enterprise-infrastructure-for-ai-1797427800000",
-    "title": "Modernizing enterprise infrastructure for AI",
-    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
-    "publishedAt": "2026-12-16",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology",
-      "organization",
-      "strategy"
-    ]
-  },
-  {
-    "id": "news-fintech-vc-ribbit-capital-eyes-1-5b-across-3-new-funds-1797460804000",
-    "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
-    "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
-    "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
-    "publishedAt": "2026-12-16",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-alleged-failure-to-accommodate-christian-nurse-s-beliefs-abo-1797370800000",
-    "title": "Alleged failure to accommodate Christian nurse’s beliefs about gender leads to EEOC charges",
-    "link": "https://www.hrdive.com/news/failure-to-accommodate-christian-nurse-beliefs-about-gender-eeoc-fresenius/885958/",
-    "summary": "In a lawsuit nearing settlement, EEOC alleged an Arkansas-based medical center fired a worker who refused to agree with first-person statements in a training.",
-    "publishedAt": "2026-12-15",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-ai-1797405440000",
-    "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-    "link": "https://www.qbitai.com/2026/12/517527.html",
-    "summary": "多场景交互AI硬件解决方案发布",
-    "publishedAt": "2026-12-16",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-app-5600-1797507990000",
-    "title": " 单款App全球下载5600万，中国出海团队又靠“老相机”拿捏年轻人 ",
-    "link": "https://www.huxiu.com/article/4914378.html?f=rss",
-    "summary": "本文来自微信公众号： 扬帆出海 ，作者：以南，编辑：火狐狸 2024年初，商汤科技推出了一款专门“拍复古感照片”的App，名叫Kapi Cam。如今，这款产品的全球累计下载量达到5600万，近一个月内连续霸榜Google Play菲律宾地区摄影类应用榜Top 1。 同一条赛道里，Dazz Cam上线8年，Sensor Tower估测其最新月收入仍达50万—100万美元量级；今年7月，B612的开发商SNOW时隔近8年再次发布独立相机应用101cam，主打模拟各种复古相机，目前稳居App Store韩国区摄影榜Top 5。 在这些“滤镜App”的表象之下，我们将结合AI影像浪潮与年轻用户需求，拆解全球活跃的12款复古/模拟相机产品，看看在AI能把照片一键变清晰的今天，这些本该被淘汰的“老相机”到底踩中了哪些新的市场变化。 由Z世代掀起的“一键复古”魔法 2026年7月，《Fortune》发表的一篇关于年轻人胶片摄影趋势的文章提到，2025年全球约4200万活跃胶片相机用户中，18至30岁人群占比达到35%；早在2024年，模拟摄影相关搜索量就同比增长了41%。 一边是越来越多年轻人开始热衷于胶片摄影，另一边，全球照片编辑市场整体呈温和增长。根据Market Growth Reports在2026年11月更新的报告，2026年全球照片编辑应用规模约11.78亿美元，到2035年预计增至",
-    "publishedAt": "2026-12-17",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-26-1797500040000",
-    "title": "强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年",
-    "link": "https://www.tmtpost.com/8244531.html",
-    "summary": "挑战者花多年时间撞开的门可能正在变窄。",
     "publishedAt": "2026-12-17",
     "source": "钛媒体",
     "tags": [
@@ -1072,4 +1052,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-17T12:18:24.105Z';
+export const dataFetchedAt = '2026-12-17T21:45:22.603Z';

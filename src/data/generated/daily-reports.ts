@@ -2,6 +2,137 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-18-auto",
+    "date": "2026-12-18",
+    "session": "auto",
+    "title": "2026-12-18 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-18-auto-1",
+        "emoji": "💡",
+        "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+        "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty&#8230;",
+        "detail": "来源: MIT Technology Review。Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty&#8230;",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
+      },
+      {
+        "id": "sig-2026-12-18-auto-2",
+        "emoji": "⚠️",
+        "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+        "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+        "detail": "来源: TechCrunch。The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+        "priority": "medium",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+      },
+      {
+        "id": "sig-2026-12-18-auto-3",
+        "emoji": "💡",
+        "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+        "summary": "The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president&rsquo;s approval.",
+        "detail": "来源: HR Dive。The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president&rsquo;s approval.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/"
+      },
+      {
+        "id": "sig-2026-12-18-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：Noisy Latent Semantics Matter: Pushing the Reconstruction-Di...",
+        "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ",
+        "detail": "作者: Shilong Zhang, Shoufa Chen, Yatai Ji。The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.27231v1"
+      },
+      {
+        "id": "sig-2026-12-18-auto-5",
+        "emoji": "💼",
+        "title": "NielsenIQ 正在招募 Sr. Director, Sales - Retail Analytics",
+        "summary": "岗位类型：业务+AI 复合岗。Company Description R26_0029836 Location:Â Remote in US, must be in US at time of application to be considered",
+        "detail": "技能要求: RAG, AWS。Company Description R26_0029836 Location:Â Remote in US, must be in US at time of application to be considered Job Description About this job At NielsenIQ (NIQ), you will play an important role in driving strategic new-business opportunities across our Retail Merchandising Analytics business",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "NielsenIQ"
+        ],
+        "sourceType": "tech",
+        "sourceName": "NielsenIQ",
+        "link": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-18-1",
+        "priority": "low",
+        "action": "关注「Longevity seekers are usually the bad gu」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-18-2",
+        "priority": "medium",
+        "action": "关注「VW spinoff Scout Motors will build an of」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-18-3",
+        "priority": "low",
+        "action": "关注「Spouses working for the same employer ma」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-18-4",
+        "priority": "medium",
+        "action": "关注「研究速递：Noisy Latent Semantics Matter: Push」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-18-5",
+        "priority": "medium",
+        "action": "关注「NielsenIQ 正在招募 Sr. Director, Sales - Ret」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "NielsenIQ"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 62,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-18 生成，聚合了 29 条新闻、20 篇论文、13 个岗位。",
+    "fetchWindow": "2026-12-18 00:00 - 2026-12-18 23:59"
+  },
+  {
     "id": "report-2026-12-17-auto",
     "date": "2026-12-17",
     "session": "auto",
