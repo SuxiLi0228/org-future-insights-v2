@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-advancedmd-takes-healthcare-software-used-by-65-000-provider-1797613455000",
-    "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern&#8217;",
-    "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-    "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+    "id": "news-anthropic-wants-to-pace-ai-development-wall-street-is-bettin-1797626906000",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
     "publishedAt": "2026-12-18",
     "source": "TechCrunch",
     "tags": [
@@ -27,11 +27,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-spouses-working-for-the-same-employer-may-soon-each-have-12--1797540900000",
-    "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
-    "link": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/",
-    "summary": "The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president&rsquo;s approval.",
-    "publishedAt": "2026-12-17",
+    "id": "news-americans-support-for-single-payer-healthcare-hits-record-hi-1797623880000",
+    "title": "Americans’ support for single-payer healthcare hits record high: Gallup",
+    "link": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/",
+    "summary": "For the first time in 16 years of Gallup&rsquo;s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
+    "publishedAt": "2026-12-18",
     "source": "HR Dive",
     "tags": [
       "hr",
@@ -41,11 +41,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-7-36b-api-1797508219000",
-    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-    "link": "https://www.qbitai.com/2026/12/517829.html",
-    "summary": "跨本体跨任务零样本泛化",
-    "publishedAt": "2026-12-17",
+    "id": "news-z-1797604825000",
+    "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+    "link": "https://www.qbitai.com/2026/12/517984.html",
+    "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+    "publishedAt": "2026-12-18",
     "source": "量子位",
     "tags": [
       "china",
@@ -94,10 +94,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-adds-live-video-chat-to-chatgpt-1797609600000",
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "id": "news-techcrunch-s-2027-event-calendar-features-austin-miami-nyc-a-1797622150000",
+    "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+    "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+    "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
     "publishedAt": "2026-12-18",
     "source": "TechCrunch",
     "tags": [
@@ -107,26 +107,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-employees-worry-leaders-will-give-ai-the-credit-for-their-wo-1797540900000",
-    "title": "Employees worry leaders will give AI the credit for their work, survey finds",
-    "link": "https://www.hrdive.com/news/employees-worry-leaders-will-give-ai-the-credit-for-their-work-survey-find/886215/",
-    "summary": "If employees don&rsquo;t know how their skills will be valued, organizations may not be ready for what&rsquo;s next, a Perceptyx leader said.",
-    "publishedAt": "2026-12-17",
+    "id": "news-week-in-review-religious-accommodation-request-tied-to-gende-1797623880000",
+    "title": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
+    "link": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
+    "summary": "We&rsquo;re rounding up last week&rsquo;s stories, including a new rule regarding foreign worker wage tiers.",
+    "publishedAt": "2026-12-18",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
-      "workforce",
-      "ai",
-      "organization"
+      "workforce"
     ]
   },
   {
-    "id": "news-ai-ai-1797508124000",
-    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-    "link": "https://www.qbitai.com/2026/12/517821.html",
-    "summary": "24小时AI自主科研系统，完全开源",
-    "publishedAt": "2026-12-17",
+    "id": "news-minimax-ai-40-1797600797000",
+    "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+    "link": "https://www.qbitai.com/2026/12/517972.html",
+    "summary": "大Bench理论是对的",
+    "publishedAt": "2026-12-18",
     "source": "量子位",
     "tags": [
       "china",
@@ -174,10 +172,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-thinking-machines-launches-its-real-time-ai-model-in-limited-1797557545000",
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+    "id": "news-advancedmd-takes-healthcare-software-used-by-65-000-provider-1797613455000",
+    "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern&#8217;",
+    "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+    "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
     "publishedAt": "2026-12-18",
     "source": "TechCrunch",
     "tags": [
@@ -187,25 +185,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-6-tips-to-keep-your-hr-team-happy-this-holiday-season-1797540900000",
-    "title": "6 tips to keep your HR team happy this holiday season",
-    "link": "https://www.hrdive.com/news/6-tips-to-keep-your-hr-team-happy-this-holiday-season/886118/",
-    "summary": "Employers should prioritize clear guidelines for PTO, gift giving and more, write attorneys from Jackson Lewis P.C.",
-    "publishedAt": "2026-12-17",
+    "id": "news-employers-mandatory-union-meetings-are-back-on-the-table-nlr-1797623820000",
+    "title": "Employers’ mandatory union meetings are back on the table, NLRB says",
+    "link": "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/",
+    "summary": "The decision represents one of the first major efforts to undo the Biden administration&rsquo;s labor-friendly agenda at the board.",
+    "publishedAt": "2026-12-18",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
-      "workforce",
-      "organization"
+      "workforce"
     ]
   },
   {
-    "id": "news-deepseek-1797504866000",
-    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-    "link": "https://www.qbitai.com/2026/12/517805.html",
-    "summary": "国产算力生态迎来新变量",
-    "publishedAt": "2026-12-17",
+    "id": "news-meta-rsi-1797586717000",
+    "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+    "link": "https://www.qbitai.com/2026/12/517873.html",
+    "summary": "",
+    "publishedAt": "2026-12-18",
     "source": "量子位",
     "tags": [
       "china",
@@ -253,10 +250,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-india-s-deep-tech-ambitions-collide-with-its-vcs-risk-appeti-1797555720000",
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "id": "news-openai-adds-live-video-chat-to-chatgpt-1797609600000",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
     "publishedAt": "2026-12-18",
     "source": "TechCrunch",
     "tags": [
@@ -266,24 +263,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-what-is-slowing-time-to-hire-1797540840000",
-    "title": "What is slowing time-to-hire?",
-    "link": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/",
-    "summary": "Moving from interview to offer is taking 26% longer now than it did ten years ago, per a new Glassdoor study.",
-    "publishedAt": "2026-12-17",
+    "id": "news-4-in-10-us-workers-say-they-re-eyeing-the-door-going-into-20-1797623820000",
+    "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
+    "link": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/",
+    "summary": "More than half of people surveyed said they felt stuck in their current positions, while one-third cited burnout, according to a new study.",
+    "publishedAt": "2026-12-18",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
-      "workforce"
+      "workforce",
+      "ai"
     ]
   },
   {
-    "id": "news-ai-1797501611000",
-    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-    "link": "https://www.qbitai.com/2026/12/517786.html",
-    "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
-    "publishedAt": "2026-12-17",
+    "id": "news-agent-1797586707000",
+    "title": "对话陈安妮：搞破产了都要做仿生Agent",
+    "link": "https://www.qbitai.com/2026/12/517876.html",
+    "summary": "Livo要做仿生大脑。",
+    "publishedAt": "2026-12-18",
     "source": "量子位",
     "tags": [
       "china",
@@ -318,11 +316,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion-1797548145000",
-    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-    "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-    "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-    "publishedAt": "2026-12-17",
+    "id": "news-thinking-machines-launches-its-real-time-ai-model-in-limited-1797557545000",
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+    "publishedAt": "2026-12-18",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -331,10 +329,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-is-the-holiday-bonus-disappearing-1797527340000",
-    "title": "Is the holiday bonus disappearing?",
-    "link": "https://www.hrdive.com/news/is-the-holiday-bonus-disappearing/886140/",
-    "summary": "Glassdoor reviews &ldquo;often juxtapose holiday bonus cuts against record profits or productivity,&rdquo; the company said, pointing to ongoing workforce tension.",
+    "id": "news-spouses-working-for-the-same-employer-may-soon-each-have-12--1797540900000",
+    "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+    "link": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/",
+    "summary": "The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president&rsquo;s approval.",
     "publishedAt": "2026-12-17",
     "source": "HR Dive",
     "tags": [
@@ -345,11 +343,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-airob-brio-1797500986000",
-    "title": "AIROB消费级四足机器人Brio首次公开亮相",
-    "link": "https://www.qbitai.com/2026/12/517780.html",
-    "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
-    "publishedAt": "2026-12-17",
+    "id": "news-jeff-dean-1797586361000",
+    "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+    "link": "https://www.qbitai.com/2026/12/517864.html",
+    "summary": "还是算力的问题",
+    "publishedAt": "2026-12-18",
     "source": "量子位",
     "tags": [
       "china",
@@ -1022,4 +1020,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-18T17:24:24.190Z';
+export const dataFetchedAt = '2026-12-18T21:32:46.664Z';
