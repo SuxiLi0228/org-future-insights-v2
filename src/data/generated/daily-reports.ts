@@ -2,6 +2,139 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-19-auto",
+    "date": "2026-12-19",
+    "session": "auto",
+    "title": "2026-12-19 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-19-auto-1",
+        "emoji": "⚠️",
+        "title": "The Download: Changing Hollywood’s longevity narrative",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
+        "detail": "来源: MIT Technology Review。This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+      },
+      {
+        "id": "sig-2026-12-19-auto-2",
+        "emoji": "💡",
+        "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern&#8217;",
+        "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+        "detail": "来源: TechCrunch。The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+      },
+      {
+        "id": "sig-2026-12-19-auto-3",
+        "emoji": "💡",
+        "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
+        "summary": "The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president&rsquo;s approval.",
+        "detail": "来源: HR Dive。The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president&rsquo;s approval.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/"
+      },
+      {
+        "id": "sig-2026-12-19-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：On Post-Hoc Dimensionality Reduction of Text Embeddings...",
+        "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di",
+        "detail": "作者: Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber。Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, high",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.29450v1"
+      },
+      {
+        "id": "sig-2026-12-19-auto-5",
+        "emoji": "💼",
+        "title": "CDW 正在招募 Senior Product Manager - AI Services",
+        "summary": "岗位类型：业务+AI 复合岗。The Sr. Product Manager position involves being responsible for leading the activities surrounding the business analysis, product development, product managemen",
+        "detail": "技能要求: RAG, Agent。The Sr. Product Manager position involves being responsible for leading the activities surrounding the business analysis, product development, product managemen",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "CDW"
+        ],
+        "sourceType": "tech",
+        "sourceName": "CDW",
+        "link": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-19-1",
+        "priority": "medium",
+        "action": "关注「The Download: Changing Hollywood’s longe」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-19-2",
+        "priority": "low",
+        "action": "关注「AdvancedMD takes healthcare software use」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-19-3",
+        "priority": "low",
+        "action": "关注「Spouses working for the same employer ma」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-19-4",
+        "priority": "medium",
+        "action": "关注「研究速递：On Post-Hoc Dimensionality Reductio」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-19-5",
+        "priority": "medium",
+        "action": "关注「CDW 正在招募 Senior Product Manager - AI Ser」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "CDW"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 62,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-19 生成，聚合了 28 条新闻、20 篇论文、14 个岗位。",
+    "fetchWindow": "2026-12-19 00:00 - 2026-12-19 23:59"
+  },
+  {
     "id": "report-2026-12-18-auto",
     "date": "2026-12-18",
     "session": "auto",

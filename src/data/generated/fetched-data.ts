@@ -2,10 +2,10 @@ import type { NewsItem, ArxivPaper, JobPosting } from '@/types';
 
 export const generatedNews: NewsItem[] = [
   {
-    "id": "news-why-people-aren-t-always-onboard-with-longevity-research-1797588000000",
-    "title": "Why people aren’t always onboard with longevity research",
-    "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll&#8230;",
+    "id": "news-the-download-changing-hollywood-s-longevity-narrative-1797599400000",
+    "title": "The Download: Changing Hollywood’s longevity narrative",
+    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
     "publishedAt": "2026-12-18",
     "source": "MIT Technology Review",
     "tags": [
@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-thinking-machines-launches-its-real-time-ai-model-in-limited-1797557545000",
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "id": "news-advancedmd-takes-healthcare-software-used-by-65-000-provider-1797613455000",
+    "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern&#8217;",
+    "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+    "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
     "publishedAt": "2026-12-18",
     "source": "TechCrunch",
     "tags": [
@@ -41,11 +41,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-meta-rsi-1797586717000",
-    "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-    "link": "https://www.qbitai.com/2026/12/517873.html",
-    "summary": "",
-    "publishedAt": "2026-12-18",
+    "id": "news-7-36b-api-1797508219000",
+    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+    "link": "https://www.qbitai.com/2026/12/517829.html",
+    "summary": "跨本体跨任务零样本泛化",
+    "publishedAt": "2026-12-17",
     "source": "量子位",
     "tags": [
       "china",
@@ -54,10 +54,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-15-1797594198000",
-    "title": " 一单佣金15万，医药猎头迎来近三年最好的光景 ",
-    "link": "https://www.huxiu.com/article/4914736.html?f=rss",
-    "summary": "本文来自微信公众号： 深蓝观 ，编辑：王晨，作者：深蓝观团队 今年对于很多医药猎头来说，都是近几年不多的好年。 从业多年的林强（化名）提到：年底将至，自己认识的同行都反映今年赚了不少。而他自己，虽然也同时兼顾其它行业招聘，但今年医药板块的收益率确实也高过前两年。 业绩主要是来自部分研发、临床、国际化相关岗位开出的可观薪资：企业主动托猎头挖人，好的候选人手握好几份邀约；但另一边，传统销售、门槛偏低的基础执行岗位供给过剩，投递竞争激烈，猎头拿到这类需求，也很难开出像样的佣金。 需求的转向顺着产业链一路传导。资本降温之后，Biotech收缩管线、冻结招聘的寒意还没有完全消散，但潮水退去之后，新的需求慢慢冒了出来。 AI制药公司开始批量招人搭建模型筛选管线，CRO龙头持续补充临床团队，准备承接重新启动的项目和越来越多出海试验；License-out交易变多，懂海外法规、能独立谈项目的商务人才成了紧俏货。 而猎头的生意，也跟着这套新的供需规则重新洗牌。 留下来的人，慢慢告别了靠海量岗位周转、低价抢单的日子。一单高端研发或者临床岗位的佣金，足以抵得上过去好几单销售岗，只是寻访周期更长、筛选更苛刻，找人的难度成倍上升。 -01- 当医药猎头开始转行 时间倒回2023年，医药人才市场是另一番景象。 王依依（化名）曾从药企HR跳槽到猎头公司，正好赶上创新药融资热潮的尾巴。那时候的光景是：\"只要顾问不",
+    "id": "news--1797610867000",
+    "title": " 后工作时代的奇点已经到来，我们该如何穿越这最关键的十年 ",
+    "link": "https://www.huxiu.com/article/4914791.html?f=rss",
+    "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust 周一，密歇根州伊普西兰蒂的校园休息室里，49岁的社会学教授特里西娅·麦克塔格（Tricia McTague）对着记者讲起了自己最近的打算。她在东密歇根大学度过了大半学术生涯，研究对象一直是失业的制造业工人。 2018年，她拿到终身教职，在普通人眼里，那是学术界最稳妥的铁饭碗，够养家，够体面，够干到退休。但今年秋天，学校递来一道选择题：要么拿一笔遣散费自愿离职，要么留下，以后一旦被裁，一分钱兜底补偿也没有。 她认真盘算过离开校园后能做什么，甚至想过开一家遛狗生意，或者去当工会组织者。10月截止期限前几天，她还是决定留下，因为她不敢放弃学校的医疗保险，她11岁的女儿有一只耳朵失聪。大约70名同事拿钱走了。留下来的人也没松一口气，她说：“到了这个年纪，我实在不想转行，可我甚至不确定这所学校五年后还在不在。” 另一头，马萨诸塞州菲奇堡州立大学62岁的英语终身教授迈克尔·霍伯曼（Michael Hoberman）干脆提前离场了。学生大面积用AI应付课程，把他教了半辈子的热情彻底浇灭。他特意改成随堂闭卷考，结果抓到有学生戴着Meta智能眼镜，偷偷让AI帮忙答题。今年10月，他提交了提前四年退休的申请，为此每年要少领大约2万美元养老金。 这是12月16日《华尔街日报》长文里的两个切片，标题写得毫不留情：《“我们已是待决的死囚”：终身教授",
     "publishedAt": "2026-12-18",
     "source": "虎嗅",
     "tags": [
@@ -68,10 +68,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-china-s-gaming-user-base-hits-record-687-million-in-2026-1797593944000",
-    "title": "China's Gaming User Base Hits Record 687 Million in 2026",
-    "link": "https://www.tmtpost.com/8246148.html",
-    "summary": "Revenue from games developed in China reached 323.827 billion yuan in 2026, up 11.24% from a year earlier. Overseas sales revenue of Chinese-developed games climbed 15.96% to a record $23.72 billion.",
+    "id": "news--1797595645000",
+    "title": "从黑色素瘤到膀胱癌，“一人一药”癌症疫苗试探跨瘤种复制潜力丨行业风向标",
+    "link": "https://www.tmtpost.com/8246087.html",
+    "summary": "市场既愿意为新的“可能性”支付溢价，也着急在“确定性”落地前兑现一部分收益。",
     "publishedAt": "2026-12-18",
     "source": "钛媒体",
     "tags": [
@@ -82,10 +82,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-shocking-methane-math-of-the-data-center-boom-1797588000000",
-    "title": "The shocking methane math of the data center boom",
-    "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power&#8230;",
+    "id": "news-why-people-aren-t-always-onboard-with-longevity-research-1797588000000",
+    "title": "Why people aren’t always onboard with longevity research",
+    "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll&#8230;",
     "publishedAt": "2026-12-18",
     "source": "MIT Technology Review",
     "tags": [
@@ -94,10 +94,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-india-s-deep-tech-ambitions-collide-with-its-vcs-risk-appeti-1797555720000",
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "id": "news-openai-adds-live-video-chat-to-chatgpt-1797609600000",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
     "publishedAt": "2026-12-18",
     "source": "TechCrunch",
     "tags": [
@@ -122,11 +122,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-agent-1797586707000",
-    "title": "对话陈安妮：搞破产了都要做仿生Agent",
-    "link": "https://www.qbitai.com/2026/12/517876.html",
-    "summary": "Livo要做仿生大脑。",
-    "publishedAt": "2026-12-18",
+    "id": "news-ai-ai-1797508124000",
+    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+    "link": "https://www.qbitai.com/2026/12/517821.html",
+    "summary": "24小时AI自主科研系统，完全开源",
+    "publishedAt": "2026-12-17",
     "source": "量子位",
     "tags": [
       "china",
@@ -135,10 +135,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797594007000",
-    "title": " 国内开始禁槟榔了，但是阻力太大了 ",
-    "link": "https://www.huxiu.com/article/4914735.html?f=rss",
-    "summary": "本文来自微信公众号： 地球知识局 ，作者：地球知识局 今年11月下旬，安徽、湖南、北京等地陆续要求，校园周边一公里，以及文化馆、博物馆、图书馆、儿童医院等未成年人集中活动场所，不得销售槟榔及其制品。 30日，湖南口味王、伍子醉、张新发等槟榔企业先后发出通知，以“行业政策的不确定性”为由，暂停收购槟榔原果。 彼时正值海南采摘季，鲜果价格迅速被打下来：前一天，海南多地收购价还在每斤30-36元；到了12月1日已跌到20-22元，部分收购点甚至只报15元左右。 停收只持续了几天。12月4日，海南槟榔鲜果恢复收购，企业给出的参考价一度回到每斤32.5元。短短几天，槟榔经历了停收、跌价、复收、反弹。 这种青色的果子究竟有什么魔力 能让这么多人不计代价也要吃一口？ 槟榔价格随着一纸通知大起大落的背后，是持续多年的争议、讨论，以及它悬置多年的监管身份： 2003年，槟榔被世界卫生组织国际癌症研究机构列为一类致癌物； 2020年，“食用槟榔”被移出食品生产许可分类目录； 2021年，监管部门进一步明确，不应再按食品管理槟榔；广播电视和网络节目中的槟榔广告也被叫停。 从2020-2025年，海南省槟榔种植面积从177万亩扩大到400万亩。 药材、零食、致癌物、地方产业，几张完全不同的标签贴在同一颗果实上，各自对应一套医学结论、生活习惯和经济利益。 槟榔究竟该如何监管？这场从全国货架蔓延到海南果园的风",
+    "id": "news--1797610313000",
+    "title": " 三十六载 ",
+    "link": "https://www.huxiu.com/article/4914790.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：郑培敏 六六大顺！虽然36周年不是逢五逢十的整数年，但如此吉利的数字，依然值得好好纪念一下！ 12月19日，很多人不知道是什么特殊日子，甚至连从事金融证券工作，以及在上市公司内部负责董事会办公室、信息披露、投资者关系的专业人士，都未必知道他们今天能拥有这份岗位和职业，要得益于36年前黄浦江畔的那声铜锣！ 36年前的12月19日——1990年12月19日，不是上午9:30，而是临近中午的11:00，在上海虹口区北外滩百年建筑浦江饭店的孔雀厅里，35岁的年轻人尉文渊敲响了后来被称为“老八股”的第一声开市铜锣，中国A股资本市场就这么毫无征兆、踉踉跄跄地开始蹒跚学步了。 当年恐怕没有任何人能预料到，36年后的今天，这里会生长出5500多家上市公司、总市值近百万亿元、三大交易所（沪、深、北）、五个板块（沪主板、科创板、深主板、创业板、北交所）的泱泱大国A股盛况！ 巧合的是，“36载”在中国传统干支纪年里，恰逢三轮生肖轮回——1990年是庚午马年，2026年是丙午马年。36年前敲锣的尉文渊正值35岁（虚岁36岁）的当打之年；三轮本命年一晃而过，当年孔雀厅所在的浦江饭店如今已化身为“中国证券博物馆”，而一江之隔的陆家嘴金融城里，中国A股自己也迎来了36岁的盛年——褪去了少年的草莽与青涩，正处在从“三十而立”迈向“四十不惑”的成人礼与成熟期。 回想6年前，",
     "publishedAt": "2026-12-18",
     "source": "虎嗅",
     "tags": [
@@ -148,10 +148,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-seedance2-6-1797593489000",
-    "title": "Seedance2.6上线在即，可视频赛道已经“变天”了",
-    "link": "https://www.tmtpost.com/8245807.html",
-    "summary": "价格战和时长战开打了。",
+    "id": "news--1797595405000",
+    "title": "债务压顶、造血枯竭下陷资不抵债，珠海中富上演极限财务腾挪",
+    "link": "https://www.tmtpost.com/8246108.html",
+    "summary": "2.24 亿交易嵌套债抵与回租，变卖家底难解十年沉疴。",
     "publishedAt": "2026-12-18",
     "source": "钛媒体",
     "tags": [
@@ -162,11 +162,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-longevity-seekers-are-usually-the-bad-guys-one-couple-wants--1797532217000",
-    "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-    "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
-    "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty&#8230;",
-    "publishedAt": "2026-12-17",
+    "id": "news-the-shocking-methane-math-of-the-data-center-boom-1797588000000",
+    "title": "The shocking methane math of the data center boom",
+    "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to&#8230;",
+    "publishedAt": "2026-12-18",
     "source": "MIT Technology Review",
     "tags": [
       "ai",
@@ -174,11 +174,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion-1797548145000",
-    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-    "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-    "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-    "publishedAt": "2026-12-17",
+    "id": "news-thinking-machines-launches-its-real-time-ai-model-in-limited-1797557545000",
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+    "publishedAt": "2026-12-18",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -201,11 +201,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-jeff-dean-1797586361000",
-    "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-    "link": "https://www.qbitai.com/2026/12/517864.html",
-    "summary": "还是算力的问题",
-    "publishedAt": "2026-12-18",
+    "id": "news-deepseek-1797504866000",
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "link": "https://www.qbitai.com/2026/12/517805.html",
+    "summary": "国产算力生态迎来新变量",
+    "publishedAt": "2026-12-17",
     "source": "量子位",
     "tags": [
       "china",
@@ -214,24 +214,88 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-20-1797593377000",
-    "title": " 进口首破20万亿元，谁是“超级买家” ",
-    "link": "https://www.huxiu.com/article/4914733.html?f=rss",
-    "summary": "本文来自微信公众号： 城市进化论 ，作者：淡忠奎 今年前11个月，我国货物贸易进出口总值达到49.8万亿元，同比增长20.8%，延续良好增长态势。 其中，出口28.87万亿元，增长18.1%，进口20.93万亿元，增长24.6%，进口增速比出口快6.5个百分点，“超级卖家”和“超级买家”的角色不断凸显。 尤为值得注意的是，这是我国年度进口规模首次突破20万亿元。日前举行的中央经济工作会议在部署明年经济工作时，进一步对扩大进口作出明确要求，提出“适当扩大进口，促进贸易平衡发展”。 12月18日，海关总署公布前11个月全国城市外贸数据。一幅正在重塑的中国进口版图，清晰浮现—— 苏州、深圳进口增速分别达到75.5%、72.0%，领跑外贸十强城市。对比去年同期，两座城市合计贡献全国约45%的进口增量，深圳进口额一举超越上海，跻身全国第二，仅次于北京。 不同于出口，进口规模背后是城市更加多元的经济功能。从北京的全球资源采购，到上海的国际贸易枢纽，再到深圳、苏州的全球产业链配套，中国“超级买家”，正呈现出不同的城市画像。 特别是在全球AI算力需求扩张、存储市场景气度提升的背景下，产业驱动型城市正成为这一轮进口增长的重要力量。 01 超级买家 今年前11个月，全国外贸城市格局经历深度洗牌。 深圳、上海、苏州、北京依旧稳居第一梯队，进出口规模分别达到5.80万亿元、4.89万亿元、4.01万亿元和",
+    "id": "news-5-3-1797610114000",
+    "title": " 复联5、沙丘3，正面交锋 ",
+    "link": "https://www.huxiu.com/article/4914788.html?f=rss",
+    "summary": "本文来自微信公众号： 财联社 ，作者：史正丞 对于关注美股影视传媒板块的投资者而言，本周五可是一个“大日子”：迪士尼旗下漫威影业的《复仇者联盟5：毁灭之日》与华纳兄弟发行的《沙丘3》正式登陆北美院线，一场前所未有的影院消费狂欢正式开始。 综合多家当地媒体报道，在两部超级大片的共同推动下，好莱坞极有可能迎来有史以来票房收入最高的一个周末，并推动北美电影市场时隔七年重新迈过年度百亿美元大关。 据悉，当地市场也为此做出特殊的安排，部分影院将进入“24小时不间断放映”节奏，就连爆米花的备货量也达到了平时的数倍。 两部电影联手冲击5亿美元大关 根据电影行业研究机构Boxoffice Pro周三发布的最新预测，《复仇者联盟5》北美首周末票房预计达到4亿至4.25亿美元，《沙丘3》则有望斩获8000万至1亿美元。 该机构预计，两部影片合计票房有望突破5亿美元，缔造北美电影市场有史以来最高的单周末票房纪录。 票房统计机构Rentrak的数据显示，目前北美电影市场单个周末的最高票房纪录，是今年夏天由《蜘蛛侠：崭新之日》领衔创造的4.37亿美元。之前的纪录是《复仇者联盟4》在2019年4月创造的4.02亿美元。 与此同时，《复仇者联盟5》还有望成为北美影史首部开画周末票房突破4亿美元的电影。目前的单片纪录同样由《蜘蛛侠：崭新之日》保持，成绩为3.6亿美元。 美国大型院线运营商Marcus集团首席执行官",
     "publishedAt": "2026-12-18",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-china-s-silicon-king-zhu-gongshan-under-investigation-as-gcl-1797595326000",
+    "title": "China’s ‘Silicon King’ Zhu Gongshan Under Investigation as GCL Empi Comes Under Scrutiny",
+    "link": "https://www.tmtpost.com/8246168.html",
+    "summary": "",
+    "publishedAt": "2026-12-18",
+    "source": "钛媒体",
+    "tags": [
+      "china",
       "technology",
+      "business",
       "ai"
     ]
   },
   {
-    "id": "news--1797593487000",
-    "title": "星星人上春晚，泡泡玛特能反弹了吗？",
-    "link": "https://www.tmtpost.com/8245774.html",
-    "summary": "从年初Labubu敞开供货，到毛绒挂件超越手办挑起营收大梁，泡泡玛特越来越明显地在“卖稀缺”之外，开辟一条大众节庆和日常礼赠的新战线。",
+    "id": "news-longevity-seekers-are-usually-the-bad-guys-one-couple-wants--1797532217000",
+    "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+    "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+    "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty&#8230;",
+    "publishedAt": "2026-12-17",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-india-s-deep-tech-ambitions-collide-with-its-vcs-risk-appeti-1797555720000",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "publishedAt": "2026-12-18",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-what-is-slowing-time-to-hire-1797540840000",
+    "title": "What is slowing time-to-hire?",
+    "link": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/",
+    "summary": "Moving from interview to offer is taking 26% longer now than it did ten years ago, per a new Glassdoor study.",
+    "publishedAt": "2026-12-17",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce"
+    ]
+  },
+  {
+    "id": "news-ai-1797501611000",
+    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+    "link": "https://www.qbitai.com/2026/12/517786.html",
+    "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+    "publishedAt": "2026-12-17",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-china-s-gaming-user-base-hits-record-687-million-in-2026-1797593944000",
+    "title": "China's Gaming User Base Hits Record 687 Million in 2026",
+    "link": "https://www.tmtpost.com/8246148.html",
+    "summary": "Revenue from games developed in China reached 323.827 billion yuan in 2026, up 11.24% from a year earlier. Overseas sales revenue of Chinese-developed games climbed 15.96% to a record $23.72 billion.",
     "publishedAt": "2026-12-18",
     "source": "钛媒体",
     "tags": [
@@ -254,88 +318,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-grok-offered-suicide-advice-to-a-man-who-gambled-away-his-sa-1797545796000",
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-    "publishedAt": "2026-12-17",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-what-is-slowing-time-to-hire-1797540840000",
-    "title": "What is slowing time-to-hire?",
-    "link": "https://www.hrdive.com/news/what-is-slowing-time-to-hire/886186/",
-    "summary": "Moving from interview to offer is taking 26% longer now than it did ten years ago, per a new Glassdoor study.",
-    "publishedAt": "2026-12-17",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce"
-    ]
-  },
-  {
-    "id": "news-l3-31-98-token-1797555323000",
-    "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
-    "link": "https://www.qbitai.com/2026/12/517852.html",
-    "summary": "还能兼容92号汽油",
-    "publishedAt": "2026-12-18",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-pixverse-v7-1797592547000",
-    "title": " 看完PixVerse V7，爱诗科技最好的出路还是卖身 ",
-    "link": "https://www.huxiu.com/article/4914731.html?f=rss",
-    "summary": "本文来自微信公众号： 壹娱观察 ，作者：壹叔团队 Artificial Analysis的视频榜单，又换了一次第一名。 这回轮到爱诗科技。 12月15日，PixVerse V7发布，按官方说法，文生视频排第一，图生视频并列第一。Beta模式下，单次能直出60秒带原生音频的视频，最高2K，一条提示词最多能塞进40个镜头。 60秒这个数字，可以说用心良苦。 一周前，阿里发布HappyWan，宣传口径是“全球首个45秒直出”；前一天，快手的可灵4.5 Preview也跟到了45秒。 “全球最长”这个头衔，一周之内就易了主。 12月16日，字节在火山引擎FORCE大会上发布Seedance 2.6，旗舰版支持原生4K，卷画质而非时长大概证明了其自信，同时也预告了3.0明年初见。 比起其他几家抢着报参数，字节倒显得从容。 字节跳动CEO梁汝波在同一场大会上说，视频生成只占字节所有生成Token的1.4%，对字节来说，视频模型只是其众多模型中的一条产品线；对爱诗来说，它是全部家当。 大厂卷参数，输赢都不伤筋骨，创业公司陪着卷，账就没那么好算了。 爱诗科技这一年刷新的每一项参数，恐怕都换不来多少新用户，倒是越来越像一份写给潜在买家的成绩单。在上市越来越难的今天，独立视频模型公司最现实的出路，大概只剩卖给大厂这一条。 01 榜单第一月月有 付费用户增加了多少 视频大模型过剩，已经算不上什么新鲜说法",
-    "publishedAt": "2026-12-18",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1797593486000",
-    "title": "视频大模型，一年跑进决赛圈",
-    "link": "https://www.tmtpost.com/8245860.html",
-    "summary": "最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场",
-    "publishedAt": "2026-12-18",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-why-is-the-world-so-worried-about-china-s-control-of-rare-ea-1797505200000",
-    "title": "Why is the world so worried about China’s control of rare earths?",
-    "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-    "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides&#8230;",
-    "publishedAt": "2026-12-17",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the--1797541428000",
-    "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-    "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-    "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+    "id": "news-tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion-1797548145000",
+    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+    "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+    "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
     "publishedAt": "2026-12-17",
     "source": "TechCrunch",
     "tags": [
@@ -359,10 +345,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-7-36b-api-1797508219000",
-    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-    "link": "https://www.qbitai.com/2026/12/517829.html",
-    "summary": "跨本体跨任务零样本泛化",
+    "id": "news-airob-brio-1797500986000",
+    "title": "AIROB消费级四足机器人Brio首次公开亮相",
+    "link": "https://www.qbitai.com/2026/12/517780.html",
+    "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
     "publishedAt": "2026-12-17",
     "source": "量子位",
     "tags": [
@@ -372,24 +358,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797592368000",
-    "title": " 对话许怡然：游戏投资的钱从哪来？到哪去？ ",
-    "link": "https://www.huxiu.com/article/4914703.html?f=rss",
-    "summary": "本文来自微信公众号： 405游局 ，作者：405游局 写在前面： 本文为《405游局》播客的文字稿，可在小宇宙、苹果播客、机核、微信公众号收听我们的节目。 播客原文约38000字，精简稿提炼后约11000字。阅读全文预估需要~30min。 最近两年，做游戏的人多少能感觉到一点落差。市场上的热钱和话题大多去了AI那边，就连一些专门投游戏的基金也有了新规矩，一些出资人甚至把条件写进了协议里：不带AI概念的项目，不许投。 游戏真的没那么值得投了吗？ 在本期播客嘉宾许怡然眼里，游戏不被关注了，和游戏不挣钱，是两回事。二级市场虽然不再给那么高的估值，但那些已经运营了好几年的成熟游戏，照样每天给公司带来可观的收入。 只是对于一级市场的风险投资（VC）而言，账还要更难算些：哪怕被投的工作室活得不错，只要公司没卖掉、现金没退出来，当初投它的基金可能一分钱都还没拿回来。 创业、融资的游戏人，经常会遇到一些想不通的事。比如，明明跟投资人聊得挺好，对方甚至主动提了要给TS（投资意向书），怎么转头就没了下文？还有些投资人，刚开始接触时“你要十块钱他给二十块”，怎么过了几年，同一个人又开始催着你分红、降价卖公司，甚至想让你自己掏钱把他的股份买回去？ 过去聊游戏投资，大家最关心的往往是什么样的项目能拿到钱。但很少有人追问：投资人的钱又是谁给他的？这又会如何影响投资的逻辑？ 这期《405游局》，我们和许怡然专门",
-    "publishedAt": "2026-12-18",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology",
-      "ai"
-    ]
-  },
-  {
-    "id": "news--1797592485000",
-    "title": "人工智能基础设施的另一面：从能力建设到价值体系构建",
-    "link": "https://www.tmtpost.com/8246124.html",
-    "summary": "超越五层蛋糕，重新思考智能时代的文明基座及安全体系。",
+    "id": "news-seedance2-6-1797593489000",
+    "title": "Seedance2.6上线在即，可视频赛道已经“变天”了",
+    "link": "https://www.tmtpost.com/8245807.html",
+    "summary": "价格战和时长战开打了。",
     "publishedAt": "2026-12-18",
     "source": "钛媒体",
     "tags": [
@@ -771,6 +743,24 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1139108",
+    "title": "Senior Product Manager - AI Services",
+    "company": "CDW",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "The Sr. Product Manager position involves being responsible for leading the activities surrounding the business analysis, product development, product managemen"
+    ],
+    "skills": [
+      "RAG",
+      "Agent"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+    "postedAt": "2026-12-17",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1139100",
     "title": "AI Business Architect -Global Performance Solutions",
     "company": "Guidewire",
@@ -1029,27 +1019,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
     "postedAt": "2026-12-12",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138891",
-    "title": "Senior Product Marketing Manager, Retail",
-    "company": "Qualtrics",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "At Qualtrics, we create software the world's best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love",
-      "But we are more than a platformâwe are the creators and stewards of the Experience Management category serving over 18K clients g"
-    ],
-    "skills": [
-      "RAG",
-      "Agent",
-      "AWS"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891",
-    "postedAt": "2026-12-12",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-18T11:56:10.842Z';
+export const dataFetchedAt = '2026-12-18T17:24:24.190Z';
