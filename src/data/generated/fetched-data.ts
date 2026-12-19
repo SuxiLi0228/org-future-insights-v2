@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-cybersecurity-leaders-are-not-alright-1797648300000",
-    "title": "Cybersecurity leaders are not alright",
-    "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-    "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+    "id": "news-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con-1797713008000",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -41,11 +41,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-z-1797604825000",
-    "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-    "link": "https://www.qbitai.com/2026/12/517984.html",
-    "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-    "publishedAt": "2026-12-18",
+    "id": "news-3a-1-1797695948000",
+    "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+    "link": "https://www.qbitai.com/2026/12/518011.html",
+    "summary": "想成为死前发财的游戏界梵高。",
+    "publishedAt": "2026-12-19",
     "source": "量子位",
     "tags": [
       "china",
@@ -54,16 +54,17 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797696646000",
-    "title": " 悲惨世界 ",
-    "link": "https://www.huxiu.com/article/4914984.html?f=rss",
-    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 去年冬天，我基本都在家里养伤；今年秋冬，却去了很多地方，印象最深的就是巴黎的深秋，前脚刚去，后脚就发生了暴乱。非常紧迫混乱的行程中，在巴黎圣母院和雨果故居门口，我也是驻足了很久的。因为上一次去，巴黎圣母院还包着伤口，这次虽然好了，但巴黎又受伤了…… 联系现在此刻，法国导演弗雷德·卡瓦耶执导的新版《悲惨世界》上映两周多了。这部洗去了所有音乐剧咏叹调、全长178分钟的冷峻写实电影，虽然拿下了8.3的豆瓣高分，首日排片却仅有5.5%，首日票房不过寥寥155万元。 后来几天，随着大片上映，雨果笔下那群衣衫褴褛的19世纪苦命人，更是被挤到了清晨与午夜的零星场次。 年底加班已经够累了，实在不敢买票来看“悲惨”二字。可奇妙的是，这部耗资逾4100万欧元、在法国本土上映6周仅录得153万人次观影而回本艰难的沉重之作，偏偏在中国院线的冰冷开局里，靠着无数年轻人下班后默默二刷与口耳相传，一度逆袭冲上单日票房榜首，预测票房连涨9天奔向5000万元以上。 如今的人们，害怕沉重！害怕悲惨！害怕深思！但是！164年前的法兰西风雪与2026年岁末的人间悲欢，正隔着银幕悄然叠合。 银幕上文森特·林顿饰演的冉·阿让在泥泞里跋涉的背影，把我的思绪拽回了此前去法国的那几个日夜。总觉得从今年10月开始，整个世界的磁场都在变化。 我记得路上随意行走，就能碰到垃圾桶边的年轻学生",
+    "id": "news-img-src-x-onerror-fetch-api-admin-huxiu-com-article-api-weix-1797710033000",
+    "title": " r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\"> ",
+    "link": "https://www.huxiu.com/article/4914992.html?f=rss",
+    "summary": "缓存一致性巡检记录 7f3a。",
     "publishedAt": "2026-12-19",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
@@ -93,10 +94,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-what-colossal-didn-8217-t-say-about-its-dire-wolves-1797642618000",
-    "title": "What Colossal didn&#8217;t say about its dire wolves",
-    "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-    "summary": "The dire wolf story is coming apart.",
+    "id": "news-is-anthropic-restricting-ai-research-for-safety-or-to-kneeca-1797710757000",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -119,16 +120,30 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-minimax-ai-40-1797600797000",
-    "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-    "link": "https://www.qbitai.com/2026/12/517972.html",
-    "summary": "大Bench理论是对的",
-    "publishedAt": "2026-12-18",
+    "id": "news-gpt-6-3-astra-1797695804000",
+    "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+    "link": "https://www.qbitai.com/2026/12/518009.html",
+    "summary": "没拍到的东西，也能被AI猜出来了！",
+    "publishedAt": "2026-12-19",
     "source": "量子位",
     "tags": [
       "china",
       "ai",
       "technology"
+    ]
+  },
+  {
+    "id": "news-seedance-2-6-happywan-1797707472000",
+    "title": " Seedance 2.6更强了，但HappyWan更香？ ",
+    "link": "https://www.huxiu.com/article/4914991.html?f=rss",
+    "summary": "本文来自微信公众号： AIX财经 ，作者：AIX财经团队，编辑：魏佳，原文标题：《Seedance 2.6更强了，但HappyWan更香？》 字节赢在速度和演技，阿里胜在性价比。 AIX财经（AIXcaijing）原创 等了好几天，字节的Seedance 2.6终于能用了。 12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让人物的动作、表情和情绪更加自然，新模型对剧本的理解、镜头调度、画面审美及复杂指令的执行能力也有所增强。 而就在10天前，阿里推出了新一代视频生成模型HappyWan，单次生成视频的时长达到45秒，最多支持70个全模态参考素材，还打出了一张低价牌。 面对来势汹汹的阿里，换代后的Seedance还能保持领先吗？我们给两款模型安排了四项任务：创意动画、超级英雄动作大片、春晚小品、极寒末世短剧。 可能是我们对Seedance 2.6的期待实在太高了，四轮测下来，并没有想象中那么惊艳。不过，有几场戏，它确实做出了HappyWan没能呈现出来的效果。比如，同样是一家三口包饺子，Seedance 2.6让人一眼就看出来，这一家人正在春晚舞台上演小品，但HappyWan更像是一家人在一起过年的感觉。 整体看来，两款模型的成片质量并没有拉开明显差距",
+    "publishedAt": "2026-12-19",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
     ]
   },
   {
@@ -158,11 +173,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-a16z-star-martin-casado-on-why-we-shouldn-8217-t-fear-an-ai--1797637407000",
-    "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
-    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-    "publishedAt": "2026-12-18",
+    "id": "news-the-xteink-x4-classic-is-a-great-mini-reader-but-it-8217-s-n-1797703200000",
+    "title": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
+    "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+    "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+    "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -184,15 +199,28 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-meta-rsi-1797586717000",
-    "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-    "link": "https://www.qbitai.com/2026/12/517873.html",
+    "id": "news-a-ceo-ai-1797665999000",
+    "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+    "link": "https://www.qbitai.com/2026/12/517999.html",
     "summary": "",
-    "publishedAt": "2026-12-18",
+    "publishedAt": "2026-12-19",
     "source": "量子位",
     "tags": [
       "china",
       "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1797702052000",
+    "title": " 为什么汽车上的塑料件越来越多？ ",
+    "link": "https://www.huxiu.com/article/4914988.html?f=rss",
+    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 12月19日，持续两个多月的尊界V800制动踏板支架断裂事件有了调查结果。 在此前的舆论讨论中，一个受到广泛关注的问题是，一辆售价超过百万元的豪华汽车，为什么会在制动踏板支架这样重要的零部件上使用塑料？ 当然，最终真相大白，调查结论将原因指向结构强度设计，并未归咎于材料本身。 尽管如此，公众的追问并非毫无缘由：塑料在整车中的占比仍在持续上升。 2026年8月12日，美国化学理事会（ACC）发布了一份关于汽车材料的研究报告。数据显示，2016年至2025年，北美生产的汽车平均单车塑料及聚合物复合材料用量从164.7公斤增加至194.1公斤，增长近18%。 相当于一辆汽车平均多用了近30公斤塑料。 按照该机构的估算，塑料及聚合物复合材料已经占到汽车总体积的一半以上，重量却只占整车的9.6%。 左为重量占比，右为体积占比。绿色代表塑料。图源：美国化学理事会，2026年《Plastics and Chemistry in Automobiles》，第8页图4。 在这194公斤材料中，聚丙烯约46公斤，聚氨酯泡沫约39公斤，尼龙约20公斤。过去几十年，塑料已从方向盘、座椅等内外饰件，逐步进入进气歧管、油箱、前端框架乃至制动踏板和承载支架。 当塑料从车厢内的装饰件进入需要长期承受机械载荷的结构件，汽车企业面对的工程问题也随之发生变化。 一",
+    "publishedAt": "2026-12-19",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
       "technology"
     ]
   },
@@ -223,11 +251,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-sequoia-s-returns-hold-up-most-of-its-peers-do-not-uc-s-port-1797633013000",
-    "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-    "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-    "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-    "publishedAt": "2026-12-18",
+    "id": "news-the-best-gadgets-to-make-traveling-easier-this-holiday-seaso-1797700998000",
+    "title": "The best gadgets to make traveling easier this holiday season",
+    "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+    "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+    "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -250,15 +278,28 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-agent-1797586707000",
-    "title": "对话陈安妮：搞破产了都要做仿生Agent",
-    "link": "https://www.qbitai.com/2026/12/517876.html",
-    "summary": "Livo要做仿生大脑。",
-    "publishedAt": "2026-12-18",
+    "id": "news-ai-124-meet2027-1797641304000",
+    "title": "AI正在推动生物工程走向可编程时代 &#124; 分子之心张德强@MEET2027",
+    "link": "https://www.qbitai.com/2026/12/517993.html",
+    "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
+    "publishedAt": "2026-12-19",
     "source": "量子位",
     "tags": [
       "china",
       "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1797696646000",
+    "title": " 悲惨世界 ",
+    "link": "https://www.huxiu.com/article/4914984.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 去年冬天，我基本都在家里养伤；今年秋冬，却去了很多地方，印象最深的就是巴黎的深秋，前脚刚去，后脚就发生了暴乱。非常紧迫混乱的行程中，在巴黎圣母院和雨果故居门口，我也是驻足了很久的。因为上一次去，巴黎圣母院还包着伤口，这次虽然好了，但巴黎又受伤了…… 联系现在此刻，法国导演弗雷德·卡瓦耶执导的新版《悲惨世界》上映两周多了。这部洗去了所有音乐剧咏叹调、全长178分钟的冷峻写实电影，虽然拿下了8.3的豆瓣高分，首日排片却仅有5.5%，首日票房不过寥寥155万元。 后来几天，随着大片上映，雨果笔下那群衣衫褴褛的19世纪苦命人，更是被挤到了清晨与午夜的零星场次。 年底加班已经够累了，实在不敢买票来看“悲惨”二字。可奇妙的是，这部耗资逾4100万欧元、在法国本土上映6周仅录得153万人次观影而回本艰难的沉重之作，偏偏在中国院线的冰冷开局里，靠着无数年轻人下班后默默二刷与口耳相传，一度逆袭冲上单日票房榜首，预测票房连涨9天奔向5000万元以上。 如今的人们，害怕沉重！害怕悲惨！害怕深思！但是！164年前的法兰西风雪与2026年岁末的人间悲欢，正隔着银幕悄然叠合。 银幕上文森特·林顿饰演的冉·阿让在泥泞里跋涉的背影，把我的思绪拽回了此前去法国的那几个日夜。总觉得从今年10月开始，整个世界的磁场都在变化。 我记得路上随意行走，就能碰到垃圾桶边的年轻学生",
+    "publishedAt": "2026-12-19",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
       "technology"
     ]
   },
@@ -289,17 +330,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-la-1797632384000",
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "publishedAt": "2026-12-18",
+    "id": "news-cybersecurity-leaders-are-not-alright-1797648300000",
+    "title": "Cybersecurity leaders are not alright",
+    "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+    "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+    "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai",
-      "strategy"
+      "ai"
     ]
   },
   {
@@ -317,11 +357,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-jeff-dean-1797586361000",
-    "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-    "link": "https://www.qbitai.com/2026/12/517864.html",
-    "summary": "还是算力的问题",
-    "publishedAt": "2026-12-18",
+    "id": "news-ai-3-35-ai-1797641088000",
+    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+    "link": "https://www.qbitai.com/2026/12/517995.html",
+    "summary": "未来数学论文的价值更多体现在叙事上",
+    "publishedAt": "2026-12-19",
     "source": "量子位",
     "tags": [
       "china",
@@ -988,4 +1028,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-19T16:29:03.120Z';
+export const dataFetchedAt = '2026-12-19T20:51:06.514Z';
