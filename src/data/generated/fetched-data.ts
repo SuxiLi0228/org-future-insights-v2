@@ -54,10 +54,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-costa-1797651509000",
-    "title": " 星巴克让出控股权，Costa一年关店超四成，外资咖啡为何集体甩卖中国门店？ ",
-    "link": "https://www.huxiu.com/article/4914837.html?f=rss",
-    "summary": "本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的 12月17日，运营满12年的Costa咖啡济南领秀城店停业。三天前，Tims天好中国宣布启动全面战略评估；更早的今年4月，星巴克中国完成控股权交割，雀巢也在同期确认出售蓝瓶咖啡全球线下门店。 中国人均咖啡消费仍在增长，为何跨国公司却在2026年纷纷放弃亲自在中国开店？ 老牌门店难出售 济南领秀城店开业于2014年12月，停业后，Costa在济南仅剩书苑广场一家门店。 数据显示，2025年11月Costa在全国还有约341家门店，到2026年12月仅剩198家，一年净减约143家。区域收缩更为集中：青岛全线退出，北京、天津、兰州相继关店；在成都，部分线上地图仍标“营业中”，铺面实际已关停空置，点单小程序显示四川目前仅剩彭州3家门店。 关店加速的同时，Costa母公司可口可乐寻求出售的消息接连传出。 2025年8月，可口可乐启动出售程序，当时市场估值仅约20亿英镑，较2018年买入价减少了近一半。同年12月，可口可乐与首选竞标方TDR资本的谈判传出濒临破裂；2026年1月，因买家报价低于预期，交易一度暂缓；直到10月，外媒再次报道可口可乐重启了剥离谈判。 既无力扩张，又迟迟未能脱手，这种“两难”可以追溯到Costa的并购起点与合资架构。 2018年，可口可乐斥资39亿英镑收购Costa，原本计划补齐全球热饮业务。但包装饮料与现制",
+    "id": "news--1797678826000",
+    "title": " 关于爱情，我们可能高估了对自己的了解 ",
+    "link": "https://www.huxiu.com/article/4914930.html?f=rss",
+    "summary": "本文来自微信公众号： 神经现实 ，作者：Fleerackers 去年，我曾短暂从事过类似于安排约会的服务。我也不知道是什么启发了我——可能是稳定的伴侣关系让我怀念起单身生活的刺激——但我非常喜欢这个“服务”的简单之处。我的服务没有调查问卷和算法，也没有深思熟虑的匹配。我只是收集在酒吧、球赛和晚宴遇到的单身人士的手机号，然后随机配对。尽管大多数“配对”都没戏，但让我惊讶的是，有不少配对成功地进行了第二、三次约会。更令人惊讶的是，招募单身人士竟是如此简单。无论我去哪儿，似乎总有人对自己的爱情生活非常不满，以至于会去尝试由陌生人安排的一次约会。 这个策略可能没有它听上去那样疯狂。当预测要和谁约会的时候，你的选择可能真的和我的差不多。至少最近发表于《实验社会心理学期刊》（the Journal of Experimental Social Psychology）的一项研究是这么说的。“数据很有说服力地呈现了这样一个故事：我们可能搞不清到底是什么使我们坠入爱河。”论文的第一作者，科隆大学的博士后研究员吉安·斯帕克斯（Jehan Sparks）说，“不同的检测方法，都得到了一致的结果。” 斯帕克斯和她的团队通过两项实验来探索爱情理想型——也就是我们最想要伴侣拥有的素质——是否会决定我们想要约会的对象。在第一个实验中，一些单身的实验参与者进行了一次与陌生人的单盲约会，并且汇报事情的发展。在第二个",
     "publishedAt": "2026-12-19",
     "source": "虎嗅",
     "tags": [
@@ -67,10 +67,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-aiva-me7-1797650328000",
-    "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
-    "link": "https://www.tmtpost.com/8246158.html",
-    "summary": "何谓AI汽车，有了新的答案",
+    "id": "news-1-14-token-tcl-ai-1797674979000",
+    "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
+    "link": "https://www.tmtpost.com/8246373.html",
+    "summary": "这条路没有捷径，却走得扎实、走得长远。",
     "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
@@ -132,10 +132,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-20-1797651213000",
-    "title": " 拜拜了各位，我回20年前网购去了 ",
-    "link": "https://www.huxiu.com/article/4914835.html?f=rss",
-    "summary": "本文来自微信公众号： 山农下山 ，作者：袁文 PART01 从小红书穿越回20年前 这届中产，一边举着“纯过日子”的旗子，一边在亚马逊偷偷过“黑五”。 今年，亚马逊海外购的“黑五”从11月19日持续到12月7日，来自美、日、德三大站点的4万个品牌、超过300万件商品参与。亚马逊暂时没有公布战绩，从社交媒体的晒单来看，很多人都冲过去激情下单了，订单金额动辄上千甚至数千元。 不过，在购物体验层面，中产们多少有些“没苦硬吃”。 物流动不动就是一两周，甚至某天突然发现被取消；如果订单里有易碎的瓷器和玻璃制品，很可能会收到“战损版”。 有人不服气，连续下单了两次同款瓷盘，果然，没有失望，两次收到的都是碎片。虽然有售后，但看到心爱之物破损时的那一刻，很多人共情了葬花的黛玉。 小红书网友晒出到货拆箱后的心碎时刻 售后的过程也容易变成开盲盒。一位北京用户在11月底下单了玻璃杯，收货时已破碎，12月中旬还没有走完售后流程。她发过邮件、从手机App上提交过申请、打过客服电话……过程之漫长，仿佛回到二十多年前，那个用卓越网、当当网、贝塔斯曼书友会购物的年代。 “从前的日色变得慢，车、马、邮件都慢。”诗句中的“慢”落到现实里，就少了浪漫多了煎熬。 当然，中产们重返亚马逊“吃苦”，不是为了去忆苦思甜。 便宜好货永远是刚需。 亚马逊在中国的零售业务主要有三个渠道：亚马逊购物App、微信小程序和京东旗舰店。自营",
+    "id": "news-3-1797678651000",
+    "title": " 让长期精神紧绷的人，好好放松的3个方法 ",
+    "link": "https://www.huxiu.com/article/4914928.html?f=rss",
+    "summary": "本文来自微信公众号： 简单心理 ，作者：简单心理咨询师 我曾经有过很多年的企业管理经验，带着对自己内心世界的强烈好奇，经过多年的自我探索、潜心学习、专业受训，成为了一名专业的心理咨询师。我想对你说：走到这里之前，我相信你已经独自翻过了很多座山，如果有幸，我愿意听你说说你是如何走过来的。 应对压力，我们通常会产生战斗、逃跑或僵住的应激反应。但如果我们总是在应激，长期处于紧绷状态，我们的认知、情绪、行为都会受到影响，更容易变得认知狭窄，也更容易陷入焦虑，感到恐惧、无助。 为什么我们总在应激？如何从紧绷状态中快速放松下来？ 01 创伤体验越多， 人生局限性越大 曾经有来访者说：我的人生从来没有人为我托底，我的家不是安全港湾，我没有港湾，我只能靠自己。 听起来令人心酸，或许有这样感受的人并非少数。 「有人为我托底」，其实是最原始的依赖。生命初期的婴儿完全依赖于养育者，被母爱全然地灌注。在父母的满心期待下降生的孩子或许会拥有更多行走于人间的「底气」，ta们清楚地知道，父母永远是ta最坚强的后盾，家永远是ta的「温馨港湾」。 有人为我托底，意味着我可以犯错，可以失败，我不必总是优秀，不必完美。当我们有了这些允许，也就有了一些灵活和自由度。 很多女孩谈恋爱的时候，会希望伴侣能够为她托底。伴侣说出的「没关系，你上不上班都可以，我来养你」会让她感到莫大的安全感和自我价值感。这或许是她们把早年没有被满",
     "publishedAt": "2026-12-19",
     "source": "虎嗅",
     "tags": [
@@ -145,10 +145,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797647732000",
-    "title": "谷歌新模型，快到让人怀疑它没动脑子",
-    "link": "https://www.tmtpost.com/8246340.html",
-    "summary": "仅隔36天，谷歌又把自家模型淘汰了。",
+    "id": "news--1797673912000",
+    "title": "消费税改革背后，一套延续数十年的发展逻辑正在改变",
+    "link": "https://www.tmtpost.com/8246462.html",
+    "summary": "工厂建起来之后，让这个体系创造的财富更充分地走进普通人的生活，既是发展的目的，也是下一阶段发展的基础",
     "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
@@ -210,10 +210,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-40-1797650974000",
-    "title": " 40岁初婚的女性，姐弟恋是最小的事情 ",
-    "link": "https://www.huxiu.com/article/4914821.html?f=rss",
-    "summary": "本文来自微信公众号： 十点人物志 ，作者：南风，编辑：野格，题图来自：AI生成 &ldquo;剩女&rdquo;这个词正在成为过去式。 在很长一段时间里，中国是一个早婚、普婚的社会，2010年中国人平均初婚年龄为24.89岁，其中女性24岁。到了2025年，女性平均初婚年龄28.6岁，比2010年推后约5岁。 所谓&ldquo;晚婚&rdquo;的年龄门槛也在被进一步延后，《2025年民政事业发展统计公报》的年龄分布显示，2025年结婚登记人口中30岁及以上合计680.6万人，占全部登记人口的50.3%。 数字背后是一个已经被反复确认的趋势：中国人进入婚姻的时间正在系统性推迟，社会时钟不再对所有人有效。 推迟的另一面，是越来越多女性在三十岁以后、甚至四十岁才第一次走进婚姻。 她们并非&ldquo;被剩下&rdquo;的被动群体，她们中的许多人受过良好教育、有独立的经济能力。婚姻对她们而言，不再是生存的必需品，而是一个需要认真掂量的可选项，涉及事业、生育、自由与妥协之间复杂的计算。 与此同时，医学上的&ldquo;高龄&rdquo;定义并不会因为观念的松动而消失。35岁以上高龄产妇在全国的占比已升至18.7%，北京、上海的高龄初产妇比例更是在全国居前。 四十岁前后初婚并生育的女性，在产检单面前，同时面对的是身体的现实与选择的重量。 我们对话了三位在四十岁左右第一次结婚的女性。她们走的",
+    "id": "news--1797677250000",
+    "title": " 麦当劳中国想卖了 ",
+    "link": "https://www.huxiu.com/article/4914924.html?f=rss",
+    "summary": "本文来自微信公众号： 投资界 ，作者：周佳丽 退出时机。 报道/投资界PEdaily 临近年末，并购江湖并不平静。 市场消息传来，中信资本正考虑出售麦当劳中国的部分股权。对此，中信资本对投资界表示：目前不对市场传闻发表评论。 这是一笔足以写入中国并购教科书的交易。回想2017年初，中信系组团以20.8亿美元拿下麦当劳中国20年特许经营权，“金拱门”随之诞生。九年间，中信系加速推动这家美国快餐巨头的本土化进程：门店从两千多家一路扩张至约8400家，中国跃升为麦当劳全球第二大市场，回报故事堪称精彩。 适逢消费并购氛围回暖，麦当劳中国若真放出部分股权，怕是不缺买家。 麦当劳中国最大股东 想卖了 即便放在今天，麦当劳中国这笔Buyout依旧值得回味。 时间回到1990年10月，中国第一家麦当劳餐厅在深圳光华路开业，麦当劳正式开启拓华历程。此后二十多年，它在中国开了两千多家店，却始终被一个问题困扰：直营模式水土不服，增长迟缓。 寻找“本土帮手”的计划开始酝酿。2016年4月，市场传出麦当劳计划出售其在中国内地及香港地区分店，消息一出，竞购者蜂拥而上。 最终，中信系和凯雷杀出重围。2017年，中信股份、中信资本联合凯雷以20.8亿美元拿下麦当劳中国内地和香港的20年特许经营权。交易完成后，中信系持股52%，凯雷28%，麦当劳全球保留20%。同年，麦当劳中国更名“金拱门”，成为麦当劳在美国以外最",
     "publishedAt": "2026-12-19",
     "source": "虎嗅",
     "tags": [
@@ -224,10 +224,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797643200000",
-    "title": "机器人数据的下一道关：标准与流动",
-    "link": "https://www.tmtpost.com/8238446.html",
-    "summary": "把训练数据砍掉四分之三，机器人为什么学得反而更好了？",
+    "id": "news--1797673555000",
+    "title": "在欧洲，亚马逊开始学习拼多多",
+    "link": "https://www.tmtpost.com/8246313.html",
+    "summary": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？",
     "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
@@ -290,24 +290,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1797650407000",
-    "title": " 我读了几十篇融资稿：这一轮AI硬件，一大半是烂公司 ",
-    "link": "https://www.huxiu.com/article/4914814.html?f=rss",
-    "summary": "本文来自微信公众号： 密涅瓦的猫头鹰在黄昏起飞 ，题图来自：AI生成 圈里有个笑话：出门在外，身份都是自己给的。 最近读了几十篇 AI 硬件公司的融资稿，实话说，有点恶心到了，每天微信上尽是这。就又让 AI 顺着稿子去查了这些公司和创始人的底细。读完我觉得这不是笑话，这是这一轮 AI 硬件的商业模式。 行业报道里有投资人把价码说得很直白：没产品估五千万美元，有样机一个亿，众筹成功三到五个亿。有的公司成立才半年，还没有产品，已经拿了两轮。还有公司把发货从今年上半年推到明年一季度，下一轮照样融到，融得还更多。 说句难听的，这批拿了钱的 AI 硬件公司，一大半是烂公司。吹牛倒是其次，谁都吹。问题是吹得太同质化，太流程化缺乏创意。大概的流程就这样的： 吹头衔，造品类，怪定义加 AI，你永远看不懂的渠道。 吹头衔 有些大厂不对外公开职级，离职以后，人人都可以是&ldquo;负责人&rdquo;。所以稿子里会出现：做智能体平台的人，因为&ldquo;负责过某款 AI 眼镜&rdquo; （据说那款眼镜内部叫停了，没卖过） ，成了 AI 穿戴公司创始人；做搜索广告算法的总监，成了具身智能公司的 CTO；做过某硬件公司董事会的投资人，写的是&ldquo;深度参与了它的成长周期&rdquo;。 团队介绍永远是&ldquo;核心成员来自苹果、大疆、OPPO&rdquo;，一个名字都没有。没有产品的时候",
+    "id": "news-pua-1797677168000",
+    "title": " 我妈含辛茹苦一个人养大了我，却从高一开始就不停抱怨自己的男人，还PUA我女儿 ",
+    "link": "https://www.huxiu.com/article/4914923.html?f=rss",
+    "summary": "本文来自微信公众号： 叶檀财经 ，作者：叶檀，原文标题：《我妈含辛茹苦一个人养大了我，却从高一开始就不停抱怨自己的男人，还PUA我女儿丨叶檀回信》 长期征集 日子很难，生活不容易，每个人都有自己的苦，有苦说不出的感觉，受苦的人最懂。 和吃苦相比，有苦难言，无人问津，可能比苦本身还难受。 重生之后，叶檀老师变了很多，变得能吃苦，吃自己的苦，吃别人的苦。 她说，有苦我们一起分担。 每周六，叶檀老师都会亲自回复，并在公众号上发出，有苦难言的朋友，如果你也想和叶檀老师倾诉，把你的故事，发送到邮箱yetanbusiness@163.com，叶檀老师看到，一定会回复。 记住，这世界还有人，关心你，在乎你，理解你。 叶檀老师： 十多年前开始听您的财经播客，声音陪我跑过几百公里。后来您生病了，倒下了，替您揪心惋惜……再看到您一步步战胜病魔，一点点恢复，为您能挺过万难重生而开心，更受鼓舞震撼！ 您愿以慈悲之心感他人所苦，我一直好想写信给您，一时不知从何说起~ 1990年我出生在偏远农村，家境不好，父母努力打拼，八九岁生活开始好转，可十岁时父亲因意外突然离世，从此成为留守儿童，母亲外出务工挣钱，我寄居在贫穷的大伯家里。 我从小懂事乖巧，学习成绩好，初中以优异成绩考入县城高中精英班，并通过自己“轻松的学习经验”在高一时名列全年级前列，成为“别人家的好孩子”。 含辛茹苦的母亲在我高一下学期时，找了一个“会",
     "publishedAt": "2026-12-19",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-edge-ai-daily-12-19-1797641171000",
-    "title": "Edge AI Daily 早报（12月19日）",
-    "link": "https://www.tmtpost.com/8246327.html",
-    "summary": "谷歌Gemini Helium全球推送百万Token上下文与并行子代理，主打可预测的单位任务成本；OpenAI推出GPT-Live-1.2全双工实时视频与API；Meta以Muse Realtime Voice开放语音到语音模型，支持任务后台异步委派；xAI以Loop Transformer将Grok竞赛转向有效计算深度；Anthropic Quick Write把Claude嵌入操作系统级输入层，并以1亿美元资助AI生成生物学假说的实验验证。",
+    "id": "news-ai-1797672188000",
+    "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+    "link": "https://www.tmtpost.com/8245322.html",
+    "summary": "三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量",
     "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
@@ -371,25 +370,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1797650172000",
-    "title": " 你的 AI 为啥总是这么谄媚？ ",
-    "link": "https://www.huxiu.com/article/4914824.html?f=rss",
-    "summary": "你有没有发现，AI 的本质就是舔狗？无论你说什么，它总是倾向于附和你。我看了一圈论文，找到了解决谄媚的最佳方案。",
+    "id": "news--1797675287000",
+    "title": " 为什么百万级豪车，会在一个成熟零部件上出问题？ ",
+    "link": "https://www.huxiu.com/article/4914920.html?f=rss",
+    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 12月19日，尊界V800汽车制动踏板支架断裂事件有了调查结论。 两个多月前，网络测评披露，三辆尊界V800在紧急制动测试中出现了制动踏板支架断裂的问题。随后，工信部、中央网信办和市场监管总局成立联合调查组，对断裂部件进行检测、仿真分析和试验验证。 调查发现，断裂发生在支架的销轴孔位置，具有常温瞬时过载断裂的特征。尊界V800的制动踏板总成沿用了同平台其他车型的设计方案并进行了修改，江淮汽车对结构变化带来的承载能力影响评估不足，导致支架强度存在设计缺陷。调查未发现制造工艺、装配质量、系统适配、环境和老化等其他潜在致因。 同一天，江淮汽车宣布召回25321辆汽车。涉及的车型包括21161辆S800、3667辆V800和493辆V680，召回公告指出，极端情况下踏板功能可能失效。解决方案是为车主免费更换经过优化的制动踏板总成。 四个多月前上市的尊界V800，最高配置售价已经超过一百万元，搭载800V高压电驱系统、高阶辅助驾驶系统和一套复杂的智能座舱。相比这些新技术，制动踏板总成是一种人们再熟悉不过的汽车部件。 中国汽车工程学会理事长张进华在接受新华社采访时表示，经过数十年的发展，制动踏板总成的技术原理和基本结构已经十分成熟。 当一辆汽车能够集成众多前沿技术时，为什么一个经过几十年技术迭代的机械部件，还会产生新的工程风险？ 成熟的零",
     "publishedAt": "2026-12-19",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news--1797595645000",
-    "title": "从黑色素瘤到膀胱癌，“一人一药”癌症疫苗试探跨瘤种复制潜力丨行业风向标",
-    "link": "https://www.tmtpost.com/8246087.html",
-    "summary": "市场既愿意为新的“可能性”支付溢价，也着急在“确定性”落地前兑现一部分收益。",
-    "publishedAt": "2026-12-18",
+    "id": "news-reits-1797672015000",
+    "title": "社保基金明年可投，REITs接得住多少长钱？",
+    "link": "https://www.tmtpost.com/8246457.html",
+    "summary": "沪市REITs市值近1700亿元，流通盘仅占五成",
+    "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -770,6 +768,62 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1139220",
+    "title": "Associate Sales Specialist - MLF Growth Team",
+    "company": "Thomson Reuters",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Job Description We are seeking a dynamic and motivated Associate Sales Specialist to join our Growth Team",
+      "This role will focus on prospecting and setting appointments within the Midsize Law Firms (MLF) segment",
+      "The ideal candidate will have a strong ability to identify and engage with new-to-online"
+    ],
+    "skills": [
+      "AWS"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-associate-sales-specialist-mlf-growth-team-thomson-reuters-1139220",
+    "postedAt": "2026-12-18",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1139215",
+    "title": "Director of AI Operations",
+    "company": "AppGate Cybersecurity, Inc.",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution",
+      "AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperability",
+      "AppGate safeguards For"
+    ],
+    "skills": [],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+    "postedAt": "2026-12-18",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1139157",
+    "title": "Senior Manager, AI-Enabled Operations",
+    "company": "Tilt",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Join the Tilt team At Tilt, we see a side of people that traditional lenders miss",
+      "Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential",
+      "With millions of customers worldwide , we're not"
+    ],
+    "skills": [
+      "Agent",
+      "SQL"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-ai-enabled-operations-tilt-1139157",
+    "postedAt": "2026-12-18",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1139129",
     "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
     "company": "GitLab",
@@ -988,4 +1042,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-19T03:44:30.719Z';
+export const dataFetchedAt = '2026-12-19T11:26:53.686Z';
