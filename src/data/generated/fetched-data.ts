@@ -54,10 +54,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797678826000",
-    "title": " 关于爱情，我们可能高估了对自己的了解 ",
-    "link": "https://www.huxiu.com/article/4914930.html?f=rss",
-    "summary": "本文来自微信公众号： 神经现实 ，作者：Fleerackers 去年，我曾短暂从事过类似于安排约会的服务。我也不知道是什么启发了我——可能是稳定的伴侣关系让我怀念起单身生活的刺激——但我非常喜欢这个“服务”的简单之处。我的服务没有调查问卷和算法，也没有深思熟虑的匹配。我只是收集在酒吧、球赛和晚宴遇到的单身人士的手机号，然后随机配对。尽管大多数“配对”都没戏，但让我惊讶的是，有不少配对成功地进行了第二、三次约会。更令人惊讶的是，招募单身人士竟是如此简单。无论我去哪儿，似乎总有人对自己的爱情生活非常不满，以至于会去尝试由陌生人安排的一次约会。 这个策略可能没有它听上去那样疯狂。当预测要和谁约会的时候，你的选择可能真的和我的差不多。至少最近发表于《实验社会心理学期刊》（the Journal of Experimental Social Psychology）的一项研究是这么说的。“数据很有说服力地呈现了这样一个故事：我们可能搞不清到底是什么使我们坠入爱河。”论文的第一作者，科隆大学的博士后研究员吉安·斯帕克斯（Jehan Sparks）说，“不同的检测方法，都得到了一致的结果。” 斯帕克斯和她的团队通过两项实验来探索爱情理想型——也就是我们最想要伴侣拥有的素质——是否会决定我们想要约会的对象。在第一个实验中，一些单身的实验参与者进行了一次与陌生人的单盲约会，并且汇报事情的发展。在第二个",
+    "id": "news--1797696646000",
+    "title": " 悲惨世界 ",
+    "link": "https://www.huxiu.com/article/4914984.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 去年冬天，我基本都在家里养伤；今年秋冬，却去了很多地方，印象最深的就是巴黎的深秋，前脚刚去，后脚就发生了暴乱。非常紧迫混乱的行程中，在巴黎圣母院和雨果故居门口，我也是驻足了很久的。因为上一次去，巴黎圣母院还包着伤口，这次虽然好了，但巴黎又受伤了…… 联系现在此刻，法国导演弗雷德·卡瓦耶执导的新版《悲惨世界》上映两周多了。这部洗去了所有音乐剧咏叹调、全长178分钟的冷峻写实电影，虽然拿下了8.3的豆瓣高分，首日排片却仅有5.5%，首日票房不过寥寥155万元。 后来几天，随着大片上映，雨果笔下那群衣衫褴褛的19世纪苦命人，更是被挤到了清晨与午夜的零星场次。 年底加班已经够累了，实在不敢买票来看“悲惨”二字。可奇妙的是，这部耗资逾4100万欧元、在法国本土上映6周仅录得153万人次观影而回本艰难的沉重之作，偏偏在中国院线的冰冷开局里，靠着无数年轻人下班后默默二刷与口耳相传，一度逆袭冲上单日票房榜首，预测票房连涨9天奔向5000万元以上。 如今的人们，害怕沉重！害怕悲惨！害怕深思！但是！164年前的法兰西风雪与2026年岁末的人间悲欢，正隔着银幕悄然叠合。 银幕上文森特·林顿饰演的冉·阿让在泥泞里跋涉的背影，把我的思绪拽回了此前去法国的那几个日夜。总觉得从今年10月开始，整个世界的磁场都在变化。 我记得路上随意行走，就能碰到垃圾桶边的年轻学生",
     "publishedAt": "2026-12-19",
     "source": "虎嗅",
     "tags": [
@@ -67,10 +67,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-1-14-token-tcl-ai-1797674979000",
-    "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
-    "link": "https://www.tmtpost.com/8246373.html",
-    "summary": "这条路没有捷径，却走得扎实、走得长远。",
+    "id": "news-geo-1797687172000",
+    "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+    "link": "https://www.tmtpost.com/8246775.html",
+    "summary": "本次和百度百科的权威信源合作，是主流媒体赋能互联网知识平台、推进城市文化数字化传播的一次实践。未来北京日报将继续发挥自身内容与地理信息技术能力，挖掘北京老城街巷文化资源，以权威内容夯实网络知识底座，助力城市文脉线上传承。",
     "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
@@ -132,23 +132,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-3-1797678651000",
-    "title": " 让长期精神紧绷的人，好好放松的3个方法 ",
-    "link": "https://www.huxiu.com/article/4914928.html?f=rss",
-    "summary": "本文来自微信公众号： 简单心理 ，作者：简单心理咨询师 我曾经有过很多年的企业管理经验，带着对自己内心世界的强烈好奇，经过多年的自我探索、潜心学习、专业受训，成为了一名专业的心理咨询师。我想对你说：走到这里之前，我相信你已经独自翻过了很多座山，如果有幸，我愿意听你说说你是如何走过来的。 应对压力，我们通常会产生战斗、逃跑或僵住的应激反应。但如果我们总是在应激，长期处于紧绷状态，我们的认知、情绪、行为都会受到影响，更容易变得认知狭窄，也更容易陷入焦虑，感到恐惧、无助。 为什么我们总在应激？如何从紧绷状态中快速放松下来？ 01 创伤体验越多， 人生局限性越大 曾经有来访者说：我的人生从来没有人为我托底，我的家不是安全港湾，我没有港湾，我只能靠自己。 听起来令人心酸，或许有这样感受的人并非少数。 「有人为我托底」，其实是最原始的依赖。生命初期的婴儿完全依赖于养育者，被母爱全然地灌注。在父母的满心期待下降生的孩子或许会拥有更多行走于人间的「底气」，ta们清楚地知道，父母永远是ta最坚强的后盾，家永远是ta的「温馨港湾」。 有人为我托底，意味着我可以犯错，可以失败，我不必总是优秀，不必完美。当我们有了这些允许，也就有了一些灵活和自由度。 很多女孩谈恋爱的时候，会希望伴侣能够为她托底。伴侣说出的「没关系，你上不上班都可以，我来养你」会让她感到莫大的安全感和自我价值感。这或许是她们把早年没有被满",
-    "publishedAt": "2026-12-19",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1797673912000",
-    "title": "消费税改革背后，一套延续数十年的发展逻辑正在改变",
-    "link": "https://www.tmtpost.com/8246462.html",
-    "summary": "工厂建起来之后，让这个体系创造的财富更充分地走进普通人的生活，既是发展的目的，也是下一阶段发展的基础",
+    "id": "news--1797685001000",
+    "title": "“物流有数”上线：国家级物流平台先从“联接”做起",
+    "link": "https://www.tmtpost.com/8246746.html",
+    "summary": "12月19日，中国数联第二届科技创新暨生态伙伴大会在上海举行，主题是“数联物流网智汇产业链”，国家级物流大数据平台“物流有数”正式发布。",
     "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
@@ -210,24 +197,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797677250000",
-    "title": " 麦当劳中国想卖了 ",
-    "link": "https://www.huxiu.com/article/4914924.html?f=rss",
-    "summary": "本文来自微信公众号： 投资界 ，作者：周佳丽 退出时机。 报道/投资界PEdaily 临近年末，并购江湖并不平静。 市场消息传来，中信资本正考虑出售麦当劳中国的部分股权。对此，中信资本对投资界表示：目前不对市场传闻发表评论。 这是一笔足以写入中国并购教科书的交易。回想2017年初，中信系组团以20.8亿美元拿下麦当劳中国20年特许经营权，“金拱门”随之诞生。九年间，中信系加速推动这家美国快餐巨头的本土化进程：门店从两千多家一路扩张至约8400家，中国跃升为麦当劳全球第二大市场，回报故事堪称精彩。 适逢消费并购氛围回暖，麦当劳中国若真放出部分股权，怕是不缺买家。 麦当劳中国最大股东 想卖了 即便放在今天，麦当劳中国这笔Buyout依旧值得回味。 时间回到1990年10月，中国第一家麦当劳餐厅在深圳光华路开业，麦当劳正式开启拓华历程。此后二十多年，它在中国开了两千多家店，却始终被一个问题困扰：直营模式水土不服，增长迟缓。 寻找“本土帮手”的计划开始酝酿。2016年4月，市场传出麦当劳计划出售其在中国内地及香港地区分店，消息一出，竞购者蜂拥而上。 最终，中信系和凯雷杀出重围。2017年，中信股份、中信资本联合凯雷以20.8亿美元拿下麦当劳中国内地和香港的20年特许经营权。交易完成后，中信系持股52%，凯雷28%，麦当劳全球保留20%。同年，麦当劳中国更名“金拱门”，成为麦当劳在美国以外最",
-    "publishedAt": "2026-12-19",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology",
-      "ai"
-    ]
-  },
-  {
-    "id": "news--1797673555000",
-    "title": "在欧洲，亚马逊开始学习拼多多",
-    "link": "https://www.tmtpost.com/8246313.html",
-    "summary": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？",
+    "id": "news-1-14-token-tcl-ai-1797674979000",
+    "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
+    "link": "https://www.tmtpost.com/8246373.html",
+    "summary": "这条路没有捷径，却走得扎实、走得长远。",
     "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
@@ -290,23 +263,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-pua-1797677168000",
-    "title": " 我妈含辛茹苦一个人养大了我，却从高一开始就不停抱怨自己的男人，还PUA我女儿 ",
-    "link": "https://www.huxiu.com/article/4914923.html?f=rss",
-    "summary": "本文来自微信公众号： 叶檀财经 ，作者：叶檀，原文标题：《我妈含辛茹苦一个人养大了我，却从高一开始就不停抱怨自己的男人，还PUA我女儿丨叶檀回信》 长期征集 日子很难，生活不容易，每个人都有自己的苦，有苦说不出的感觉，受苦的人最懂。 和吃苦相比，有苦难言，无人问津，可能比苦本身还难受。 重生之后，叶檀老师变了很多，变得能吃苦，吃自己的苦，吃别人的苦。 她说，有苦我们一起分担。 每周六，叶檀老师都会亲自回复，并在公众号上发出，有苦难言的朋友，如果你也想和叶檀老师倾诉，把你的故事，发送到邮箱yetanbusiness@163.com，叶檀老师看到，一定会回复。 记住，这世界还有人，关心你，在乎你，理解你。 叶檀老师： 十多年前开始听您的财经播客，声音陪我跑过几百公里。后来您生病了，倒下了，替您揪心惋惜……再看到您一步步战胜病魔，一点点恢复，为您能挺过万难重生而开心，更受鼓舞震撼！ 您愿以慈悲之心感他人所苦，我一直好想写信给您，一时不知从何说起~ 1990年我出生在偏远农村，家境不好，父母努力打拼，八九岁生活开始好转，可十岁时父亲因意外突然离世，从此成为留守儿童，母亲外出务工挣钱，我寄居在贫穷的大伯家里。 我从小懂事乖巧，学习成绩好，初中以优异成绩考入县城高中精英班，并通过自己“轻松的学习经验”在高一时名列全年级前列，成为“别人家的好孩子”。 含辛茹苦的母亲在我高一下学期时，找了一个“会",
-    "publishedAt": "2026-12-19",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-ai-1797672188000",
-    "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
-    "link": "https://www.tmtpost.com/8245322.html",
-    "summary": "三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量",
+    "id": "news--1797673912000",
+    "title": "消费税改革背后，一套延续数十年的发展逻辑正在改变",
+    "link": "https://www.tmtpost.com/8246462.html",
+    "summary": "工厂建起来之后，让这个体系创造的财富更充分地走进普通人的生活，既是发展的目的，也是下一阶段发展的基础",
     "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
@@ -370,23 +330,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797675287000",
-    "title": " 为什么百万级豪车，会在一个成熟零部件上出问题？ ",
-    "link": "https://www.huxiu.com/article/4914920.html?f=rss",
-    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 12月19日，尊界V800汽车制动踏板支架断裂事件有了调查结论。 两个多月前，网络测评披露，三辆尊界V800在紧急制动测试中出现了制动踏板支架断裂的问题。随后，工信部、中央网信办和市场监管总局成立联合调查组，对断裂部件进行检测、仿真分析和试验验证。 调查发现，断裂发生在支架的销轴孔位置，具有常温瞬时过载断裂的特征。尊界V800的制动踏板总成沿用了同平台其他车型的设计方案并进行了修改，江淮汽车对结构变化带来的承载能力影响评估不足，导致支架强度存在设计缺陷。调查未发现制造工艺、装配质量、系统适配、环境和老化等其他潜在致因。 同一天，江淮汽车宣布召回25321辆汽车。涉及的车型包括21161辆S800、3667辆V800和493辆V680，召回公告指出，极端情况下踏板功能可能失效。解决方案是为车主免费更换经过优化的制动踏板总成。 四个多月前上市的尊界V800，最高配置售价已经超过一百万元，搭载800V高压电驱系统、高阶辅助驾驶系统和一套复杂的智能座舱。相比这些新技术，制动踏板总成是一种人们再熟悉不过的汽车部件。 中国汽车工程学会理事长张进华在接受新华社采访时表示，经过数十年的发展，制动踏板总成的技术原理和基本结构已经十分成熟。 当一辆汽车能够集成众多前沿技术时，为什么一个经过几十年技术迭代的机械部件，还会产生新的工程风险？ 成熟的零",
-    "publishedAt": "2026-12-19",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-reits-1797672015000",
-    "title": "社保基金明年可投，REITs接得住多少长钱？",
-    "link": "https://www.tmtpost.com/8246457.html",
-    "summary": "沪市REITs市值近1700亿元，流通盘仅占五成",
+    "id": "news--1797673555000",
+    "title": "在欧洲，亚马逊开始学习拼多多",
+    "link": "https://www.tmtpost.com/8246313.html",
+    "summary": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？",
     "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
@@ -768,6 +715,24 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1139232",
+    "title": "Senior Engineer - Managed Services - Mainframe z/OS ISV",
+    "company": "CDW",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "The primary purpose of this particular position is z/OS operating system installation and customization using the IBM ServerPac for z/OS process program",
+      "This position will apply operating system and program product fixes on a regular basis, as well as analyze and debug operating system and program"
+    ],
+    "skills": [
+      "RAG"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232",
+    "postedAt": "2026-12-18",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1139220",
     "title": "Associate Sales Specialist - MLF Growth Team",
     "company": "Thomson Reuters",
@@ -1020,26 +985,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976",
     "postedAt": "2026-12-15",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138960",
-    "title": "Technical Support Manager - Clinical Research Sites",
-    "company": "Veeva Systems",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster",
-      "As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead"
-    ],
-    "skills": [
-      "RAG",
-      "AWS"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-technical-support-manager-clinical-research-sites-veeva-systems-1138960",
-    "postedAt": "2026-12-14",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-19T11:26:53.686Z';
+export const dataFetchedAt = '2026-12-19T16:29:03.120Z';

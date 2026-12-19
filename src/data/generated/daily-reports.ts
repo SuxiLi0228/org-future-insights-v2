@@ -2,6 +2,141 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-20-auto",
+    "date": "2026-12-20",
+    "session": "auto",
+    "title": "2026-12-20 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-20-auto-1",
+        "emoji": "⚠️",
+        "title": "The Download: Changing Hollywood’s longevity narrative",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
+        "detail": "来源: MIT Technology Review。This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+      },
+      {
+        "id": "sig-2026-12-20-auto-2",
+        "emoji": "💡",
+        "title": "Cybersecurity leaders are not alright",
+        "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+        "detail": "来源: TechCrunch。A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+      },
+      {
+        "id": "sig-2026-12-20-auto-3",
+        "emoji": "💡",
+        "title": "Americans’ support for single-payer healthcare hits record high: Gallup",
+        "summary": "For the first time in 16 years of Gallup&rsquo;s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
+        "detail": "来源: HR Dive。For the first time in 16 years of Gallup&rsquo;s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/"
+      },
+      {
+        "id": "sig-2026-12-20-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：On Post-Hoc Dimensionality Reduction of Text Embeddings...",
+        "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di",
+        "detail": "作者: Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber。Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, high",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.29450v1"
+      },
+      {
+        "id": "sig-2026-12-20-auto-5",
+        "emoji": "💼",
+        "title": "CDW 正在招募 Senior Engineer - Managed Services - Mainframe z/OS ISV",
+        "summary": "岗位类型：业务+AI 复合岗。The primary purpose of this particular position is z/OS operating system installation and customization using the IBM ServerPac for z/OS process program",
+        "detail": "技能要求: RAG。The primary purpose of this particular position is z/OS operating system installation and customization using the IBM ServerPac for z/OS process program This position will apply operating system and program product fixes on a regular basis, as well as analyze and debug operating system and program",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "CDW"
+        ],
+        "sourceType": "tech",
+        "sourceName": "CDW",
+        "link": "https://remoteOK.com/remote-jobs/remote-senior-engineer-managed-services-mainframe-z-os-isv-cdw-1139232"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-20-1",
+        "priority": "medium",
+        "action": "关注「The Download: Changing Hollywood’s longe」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-20-2",
+        "priority": "low",
+        "action": "关注「Cybersecurity leaders are not alright」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-20-3",
+        "priority": "low",
+        "action": "关注「Americans’ support for single-payer heal」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-20-4",
+        "priority": "medium",
+        "action": "关注「研究速递：On Post-Hoc Dimensionality Reductio」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-20-5",
+        "priority": "medium",
+        "action": "关注「CDW 正在招募 Senior Engineer - Managed Servi」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "CDW"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 60,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-20 生成，聚合了 26 条新闻、20 篇论文、14 个岗位。",
+    "fetchWindow": "2026-12-20 00:00 - 2026-12-20 23:59"
+  },
+  {
     "id": "report-2026-12-19-auto",
     "date": "2026-12-19",
     "session": "auto",
