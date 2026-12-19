@@ -14,11 +14,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-anthropic-wants-to-pace-ai-development-wall-street-is-bettin-1797626906000",
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-    "publishedAt": "2026-12-18",
+    "id": "news-cybersecurity-leaders-are-not-alright-1797648300000",
+    "title": "Cybersecurity leaders are not alright",
+    "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+    "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+    "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -54,25 +54,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797610867000",
-    "title": " 后工作时代的奇点已经到来，我们该如何穿越这最关键的十年 ",
-    "link": "https://www.huxiu.com/article/4914791.html?f=rss",
-    "summary": "本文来自微信公众号： 不懂经 ，作者：不懂经也叔的Rust 周一，密歇根州伊普西兰蒂的校园休息室里，49岁的社会学教授特里西娅·麦克塔格（Tricia McTague）对着记者讲起了自己最近的打算。她在东密歇根大学度过了大半学术生涯，研究对象一直是失业的制造业工人。 2018年，她拿到终身教职，在普通人眼里，那是学术界最稳妥的铁饭碗，够养家，够体面，够干到退休。但今年秋天，学校递来一道选择题：要么拿一笔遣散费自愿离职，要么留下，以后一旦被裁，一分钱兜底补偿也没有。 她认真盘算过离开校园后能做什么，甚至想过开一家遛狗生意，或者去当工会组织者。10月截止期限前几天，她还是决定留下，因为她不敢放弃学校的医疗保险，她11岁的女儿有一只耳朵失聪。大约70名同事拿钱走了。留下来的人也没松一口气，她说：“到了这个年纪，我实在不想转行，可我甚至不确定这所学校五年后还在不在。” 另一头，马萨诸塞州菲奇堡州立大学62岁的英语终身教授迈克尔·霍伯曼（Michael Hoberman）干脆提前离场了。学生大面积用AI应付课程，把他教了半辈子的热情彻底浇灭。他特意改成随堂闭卷考，结果抓到有学生戴着Meta智能眼镜，偷偷让AI帮忙答题。今年10月，他提交了提前四年退休的申请，为此每年要少领大约2万美元养老金。 这是12月16日《华尔街日报》长文里的两个切片，标题写得毫不留情：《“我们已是待决的死囚”：终身教授",
-    "publishedAt": "2026-12-18",
+    "id": "news-costa-1797651509000",
+    "title": " 星巴克让出控股权，Costa一年关店超四成，外资咖啡为何集体甩卖中国门店？ ",
+    "link": "https://www.huxiu.com/article/4914837.html?f=rss",
+    "summary": "本文来自微信公众号： 食品内参 ，作者：不浪费读者时间的 12月17日，运营满12年的Costa咖啡济南领秀城店停业。三天前，Tims天好中国宣布启动全面战略评估；更早的今年4月，星巴克中国完成控股权交割，雀巢也在同期确认出售蓝瓶咖啡全球线下门店。 中国人均咖啡消费仍在增长，为何跨国公司却在2026年纷纷放弃亲自在中国开店？ 老牌门店难出售 济南领秀城店开业于2014年12月，停业后，Costa在济南仅剩书苑广场一家门店。 数据显示，2025年11月Costa在全国还有约341家门店，到2026年12月仅剩198家，一年净减约143家。区域收缩更为集中：青岛全线退出，北京、天津、兰州相继关店；在成都，部分线上地图仍标“营业中”，铺面实际已关停空置，点单小程序显示四川目前仅剩彭州3家门店。 关店加速的同时，Costa母公司可口可乐寻求出售的消息接连传出。 2025年8月，可口可乐启动出售程序，当时市场估值仅约20亿英镑，较2018年买入价减少了近一半。同年12月，可口可乐与首选竞标方TDR资本的谈判传出濒临破裂；2026年1月，因买家报价低于预期，交易一度暂缓；直到10月，外媒再次报道可口可乐重启了剥离谈判。 既无力扩张，又迟迟未能脱手，这种“两难”可以追溯到Costa的并购起点与合资架构。 2018年，可口可乐斥资39亿英镑收购Costa，原本计划补齐全球热饮业务。但包装饮料与现制",
+    "publishedAt": "2026-12-19",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news--1797595645000",
-    "title": "从黑色素瘤到膀胱癌，“一人一药”癌症疫苗试探跨瘤种复制潜力丨行业风向标",
-    "link": "https://www.tmtpost.com/8246087.html",
-    "summary": "市场既愿意为新的“可能性”支付溢价，也着急在“确定性”落地前兑现一部分收益。",
-    "publishedAt": "2026-12-18",
+    "id": "news-aiva-me7-1797650328000",
+    "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+    "link": "https://www.tmtpost.com/8246158.html",
+    "summary": "何谓AI汽车，有了新的答案",
+    "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -82,8 +81,8 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-why-people-aren-t-always-onboard-with-longevity-research-1797588000000",
-    "title": "Why people aren’t always onboard with longevity research",
+    "id": "news-why-people-aren-t-always-on-board-with-longevity-research-1797588000000",
+    "title": "Why people aren’t always on board with longevity research",
     "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
     "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll&#8230;",
     "publishedAt": "2026-12-18",
@@ -94,11 +93,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-techcrunch-s-2027-event-calendar-features-austin-miami-nyc-a-1797622150000",
-    "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-    "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-    "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-    "publishedAt": "2026-12-18",
+    "id": "news-what-colossal-didn-8217-t-say-about-its-dire-wolves-1797642618000",
+    "title": "What Colossal didn&#8217;t say about its dire wolves",
+    "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+    "summary": "The dire wolf story is coming apart.",
+    "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -133,11 +132,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797610313000",
-    "title": " 三十六载 ",
-    "link": "https://www.huxiu.com/article/4914790.html?f=rss",
-    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：郑培敏 六六大顺！虽然36周年不是逢五逢十的整数年，但如此吉利的数字，依然值得好好纪念一下！ 12月19日，很多人不知道是什么特殊日子，甚至连从事金融证券工作，以及在上市公司内部负责董事会办公室、信息披露、投资者关系的专业人士，都未必知道他们今天能拥有这份岗位和职业，要得益于36年前黄浦江畔的那声铜锣！ 36年前的12月19日——1990年12月19日，不是上午9:30，而是临近中午的11:00，在上海虹口区北外滩百年建筑浦江饭店的孔雀厅里，35岁的年轻人尉文渊敲响了后来被称为“老八股”的第一声开市铜锣，中国A股资本市场就这么毫无征兆、踉踉跄跄地开始蹒跚学步了。 当年恐怕没有任何人能预料到，36年后的今天，这里会生长出5500多家上市公司、总市值近百万亿元、三大交易所（沪、深、北）、五个板块（沪主板、科创板、深主板、创业板、北交所）的泱泱大国A股盛况！ 巧合的是，“36载”在中国传统干支纪年里，恰逢三轮生肖轮回——1990年是庚午马年，2026年是丙午马年。36年前敲锣的尉文渊正值35岁（虚岁36岁）的当打之年；三轮本命年一晃而过，当年孔雀厅所在的浦江饭店如今已化身为“中国证券博物馆”，而一江之隔的陆家嘴金融城里，中国A股自己也迎来了36岁的盛年——褪去了少年的草莽与青涩，正处在从“三十而立”迈向“四十不惑”的成人礼与成熟期。 回想6年前，",
-    "publishedAt": "2026-12-18",
+    "id": "news-20-1797651213000",
+    "title": " 拜拜了各位，我回20年前网购去了 ",
+    "link": "https://www.huxiu.com/article/4914835.html?f=rss",
+    "summary": "本文来自微信公众号： 山农下山 ，作者：袁文 PART01 从小红书穿越回20年前 这届中产，一边举着“纯过日子”的旗子，一边在亚马逊偷偷过“黑五”。 今年，亚马逊海外购的“黑五”从11月19日持续到12月7日，来自美、日、德三大站点的4万个品牌、超过300万件商品参与。亚马逊暂时没有公布战绩，从社交媒体的晒单来看，很多人都冲过去激情下单了，订单金额动辄上千甚至数千元。 不过，在购物体验层面，中产们多少有些“没苦硬吃”。 物流动不动就是一两周，甚至某天突然发现被取消；如果订单里有易碎的瓷器和玻璃制品，很可能会收到“战损版”。 有人不服气，连续下单了两次同款瓷盘，果然，没有失望，两次收到的都是碎片。虽然有售后，但看到心爱之物破损时的那一刻，很多人共情了葬花的黛玉。 小红书网友晒出到货拆箱后的心碎时刻 售后的过程也容易变成开盲盒。一位北京用户在11月底下单了玻璃杯，收货时已破碎，12月中旬还没有走完售后流程。她发过邮件、从手机App上提交过申请、打过客服电话……过程之漫长，仿佛回到二十多年前，那个用卓越网、当当网、贝塔斯曼书友会购物的年代。 “从前的日色变得慢，车、马、邮件都慢。”诗句中的“慢”落到现实里，就少了浪漫多了煎熬。 当然，中产们重返亚马逊“吃苦”，不是为了去忆苦思甜。 便宜好货永远是刚需。 亚马逊在中国的零售业务主要有三个渠道：亚马逊购物App、微信小程序和京东旗舰店。自营",
+    "publishedAt": "2026-12-19",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -146,11 +145,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797595405000",
-    "title": "债务压顶、造血枯竭下陷资不抵债，珠海中富上演极限财务腾挪",
-    "link": "https://www.tmtpost.com/8246108.html",
-    "summary": "2.24 亿交易嵌套债抵与回租，变卖家底难解十年沉疴。",
-    "publishedAt": "2026-12-18",
+    "id": "news--1797647732000",
+    "title": "谷歌新模型，快到让人怀疑它没动脑子",
+    "link": "https://www.tmtpost.com/8246340.html",
+    "summary": "仅隔36天，谷歌又把自家模型淘汰了。",
+    "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -172,10 +171,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-advancedmd-takes-healthcare-software-used-by-65-000-provider-1797613455000",
-    "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern&#8217;",
-    "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-    "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+    "id": "news-a16z-star-martin-casado-on-why-we-shouldn-8217-t-fear-an-ai--1797637407000",
+    "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
     "publishedAt": "2026-12-18",
     "source": "TechCrunch",
     "tags": [
@@ -211,24 +210,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-5-3-1797610114000",
-    "title": " 复联5、沙丘3，正面交锋 ",
-    "link": "https://www.huxiu.com/article/4914788.html?f=rss",
-    "summary": "本文来自微信公众号： 财联社 ，作者：史正丞 对于关注美股影视传媒板块的投资者而言，本周五可是一个“大日子”：迪士尼旗下漫威影业的《复仇者联盟5：毁灭之日》与华纳兄弟发行的《沙丘3》正式登陆北美院线，一场前所未有的影院消费狂欢正式开始。 综合多家当地媒体报道，在两部超级大片的共同推动下，好莱坞极有可能迎来有史以来票房收入最高的一个周末，并推动北美电影市场时隔七年重新迈过年度百亿美元大关。 据悉，当地市场也为此做出特殊的安排，部分影院将进入“24小时不间断放映”节奏，就连爆米花的备货量也达到了平时的数倍。 两部电影联手冲击5亿美元大关 根据电影行业研究机构Boxoffice Pro周三发布的最新预测，《复仇者联盟5》北美首周末票房预计达到4亿至4.25亿美元，《沙丘3》则有望斩获8000万至1亿美元。 该机构预计，两部影片合计票房有望突破5亿美元，缔造北美电影市场有史以来最高的单周末票房纪录。 票房统计机构Rentrak的数据显示，目前北美电影市场单个周末的最高票房纪录，是今年夏天由《蜘蛛侠：崭新之日》领衔创造的4.37亿美元。之前的纪录是《复仇者联盟4》在2019年4月创造的4.02亿美元。 与此同时，《复仇者联盟5》还有望成为北美影史首部开画周末票房突破4亿美元的电影。目前的单片纪录同样由《蜘蛛侠：崭新之日》保持，成绩为3.6亿美元。 美国大型院线运营商Marcus集团首席执行官",
-    "publishedAt": "2026-12-18",
+    "id": "news-40-1797650974000",
+    "title": " 40岁初婚的女性，姐弟恋是最小的事情 ",
+    "link": "https://www.huxiu.com/article/4914821.html?f=rss",
+    "summary": "本文来自微信公众号： 十点人物志 ，作者：南风，编辑：野格，题图来自：AI生成 &ldquo;剩女&rdquo;这个词正在成为过去式。 在很长一段时间里，中国是一个早婚、普婚的社会，2010年中国人平均初婚年龄为24.89岁，其中女性24岁。到了2025年，女性平均初婚年龄28.6岁，比2010年推后约5岁。 所谓&ldquo;晚婚&rdquo;的年龄门槛也在被进一步延后，《2025年民政事业发展统计公报》的年龄分布显示，2025年结婚登记人口中30岁及以上合计680.6万人，占全部登记人口的50.3%。 数字背后是一个已经被反复确认的趋势：中国人进入婚姻的时间正在系统性推迟，社会时钟不再对所有人有效。 推迟的另一面，是越来越多女性在三十岁以后、甚至四十岁才第一次走进婚姻。 她们并非&ldquo;被剩下&rdquo;的被动群体，她们中的许多人受过良好教育、有独立的经济能力。婚姻对她们而言，不再是生存的必需品，而是一个需要认真掂量的可选项，涉及事业、生育、自由与妥协之间复杂的计算。 与此同时，医学上的&ldquo;高龄&rdquo;定义并不会因为观念的松动而消失。35岁以上高龄产妇在全国的占比已升至18.7%，北京、上海的高龄初产妇比例更是在全国居前。 四十岁前后初婚并生育的女性，在产检单面前，同时面对的是身体的现实与选择的重量。 我们对话了三位在四十岁左右第一次结婚的女性。她们走的",
+    "publishedAt": "2026-12-19",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-china-s-silicon-king-zhu-gongshan-under-investigation-as-gcl-1797595326000",
-    "title": "China’s ‘Silicon King’ Zhu Gongshan Under Investigation as GCL Empi Comes Under Scrutiny",
-    "link": "https://www.tmtpost.com/8246168.html",
-    "summary": "",
-    "publishedAt": "2026-12-18",
+    "id": "news--1797643200000",
+    "title": "机器人数据的下一道关：标准与流动",
+    "link": "https://www.tmtpost.com/8238446.html",
+    "summary": "把训练数据砍掉四分之三，机器人为什么学得反而更好了？",
+    "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -250,10 +250,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-adds-live-video-chat-to-chatgpt-1797609600000",
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "id": "news-sequoia-s-returns-hold-up-most-of-its-peers-do-not-uc-s-port-1797633013000",
+    "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+    "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+    "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
     "publishedAt": "2026-12-18",
     "source": "TechCrunch",
     "tags": [
@@ -290,11 +290,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-china-s-gaming-user-base-hits-record-687-million-in-2026-1797593944000",
-    "title": "China's Gaming User Base Hits Record 687 Million in 2026",
-    "link": "https://www.tmtpost.com/8246148.html",
-    "summary": "Revenue from games developed in China reached 323.827 billion yuan in 2026, up 11.24% from a year earlier. Overseas sales revenue of Chinese-developed games climbed 15.96% to a record $23.72 billion.",
-    "publishedAt": "2026-12-18",
+    "id": "news-ai-1797650407000",
+    "title": " 我读了几十篇融资稿：这一轮AI硬件，一大半是烂公司 ",
+    "link": "https://www.huxiu.com/article/4914814.html?f=rss",
+    "summary": "本文来自微信公众号： 密涅瓦的猫头鹰在黄昏起飞 ，题图来自：AI生成 圈里有个笑话：出门在外，身份都是自己给的。 最近读了几十篇 AI 硬件公司的融资稿，实话说，有点恶心到了，每天微信上尽是这。就又让 AI 顺着稿子去查了这些公司和创始人的底细。读完我觉得这不是笑话，这是这一轮 AI 硬件的商业模式。 行业报道里有投资人把价码说得很直白：没产品估五千万美元，有样机一个亿，众筹成功三到五个亿。有的公司成立才半年，还没有产品，已经拿了两轮。还有公司把发货从今年上半年推到明年一季度，下一轮照样融到，融得还更多。 说句难听的，这批拿了钱的 AI 硬件公司，一大半是烂公司。吹牛倒是其次，谁都吹。问题是吹得太同质化，太流程化缺乏创意。大概的流程就这样的： 吹头衔，造品类，怪定义加 AI，你永远看不懂的渠道。 吹头衔 有些大厂不对外公开职级，离职以后，人人都可以是&ldquo;负责人&rdquo;。所以稿子里会出现：做智能体平台的人，因为&ldquo;负责过某款 AI 眼镜&rdquo; （据说那款眼镜内部叫停了，没卖过） ，成了 AI 穿戴公司创始人；做搜索广告算法的总监，成了具身智能公司的 CTO；做过某硬件公司董事会的投资人，写的是&ldquo;深度参与了它的成长周期&rdquo;。 团队介绍永远是&ldquo;核心成员来自苹果、大疆、OPPO&rdquo;，一个名字都没有。没有产品的时候",
+    "publishedAt": "2026-12-19",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-edge-ai-daily-12-19-1797641171000",
+    "title": "Edge AI Daily 早报（12月19日）",
+    "link": "https://www.tmtpost.com/8246327.html",
+    "summary": "谷歌Gemini Helium全球推送百万Token上下文与并行子代理，主打可预测的单位任务成本；OpenAI推出GPT-Live-1.2全双工实时视频与API；Meta以Muse Realtime Voice开放语音到语音模型，支持任务后台异步委派；xAI以Loop Transformer将Grok竞赛转向有效计算深度；Anthropic Quick Write把Claude嵌入操作系统级输入层，并以1亿美元资助AI生成生物学假说的实验验证。",
+    "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -316,16 +330,17 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-thinking-machines-launches-its-real-time-ai-model-in-limited-1797557545000",
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+    "id": "news-eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-la-1797632384000",
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
     "publishedAt": "2026-12-18",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai"
+      "ai",
+      "strategy"
     ]
   },
   {
@@ -356,10 +371,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-seedance2-6-1797593489000",
-    "title": "Seedance2.6上线在即，可视频赛道已经“变天”了",
-    "link": "https://www.tmtpost.com/8245807.html",
-    "summary": "价格战和时长战开打了。",
+    "id": "news-ai-1797650172000",
+    "title": " 你的 AI 为啥总是这么谄媚？ ",
+    "link": "https://www.huxiu.com/article/4914824.html?f=rss",
+    "summary": "你有没有发现，AI 的本质就是舔狗？无论你说什么，它总是倾向于附和你。我看了一圈论文，找到了解决谄媚的最佳方案。",
+    "publishedAt": "2026-12-19",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news--1797595645000",
+    "title": "从黑色素瘤到膀胱癌，“一人一药”癌症疫苗试探跨瘤种复制潜力丨行业风向标",
+    "link": "https://www.tmtpost.com/8246087.html",
+    "summary": "市场既愿意为新的“可能性”支付溢价，也着急在“确定性”落地前兑现一部分收益。",
     "publishedAt": "2026-12-18",
     "source": "钛媒体",
     "tags": [
@@ -741,6 +770,45 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1139129",
+    "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+    "company": "GitLab",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "GitLab is the intelligent orchestration platform for DevSecOps",
+      "GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation",
+      "More than 50 million registered users and more than 50% of the"
+    ],
+    "skills": [
+      "Python",
+      "Agent",
+      "Kubernetes"
+    ],
+    "location": "EMEA",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
+    "postedAt": "2026-12-18",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1139116",
+    "title": "Senior Software Engineer AI Enablement",
+    "company": "NinjaOne",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint manage"
+    ],
+    "skills": [
+      "RAG",
+      "Agent"
+    ],
+    "location": "Remote",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+    "postedAt": "2026-12-18",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1139108",
     "title": "Senior Product Manager - AI Services",
     "company": "CDW",
@@ -917,107 +985,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-technical-support-manager-clinical-research-sites-veeva-systems-1138960",
     "postedAt": "2026-12-14",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138917",
-    "title": "Enrollment Outreach Coordinator",
-    "company": "Medsien",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Outreach Coordinator Location: Remote (U.S.) Type: 1099 contractor About Medsien Medsien is transforming how healthcare is delivered beyond the hospital walls",
-      "We are the leading provider of scalable Remote Care Management solutions, blending innovative technology with compassionate human connection"
-    ],
-    "skills": [
-      "LLM"
-    ],
-    "location": "United States",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-enrollment-outreach-coordinator-medsien-1138917",
-    "postedAt": "2026-12-14",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138915",
-    "title": "Senior/Staff Engineer - Agent Shield",
-    "company": "Twilio",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Who we areÂ At Twilio, weâre shaping the future of communications, all from the comfort of our homes",
-      "We deliver innovative solutions to Â hundreds of thousands of businessesÂ and empower millions of developers worldwide to craft personalized customer experiences",
-      "Our dedication to remote-first wo"
-    ],
-    "skills": [
-      "LLM",
-      "RAG",
-      "Agent"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915",
-    "postedAt": "2026-12-14",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138911",
-    "title": "AI Software Engineer",
-    "company": "Ensono",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things",
-      "We enable our clients to achieve key business outcomes that reshape how our world runs",
-      "As an expert technology adviser and managed service provider with cross-platform certifi"
-    ],
-    "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "Agent",
-      "SQL",
-      "LangChain"
-    ],
-    "location": "Europe",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
-    "postedAt": "2026-12-14",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138907",
-    "title": "Staff Backend Engineer, Unified Search and Query API",
-    "company": "GitLab",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "GitLab is the intelligent orchestration platform for DevSecOps",
-      "GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation",
-      "More than 50 million registered users and more than 50% of the"
-    ],
-    "skills": [
-      "Kubernetes"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
-    "postedAt": "2026-12-13",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138896",
-    "title": "Staff Software Engineer, Blockchain",
-    "company": "Paxos",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Applying to Paxos",
-      "Our only careers site is paxos.com/careers , and we only recruit via @ paxos.com email",
-      "Details below",
-      "___ About Paxos Today’s financial infrastructure is archaic, expensive, inefficient and risky — supporting a system that leaves out more people than it lets in"
-    ],
-    "skills": [],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
-    "postedAt": "2026-12-12",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-18T21:32:46.664Z';
+export const dataFetchedAt = '2026-12-19T03:44:30.719Z';
