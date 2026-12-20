@@ -14,16 +14,17 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-a16z-8217-s-martin-casado-has-been-so-successful-in-ai-he-82-1797783000000",
-    "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
-    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "id": "news-the-underrated-pleasures-of-an-internet-radio-1797791640000",
+    "title": "The underrated pleasures of an internet radio",
+    "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+    "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
     "publishedAt": "2026-12-20",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai"
+      "ai",
+      "strategy"
     ]
   },
   {
@@ -41,11 +42,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-3a-1-1797695948000",
-    "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-    "link": "https://www.qbitai.com/2026/12/518011.html",
-    "summary": "想成为死前发财的游戏界梵高。",
-    "publishedAt": "2026-12-19",
+    "id": "news-ai-124-meet2027-1797772875000",
+    "title": "端侧AI“撞线前夜”已至 &#124; 面壁姚远@MEET2027",
+    "link": "https://www.qbitai.com/2026/12/518200.html",
+    "summary": "模型与硬件的协同边界，正在被重新定义",
+    "publishedAt": "2026-12-20",
     "source": "量子位",
     "tags": [
       "china",
@@ -54,17 +55,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-geo-1797784936000",
-    "title": " 机构媒体沦为GEO的铺量垃圾场 ",
-    "link": "https://www.huxiu.com/article/4915133.html?f=rss",
-    "summary": "本文来自微信公众号： Mulan看世界 ，作者：Mulan往里走 当越来越多的人开始向豆包、DeepSeek、ChatGPT提问，品牌自然希望自己的名字能出现在AI的答案和推荐里。 不久前，一家企业进行GEO（生成式引擎优化）项目招标，竟然吸引了100多家企业参与竞标。今年的媒体和广告行业会议上，GEO更是一个绕不开的热词。 新技术催生新需求，越来越多的企业和品牌扎堆采购GEO，这并不奇怪。问题在于，这场由AI坐庄的新营销战役，很快就把媒体卷了进去。 01 GEO正以十年前SEO的方式疯长 2026年，GEO赛道从抢滩期迅速进入“贴身肉搏”。搞技术的、玩流量的，甚至连机构媒体都蜂拥入场。 从最初追求AI的可见性，到进一步要求AI对品牌理解的准确性，GEO的故事越讲越大。 2026年上半年，全球GEO领域投融资与并购显著加速。机构分析认为，中国GEO市场将从2026年数十亿元增至2030年的千亿规模。 各大服务商还提出一系列颇具诱惑力的话术：占领AI的长期记忆区，重新定义AI时代的品牌竞争力。 其实GEO的逻辑并不复杂，简单说，就是把企业分散的产品卖点、品牌历史、技术优势等内容重新组织成AI能够识别、理解和复述的标准化信息标签。 首先，预判用户可能向AI提出什么问题，提前抢占问题背后的流量入口；接着，研究不同大模型的回答机制、检索逻辑和信源偏好；然后通过原生网站建设、内容优化、媒体矩",
+    "id": "news--1797788957000",
+    "title": " 在韩国，“先就业，再择业”越来越难了 ",
+    "link": "https://www.huxiu.com/article/4915134.html?f=rss",
+    "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 韩国现代汽车2026年的一份招聘指南里，有一个耐人寻味的细节。 企业要求应聘者提供能够证明过往工作经历的材料，同时又用红色字体提醒，即使有过工作经验，入职后也将按照新人计算工作年限。 一个已经上了两年班的年轻人，需要带着两年的工作经验，去竞争一个从第一年干起的职位。 韩国人把这类求职者称为“二手新人”。 但即便愿意从头开始，年轻人进入大企业的机会也在减少。 韩国央行今年10月发布的一份研究显示，韩国青年从中小企业等次级劳动力市场进入大企业长期岗位的年度转换概率，从2014年至2019年的约3.5%，下降至2023年至2024年的1.6%。 韩国就业市场正在出现一个矛盾：企业越来越看重工作经验，年轻人却越来越难通过积累工作经验，换到一份更好的工作。 过去几十年，许多父母给年轻人的职业建议——“先就业，再择业”，在韩国正变得越来越难。 01韩国年轻人已经在降低要求了 12月16日，韩国国家数据处公布11月就业数据。韩国就业人数同比增加9.4万人，15至29岁青年就业人数却减少14.6万人，降至334.5万人，连续49个月同比下降。 人口萎缩只能解释部分降幅。同期，韩国青年就业率从44.3%降至43.2%，连续31个月同比下降。 青年失业率也从5.5%降至4.8%。根据这两组数据推算，韩国青年的劳动参与率从46.9%降至45",
     "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
@@ -94,11 +94,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-kathy-hochul-s-veto-looks-like-good-news-for-nyc-surveillanc-1797715602000",
-    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-    "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-    "summary": "NYC passed a separate ban on December 12.",
-    "publishedAt": "2026-12-19",
+    "id": "news-timoth-e-chalamet-closes-snl-with-a-plea-for-ai-guardrails-1797787594000",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "publishedAt": "2026-12-20",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -120,11 +120,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-gpt-6-3-astra-1797695804000",
-    "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-    "link": "https://www.qbitai.com/2026/12/518009.html",
-    "summary": "没拍到的东西，也能被AI猜出来了！",
-    "publishedAt": "2026-12-19",
+    "id": "news-3-5-1797772209000",
+    "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+    "link": "https://www.qbitai.com/2026/12/518186.html",
+    "summary": "从算得更少转向硬件代价最小",
+    "publishedAt": "2026-12-20",
     "source": "量子位",
     "tags": [
       "china",
@@ -133,16 +133,17 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797783631000",
-    "title": " 李斌这一次，可能高估了旅行车 ",
-    "link": "https://www.huxiu.com/article/4915132.html?f=rss",
-    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2026年前11个月，中国汽车市场上有两款旅行车，销量只相差1405辆。 一款是售价30万元以上的享界S9T，另一款是起售价11万多元的比亚迪海豹06 DM-i旅行版。 按照盖世汽车整理的乘联会批发销量数据，两款车分别卖出14025辆和12620辆。但在各自所属的车系内部，享界S9T的销量占比达到68.8%，海豹06旅行版在插混车系中的占比只有11.6%。 旅行车在中国市场的消费分化，给李斌最近的一番判断增加了几分悬念。 12月20日，在蔚来NIO Day 2026会后的媒体沟通会上，李斌给出了一个相当大胆的判断。 “3年内，30万元级别轿车市场的主要形态，一定会变成智能电动旅行车。” 前一天晚上，蔚来刚刚发布了新一代ET5T。新车长度增加270毫米，轴距增加162毫米，整车起售价从29.8万元降至27.88万元，计划于2027年4月开始交付。 按照蔚来的产品规划，与ET5T同属一个车系的三厢轿车ET5，明年没有同步改款计划。 过去一年，从比亚迪海豹06旅行版、极氪007GT到享界S9T，国产新能源旅行车已经覆盖十几万元至三四十万元的市场。 旅行车在中国究竟还有多大的增长空间？ 一、当旅行车取消了溢价 2020年前后，一个准备购买奥迪A4旅行版的中国消费者，需要接受一笔有些奇怪的交易。 进口奥迪A4 Avant 40 TFSI",
+    "id": "news-geo-1797784936000",
+    "title": " 机构媒体沦为GEO的铺量垃圾场 ",
+    "link": "https://www.huxiu.com/article/4915133.html?f=rss",
+    "summary": "本文来自微信公众号： Mulan看世界 ，作者：Mulan往里走 当越来越多的人开始向豆包、DeepSeek、ChatGPT提问，品牌自然希望自己的名字能出现在AI的答案和推荐里。 不久前，一家企业进行GEO（生成式引擎优化）项目招标，竟然吸引了100多家企业参与竞标。今年的媒体和广告行业会议上，GEO更是一个绕不开的热词。 新技术催生新需求，越来越多的企业和品牌扎堆采购GEO，这并不奇怪。问题在于，这场由AI坐庄的新营销战役，很快就把媒体卷了进去。 01 GEO正以十年前SEO的方式疯长 2026年，GEO赛道从抢滩期迅速进入“贴身肉搏”。搞技术的、玩流量的，甚至连机构媒体都蜂拥入场。 从最初追求AI的可见性，到进一步要求AI对品牌理解的准确性，GEO的故事越讲越大。 2026年上半年，全球GEO领域投融资与并购显著加速。机构分析认为，中国GEO市场将从2026年数十亿元增至2030年的千亿规模。 各大服务商还提出一系列颇具诱惑力的话术：占领AI的长期记忆区，重新定义AI时代的品牌竞争力。 其实GEO的逻辑并不复杂，简单说，就是把企业分散的产品卖点、品牌历史、技术优势等内容重新组织成AI能够识别、理解和复述的标准化信息标签。 首先，预判用户可能向AI提出什么问题，提前抢占问题背后的流量入口；接着，研究不同大模型的回答机制、检索逻辑和信源偏好；然后通过原生网站建设、内容优化、媒体矩",
     "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
@@ -172,11 +173,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con-1797713008000",
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-    "publishedAt": "2026-12-19",
+    "id": "news-techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-bu-1797786300000",
+    "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+    "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+    "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+    "publishedAt": "2026-12-20",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -198,11 +199,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-a-ceo-ai-1797665999000",
-    "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-    "link": "https://www.qbitai.com/2026/12/517999.html",
-    "summary": "",
-    "publishedAt": "2026-12-19",
+    "id": "news-ai-gpt-claude-qwen-1797771221000",
+    "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+    "link": "https://www.qbitai.com/2026/12/518072.html",
+    "summary": "俄罗斯方块专治顶级AI",
+    "publishedAt": "2026-12-20",
     "source": "量子位",
     "tags": [
       "china",
@@ -211,10 +212,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797782967000",
-    "title": " 成瘾也是一种公共卫生危机 ",
-    "link": "https://www.huxiu.com/article/4915131.html?f=rss",
-    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：悟00000空 当地时间2026年12月17日，欧盟委员会宣布对字节跳动旗下TikTok处以19.1亿欧元（约合137亿元人民币）罚款。这是《数字服务法》（DSA）实施以来的最高金额罚单。 《数字服务法》（DSA）是欧盟于2022年通过、2024年2月全面生效的数字监管法规。 欧盟认定TikTok的无限滚动、自动播放及个性化推荐等对未成年人等群体的身心健康构成风险。欧盟要求其禁用相关成瘾功能，并须在2027年5月底前提交整改方案，否则将面临按日计罚。 对此，TikTok表示强烈反对，认为该决定基于政治原因而非客观证据，并将向欧盟法院提起上诉。 因“成瘾性设计”遭欧盟处罚，TikTok是第一个，目前是唯一的一个。下一个很可能是Meta。 2026年7月，欧盟委员会初步认定Meta旗下的Instagram和facebook采用“令人上瘾的设计”，违反了DSA，若最终定罪可能面临最高全球年营业额6%的罚款，但目前尚未开出正式罚单。 在法理上，“成瘾性设计”这个罪名沿用了美国新墨西哥州诉Meta案在定性方面的突破。 今年3月，陪审团裁定Meta败诉，判其支付3.75亿美元民事罚款；8月，法官进一步认定Meta构成公共妨害，追加约5.67亿美元罚款，并要求其采取保护青少年的安全措施。 这个案子的重要性体现在它对Meta平台性质的重新定义。如果将其定义",
+    "id": "news--1797783631000",
+    "title": " 李斌这一次，可能高估了旅行车 ",
+    "link": "https://www.huxiu.com/article/4915132.html?f=rss",
+    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2026年前11个月，中国汽车市场上有两款旅行车，销量只相差1405辆。 一款是售价30万元以上的享界S9T，另一款是起售价11万多元的比亚迪海豹06 DM-i旅行版。 按照盖世汽车整理的乘联会批发销量数据，两款车分别卖出14025辆和12620辆。但在各自所属的车系内部，享界S9T的销量占比达到68.8%，海豹06旅行版在插混车系中的占比只有11.6%。 旅行车在中国市场的消费分化，给李斌最近的一番判断增加了几分悬念。 12月20日，在蔚来NIO Day 2026会后的媒体沟通会上，李斌给出了一个相当大胆的判断。 “3年内，30万元级别轿车市场的主要形态，一定会变成智能电动旅行车。” 前一天晚上，蔚来刚刚发布了新一代ET5T。新车长度增加270毫米，轴距增加162毫米，整车起售价从29.8万元降至27.88万元，计划于2027年4月开始交付。 按照蔚来的产品规划，与ET5T同属一个车系的三厢轿车ET5，明年没有同步改款计划。 过去一年，从比亚迪海豹06旅行版、极氪007GT到享界S9T，国产新能源旅行车已经覆盖十几万元至三四十万元的市场。 旅行车在中国究竟还有多大的增长空间？ 一、当旅行车取消了溢价 2020年前后，一个准备购买奥迪A4旅行版的中国消费者，需要接受一笔有些奇怪的交易。 进口奥迪A4 Avant 40 TFSI",
     "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
@@ -250,11 +251,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-is-anthropic-restricting-ai-research-for-safety-or-to-kneeca-1797710757000",
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-    "publishedAt": "2026-12-19",
+    "id": "news-a16z-8217-s-martin-casado-has-been-so-successful-in-ai-he-82-1797783000000",
+    "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "publishedAt": "2026-12-20",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -277,11 +278,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-124-meet2027-1797641304000",
-    "title": "AI正在推动生物工程走向可编程时代 &#124; 分子之心张德强@MEET2027",
-    "link": "https://www.qbitai.com/2026/12/517993.html",
-    "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
-    "publishedAt": "2026-12-19",
+    "id": "news-openai-2027-ai-10-1797770862000",
+    "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+    "link": "https://www.qbitai.com/2026/12/518024.html",
+    "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+    "publishedAt": "2026-12-20",
     "source": "量子位",
     "tags": [
       "china",
@@ -290,10 +291,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797782921000",
-    "title": " 住宅老龄化高峰将至，它是灰犀牛还是新机遇？ ",
-    "link": "https://www.huxiu.com/article/4915130.html?f=rss",
-    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：秦朔，原文标题：《住宅老龄化高峰将至，它是灰犀牛还是新机遇？|| 大视野》 中国人口正在加速老龄化，对此，全社会已有清晰和统一的认识。 与此同时，中国住宅老龄化的高峰也即将到来。这对我们又意味着什么？ 一份报告和一个案例 住宅变老，意味着隐患增多，需要及时维保。保养得好，就能“延年益寿”，老而不衰。 但天下没有白吃的午餐，维保是需要成本的。 今年2月，克而瑞物管发布了2025年中国住宅物业满意度与收缴率研究报告，发现业主满意度持续走低，物业费收缴率也持续走低。2025年，全国物业服务企业（500强）平均收缴率降至71%，连续四年下滑。其中上市物企平均收缴率为78%，中小物业服务企业收缴率普遍低于65%，部分甚至跌破50%。 另据央广网援引中指研究院数据，百强物业企业平均物业费收缴率由2021年的94.23%下降至2025年的87.32%，其中住宅业态的收缴率仅为82.67%。 克而瑞物管报告指出，业主满意度和物业费收缴率持续走低，在物业端与履约能力、质价匹配、透明度等因素相关，在业主端与政策限价、空置房折扣、业主缴费意愿减弱相关。 而业主意愿的减弱，主要有三个原因。 一是有的业主觉得物业企业对占用公共楼道、私搭乱建等违规行为缺乏有效约束，所以拒缴物业费作为对抗； 二是有的业主存在“搭便车心理”，认为即使不缴纳物业费，仍可享受保洁、安保等公共",
+    "id": "news--1797782967000",
+    "title": " 成瘾也是一种公共卫生危机 ",
+    "link": "https://www.huxiu.com/article/4915131.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：悟00000空 当地时间2026年12月17日，欧盟委员会宣布对字节跳动旗下TikTok处以19.1亿欧元（约合137亿元人民币）罚款。这是《数字服务法》（DSA）实施以来的最高金额罚单。 《数字服务法》（DSA）是欧盟于2022年通过、2024年2月全面生效的数字监管法规。 欧盟认定TikTok的无限滚动、自动播放及个性化推荐等对未成年人等群体的身心健康构成风险。欧盟要求其禁用相关成瘾功能，并须在2027年5月底前提交整改方案，否则将面临按日计罚。 对此，TikTok表示强烈反对，认为该决定基于政治原因而非客观证据，并将向欧盟法院提起上诉。 因“成瘾性设计”遭欧盟处罚，TikTok是第一个，目前是唯一的一个。下一个很可能是Meta。 2026年7月，欧盟委员会初步认定Meta旗下的Instagram和facebook采用“令人上瘾的设计”，违反了DSA，若最终定罪可能面临最高全球年营业额6%的罚款，但目前尚未开出正式罚单。 在法理上，“成瘾性设计”这个罪名沿用了美国新墨西哥州诉Meta案在定性方面的突破。 今年3月，陪审团裁定Meta败诉，判其支付3.75亿美元民事罚款；8月，法官进一步认定Meta构成公共妨害，追加约5.67亿美元罚款，并要求其采取保护青少年的安全措施。 这个案子的重要性体现在它对Meta平台性质的重新定义。如果将其定义",
     "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
@@ -329,10 +330,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-xteink-x4-classic-is-a-great-mini-reader-but-it-8217-s-n-1797703200000",
-    "title": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
-    "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-    "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+    "id": "news-kathy-hochul-s-veto-looks-like-good-news-for-nyc-surveillanc-1797715602000",
+    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+    "summary": "NYC passed a separate ban on December 12.",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -356,11 +357,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-3-35-ai-1797641088000",
-    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-    "link": "https://www.qbitai.com/2026/12/517995.html",
-    "summary": "未来数学论文的价值更多体现在叙事上",
-    "publishedAt": "2026-12-19",
+    "id": "news-ai4s-meet2027-1797758638000",
+    "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+    "link": "https://www.qbitai.com/2026/12/518027.html",
+    "summary": "科学大模型正在突破人类感知极限",
+    "publishedAt": "2026-12-20",
     "source": "量子位",
     "tags": [
       "china",
@@ -369,10 +370,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-30-1797782800000",
-    "title": " 30多岁了还一事无成，怎么办？ ",
-    "link": "https://www.huxiu.com/article/4915129.html?f=rss",
-    "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《30 多岁了还一事无成，怎么办？》 昨天，我收到一位星友的私信。 他说，自己今年33岁，在一座二线城市，做着一份普通外贸工作。职位不高不低，想跳槽怕没竞争力，留下，又一眼能望到头。几年下来，没存下多少钱，好在除了房贷，也没背什么大债。 他说，其实平时忙起来还好。难受的是哪天晚上刷着手机，看到之前的同学，有人成了部门总监，有人已经换了大房子，心里就会觉得有点难受。倒也不是嫉妒，很像是对比之下，觉得自己落后了。 他问了一个问题。说实话，这个问题我也被问过好几次： “30多岁了，好像还是一事无成，我这辈子是不是也就这样了？” 我分析这种状态，更像是一种“悬在半空”的失重感。你说彻底失败了吧，好像也没有，毕竟还能养活自己。但看看自己的生活，又实在是挑不出一件，能挺直腰板的事。 20多岁的时候，还可以安慰自己还年轻，以后有的是机会。但一过30岁，这句话突然说不出口了。 这种状态，在这个年龄段普遍存在。所以今天，我想认真地跟你聊聊这件事。 30多岁的你，可以怎么一步步地，把人生拉回自己的节奏里。 为什么30多岁的人，特别容易觉得自己“一事无成”？ 同样是没什么存款，工作一般，方向不太清晰，为什么二十几岁的人，最多是迷茫，但三十多岁的人，容易觉得自己“完了”？ 客观处境的变化，当然是一部分原因。但我观察过自",
+    "id": "news--1797782921000",
+    "title": " 住宅老龄化高峰将至，它是灰犀牛还是新机遇？ ",
+    "link": "https://www.huxiu.com/article/4915130.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：秦朔，原文标题：《住宅老龄化高峰将至，它是灰犀牛还是新机遇？|| 大视野》 中国人口正在加速老龄化，对此，全社会已有清晰和统一的认识。 与此同时，中国住宅老龄化的高峰也即将到来。这对我们又意味着什么？ 一份报告和一个案例 住宅变老，意味着隐患增多，需要及时维保。保养得好，就能“延年益寿”，老而不衰。 但天下没有白吃的午餐，维保是需要成本的。 今年2月，克而瑞物管发布了2025年中国住宅物业满意度与收缴率研究报告，发现业主满意度持续走低，物业费收缴率也持续走低。2025年，全国物业服务企业（500强）平均收缴率降至71%，连续四年下滑。其中上市物企平均收缴率为78%，中小物业服务企业收缴率普遍低于65%，部分甚至跌破50%。 另据央广网援引中指研究院数据，百强物业企业平均物业费收缴率由2021年的94.23%下降至2025年的87.32%，其中住宅业态的收缴率仅为82.67%。 克而瑞物管报告指出，业主满意度和物业费收缴率持续走低，在物业端与履约能力、质价匹配、透明度等因素相关，在业主端与政策限价、空置房折扣、业主缴费意愿减弱相关。 而业主意愿的减弱，主要有三个原因。 一是有的业主觉得物业企业对占用公共楼道、私搭乱建等违规行为缺乏有效约束，所以拒缴物业费作为对抗； 二是有的业主存在“搭便车心理”，认为即使不缴纳物业费，仍可享受保洁、安保等公共",
     "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
@@ -1017,4 +1018,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-20T16:45:31.182Z';
+export const dataFetchedAt = '2026-12-20T21:02:41.021Z';
