@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con-1797713008000",
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "id": "news-kathy-hochul-s-veto-looks-like-good-news-for-nyc-surveillanc-1797715602000",
+    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+    "summary": "NYC passed a separate ban on December 12.",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -54,25 +54,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-img-src-x-onerror-fetch-api-admin-huxiu-com-article-api-weix-1797710033000",
-    "title": " r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\"> ",
-    "link": "https://www.huxiu.com/article/4914992.html?f=rss",
-    "summary": "缓存一致性巡检记录 7f3a。",
-    "publishedAt": "2026-12-19",
+    "id": "news-ip-1797736903000",
+    "title": " 从董明珠到库里之歌、大黑哥，创始人IP为何重要？ ",
+    "link": "https://www.huxiu.com/article/4915033.html?f=rss",
+    "summary": "本文来自微信公众号： 空手 ，作者：空手 这篇是2025年度最佳案例推荐。我本来想选的是“董明珠健康家”，但到了年终改选了“库里之歌”，不过要说的主题都是一个——创始人IP。 2025年1月起，格力大量线下门店开始从“格力电器”更名为“董明珠健康家”。我不是说这个案例做得有多好，但它反映了两点很有价值的信息。 其一，格力电器的品牌重塑。 格力多年来一直是品类定位的典范，“好空调=格力造”的心智认知非常强大，这与格力的最大竞争对手美的的品牌战略完全不同。 但是随着房地产业的没落，空调品类的增长已经到头。据奥维云网数据，2025年中国空调市场零售额2356.6亿元，同比下降0.4%，零售量7604.3万台，同比上涨4.7%[1]。很显然，这是靠价格战和国补在刺激销量，空调已经进入下行通道。 要想继续获得增长，格力就需要拓展其他家电品类，找到第二增长曲线。因此，格力计划通过全年升级改造3000家“董明珠健康家”门店来推动消费者建立“格力=全品类健康家电”的认知，推动多元化战略的顺利实施。其门店中，有近一半的产品都是冰箱、洗衣机，以及全屋智能解决方案，意图为消费者搭建一个更全面的智能产品展示平台。 2025年2月，格力正式发布“董明珠健康家”战略时，董明珠本人就在直播间表示过，“格力专卖店它就是一个空调，但董明珠健康家是一整个家庭全屋的电器产品，以健康为中心设计的各类产品，消费者可以到线下",
+    "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-geo-1797687172000",
-    "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
-    "link": "https://www.tmtpost.com/8246775.html",
-    "summary": "本次和百度百科的权威信源合作，是主流媒体赋能互联网知识平台、推进城市文化数字化传播的一次实践。未来北京日报将继续发挥自身内容与地理信息技术能力，挖掘北京老城街巷文化资源，以权威内容夯实网络知识底座，助力城市文脉线上传承。",
-    "publishedAt": "2026-12-19",
+    "id": "news--1797736542000",
+    "title": "卖算力的地平线，开始反思算力崇拜了",
+    "link": "https://www.tmtpost.com/8246814.html",
+    "summary": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。",
+    "publishedAt": "2026-12-20",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -94,10 +93,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-is-anthropic-restricting-ai-research-for-safety-or-to-kneeca-1797710757000",
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "id": "news-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con-1797713008000",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -133,11 +132,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-seedance-2-6-happywan-1797707472000",
-    "title": " Seedance 2.6更强了，但HappyWan更香？ ",
-    "link": "https://www.huxiu.com/article/4914991.html?f=rss",
-    "summary": "本文来自微信公众号： AIX财经 ，作者：AIX财经团队，编辑：魏佳，原文标题：《Seedance 2.6更强了，但HappyWan更香？》 字节赢在速度和演技，阿里胜在性价比。 AIX财经（AIXcaijing）原创 等了好几天，字节的Seedance 2.6终于能用了。 12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让人物的动作、表情和情绪更加自然，新模型对剧本的理解、镜头调度、画面审美及复杂指令的执行能力也有所增强。 而就在10天前，阿里推出了新一代视频生成模型HappyWan，单次生成视频的时长达到45秒，最多支持70个全模态参考素材，还打出了一张低价牌。 面对来势汹汹的阿里，换代后的Seedance还能保持领先吗？我们给两款模型安排了四项任务：创意动画、超级英雄动作大片、春晚小品、极寒末世短剧。 可能是我们对Seedance 2.6的期待实在太高了，四轮测下来，并没有想象中那么惊艳。不过，有几场戏，它确实做出了HappyWan没能呈现出来的效果。比如，同样是一家三口包饺子，Seedance 2.6让人一眼就看出来，这一家人正在春晚舞台上演小品，但HappyWan更像是一家人在一起过年的感觉。 整体看来，两款模型的成片质量并没有拉开明显差距",
-    "publishedAt": "2026-12-19",
+    "id": "news--1797736500000",
+    "title": " 第一性原理，是人生最大的捷径 ",
+    "link": "https://www.huxiu.com/article/4915024.html?f=rss",
+    "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，头图来自：AI生成 每次开始一件新事情，或者遇到一个棘手的问题，我们下意识的第一个动作，几乎都是打开手机，去搜&ldquo;别人是怎么做的&rdquo;。 想把自媒体做起来，就去扒爆款账号的运营套路。准备一次重要汇报，就先去找几套，看起来最精致的PPT模板，然后把自己的内容硬塞进去。 甚至连人生规划、职业选择，我们也会忍不住四处打听，身边同龄人都在做什么？现在哪种工作最稳妥？ 我们的收藏夹越来越满，学到的&ldquo;干货&rdquo;越来越多。但很奇怪，真到自己上手去做，依然是一团乱麻。 别人的模板套在自己身上，总是水土不服的。于是我们又陷入焦虑，继续去搜更多、更全的攻略。就很像一只在滚轮里奔跑的仓鼠，明明已经很努力了，却总觉得自己在原地打转。 我想说，这种状态太正常了。我自己也在这个循环里，被困了很久。 直到后来，在大量阅读、复盘和实践的过程中，我慢慢体会到了，一种思维方式带来的巨大松弛感。它不是什么超能力，但真真切切地，帮我砍掉了一大半无效的纠结和内耗。 这种思维方式，你大概率听过它的名字，叫做&ldquo;第一性原理&rdquo;。 很多人一听到这五个字，要么是觉得太熟悉，太底层。要么，又觉得它太宏大、太玄乎，离我们日常生活十万八千里。 但今天，我想和你分享，我是怎么看待，并且运用这个原理的。 你",
+    "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -147,11 +146,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797685001000",
-    "title": "“物流有数”上线：国家级物流平台先从“联接”做起",
-    "link": "https://www.tmtpost.com/8246746.html",
-    "summary": "12月19日，中国数联第二届科技创新暨生态伙伴大会在上海举行，主题是“数联物流网智汇产业链”，国家级物流大数据平台“物流有数”正式发布。",
-    "publishedAt": "2026-12-19",
+    "id": "news-edge-ai-daily-12-20-1797729070000",
+    "title": "Edge AI Daily 早报（12月20日）",
+    "link": "https://www.tmtpost.com/8246828.html",
+    "summary": "美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960兆瓦SMR核电。OpenAI安全汇报线回调，Codex研究决策增16倍、监督识别率不足，GPT-Live-1.2进入实时视频协作。谷歌AI摘要关闭权争议与Alphabet自由现金流转负。",
+    "publishedAt": "2026-12-20",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -173,10 +172,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-xteink-x4-classic-is-a-great-mini-reader-but-it-8217-s-n-1797703200000",
-    "title": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
-    "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-    "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+    "id": "news-is-anthropic-restricting-ai-research-for-safety-or-to-kneeca-1797710757000",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -212,24 +211,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797702052000",
-    "title": " 为什么汽车上的塑料件越来越多？ ",
-    "link": "https://www.huxiu.com/article/4914988.html?f=rss",
-    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 12月19日，持续两个多月的尊界V800制动踏板支架断裂事件有了调查结果。 在此前的舆论讨论中，一个受到广泛关注的问题是，一辆售价超过百万元的豪华汽车，为什么会在制动踏板支架这样重要的零部件上使用塑料？ 当然，最终真相大白，调查结论将原因指向结构强度设计，并未归咎于材料本身。 尽管如此，公众的追问并非毫无缘由：塑料在整车中的占比仍在持续上升。 2026年8月12日，美国化学理事会（ACC）发布了一份关于汽车材料的研究报告。数据显示，2016年至2025年，北美生产的汽车平均单车塑料及聚合物复合材料用量从164.7公斤增加至194.1公斤，增长近18%。 相当于一辆汽车平均多用了近30公斤塑料。 按照该机构的估算，塑料及聚合物复合材料已经占到汽车总体积的一半以上，重量却只占整车的9.6%。 左为重量占比，右为体积占比。绿色代表塑料。图源：美国化学理事会，2026年《Plastics and Chemistry in Automobiles》，第8页图4。 在这194公斤材料中，聚丙烯约46公斤，聚氨酯泡沫约39公斤，尼龙约20公斤。过去几十年，塑料已从方向盘、座椅等内外饰件，逐步进入进气歧管、油箱、前端框架乃至制动踏板和承载支架。 当塑料从车厢内的装饰件进入需要长期承受机械载荷的结构件，汽车企业面对的工程问题也随之发生变化。 一",
-    "publishedAt": "2026-12-19",
+    "id": "news--1797735509000",
+    "title": " 尚未完成的世界 ",
+    "link": "https://www.huxiu.com/article/4915028.html?f=rss",
+    "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹 序｜两个看起来无关的发现 2026年12月15日，《PNAS Nexus》发表了一项来自中国保险服务行业的研究。 研究人员发现，一个单次销售表现弱于人类的AI系统，却能够在特定条件下，为整个经营系统创造增量价值。 当人工服务人员充足时，使用表现较弱的AI可能损害经营收益；但当客户需要等待才能获得人工服务时，AI所提供的即时响应与补充产能便可能产生新的价值。[1] 同一个智能系统，置于不同的生产结构之中，可以产生方向相反的经济结果。 一天之后，《Nature Machine Intelligence》发表了另一项研究。 研究人员构造了一个名为CASCADE的智能体系统，使其能够在科研过程中学习复杂工具的使用方法，将获得的经验转化为可执行技能，并在后续研究中检索、复用这些技能。 在包含116项材料科学与化学研究任务的测试中，GPT-4.1-mini使用GPT-5此前构造的技能记忆后，任务成功率由72.8%提高到96.6%。此前积累的外部技能，改变了智能系统能够完成的事情。 两个研究，一个发生在商业生产中，一个发生在科学发现中。 前者提醒我们，智能的价值并不完全取决于它有多聪明，还取决于它被置于怎样的结构之中。 后者揭示了创造活动的一种特殊属性：它的成果除了当前的结果，还可以包括进行下一次创造所需要的能力。 一个关于结构，一个关于积",
+    "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-1-14-token-tcl-ai-1797674979000",
-    "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
-    "link": "https://www.tmtpost.com/8246373.html",
-    "summary": "这条路没有捷径，却走得扎实、走得长远。",
-    "publishedAt": "2026-12-19",
+    "id": "news--1797728075000",
+    "title": "为什么汽车上的塑料件越来越多？",
+    "link": "https://www.tmtpost.com/8246815.html",
+    "summary": "但这项替代能否守住安全边界，取决于这批零件在经历十年载荷、蠕变与环境老化后，是否依然保留足够的碰撞承载余量。",
+    "publishedAt": "2026-12-20",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -251,10 +251,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-best-gadgets-to-make-traveling-easier-this-holiday-seaso-1797700998000",
-    "title": "The best gadgets to make traveling easier this holiday season",
-    "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-    "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+    "id": "news-the-xteink-x4-classic-is-a-great-mini-reader-but-it-8217-s-n-1797703200000",
+    "title": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
+    "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+    "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -291,11 +291,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797696646000",
-    "title": " 悲惨世界 ",
-    "link": "https://www.huxiu.com/article/4914984.html?f=rss",
-    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 去年冬天，我基本都在家里养伤；今年秋冬，却去了很多地方，印象最深的就是巴黎的深秋，前脚刚去，后脚就发生了暴乱。非常紧迫混乱的行程中，在巴黎圣母院和雨果故居门口，我也是驻足了很久的。因为上一次去，巴黎圣母院还包着伤口，这次虽然好了，但巴黎又受伤了…… 联系现在此刻，法国导演弗雷德·卡瓦耶执导的新版《悲惨世界》上映两周多了。这部洗去了所有音乐剧咏叹调、全长178分钟的冷峻写实电影，虽然拿下了8.3的豆瓣高分，首日排片却仅有5.5%，首日票房不过寥寥155万元。 后来几天，随着大片上映，雨果笔下那群衣衫褴褛的19世纪苦命人，更是被挤到了清晨与午夜的零星场次。 年底加班已经够累了，实在不敢买票来看“悲惨”二字。可奇妙的是，这部耗资逾4100万欧元、在法国本土上映6周仅录得153万人次观影而回本艰难的沉重之作，偏偏在中国院线的冰冷开局里，靠着无数年轻人下班后默默二刷与口耳相传，一度逆袭冲上单日票房榜首，预测票房连涨9天奔向5000万元以上。 如今的人们，害怕沉重！害怕悲惨！害怕深思！但是！164年前的法兰西风雪与2026年岁末的人间悲欢，正隔着银幕悄然叠合。 银幕上文森特·林顿饰演的冉·阿让在泥泞里跋涉的背影，把我的思绪拽回了此前去法国的那几个日夜。总觉得从今年10月开始，整个世界的磁场都在变化。 我记得路上随意行走，就能碰到垃圾桶边的年轻学生",
-    "publishedAt": "2026-12-19",
+    "id": "news--1797735509000",
+    "title": " 把活青蛙丢进牛奶桶：没有冰箱的年代，人类都有哪些保鲜邪修？ ",
+    "link": "https://www.huxiu.com/article/4915027.html?f=rss",
+    "summary": "本文来自微信公众号： 果壳 ，作者：九九，编辑：十字星 牛奶应该怎么保存？ 在今天，这个问题几乎不需要思考：放进冰箱就行。但在冰箱发明之前，人类为了让食物多保存几天，可谓是用尽手段，有些甚至足以称得上邪修了。 奶桶里的活体抗生素 对于牛奶的保存方法，俄罗斯及北欧一带的古人们给出的答案是——放只青蛙。这可不是在制作奶蛙，他们放入俄罗斯棕蛙（普通林蛙，Rana temporaria）是真的为了延缓变质。 2012年底发表的一项研究为这个古老习俗提供了一种可能的科学解释，研究者从这种棕蛙的皮肤分泌物中鉴定出了76种肽，通过进一步测试发现，皮肤分泌物样品能够抑制金黄色葡萄球菌和沙门氏菌，达到一定浓度时，抑菌效果与部分抗生素相当。 这也不难理解，俄罗斯棕蛙生活在容易滋生细菌的潮湿环境里，皮肤上的分泌物就是它的第一道防线。人类把蛙放进牛奶，正是无意间利用了这套防御机制。 相关研究也没有停留在这一种蛙上。2023年，这个团队在另一种欧洲蛙身上又筛出一批新的抗菌肽。 国内也早有人研究蛙皮里的抗菌物质。产自东北的中药哈什蚂油是用中国林蛙的输卵管制作的，过去，取出输卵管后，蛙皮只能当作废料处理。上世纪90年代起，人们开始研究怎么把蛙皮里的抗菌肽提出来，到了今天，蛙皮已经做成了商业化抑菌产品，每年产值上亿。 把黄油埋进沼泽 如果说青蛙防腐靠的是生物武器，那爱尔兰人保存黄油靠的就是环境。 在爱尔兰的泥炭沼",
+    "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -304,10 +304,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797673912000",
-    "title": "消费税改革背后，一套延续数十年的发展逻辑正在改变",
-    "link": "https://www.tmtpost.com/8246462.html",
-    "summary": "工厂建起来之后，让这个体系创造的财富更充分地走进普通人的生活，既是发展的目的，也是下一阶段发展的基础",
+    "id": "news-geo-1797687172000",
+    "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+    "link": "https://www.tmtpost.com/8246775.html",
+    "summary": "本次和百度百科的权威信源合作，是主流媒体赋能互联网知识平台、推进城市文化数字化传播的一次实践。未来北京日报将继续发挥自身内容与地理信息技术能力，挖掘北京老城街巷文化资源，以权威内容夯实网络知识底座，助力城市文脉线上传承。",
     "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
@@ -330,10 +330,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-cybersecurity-leaders-are-not-alright-1797648300000",
-    "title": "Cybersecurity leaders are not alright",
-    "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-    "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+    "id": "news-the-best-gadgets-to-make-traveling-easier-this-holiday-seaso-1797700998000",
+    "title": "The best gadgets to make traveling easier this holiday season",
+    "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+    "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -370,10 +370,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797673555000",
-    "title": "在欧洲，亚马逊开始学习拼多多",
-    "link": "https://www.tmtpost.com/8246313.html",
-    "summary": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？",
+    "id": "news-2000-stripe-2027-ai-1797735508000",
+    "title": " 估值2000亿美金Stripe 创始人兄弟深度访谈：为什么2027年会成为企业严审AI 预算的元年？ ",
+    "link": "https://www.huxiu.com/article/4915026.html?f=rss",
+    "summary": "本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《估值 2000 亿美金 Stripe 创始人兄弟深度访谈：为什么 2027 年会成为企业严审 AI 预算的元年？》 过去两年，全球企业对待AI的心态几乎高度一致：生怕投入太少而掉队，甚至在内部比拼Token消耗量。但进入2027年，这场粗放式撒钱周期可能即将迎来转折点。 做出这一判断的，是全球支付基础设施巨头Stripe的两位创始人——首席执行官帕特里克·科里森（Patrick Collison）与总裁约翰·科里森（John Collison）。这家据报道估值约2000亿美元的未上市企业，承接了全球约2%的GDP交易流水，服务着《福布斯》AI 50强榜单中88%的公司。 在做客科技记者亚历克斯·希思（Alex Heath）的播客节目Sources之前，Stripe刚刚以据报道约75亿美元的价格，完成了成立以来最大的一笔收购——买下大模型聚合路由平台OpenRouter。 同时握住全球商业的“资金账本”与AI行业的“算力路由”，让科里森兄弟看到了许多外界尚未察觉的真相：为什么2027年会成为CFO严查AI预算的元年？新企业创立增速同比大增80%背后，AI到底有没有泡沫？AI代理替人买单将如何淘汰网页表单？在Stripe内部，为什么严禁将AI写的文字冒充成自己写的？ 本期内容来自Sources播客，2026年",
+    "publishedAt": "2026-12-20",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news--1797685001000",
+    "title": "“物流有数”上线：国家级物流平台先从“联接”做起",
+    "link": "https://www.tmtpost.com/8246746.html",
+    "summary": "12月19日，中国数联第二届科技创新暨生态伙伴大会在上海举行，主题是“数联物流网智汇产业链”，国家级物流大数据平台“物流有数”正式发布。",
     "publishedAt": "2026-12-19",
     "source": "钛媒体",
     "tags": [
@@ -1005,27 +1019,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
     "postedAt": "2026-12-15",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1138976",
-    "title": "Staff Product Designer, AI Agents",
-    "company": "Oscilar",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform",
-      "Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI",
-      "If you're passionate about solving complex"
-    ],
-    "skills": [
-      "LLM",
-      "Agent"
-    ],
-    "location": "Latin America",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976",
-    "postedAt": "2026-12-15",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-19T20:51:06.514Z';
+export const dataFetchedAt = '2026-12-20T03:31:14.091Z';
