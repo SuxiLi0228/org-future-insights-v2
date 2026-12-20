@@ -14,11 +14,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-kathy-hochul-s-veto-looks-like-good-news-for-nyc-surveillanc-1797715602000",
-    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-    "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-    "summary": "NYC passed a separate ban on December 12.",
-    "publishedAt": "2026-12-19",
+    "id": "news-a16z-8217-s-martin-casado-has-been-so-successful-in-ai-he-82-1797783000000",
+    "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "publishedAt": "2026-12-20",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -54,10 +54,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-img-src-x-onerror-fetch-api-admin-huxiu-com-article-api-weix-1797749961000",
-    "title": " r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\"> ",
-    "link": "https://www.huxiu.com/article/4914990.html?f=rss",
-    "summary": "算力集群的调度韧性不仅取决于单机性能，也取决于任务编排、网络拓扑、缓存层级与故障隔离能力。面对波动负载，系统需要在吞吐、延迟、成本和可靠性之间持续调整策略，并通过标准化接入与可观测性建设降低复杂度。 在分层存储实践中，热数据、温数据和冷数据通常对应不同的介质与访问接口。合理的数据放置、副本策略和回收机制能够减少跨层搬运，同时为调度器提供更稳定的容量预期。后续仍需结合公开投入计划与真实利用率观察。 以上为公开信息整理。",
+    "id": "news-geo-1797784936000",
+    "title": " 机构媒体沦为GEO的铺量垃圾场 ",
+    "link": "https://www.huxiu.com/article/4915133.html?f=rss",
+    "summary": "本文来自微信公众号： Mulan看世界 ，作者：Mulan往里走 当越来越多的人开始向豆包、DeepSeek、ChatGPT提问，品牌自然希望自己的名字能出现在AI的答案和推荐里。 不久前，一家企业进行GEO（生成式引擎优化）项目招标，竟然吸引了100多家企业参与竞标。今年的媒体和广告行业会议上，GEO更是一个绕不开的热词。 新技术催生新需求，越来越多的企业和品牌扎堆采购GEO，这并不奇怪。问题在于，这场由AI坐庄的新营销战役，很快就把媒体卷了进去。 01 GEO正以十年前SEO的方式疯长 2026年，GEO赛道从抢滩期迅速进入“贴身肉搏”。搞技术的、玩流量的，甚至连机构媒体都蜂拥入场。 从最初追求AI的可见性，到进一步要求AI对品牌理解的准确性，GEO的故事越讲越大。 2026年上半年，全球GEO领域投融资与并购显著加速。机构分析认为，中国GEO市场将从2026年数十亿元增至2030年的千亿规模。 各大服务商还提出一系列颇具诱惑力的话术：占领AI的长期记忆区，重新定义AI时代的品牌竞争力。 其实GEO的逻辑并不复杂，简单说，就是把企业分散的产品卖点、品牌历史、技术优势等内容重新组织成AI能够识别、理解和复述的标准化信息标签。 首先，预判用户可能向AI提出什么问题，提前抢占问题背后的流量入口；接着，研究不同大模型的回答机制、检索逻辑和信源偏好；然后通过原生网站建设、内容优化、媒体矩",
     "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
@@ -68,10 +68,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1797761584000",
-    "title": "当AI不再稀缺，什么才是最值钱的资源？",
-    "link": "https://www.tmtpost.com/8247069.html",
-    "summary": "当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。",
+    "id": "news--1797771056000",
+    "title": "湖北文旅折戟不足半年，君亭酒店又要换主人了 | 并购一线",
+    "link": "https://www.tmtpost.com/8247172.html",
+    "summary": "82岁创始人再寻新东家",
     "publishedAt": "2026-12-20",
     "source": "钛媒体",
     "tags": [
@@ -94,10 +94,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con-1797713008000",
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "id": "news-kathy-hochul-s-veto-looks-like-good-news-for-nyc-surveillanc-1797715602000",
+    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+    "summary": "NYC passed a separate ban on December 12.",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -133,10 +133,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797765001000",
-    "title": " 美古密谈内幕：特朗普以武力相逼，究竟想从古巴得到什么？ ",
-    "link": "https://www.huxiu.com/article/4915099.html?f=rss",
-    "summary": "本文来自微信公众号： IPP评论 ，作者：IPP编译，原文标题：《美古密谈内幕：特朗普以武力相逼，究竟想从古巴得到什么？｜IPP编译》 【导语】12月11日，美国《大西洋月刊》披露，一项旨在更换古巴最高领导层的军事行动方案正等待特朗普和国务卿鲁比奥批准，美方最快可能于年底前动武。另据《华尔街日报》12月18日报道，特朗普政府正试图借助军事干预的威胁，迫使古巴在谈判桌上作出进一步让步。 此前，持续近一年的经济制裁和能源封锁，已将古巴逼到经济崩溃的边缘。今年以来，古巴全国电网经历了八次全面瘫痪，镍、钴生产陷入停顿。古巴政府预计，今年国内生产总值创下1993年以来的最大降幅。为换取美国放松制裁和封锁，古巴不仅有意向美国资本进一步开放市场，甚至愿意考虑出售部分土地和能源资产。然而，美古双方密谈数月，始终未能达成协议。特朗普政府究竟还想从古巴得到什么？ 12月14日，《今日美国》（USA TODAY）刊发了一篇历时一年的调查报道，披露了由鲁比奥主导的美国对古巴战略的诸多内幕。报道指出，美方试图迫使古巴放弃对本国主要国有产业的控制权，甚至一度设想由美国临时托管古巴革命后收归国有的部分资产，再将其拍卖给世界各地的私营企业。而在美古双方为古巴经济命脉的归属僵持不下之际，美国商界已经开始为一个“新古巴”的到来做准备。从能源、矿产到房地产和旅游业，一批与特朗普政府关系密切的美国商人正积极布局，其中一些",
+    "id": "news--1797783631000",
+    "title": " 李斌这一次，可能高估了旅行车 ",
+    "link": "https://www.huxiu.com/article/4915132.html?f=rss",
+    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2026年前11个月，中国汽车市场上有两款旅行车，销量只相差1405辆。 一款是售价30万元以上的享界S9T，另一款是起售价11万多元的比亚迪海豹06 DM-i旅行版。 按照盖世汽车整理的乘联会批发销量数据，两款车分别卖出14025辆和12620辆。但在各自所属的车系内部，享界S9T的销量占比达到68.8%，海豹06旅行版在插混车系中的占比只有11.6%。 旅行车在中国市场的消费分化，给李斌最近的一番判断增加了几分悬念。 12月20日，在蔚来NIO Day 2026会后的媒体沟通会上，李斌给出了一个相当大胆的判断。 “3年内，30万元级别轿车市场的主要形态，一定会变成智能电动旅行车。” 前一天晚上，蔚来刚刚发布了新一代ET5T。新车长度增加270毫米，轴距增加162毫米，整车起售价从29.8万元降至27.88万元，计划于2027年4月开始交付。 按照蔚来的产品规划，与ET5T同属一个车系的三厢轿车ET5，明年没有同步改款计划。 过去一年，从比亚迪海豹06旅行版、极氪007GT到享界S9T，国产新能源旅行车已经覆盖十几万元至三四十万元的市场。 旅行车在中国究竟还有多大的增长空间？ 一、当旅行车取消了溢价 2020年前后，一个准备购买奥迪A4旅行版的中国消费者，需要接受一笔有些奇怪的交易。 进口奥迪A4 Avant 40 TFSI",
     "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
@@ -146,10 +146,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-workbuddy-1797757232000",
-    "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
-    "link": "https://www.tmtpost.com/8246734.html",
-    "summary": "五位重度用户的产品观察。",
+    "id": "news-ai-1797761584000",
+    "title": "当AI不再稀缺，什么才是最值钱的资源？",
+    "link": "https://www.tmtpost.com/8247069.html",
+    "summary": "当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。",
     "publishedAt": "2026-12-20",
     "source": "钛媒体",
     "tags": [
@@ -172,10 +172,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-is-anthropic-restricting-ai-research-for-safety-or-to-kneeca-1797710757000",
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "id": "news-faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-con-1797713008000",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -211,10 +211,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-8-61-300-1797764570000",
-    "title": " 员工实发8.61元，宏胜剑指300亿：宗馥莉改革两年，娃哈哈越改越乱？ ",
-    "link": "https://www.huxiu.com/article/4915098.html?f=rss",
-    "summary": "本文来自微信公众号： 新浪财经 ，作者：周文猛 近日，多条娃哈哈、宏胜相关的消息几乎同时刷屏。 一边，由宗馥莉控制的宏胜饮料集团提出2027年销售目标为300多亿元目标，同步推出“哈兜兜”等数十款新品计划。另一边，娃哈哈杭州下沙基地停产满一个月后，有员工扣除相应款项后实发仅8.61元、数十名员工冒雨前往基地讨薪未果，相关事件引发广泛关注。 对此，有消费者担忧道：“这么整，自己的品牌搞不好没起来，自己就先进去了”。食品产业分析师朱丹蓬在与《智客星球》沟通中坦言，伴随国内饮料市场进入存量博弈阶段，内部治理不明朗的娃哈哈，“竞争优势确已减弱”，相比行业巨头已有“掉队风险”。 从2024年8月29日宗馥莉接掌娃哈哈集团算起，已经过去两年多。她一再挥出改革快刀，娃哈哈却频频陷入与宏胜系的内斗中，停产、员工集体维权、区域缺货等问题也接踵而至。“娃哈哈”这块招牌在消费者圈层、渠道端几十年积累的信任，正面临着多重挑战。 宏胜喊300亿口号， 娃哈哈员工“冒雨讨薪” 近日，由宗馥莉控制的宏胜饮料集团在浙江杭州召开2026年度总结大会。宏胜在会上提出2027年销售目标为300多亿元，并披露了38款现代渠道新品的推进进度，计划使用“哈兜兜”“呦yo快线”等商标。 就在该目标提出不久后，由宏胜所控制的韶关恒枫饮料有限公司生产的“哈兜兜”常温营养酸奶外观很快出圈——瓶型与娃哈哈旗下的“爽歪歪”类似，引发广泛",
+    "id": "news--1797782967000",
+    "title": " 成瘾也是一种公共卫生危机 ",
+    "link": "https://www.huxiu.com/article/4915131.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：悟00000空 当地时间2026年12月17日，欧盟委员会宣布对字节跳动旗下TikTok处以19.1亿欧元（约合137亿元人民币）罚款。这是《数字服务法》（DSA）实施以来的最高金额罚单。 《数字服务法》（DSA）是欧盟于2022年通过、2024年2月全面生效的数字监管法规。 欧盟认定TikTok的无限滚动、自动播放及个性化推荐等对未成年人等群体的身心健康构成风险。欧盟要求其禁用相关成瘾功能，并须在2027年5月底前提交整改方案，否则将面临按日计罚。 对此，TikTok表示强烈反对，认为该决定基于政治原因而非客观证据，并将向欧盟法院提起上诉。 因“成瘾性设计”遭欧盟处罚，TikTok是第一个，目前是唯一的一个。下一个很可能是Meta。 2026年7月，欧盟委员会初步认定Meta旗下的Instagram和facebook采用“令人上瘾的设计”，违反了DSA，若最终定罪可能面临最高全球年营业额6%的罚款，但目前尚未开出正式罚单。 在法理上，“成瘾性设计”这个罪名沿用了美国新墨西哥州诉Meta案在定性方面的突破。 今年3月，陪审团裁定Meta败诉，判其支付3.75亿美元民事罚款；8月，法官进一步认定Meta构成公共妨害，追加约5.67亿美元罚款，并要求其采取保护青少年的安全措施。 这个案子的重要性体现在它对Meta平台性质的重新定义。如果将其定义",
     "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
@@ -224,10 +224,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-deepseek-72-1797756375000",
-    "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
-    "link": "https://www.tmtpost.com/8246901.html",
-    "summary": "梁文锋把幻方量化挣钱的秘密“开源”了",
+    "id": "news-workbuddy-1797757232000",
+    "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+    "link": "https://www.tmtpost.com/8246734.html",
+    "summary": "五位重度用户的产品观察。",
     "publishedAt": "2026-12-20",
     "source": "钛媒体",
     "tags": [
@@ -250,10 +250,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-xteink-x4-classic-is-a-great-mini-reader-but-it-8217-s-n-1797703200000",
-    "title": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
-    "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-    "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+    "id": "news-is-anthropic-restricting-ai-research-for-safety-or-to-kneeca-1797710757000",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -290,10 +290,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797763593000",
-    "title": " 香港豪宅卖爆了，到底谁在买？ ",
-    "link": "https://www.huxiu.com/article/4915096.html?f=rss",
-    "summary": "本文来自微信公众号： 格隆 ，作者：格隆汇小编，原文标题：《香港豪宅卖爆了！到底谁在买？》 11月6日上午九点，香港红磡帝国中心的售楼处门外，排着一条长长的人龙，一直延伸到海旁。 当天，九龙新盘瑅海首轮推出138套，认购登记收到逾1万份申请，平均72人抢一套，开售不足6小时，138套全部售出，套现逾10亿港元，折后价598万至957.1万港元，均价每平方呎18,588港元，约合17万元人民币/㎡。 这个楼盘位于荣光街88号，是市区重建局的旧区重建项目，预计要到2028年9月才交楼。虽然是期房，但依旧挡不住被抢购的热情。 据悉，就在首批138套单位售罄当晚，开发商随即加价1%至2%、加推138套，也很快被抢购一空了。 这个场景，是香港今年以来楼市新盘火爆认购的一个典型。 据统计，2026年截至11月底，香港售价超过1亿港元的一手住宅累计成交达155宗，创下逾十年历史新高。 要知道，这一热度是在今年内地楼市继续低迷，香港股市震旦走低，且在香港年初上调豪宅交易印花税的背景下实现的。 今年2月香港“撤辣”政策落地时，市场普遍预判高端市场将迎来阶段性降温，没想到却跑出了超预期的上涨行情。 为何会有如此大背离？到底谁在买？ 01 2025年香港全面撤销楼市“辣招”，成为这一轮楼市周期的转折点。 2025年，全年香港住宅买卖登记量突破6.2万宗，同比上涨18.3%；其中一手住宅成交2.06万宗，",
+    "id": "news--1797782921000",
+    "title": " 住宅老龄化高峰将至，它是灰犀牛还是新机遇？ ",
+    "link": "https://www.huxiu.com/article/4915130.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：秦朔，原文标题：《住宅老龄化高峰将至，它是灰犀牛还是新机遇？|| 大视野》 中国人口正在加速老龄化，对此，全社会已有清晰和统一的认识。 与此同时，中国住宅老龄化的高峰也即将到来。这对我们又意味着什么？ 一份报告和一个案例 住宅变老，意味着隐患增多，需要及时维保。保养得好，就能“延年益寿”，老而不衰。 但天下没有白吃的午餐，维保是需要成本的。 今年2月，克而瑞物管发布了2025年中国住宅物业满意度与收缴率研究报告，发现业主满意度持续走低，物业费收缴率也持续走低。2025年，全国物业服务企业（500强）平均收缴率降至71%，连续四年下滑。其中上市物企平均收缴率为78%，中小物业服务企业收缴率普遍低于65%，部分甚至跌破50%。 另据央广网援引中指研究院数据，百强物业企业平均物业费收缴率由2021年的94.23%下降至2025年的87.32%，其中住宅业态的收缴率仅为82.67%。 克而瑞物管报告指出，业主满意度和物业费收缴率持续走低，在物业端与履约能力、质价匹配、透明度等因素相关，在业主端与政策限价、空置房折扣、业主缴费意愿减弱相关。 而业主意愿的减弱，主要有三个原因。 一是有的业主觉得物业企业对占用公共楼道、私搭乱建等违规行为缺乏有效约束，所以拒缴物业费作为对抗； 二是有的业主存在“搭便车心理”，认为即使不缴纳物业费，仍可享受保洁、安保等公共",
     "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
@@ -303,10 +303,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-token-ai-1797749287000",
-    "title": "告别按token算账，AI生意转向按结果成交",
-    "link": "https://www.tmtpost.com/8246993.html",
-    "summary": "争夺的不只是调用量，更是在企业智能体工作流里拿到长期卡位权。",
+    "id": "news-deepseek-72-1797756375000",
+    "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+    "link": "https://www.tmtpost.com/8246901.html",
+    "summary": "梁文锋把幻方量化挣钱的秘密“开源”了",
     "publishedAt": "2026-12-20",
     "source": "钛媒体",
     "tags": [
@@ -329,10 +329,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-best-gadgets-to-make-traveling-easier-this-holiday-seaso-1797700998000",
-    "title": "The best gadgets to make traveling easier this holiday season",
-    "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-    "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+    "id": "news-the-xteink-x4-classic-is-a-great-mini-reader-but-it-8217-s-n-1797703200000",
+    "title": "The Xteink X4 Classic is a great mini-reader, but it&#8217;s not really distraction-free",
+    "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+    "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
     "publishedAt": "2026-12-19",
     "source": "TechCrunch",
     "tags": [
@@ -369,10 +369,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797762409000",
-    "title": " 和科学家谈商业，为什么总是没有下一步？ ",
-    "link": "https://www.huxiu.com/article/4915093.html?f=rss",
-    "summary": "本文来自微信公众号： 聚焦与余光 ，作者：派先生Pro 和科学家合作过的人，大概都有过同一种体验。谈技术的时候，他是你见过最深刻的人。一个参数为什么这么定，一条路线为什么走不通，十年前哪篇论文埋了什么坑，他能一层一层剥给你看，剥到你自己都觉得通透。 可话题一转到商业——这东西卖给谁、谁掏钱、凭什么是现在——他忽然变了一个人。他有一个已经想好的答案。你的看法如果和这个答案对不上，谈话不会激烈，也不会争吵，只是没有下一步了。 我自己就经历过。很长一段时间里，我对这件事的解释是：科学家的商业认知复杂度不够。科研和工程是在一个单一框架里解题，商业是多变量、定性的、会动的，他们没训练过。 这个解释不算错，但我后来越想越觉得它太省事了。它有两个漏洞。第一，它解释不了\"深刻\"和\"执念\"为什么出现在同一个人身上。一个在自己领域里能被数据说服、会推翻自己假设的人，怎么会在另一个领域里纹丝不动？认知不够的人通常是犹豫、摇摆、没主意，而不是\"有一个想好的答案，并且守住它\"。第二，它没有给人任何抓手。\"认知不够\"的推论只能是\"那就去学\"——上课、读书、补商业知识。可我见过不少科学家，商业的书读得比我多，课也上过，一坐到桌前，那个\"想好的答案\"还在。 所以我想换一个问题问：那个\"执念\"的姿态，我们在哪里见过？ 一、我认出了那个姿态 回头看那些\"没有下一步\"的谈话，我慢慢意识到，那个姿态我其实很熟悉。一个问题",
+    "id": "news-30-1797782800000",
+    "title": " 30多岁了还一事无成，怎么办？ ",
+    "link": "https://www.huxiu.com/article/4915129.html?f=rss",
+    "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston，原文标题：《30 多岁了还一事无成，怎么办？》 昨天，我收到一位星友的私信。 他说，自己今年33岁，在一座二线城市，做着一份普通外贸工作。职位不高不低，想跳槽怕没竞争力，留下，又一眼能望到头。几年下来，没存下多少钱，好在除了房贷，也没背什么大债。 他说，其实平时忙起来还好。难受的是哪天晚上刷着手机，看到之前的同学，有人成了部门总监，有人已经换了大房子，心里就会觉得有点难受。倒也不是嫉妒，很像是对比之下，觉得自己落后了。 他问了一个问题。说实话，这个问题我也被问过好几次： “30多岁了，好像还是一事无成，我这辈子是不是也就这样了？” 我分析这种状态，更像是一种“悬在半空”的失重感。你说彻底失败了吧，好像也没有，毕竟还能养活自己。但看看自己的生活，又实在是挑不出一件，能挺直腰板的事。 20多岁的时候，还可以安慰自己还年轻，以后有的是机会。但一过30岁，这句话突然说不出口了。 这种状态，在这个年龄段普遍存在。所以今天，我想认真地跟你聊聊这件事。 30多岁的你，可以怎么一步步地，把人生拉回自己的节奏里。 为什么30多岁的人，特别容易觉得自己“一事无成”？ 同样是没什么存款，工作一般，方向不太清晰，为什么二十几岁的人，最多是迷茫，但三十多岁的人，容易觉得自己“完了”？ 客观处境的变化，当然是一部分原因。但我观察过自",
     "publishedAt": "2026-12-20",
     "source": "虎嗅",
     "tags": [
@@ -382,10 +382,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797747813000",
-    "title": "“不务正业”曾毓群：电池之外又造了一个千亿帝国",
-    "link": "https://www.tmtpost.com/8246981.html",
-    "summary": "宁王啥都做：矿业、设备、材料、整车、AI算力、具身智能、核电......",
+    "id": "news-token-ai-1797749287000",
+    "title": "告别按token算账，AI生意转向按结果成交",
+    "link": "https://www.tmtpost.com/8246993.html",
+    "summary": "争夺的不只是调用量，更是在企业智能体工作流里拿到长期卡位权。",
     "publishedAt": "2026-12-20",
     "source": "钛媒体",
     "tags": [
@@ -767,6 +767,25 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1139291",
+    "title": "Senior Retail and CPG Account Manager",
+    "company": "NVIDIA",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years",
+      "It’s a unique legacy of innovation that’s fueled by great technology—and amazing people",
+      "Today, we’re tapping into the unlimited potential of AI to define the next era of computing"
+    ],
+    "skills": [
+      "RAG"
+    ],
+    "location": "UK Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291",
+    "postedAt": "2026-12-19",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1139276",
     "title": "Software Engineer III - AI SDLC Engineer (Remote)",
     "company": "CrowdStrike",
@@ -995,25 +1014,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-sr-director-sales-retail-analytics-nielseniq-1139033",
     "postedAt": "2026-12-16",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1139015",
-    "title": "Staff Engineer AI Native Commerce",
-    "company": "Reign",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Reign is the Autonomous Commerce Platform for DTC founders",
-      "We set out to"
-    ],
-    "skills": [
-      "Agent"
-    ],
-    "location": "U.S.",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
-    "postedAt": "2026-12-15",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-20T11:35:08.241Z';
+export const dataFetchedAt = '2026-12-20T16:45:31.182Z';

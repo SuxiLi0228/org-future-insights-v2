@@ -2,6 +2,141 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-21-auto",
+    "date": "2026-12-21",
+    "session": "auto",
+    "title": "2026-12-21 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-21-auto-1",
+        "emoji": "⚠️",
+        "title": "The Download: Changing Hollywood’s longevity narrative",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
+        "detail": "来源: MIT Technology Review。This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+      },
+      {
+        "id": "sig-2026-12-21-auto-2",
+        "emoji": "💡",
+        "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
+        "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+        "detail": "来源: TechCrunch。Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+      },
+      {
+        "id": "sig-2026-12-21-auto-3",
+        "emoji": "💡",
+        "title": "Americans’ support for single-payer healthcare hits record high: Gallup",
+        "summary": "For the first time in 16 years of Gallup&rsquo;s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
+        "detail": "来源: HR Dive。For the first time in 16 years of Gallup&rsquo;s surveys, most Americans want a public healthcare system. But support remains mostly among Democrats and independents, more of whom now favor single payer.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/"
+      },
+      {
+        "id": "sig-2026-12-21-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：On Post-Hoc Dimensionality Reduction of Text Embeddings...",
+        "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di",
+        "detail": "作者: Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber。Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPres, a simple and flexible dimensionality reduction method that explicitly preserves spatial geometry in the form of a linear map directly trained to preserve pairwise distances. Our experiments yield both coarse and fine-grained empirical profiles of different post-hoc dimensionality reductions, high",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.29450v1"
+      },
+      {
+        "id": "sig-2026-12-21-auto-5",
+        "emoji": "💼",
+        "title": "NVIDIA 正在招募 Senior Retail and CPG Account Manager",
+        "summary": "岗位类型：业务+AI 复合岗。NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years",
+        "detail": "技能要求: RAG。NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years It’s a unique legacy of innovation that’s fueled by great technology—and amazing people Today, we’re tapping into the unlimited potential of AI to define the next era of computing",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "NVIDIA"
+        ],
+        "sourceType": "tech",
+        "sourceName": "NVIDIA",
+        "link": "https://remoteOK.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-21-1",
+        "priority": "medium",
+        "action": "关注「The Download: Changing Hollywood’s longe」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-21-2",
+        "priority": "low",
+        "action": "关注「a16z&#8217;s Martin Casado has been so s」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-21-3",
+        "priority": "low",
+        "action": "关注「Americans’ support for single-payer heal」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-21-4",
+        "priority": "medium",
+        "action": "关注「研究速递：On Post-Hoc Dimensionality Reductio」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-21-5",
+        "priority": "medium",
+        "action": "关注「NVIDIA 正在招募 Senior Retail and CPG Accoun」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "NVIDIA"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 63,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-21 生成，聚合了 30 条新闻、20 篇论文、13 个岗位。",
+    "fetchWindow": "2026-12-21 00:00 - 2026-12-21 23:59"
+  },
+  {
     "id": "report-2026-12-20-auto",
     "date": "2026-12-20",
     "session": "auto",
