@@ -2,6 +2,142 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-22-auto",
+    "date": "2026-12-22",
+    "session": "auto",
+    "title": "2026-12-22 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-22-auto-1",
+        "emoji": "⚠️",
+        "title": "Why biologists sense an AI reckoning ahead",
+        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+        "detail": "来源: MIT Technology Review。This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "ai-hr"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+      },
+      {
+        "id": "sig-2026-12-22-auto-2",
+        "emoji": "🚨",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "detail": "来源: TechCrunch。In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "priority": "high",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      },
+      {
+        "id": "sig-2026-12-22-auto-3",
+        "emoji": "💡",
+        "title": "Trump’s EEOC picks meet mixed end as Senate adjourns",
+        "summary": "The upper chamber did not confirm Matthew Zandi in a move praised by civil rights groups, but general counsel nominee Catherine Eschbach will begin a four-year term.",
+        "detail": "来源: HR Dive。The upper chamber did not confirm Matthew Zandi in a move praised by civil rights groups, but general counsel nominee Catherine Eschbach will begin a four-year term.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/trump-eeoc-picks-meet-mixed-end-as-senate-adjourns/886498/"
+      },
+      {
+        "id": "sig-2026-12-22-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：CaRP: Confidence and Reliability in Parsing...",
+        "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite th",
+        "detail": "作者: Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey。Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong. We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, error discrimination, and high-confidence errors at the word and block levels. We define the correctness target used to evaluate each confidence score and specify which parsed outputs are included in our analysis. We evaluate three specialized parsing providers and two prompted vision-language models on 300 PDFs spanning 644 pages. We assess words by agreement with aligned ground-truth text. For blo",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.31361v1"
+      },
+      {
+        "id": "sig-2026-12-22-auto-5",
+        "emoji": "💼",
+        "title": "Buildertrend 正在招募 Senior Manager, Product Design - AI",
+        "summary": "岗位类型：业务+AI 复合岗。Agents will take on more of the work of running a construction business (draft",
+        "detail": "技能要求: RAG, Agent, AWS。Agents will take on more of the work of running a construction business (draft",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "Buildertrend"
+        ],
+        "sourceType": "tech",
+        "sourceName": "Buildertrend",
+        "link": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-22-1",
+        "priority": "medium",
+        "action": "关注「Why biologists sense an AI reckoning ahe」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-22-2",
+        "priority": "high",
+        "action": "关注「Microsoft CEO blasts AI labs for creatin」对 HR 组织人才的影响",
+        "timeWindow": "本周内",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-22-3",
+        "priority": "low",
+        "action": "关注「Trump’s EEOC picks meet mixed end as Sen」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-22-4",
+        "priority": "medium",
+        "action": "关注「研究速递：CaRP: Confidence and Reliability in」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-22-5",
+        "priority": "medium",
+        "action": "关注「Buildertrend 正在招募 Senior Manager, Produc」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "Buildertrend"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 64,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-22 生成，聚合了 30 条新闻、20 篇论文、14 个岗位。",
+    "fetchWindow": "2026-12-22 00:00 - 2026-12-22 23:59"
+  },
+  {
     "id": "report-2026-12-21-auto",
     "date": "2026-12-21",
     "session": "auto",

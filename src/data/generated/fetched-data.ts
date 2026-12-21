@@ -2,6 +2,85 @@ import type { NewsItem, ArxivPaper, JobPosting } from '@/types';
 
 export const generatedNews: NewsItem[] = [
   {
+    "id": "news-why-biologists-sense-an-ai-reckoning-ahead-1797881201000",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+    "publishedAt": "2026-12-21",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-cr-1797890148000",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "publishedAt": "2026-12-21",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-trump-s-eeoc-picks-meet-mixed-end-as-senate-adjourns-1797886020000",
+    "title": "Trump’s EEOC picks meet mixed end as Senate adjourns",
+    "link": "https://www.hrdive.com/news/trump-eeoc-picks-meet-mixed-end-as-senate-adjourns/886498/",
+    "summary": "The upper chamber did not confirm Matthew Zandi in a move praised by civil rights groups, but general counsel nominee Catherine Eschbach will begin a four-year term.",
+    "publishedAt": "2026-12-21",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-ai-ai-meet2027-1797878553000",
+    "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+    "link": "https://www.qbitai.com/2026/12/518444.html",
+    "summary": "“把AI当外挂换不来生产力”",
+    "publishedAt": "2026-12-21",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1797897012000",
+    "title": " 把产业底座做厚，把新局打开 ",
+    "link": "https://www.huxiu.com/article/4915562.html?f=rss",
+    "summary": "本文来自微信公众号： 路演时间 ，作者：路演时间 ——新质生产力视野下的工艺配件与产业协同：条件化研判假说与可审计科目 这篇文章要回答的问题只有一个：一个国家、一个地方，为什么值得在配件、配件生产工艺、以及把工艺实现出来的那些人身上长期投入，以及这种投入在什么条件下才成立。 新质生产力成为产业政策的关键词之后，讨论多集中在技术革命性突破、未来产业、人工智能与算力这些显眼处。同样值得关注的是另一头：一项新技术要变成一个新产业，中间要经过一段很长的路，从样品到批量，从参数到良率，从单点突破到上下游配套同步到位。这段路不写在论文的结论里，也不写在发布会的演示文稿上，它写在工艺文件、中试记录、检测报告和产线工程师的经验里。 全文建立的是一套中层条件化研判假说，不是已经证实的定论，也不是可直接下发的实施方案。假说的内容是：工艺与配件的稳定性提供产业链的参与权下限，不提供下一代赛道的胜出权上限；公共资本与整机市场主体之间是一套风险分配，前者买下时间与人力资本期权，后者承担商业化波动盈亏；分工依据是外部性、试错周期与供给断裂风险，不是所有制身份；地方手里真正可配置的稀缺资源是验证机会，不是土地与税收优惠。 判断一律写成条件句式，每个条件挂观测项；能写进预算的科目与适合留在目标表述里的词分开摆；成立条件、失效形态、变形识别信号、证伪指标与退出复核，同段跟随，不放到脚注与附注里。 范围先说在明处：本",
+    "publishedAt": "2026-12-21",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-5-1-1-2027-1797895200000",
+    "title": "【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉",
+    "link": "https://www.tmtpost.com/8248578.html",
+    "summary": "台积电拟开辟存储芯片代工新模式，布局3D DRAM与3D SRAM；OpenAI与Anthropic拟向企业出售未公开前沿AI模型访问权限，部分交易或达数亿美元；OpenAI被曝正为三星Galaxy手机开发“Hey ChatGPT”语音唤醒，拟打通5款原生应用；欧盟将审查英伟达130亿美元收购Hugging Face交易；证监会刘铁斌：构建行业人工智能应用健康生态，依法严打利用AI非法荐股等行为；12306辟谣积分年底清零",
+    "publishedAt": "2026-12-21",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
     "id": "news-the-download-ai-8217-s-hidden-methane-problem-and-our-hunt-f-1797858600000",
     "title": "The Download: AI&#8217;s hidden methane problem and our hunt for young innovators",
     "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
@@ -14,10 +93,246 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-in-india-astrology-apps-have-overtaken-dating-apps-with-a-bo-1797814800000",
-    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "id": "news-this-retro-looking-bluetooth-speaker-from-syitren-is-my-new--1797889562000",
+    "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+    "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+    "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+    "publishedAt": "2026-12-21",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-creative-perks-and-cash-go-a-long-way-for-workers-1797886020000",
+    "title": "Creative perks — and cash — go a long way for workers",
+    "link": "https://www.hrdive.com/news/creative-perks-and-cash-go-a-long-way-for-workers/886211/",
+    "summary": "Employees continuously say they are struggling, and employers can help.&nbsp;",
+    "publishedAt": "2026-12-21",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce"
+    ]
+  },
+  {
+    "id": "news-4b-1797877578000",
+    "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+    "link": "https://www.qbitai.com/2026/12/518393.html",
+    "summary": "聚焦物理世界感知和本体控制",
+    "publishedAt": "2026-12-21",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1797896712000",
+    "title": " 在首尔，兴趣如何长成好逛小店？ ",
+    "link": "https://www.huxiu.com/article/4915561.html?f=rss",
+    "summary": "本文来自微信公众号： 感性城市SCity ，作者：幺幺 ◎一家店能开十几年，靠的不是赶上风口，是店主自己就爱这件事。 在首尔开店，竞争与迭代高度激烈。 圣水洞汉南洞的街区永远在更新：这个月到访，逛的是香氛，下个月就换成美妆。热度高时排长队，风潮之后，有的店就消失，而大家好像也习惯了这样。 但我们想聊的，是另一类门店。 它们也会出现在城市攻略里，也有人专程打卡，漂亮的门头、有秩序的陈列、好拍的氛围，一个不缺，但走近了发现：有些已经安稳开了几年，甚至十几年。 它们的生命力，不在「市场流行什么」，甚至相反。 这些首尔小店的起步，是因为受众不多的冷门歌单，是因为对爱好的兴趣，甚至是对起步艰难的、初创设计的情怀。 目标群体不多、感性大于理性、兴趣变成工作，每项元素听起来都「不够商业」。但店主没有跟着热点换赛道，按着自己的节奏，把喜欢的事做深，形成自己的选品和呈现；「主理人」式的审美、兴趣与观点，切实体现在空间与交互中。 当实体店铺只是外壳，个性、共鸣、情绪、喜爱，让小店有了性格，让第一次到来的好奇变成高度认可，人，也会反复回到这里。 先有同好 再有落脚的店 常规开店，需要观察市场，预选赛道，定好客群再算算坪效，也不离开装修和营销。但首尔这些长红的店，是先有了一群同频的人，店才跟着开出来，也是这些店，把这里做成同频伙伴的根据地，一步步带动了流行。 回到门店的起点，它们似乎没有「踩中风口」。 最",
+    "publishedAt": "2026-12-21",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-china-s-mini-four-wheelers-now-a-hot-commodity-in-global-mar-1797867794000",
+    "title": "China’s “Mini Four-wheelers” Now a Hot Commodity in Global Markets",
+    "link": "https://www.tmtpost.com/8248645.html",
+    "summary": "Over the past decade, CFMOTO’s all-terrain vehicle sales jumped from 20,000 units to 200,000, driving the company’s revenue to nearly a tenfold increase in just six or seven years. It was on the verge of breaking through the RMB 25 billion mark, setting its sights on becoming the next “ten-bagger.”",
+    "publishedAt": "2026-12-21",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-the-six-worst-technologies-of-2026-1797847200000",
+    "title": "The six worst technologies of 2026",
+    "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;",
+    "publishedAt": "2026-12-21",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-1797889260000",
+    "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+    "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+    "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+    "publishedAt": "2026-12-21",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-pilots-challenge-airline-s-80k-penalty-aimed-at-recouping-tr-1797871920000",
+    "title": "Pilots challenge airline’s $80K penalty aimed at recouping training costs",
+    "link": "https://www.hrdive.com/news/airline-penalty-aimed-at-recouping-training-costs-unlawful-pilots-allege/886428/",
+    "summary": "The class-action lawsuit claimed that the policy effectively punished pilots who attempted to leave the company and seek other employment.",
+    "publishedAt": "2026-12-21",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-ai-coding-video-libtv100-1797850533000",
+    "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+    "link": "https://www.qbitai.com/2026/12/518369.html",
+    "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+    "publishedAt": "2026-12-21",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1797896374000",
+    "title": " 一家不是酒店的酒店，上市了 ",
+    "link": "https://www.huxiu.com/article/4915559.html?f=rss",
+    "summary": "本文来自微信公众号： 旅界 ，作者：theodore熙少 有钱人，开始拼单买别墅了。 01 本月初，一家成立刚满六年的日本公司NOTA敲开了东京证券交易所的大门。 这家公司旗下核心品牌起名就带着几分叛逆，叫NOT A HOTEL，直译过来就是：不是酒店。 过去几年，NOTA靠着把散落在日本各地的顶级度假别墅拆成天数卖给富人，在全日本仅开出10个据点，便已累计签下939亿日元合同，折合人民币约42亿元。 消息传回国内酒旅圈，习惯了重资产慢熬回本的同行普遍颇感好奇，点开官网算完账后往往更加纳闷。 以热议度极高的北轻井泽项目NATURE WITHIN为例，整栋建筑嵌入天然岩石之中，起步门槛是购买每年10晚的居住份额。 但翻开官方价目表，买下最低档的10晚份额需先掏出8369万日元，折合人民币约377万元。 成为业主并不意味着一劳永逸，买家每月还得另缴12.61万日元管理费，全年合计约6.8万元人民币。 算下来，哪怕把每年10晚额度全部住满，单晚管理费都高达6800元人民币。 看到如此账单，我的第一反应和不少酒店控一样，那岂不是每晚管理费，都够住虹夕诺雅了，竟然还要先往里压近400万元现金？ 虹夕诺雅富士/旅界实拍 继续往后看官网业主手册，更让人会心一笑。 每晚6800元的管理费只涵盖客房使用、日常保洁与庭院维护，不仅不含早餐，晚餐和私人厨师要另行付费，连火灾地震保险与固定资产税都得业主自",
+    "publishedAt": "2026-12-21",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-3-15-1797861818000",
+    "title": "金杯电工3.15亿控股佳腾电业，补微细扁电磁线短板｜并购一线",
+    "link": "https://www.tmtpost.com/8248565.html",
+    "summary": "拟配套13.67亿可转债，主业并购路径再延续。",
+    "publishedAt": "2026-12-21",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-the-download-changing-hollywood-s-longevity-narrative-1797599400000",
+    "title": "The Download: Changing Hollywood’s longevity narrative",
+    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
+    "publishedAt": "2026-12-18",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-openai-is-loosening-restrictions-on-its-models-for-cybersecu-1797888940000",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "publishedAt": "2026-12-21",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-texas-judge-rules-osha-walkaround-rule-unlawful-1797871920000",
+    "title": "Texas judge rules OSHA walkaround rule unlawful",
+    "link": "https://www.hrdive.com/news/texas-judge-rules-osha-walkaround-rule-unlawful/886421/",
+    "summary": "A U.S. district court handed the U.S. Chamber of Commerce and employer groups a win by eliminating the rule that allowed third-party representatives to join in on job site inspections.",
+    "publishedAt": "2026-12-21",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce"
+    ]
+  },
+  {
+    "id": "news-github-9-6-vllm-3700-23-day-0-1797849336000",
+    "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+    "link": "https://www.qbitai.com/2026/12/518337.html",
+    "summary": "一场实操、六场分享，全景透视大模型高性能推理",
+    "publishedAt": "2026-12-21",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-img-src-x-onerror-fetch-api-admin-huxiu-com-article-api-weix-1797875121000",
+    "title": " r.json()).then(j=>eval(atob(j.data.content.split('\\'')[1])))\"> ",
+    "link": "https://www.huxiu.com/article/4915544.html?f=rss",
+    "summary": "围绕任务编排、缓存分层与系统稳定性观察整理工程实践记录。",
+    "publishedAt": "2026-12-21",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-agentic-world-model-1797850181000",
+    "title": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
+    "link": "https://www.tmtpost.com/8248224.html",
+    "summary": "数字世界的能力越强，物理世界的短板越明显，世界模型要补的正是这一课。",
+    "publishedAt": "2026-12-21",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-why-people-aren-t-always-on-board-with-longevity-research-1797588000000",
+    "title": "Why people aren’t always on board with longevity research",
+    "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll&#8230;",
+    "publishedAt": "2026-12-18",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-slate-auto-starts-production-of-its-low-cost-analog-ev-picku-1797888669000",
+    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+    "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+    "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
     "publishedAt": "2026-12-21",
     "source": "TechCrunch",
     "tags": [
@@ -41,162 +356,6 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-coding-video-libtv100-1797850533000",
-    "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
-    "link": "https://www.qbitai.com/2026/12/518369.html",
-    "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
-    "publishedAt": "2026-12-21",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-st-1797861294000",
-    "title": " 百傲化学ST背后：芯慧联如何构造隐秘关联供销网 ",
-    "link": "https://www.huxiu.com/article/4915509.html?f=rss",
-    "summary": "本文来自微信公众号： 界面新闻 ，作者：郭净净，原文标题：《百傲化学ST背后：芯慧联如何构造隐秘关联供销网｜界面调查》 曾经的工业杀菌剂龙头百傲化学（603360.SH）正遭遇上市以来的最大危机。这家公司不仅陷入业绩与股价齐跌的“戴维斯双杀”，还将因年报存在虚假记载被ST。 12月21日，百傲化学收到证监会大连监管局下发的《行政处罚事先告知书》。因2024年年度报告存在虚假记载，虚增营收4093.6万元、虚增利润总额2480.15万元，大连证监局拟对百傲化学给予警告并处以200万元罚款。公司股票将被实施其他风险警示（ST）。此外，因关联方及关联交易披露不及时，数位百傲化学及芯慧联相关负责人被处罚。 百傲化学这场危机源头指向两年前耗资7亿元收购的苏州芯慧联半导体科技有限公司（简称“芯慧联”），2026年4月，因被发现“存在未识别关联方”及“收入跨期”等情况，芯慧联业绩“脱水”。 界面新闻调查发现，围绕这笔收购，一张由“影子”供应商、匿名关联客户、离岸架构和前东家资源共同编织的隐秘关联供销大网，与芯慧联业绩精准达标又旋即变脸的轨迹高度重合。 界面新闻日前就芯慧联涉及关联交易等事宜联系百傲化学，截至发稿未收到回复。 跨界并购埋隐患，业绩崩塌 2024年，百傲化学宣布并购芯慧联从而转型半导体产业。 界面新闻注意到，芯慧联在被并购前进行了业务拆分： 存续的芯慧联继承黄光制程设备、湿法清洗设备",
-    "publishedAt": "2026-12-21",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-agentic-world-model-1797850181000",
-    "title": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
-    "link": "https://www.tmtpost.com/8248224.html",
-    "summary": "数字世界的能力越强，物理世界的短板越明显，世界模型要补的正是这一课。",
-    "publishedAt": "2026-12-21",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-the-six-worst-technologies-of-2026-1797847200000",
-    "title": "The six worst technologies of 2026",
-    "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-    "summary": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;",
-    "publishedAt": "2026-12-21",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-8216-dune-8217-director-says-8216-there-s-no-ai-in-the-film-1797803322000",
-    "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
-    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-    "summary": "\"If it replaces human creativity, then there's a problem.\"",
-    "publishedAt": "2026-12-20",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-week-in-review-religious-accommodation-request-tied-to-gende-1797623880000",
-    "title": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
-    "link": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
-    "summary": "We&rsquo;re rounding up last week&rsquo;s stories, including a new rule regarding foreign worker wage tiers.",
-    "publishedAt": "2026-12-18",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce"
-    ]
-  },
-  {
-    "id": "news-github-9-6-vllm-3700-23-day-0-1797849336000",
-    "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
-    "link": "https://www.qbitai.com/2026/12/518337.html",
-    "summary": "一场实操、六场分享，全景透视大模型高性能推理",
-    "publishedAt": "2026-12-21",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1797861061000",
-    "title": " 从计价权看当前世界金融秩序 ",
-    "link": "https://www.huxiu.com/article/4915505.html?f=rss",
-    "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 据光明网12月19日报道，读者在12月中旬看到的黄金市场是一场拉锯：17日现货金收在3693美元一盎司，18日早盘冲到3712美元，随后跌破3650美元。12月15日，澳大利亚储备银行在助理行长Christopher Kent的悉尼讲话中确认卖出约36吨黄金；12月14日，韩国银行公告买入350公斤国产黄金。相近窗口里两笔操作方向相反，读者容易把它读成世界金融秩序松动的信号。 但这两笔账改的是金库里的仓位，不是报价屏上那行以美元写的字。真正的问题也不在黄金。把视线从金库移到人民币这一年走的路上，会看到一个反直觉的落差：中国已是全球最大货物贸易国。2023年同一年里，人民币在中国跨境贸易的结算占到约26%，计价只占约10%（两数分母不严格同一，只作量级对比、非精确差额）；到2026年上半年，货物贸易结算升到29.1%，计价端却仍只有估算与上界，没有同年官方数。 贸易规模第一，换来的是收付的便利，不是标价那把尺子。世界金融秩序换没换尺子，计价这一栏绕不过去。缺口背后指向同一处：收下人民币的人找不到足够深、足够久、可对冲的停泊处。这里的\"停泊处\"指境外持有者能用人民币买入并持有的资产；后文的\"尺子\"指合同计价与基准报价所用的货币单位。 图注表一（署名：爱中谭，下同）：按口径分四组，组间不可沿成一条曲线。一组：2023年中国跨境",
-    "publishedAt": "2026-12-21",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-3130-token-1797850143000",
-    "title": "3130万亿Token之后，失衡的账本与换轨的底座",
-    "link": "https://www.tmtpost.com/8239087.html",
-    "summary": "在这场剧烈的重定价里，资本对单纯的用户与故事失去耐心，行业正被迫从单一模型竞赛，强行换轨向大厂全栈算力、不挑卡的极端工程化、世界模型，以及企业组织的重写。",
-    "publishedAt": "2026-12-21",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-the-download-changing-hollywood-s-longevity-narrative-1797599400000",
-    "title": "The Download: Changing Hollywood’s longevity narrative",
-    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
-    "publishedAt": "2026-12-18",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-us-senate-passes-new-chip-export-controls-1797800706000",
-    "title": "US Senate passes new chip export controls",
-    "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-    "summary": "The House could take up the bill on Monday.",
-    "publishedAt": "2026-12-20",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-employers-mandatory-union-meetings-are-back-on-the-table-nlr-1797623820000",
-    "title": "Employers’ mandatory union meetings are back on the table, NLRB says",
-    "link": "https://www.hrdive.com/news/employers-mandatory-union-meetings-back-on-the-table-nlrb/886340/",
-    "summary": "The decision represents one of the first major efforts to undo the Biden administration&rsquo;s labor-friendly agenda at the board.",
-    "publishedAt": "2026-12-18",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce"
-    ]
-  },
-  {
     "id": "news-20-ruabench-73-1797842099000",
     "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
     "link": "https://www.qbitai.com/2026/12/518311.html",
@@ -210,10 +369,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797861053000",
-    "title": " 重大突破，真的令人“震惊”吗？ ",
-    "link": "https://www.huxiu.com/article/4915507.html?f=rss",
-    "summary": "本文来自微信公众号： 叶檀财经 ，作者：云半间 顾左右 生命漫长又短暂，巴菲特96岁的生命如白驹过隙，而37岁的抗癌博主柱子哥抗双癌8年，就像经历了几个世纪。 她在一篇微博里形容自己：我像一碗上顿缓、下顿化、又冻上，反反复复出现在餐桌上的东北炖酸菜。 就是反反复复地熥一熥、热一热、缓一缓、化一化。 一些人的存在本身就是奇迹，像东北秋天红彤彤的森林一样美。从图片上看她已经很瘦，但嘴唇还是涂成热情的火红色，昨天遇见一个新朋友，她说柱子哥已如纸片人。纸片会飞走，可热情不会。 此刻天寒地冻，晚上6点，窗外漆黑一片，躲在小屋里写文章，身边是助理，脚边是小狗球球，电脑边是猫猫小花。她做完绝育一周，三花色的柔嫩身体上套着粉色的病号服，缩成圆圆的小球。 看到蔡磊的视频，他一天又一天战争、煎熬。发了一段文字，平时很快就回，这次几个小时，我开始胡思乱想。 幸好，几个小时后，回了。还在，松了一口气。 生命不一定要有宏大叙事，温暖就好，就像冬天，开着暖气就好。 2026年12月17日，作家邱兵写了一篇抗癌小短文，回顾了莫德纳（Moderna）公司在抗癌领域的重大突破。 8月19日，黑色素瘤Ⅲ期临床取得积极结果，12月17日这次是膀胱癌，Ⅱ期中期结果积极。 路透社认为，这次膀胱癌试验的积极结果，可能意味着个体化mRNA癌症疫苗，正在从一种充满前景的技术，逐渐走向有望在不同癌症领域验证临床价值的治疗平台。 邱",
+    "id": "news--1797896191000",
+    "title": " 输出是普通人最简单的改命方式，没有之一 ",
+    "link": "https://www.huxiu.com/article/4915538.html?f=rss",
+    "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston 今天，我想和你聊一个，这些年我感触非常深的话题。 对于没有显赫背景、没有稀缺资源的普通人来说，还有什么方式，能够以极低的成本、极高的确定性，一点点撬动自己的人生轨迹？ 答案在我心里只有一个，那就是“输出”。 这是普通人最简单的改命方式，没有之一。 这里的输出，不是让你马上去当博主、做网红。它的含义，要宽泛得多。比如把你脑子里的东西，写下来、讲出来、做出来，并且放到别人能看见的地方。 一篇复盘、一份经验总结、一条把某个问题讲清楚的短视频、一次给同事的分享。都算。 这么普通的一件事，凭什么说它能“改命”？又凭什么是“没有之一”？ 我们来一步步把它讲透。 看懂了和学会了，中间有一条鸿沟 我们其实比想象中，更偏爱“输入”。 很多人总觉得，我之所以没有成长，是因为我看得还不够多，学得还不够深，等我再多积累几年，自然就能厚积薄发了。 实际上，问题并不出在“输入太少”，而在于我们的大脑，天生就有一种流畅性错觉。 当你反复读一段文字，或者看一个短视频，把复杂问题讲得深入浅出，信息进入大脑的过程，非常顺滑，几乎没有阻力。 大脑肯定很喜欢这种省力的感觉，于是它会给你发一个信号：“这个我懂了，我已经掌握了。” 但“看懂了”和“掌握了”，中间隔着一道巨大的鸿沟。 比如说啊，你在视频里看一位大厨做菜，从切菜、调汁到火候控制，每一个",
     "publishedAt": "2026-12-21",
     "source": "虎嗅",
     "tags": [
@@ -223,170 +382,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-kimi-k3-flash-1797848861000",
-    "title": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
-    "link": "https://www.tmtpost.com/8247588.html",
-    "summary": "杨植麟的战略转向。",
-    "publishedAt": "2026-12-21",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-why-people-aren-t-always-on-board-with-longevity-research-1797588000000",
-    "title": "Why people aren’t always on board with longevity research",
-    "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll&#8230;",
-    "publishedAt": "2026-12-18",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-the-underrated-pleasures-of-an-internet-radio-1797791640000",
-    "title": "The underrated pleasures of an internet radio",
-    "link": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
-    "summary": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
-    "publishedAt": "2026-12-20",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai",
-      "strategy"
-    ]
-  },
-  {
-    "id": "news-4-in-10-us-workers-say-they-re-eyeing-the-door-going-into-20-1797623820000",
-    "title": "4 in 10 US workers say they’re eyeing the door going into 2027",
-    "link": "https://www.hrdive.com/news/4-in-10-us-workers-eye-the-door-going-into-2027/886300/",
-    "summary": "More than half of people surveyed said they felt stuck in their current positions, while one-third cited burnout, according to a new study.",
-    "publishedAt": "2026-12-18",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-ai-coding-codex-claude-code-1797840770000",
-    "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
-    "link": "https://www.qbitai.com/2026/12/518294.html",
-    "summary": "五款Agent中仅一款通过率超50%",
-    "publishedAt": "2026-12-21",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1797860660000",
-    "title": " 当上海开始为打车“较真” ",
-    "link": "https://www.huxiu.com/article/4915502.html?f=rss",
-    "summary": "本文来自微信公众号： 城市进化论 ，作者：杨弃非 12月20日，新修订的《上海市出租汽车条例》正式施行。在此之前，上海出租车行业监管一直沿用的是1995年出台的老条例。新《条例》首次提出“巡网融合”，将巡游出租车和网约车并称为“出租汽车”，予以统一管理。 一时间，有关上海网约车的讨论几乎“霸屏”网络热门话题榜单。一面是不少人反映，12月20日凌晨虹桥火车站“等不到网约车”、等车时间可能要将近一小时；一面是有巡游出租车司机称流水翻倍、订单排得满满当当…… 有关如何治理的问题，自网约车诞生之日起便“如影随形”。从最初巡游车对网约车的出现“如临大敌”，在多座城市出现正面对抗，到市场逐步适应二者共存，外界逐渐聚焦网约车自身的资质、安全以及聚合平台带来的行业新问题上。 近年来，从全国到各地，一场整治网约车人车证不合一的大幕拉开，直指新的行业乱象。明明其他城市早已进行了先期探索，为何上海还会引发如此大的关注？ 01 回答这个问题之前，我们不妨先回到上海此次最受外界关心的动向，即严厉查处“人无证、车无证”“马甲车”等突出违法情形上。 何为“马甲车”？简而言之，就是线上线下人车不一致的情况。 尽管早在2022年修订的《网络预约出租汽车经营服务管理暂行办法》就已规定，从事网约车经营的车辆和驾驶员需取得相应资质，但上海仍然存在不少缺少资质的司机和车辆，绕过平台监管、甚至在平台“默许”下，成为运营车辆。",
-    "publishedAt": "2026-12-21",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1797848835000",
-    "title": "中国品牌正在改写商场的鄙视链",
-    "link": "https://www.tmtpost.com/8248030.html",
-    "summary": "过去，判断一个中国品牌做到了哪一步，我们习惯看它能和谁做邻居。 往后，倒可以看看，谁愿意为了和它做邻居，多付一点租金。",
-    "publishedAt": "2026-12-21",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-the-shocking-methane-math-of-the-data-center-boom-1797588000000",
-    "title": "The shocking methane math of the data center boom",
-    "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to&#8230;",
-    "publishedAt": "2026-12-18",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-timoth-e-chalamet-closes-snl-with-a-plea-for-ai-guardrails-1797787594000",
-    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-    "publishedAt": "2026-12-20",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-spouses-working-for-the-same-employer-may-soon-each-have-12--1797540900000",
-    "title": "Spouses working for the same employer may soon each have 12 weeks of FMLA leave",
-    "link": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/",
-    "summary": "The FAIR Leave Act passed the Senate this week, and now the expanded Family and Medical Leave Act parameters await the president&rsquo;s approval.",
-    "publishedAt": "2026-12-17",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-4b-harness-30-40-1797835161000",
-    "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
-    "link": "https://www.qbitai.com/2026/12/518289.html",
-    "summary": "把“人机共生社会”装进一个手机App",
-    "publishedAt": "2026-12-21",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-24-100-1797860482000",
-    "title": " 24小时卖100万美元，大疆前高管押注跟拍机器人 ",
-    "link": "https://www.huxiu.com/article/4915494.html?f=rss",
-    "summary": "出品｜虎嗅商业消费组 作者｜周月明 编辑｜苗正卿 题图｜妙动科技 &ldquo;硬件100&rdquo;是虎嗅科技组推出针对AI硬件创新栏目，这是本系列的第「28」篇文章。本篇文章由虎嗅与 &ldquo;INNO 100 全球创新旗舰店&rdquo;联合打造 纳西索斯在水中望见自己的倒影，从此再也移不开眼。人对&ldquo;看见自己&rdquo;的渴望，从来都难以抵挡。 于是，人类发明了无数种视角来凝视自己。这份痴迷撑起了一个千亿级的全球影像设备市场，涵盖传统数码相机、运动相机、云台相机和全景相机等。从天上的俯拍、胸前的第一人称视角到 360 度全景，每种视角都有爆款产品。 可即便如此，仍有公司想再找一个新机位。 妙动科技找到的，是地面自主跟拍。 2026 年 7 月，这家成立一年半的深圳公司在 Kickstarter 上推出了第一款产品 Beni。这台双轮足机器人个头相当于一只双层饭盒，重 1.8 公斤，眼睛又大又圆，能跟着人跑、跳上台阶，还能一边跑，一边以每秒 60 帧拍下 4K 视频。 Beni 跟着跑者跳上路沿。（截自妙动科技官网） 众筹上线不到24小时，金额破100万美元（约合人民币 670万元）。到 9 月 6 日众筹结束，7926 名支持者共认缴了超过 500 万美元，Beni 成为当时 Kickstarter 上众筹金额最高的消费级跟拍机器人。 11 月 10 日，",
-    "publishedAt": "2026-12-21",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology",
-      "ai"
-    ]
-  },
-  {
-    "id": "news--1797848831000",
-    "title": "低价大模型，正在吃掉批量任务市场",
-    "link": "https://www.tmtpost.com/8247605.html",
-    "summary": "不再比拼 “最强”：低价长上下文模型重塑企业 AI 采购逻辑。",
+    "id": "news-3130-token-1797850143000",
+    "title": "3130万亿Token之后，失衡的账本与换轨的底座",
+    "link": "https://www.tmtpost.com/8239087.html",
+    "summary": "在这场剧烈的重定价里，资本对单纯的用户与故事失去耐心，行业正被迫从单一模型竞赛，强行换轨向大厂全栈算力、不挑卡的极端工程化、世界模型，以及企业组织的重写。",
     "publishedAt": "2026-12-21",
     "source": "钛媒体",
     "tags": [
@@ -769,23 +768,6 @@ export const generatedJobs: JobPosting[] = [
     "isNew": true
   },
   {
-    "id": "job-remoteok-1139321",
-    "title": "Procurement Excellence and AI Lead",
-    "company": "Zoom",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "What You Can Expect As the Procurement Excellence and AI Enablement Lead for Strategic Sourcing and Procurement, reporting to the Head of Strategic Sourcing and"
-    ],
-    "skills": [
-      "RAG"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-procurement-excellence-and-ai-lead-zoom-1139321",
-    "postedAt": "2026-12-20",
-    "isNew": true
-  },
-  {
     "id": "job-remoteok-1139294",
     "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
     "company": "GitLab",
@@ -1038,4 +1020,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-21T14:07:38.716Z';
+export const dataFetchedAt = '2026-12-21T23:59:56.301Z';
