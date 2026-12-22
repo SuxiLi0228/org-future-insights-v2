@@ -2,11 +2,11 @@ import type { NewsItem, ArxivPaper, JobPosting } from '@/types';
 
 export const generatedNews: NewsItem[] = [
   {
-    "id": "news-why-biologists-sense-an-ai-reckoning-ahead-1797881201000",
-    "title": "Why biologists sense an AI reckoning ahead",
-    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
-    "publishedAt": "2026-12-21",
+    "id": "news-the-download-the-year-8217-s-worst-tech-and-biology-8217-s-a-1797945000000",
+    "title": "The Download: The year&#8217;s worst tech and biology&#8217;s AI reckoning",
+    "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is&#8230;",
+    "publishedAt": "2026-12-22",
     "source": "MIT Technology Review",
     "tags": [
       "ai",
@@ -14,11 +14,91 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-cr-1797890148000",
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-    "publishedAt": "2026-12-21",
+    "id": "news-uber-and-weride-expand-self-driving-vehicle-partnership-to-l-1797960073000",
+    "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+    "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+    "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+    "publishedAt": "2026-12-22",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-lack-of-l-d-means-companies-may-have-to-limit-the-scope-of-t-1797955920000",
+    "title": "Lack of L&D means companies may have to limit the scope of their work",
+    "link": "https://www.hrdive.com/news/lack-of-ld-means-companies-may-have-to-limit-the-scope-of-their-work/886547/",
+    "summary": "Critical expertise is increasingly limited to fewer people, while the hope for short-term gains leads companies to opt out of talent development, a report said.",
+    "publishedAt": "2026-12-22",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-astra-800-ai-1797948386000",
+    "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+    "link": "https://www.qbitai.com/2026/12/518871.html",
+    "summary": "允悲！",
+    "publishedAt": "2026-12-22",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-ai-1797960133000",
+    "title": " 当我开始「雇佣」AI，我看到了一个飞速分裂中的世界 ",
+    "link": "https://www.huxiu.com/article/4915967.html?f=rss",
+    "summary": "本文来自微信公众号： 识鸣 ，作者：识鸣，原文标题：《当我开始「雇佣」AI，我看到了一个飞速分裂中的世界》 从国家间的算力鸿沟、校园与职场的评价错位，到一张二十美元的订阅账单，连理解与试错AI本身都有着极高的门槛。 二、普通人与生产资料拥有者正在分裂 从德国铁路罢工出发，当自动化率先让生产资料拥有者摆脱对劳动与消费的依赖，普通人手中原有的议价筹码正在逐一松动。 三、19世纪末的幽灵与今天的我们 那件足以改变我们后半生命运的事，有没有可能早在几年前就已经发生了？ 引言 2024年9月，我开始深度使用Claude。那时我写一段Prompt，它吐出些零碎代码，我再贴进Jupyter Notebook里逐段检验，对它说得最多的一句话大概是：「请给我完整的代码。」 从那时算起，至今也不过两年多。 我先是让它写些小工具，后来连工程量很大的项目也交给它做了。再后来，我索性搭建了一套属于自己的Agent系统，同时「雇佣」了几个来自不同厂商的AI和它们各自的Agent，让它们分工协作、彼此检验、沉淀经验。这种体验一度令我十分着迷，像是快步走在机场的自动步道上，以至于我对完善这套系统的兴趣，远远超过了当初促使我去搭建它的那些事本身。 最近GPT-6.3发布后，我再再再再一次陷入AI狂热，整日处于精神亢奋的心流状态，满脑子想的都是如何给Agent分派任务、制定计划与验收契约，好让它们在我睡着、无人监督，",
+    "publishedAt": "2026-12-22",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-ii-bd-1797945897000",
+    "title": "心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事",
+    "link": "https://www.tmtpost.com/8249666.html",
+    "summary": "公司年内累计跌幅约45%，而压制市场情绪的，很大一部分来自此前心衰管线JK07不及预期的II期临床数据。",
+    "publishedAt": "2026-12-22",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-ai-in-science-5-existential-questions-answered-1797933600000",
+    "title": "AI in science: 5 existential questions, answered",
+    "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+    "publishedAt": "2026-12-22",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipa-1797957710000",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "publishedAt": "2026-12-22",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -40,10 +120,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-ai-doge-1797915737000",
-    "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-    "link": "https://www.qbitai.com/2026/12/518730.html",
-    "summary": "奥特曼&#038;达里奥专属小情歌笑拉了",
+    "id": "news-litchi-world-1797944087000",
+    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+    "link": "https://www.qbitai.com/2026/12/518852.html",
+    "summary": "",
     "publishedAt": "2026-12-22",
     "source": "量子位",
     "tags": [
@@ -53,24 +133,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797919860000",
-    "title": " 基金投教短剧，登上红果 ",
-    "link": "https://www.huxiu.com/article/4915736.html?f=rss",
-    "summary": "本文来自微信公众号： 财联社 ，作者：吴雨其 时隔两年，基金公司又扎堆拍起了短剧，投教作品也登上红果。穿越、重生、武侠等剧本轮番登上公募短剧，但一个集体的难题是，热门短剧的“爽点”往往难照搬。 两年前，正值霸总、重生题材大热，十余家基金公司相继试水短剧，彼时还需要协调演员、场地，组织拍摄。如今，随着AI短剧风靡各大平台，公募也赶上了这股潮流，连剧本创作、人物设计、配音剪辑都有了AI的参与。 近段时间，华夏基金、易方达基金、永赢基金、天弘基金等多家公募陆续推出AI投教短剧、短视频，武侠、穿越、经商、萌宠，题材愈发丰富。 12月18日，华夏基金推出的《投资江湖之秘籍风云录》还登上了红果短剧，一口气上线30集，公募的投教阵地也从自家抖音号、视频号，拓展到了专业短剧平台。 两年间，基金公司拍短剧的本事日渐娴熟，剧中的主角也由西装革履的霸道总裁换成了仗剑走江湖的侠客。至于讲些什么，长期持有、分散投资、避免追涨杀跌，仍是各家公募绕不开的话题。 有些短剧，单看开头几个镜头，很难猜到出自基金公司之手。可若撇开画面，光听剧中人的一番对白，又颇像是点进了基金公司的直播间，颇为出戏。 穿越、重生、武侠，兜兜转转又上起了投教课 在基金公司拍摄的短剧里，穿越回去的女主角，往往肩负着一项特殊的任务。 2024年，东方红资管推出《重生之我在霸总短剧当投资助理》，长盛基金拍了《穿书后帮老公夺回集团》。一个是投资助",
+    "id": "news--1797956187000",
+    "title": " 印度股市，收复年内失地 ",
+    "link": "https://www.huxiu.com/article/4915963.html?f=rss",
+    "summary": "本文来自微信公众号： 财联社 ，作者：周子意 印度股市今年经历了一波“过山车式”的反弹，从早些时候全球表现最差的股市之一到现在收复年内全部失地。这主要是因为投资者在逃离全球科技股暴跌之际，纷纷涌入印度市场，因为这里人工智能股票不多。 Nifty 500指数是衡量印度主要股票的广泛指标，目前该指数已扭转2026年早些时候的下跌走势，收报持平。 多重利好 随着伊朗战争切断了这个依赖能源进口的国家的石油和化肥供应，其股票和货币成为全球表现最差的资产之一。印度资本市场今年全年大部分时间都承受不小的压力。 Nifty 500指数自年初以来一度下跌14%，而卢比兑美元汇率一度贬值7%。 但在11月美国中期选举引发人们对人工智能热潮可持续性的担忧后，全球投资者将资金转向印度。这主要是因为印度没有前沿科技股，这里成为投资者躲避全球抛售的避风港。 孟买Kotak Mahindra资产管理公司首席投资官Harsha Upadhyaya表示，“显然，过去两个月情况发生了巨大变化。人工智能的故事开始有些后劲不足……这导致全球资金配置出现一定程度的调整，当然，印度从中受益。” Upadhyaya还指出，随着中东战争有望缓和，原油价格也出现下跌，而“这对印度经济来说是一大利好”。 尽管外国投资者在2026年大部分时间里抛售印度股票，但上个月他们又重返市场，创下173亿美元的历史最高买入纪录。从数据来看，今年他",
     "publishedAt": "2026-12-22",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-beyond-the-ai-hype-eight-startups-put-their-ideas-to-the-tes-1797913877000",
-    "title": "Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
-    "link": "https://www.tmtpost.com/8249081.html",
-    "summary": "From ambitious ideas to working prototypes, all eight startups offered a compelling glimpse into how AI is moving beyond the screen and into the real world.",
+    "id": "news-15-1797942745000",
+    "title": "中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知",
+    "link": "https://www.tmtpost.com/8249679.html",
+    "summary": "15万条亚马逊用户评价里，只有3条提到水面清洁。泳池机器人厂商为什么花了100多天验证这个需求？",
     "publishedAt": "2026-12-22",
     "source": "钛媒体",
     "tags": [
@@ -81,11 +160,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-download-ai-8217-s-hidden-methane-problem-and-our-hunt-f-1797858600000",
-    "title": "The Download: AI&#8217;s hidden methane problem and our hunt for young innovators",
-    "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&#8230;",
-    "publishedAt": "2026-12-21",
+    "id": "news-mit-technology-review-s-most-popular-stories-of-2026-1797933600000",
+    "title": "MIT Technology Review’s most popular stories of 2026",
+    "link": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+    "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.&#160;&#160;&#160; Before we dive into whatever 2027 may hold,&#8230;",
+    "publishedAt": "2026-12-22",
     "source": "MIT Technology Review",
     "tags": [
       "ai",
@@ -93,11 +172,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-this-retro-looking-bluetooth-speaker-from-syitren-is-my-new--1797889562000",
-    "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-    "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-    "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-    "publishedAt": "2026-12-21",
+    "id": "news-ftc-sues-roblox-for-allegedly-deceiving-parents-about-child--1797957381000",
+    "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+    "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+    "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+    "publishedAt": "2026-12-22",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -120,10 +199,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2026-1797910864000",
-    "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
-    "link": "https://www.qbitai.com/2026/12/518713.html",
-    "summary": "",
+    "id": "news-wall-b-1797939654000",
+    "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+    "link": "https://www.qbitai.com/2026/12/518834.html",
+    "summary": "WALL-B具身通用模型撑起复杂任务",
     "publishedAt": "2026-12-22",
     "source": "量子位",
     "tags": [
@@ -133,10 +212,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-st-1561-1797919704000",
-    "title": " ST喜临门1561万股法拍全撤：处置权交给重整 ",
-    "link": "https://www.huxiu.com/article/4915731.html?f=rss",
-    "summary": "本文来自微信公众号： 青眼商评 ，作者：啸清 原定12月19日上午开拍的1561万股ST喜临门股票，在开拍前八天里分两批全部撤回。可实控人阵营手里的1.3亿股依然100%冻在账户里，上市公司账上还有11.32亿元的资金占用和违规担保没填平。 三笔法拍全撤，不是债主松口，也不是债务还清了。这批占总股本4.2%的股票，只是从长兴县法院的强制执行程序里退了出来。处置权转手并进绍兴市越城区法院的破产重整与个人债务集中清理程序。 开拍前八天，三笔拍卖接连撤回 最后的撤回发生在开拍前一天。12月18日，公司收到实际控制人陈阿裕的告知函。同一天，公司在淘宝网络司法拍卖平台上查到，他名下405万股无限售流通股的拍卖已被长兴县法院撤回。 这405万股正好是陈阿裕个人直接持股的一半。 按照11月20日的拍卖提示公告，长兴县法院原定于12月19日上午10时开拍实控人阵营的三笔股份。执行裁定书为（2026）浙0522执5696号之一和5920号之一。 除了陈阿裕的405万股，另外两笔来自控股股东华易智能制造和一致行动人华瀚投资。其中华易智能制造拟拍316万股，华瀚投资拟拍840万股。三笔加起来正好1561万股，占公司总股本的4.2%。 陈阿裕这一笔撤回前七天，另外两笔已经先撤了。 12月11日，公司收到华易智能制造和华瀚投资的告知函。长兴县法院已经撤回这两家机构合计1156万股的司法拍卖。这两笔占到全部拟",
+    "id": "news--1797955889000",
+    "title": " 新外企：外企的觉醒和权力的游戏 ",
+    "link": "https://www.huxiu.com/article/4915962.html?f=rss",
+    "summary": "本文来自微信公众号： 知识自动化 ，作者：林雪萍，原文标题：《林雪萍｜新外企：外企的觉醒和权力的游戏》 全文字数 4900 字 阅读时间 12 分钟 新外企的回归 “新外企”来了。聪明的外企，已经找到了落地中国打持久战的办法。 传统外企正在变成弱势群体。一方面地缘政治压力让外企陷于尴尬局面，似乎进退两难。另一方面则是国产替代造成了巨大的压力，民企步步紧逼的攻势也让外企有点吃不消。有的行业，外企已近乎消失。以中国陆上风机的新增装机为例，基本没有外企踪影：昔日风机之王的丹麦维斯塔斯、西门子歌美飒和美国GE Vernova等企业，在2021年前后已经陆续淡出中国陆上风电整机市场。而在十年前，它们都还是中国风机制造商的师傅。 然而这两年，外企明显呈现“K型分化”。当一些外企越战越疲乏之时，那些反转向上的外企正在呈现新的活力。这些外企在组织、产品定义和市场竞争策略方面，都焕发出高度本地化的色彩。 最近两年，自动化领域的黑马包括深圳汇川、雷赛和无锡信捷等本土企业，展示了咄咄逼人的攻势。跨国自动化企业如德国西门子、倍福、日本三菱、欧姆龙、安川电机等，都承受了巨大的冲击。日本安川电机的中国区对集团收入的贡献率，从四分之一下降至五分之一左右。人们或许认为这是一个一边倒的发展趋势。然而一些外企在经历了2021到2023年的趔趄之后，开始重新组织阵型。日本三菱电机发布了全新的品牌“菱领”，在中国本土建立",
     "publishedAt": "2026-12-22",
     "source": "虎嗅",
     "tags": [
@@ -146,10 +225,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1797913816000",
-    "title": "五粮液年轻化：跳出宴席，奔赴年轻人的生活现场",
-    "link": "https://www.tmtpost.com/8248992.html",
-    "summary": "五粮液的年轻化，正从“做一款低度酒”的产品战术，升级为“重构品牌叙事”的系统工程。",
+    "id": "news-openai-claude-5-6-1797941634000",
+    "title": "硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？",
+    "link": "https://www.tmtpost.com/8249438.html",
+    "summary": "Claude 5.6双模型发布，为何反遭全网退订？",
     "publishedAt": "2026-12-22",
     "source": "钛媒体",
     "tags": [
@@ -160,10 +239,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-six-worst-technologies-of-2026-1797847200000",
-    "title": "The six worst technologies of 2026",
-    "link": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;",
+    "id": "news-why-biologists-sense-an-ai-reckoning-ahead-1797881201000",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
     "publishedAt": "2026-12-21",
     "source": "MIT Technology Review",
     "tags": [
@@ -172,11 +251,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-1797889260000",
-    "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-    "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-    "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-    "publishedAt": "2026-12-21",
+    "id": "news-have-your-muse-talk-to-my-muse-and-we-8217-ll-get-something--1797954315000",
+    "title": "Have your Muse talk to my Muse, and we&#8217;ll get something on the calendar",
+    "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "publishedAt": "2026-12-22",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -198,10 +277,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2027-ai-20-1797910571000",
-    "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
-    "link": "https://www.qbitai.com/2026/12/518701.html",
-    "summary": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+    "id": "news-z9s-1797933034000",
+    "title": "腾势Z9S预售，迪迪虾也要上车了",
+    "link": "https://www.qbitai.com/2026/12/518830.html",
+    "summary": "纯电续航1100km",
     "publishedAt": "2026-12-22",
     "source": "量子位",
     "tags": [
@@ -211,24 +290,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-18-1797919697000",
-    "title": " 18个月过去，中国晶圆厂正在“近水楼台先得月” ",
-    "link": "https://www.huxiu.com/article/4915732.html?f=rss",
-    "summary": "本文来自微信公众号： 底线思维 ，作者：鲍韶山 十八个月前，也就是2025年5月，我给美国写了一份简短的备忘录，标题是：“诸君可以留着美元——但我们有镝”。道理并不复杂：华盛顿想靠掐住技术链顶端的几个咽喉来实施科技遏制，诸如芯片架构、极紫外光刻设备、英伟达成品处理器的出口禁令，却无视这些系统赖以立足的物质基础。金融资本也好，风投估值也好，立法政令也好，都无法凭空变出精炼过的原子。 十八个月后，2026年行将收官，实物投入产出的账本已经给出了判决。西方人工智能基础设施头上的上游原料紧箍咒越收越紧；不仅如此，中国国内正在掀起一场规模庞大、不断提速的半导体建设浪潮，这些实物原料还没来得及进入全球出口渠道，就已被它就地截走。 Blackwell之下，瓶颈层层嵌套 要弄懂华盛顿的战略为何失灵，不妨从西方押在人工智能上的头号赌注——英伟达Blackwell平台及其机架级系统——的物料清单看起。财经评论向来紧盯台积电的先进封装和高带宽内存堆叠。然而，一台AI服务器机架缺了任何零件都出不了厂，而卡住它脖子的硬约束之一，竟是一个单价不到一美分的无源元件：高容值、高耐压的多层陶瓷电容器（MLCC）。单单一台Blackwell服务器机架就需要数十万颗；每一颗内部叠压着上千层介质，单层精度控制在半微米以内，用来抚平剧烈的瞬态功率波动。 要在极端的热应力和电应力下不致性能劣化，这些陶瓷介质层必须掺入超高纯重",
+    "id": "news--1797955881000",
+    "title": " 假如我是姜秋鸿 ",
+    "link": "https://www.huxiu.com/article/4915961.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：梁云风 有个事不吐不快。 据媒体报道，12月2日，在山东烟台科技学院，女教师姜秋鸿正在课上组织随堂测验，发现一名男生戴着耳机打游戏，多次提醒后，学生照打不误，姜老师最后上前要没收手机。 随后男生站起身，抖动着挑衅，对着旁边的同学调侃老师，话很难听：“呦，她老公……，呦呦呦，她还急了，你在犬吠什么？” 老师没忍住，扇了男生耳光，男生下一秒扇回，并掐着老师往后推。12月8日，烟台科技学院发布通报称已将姜秋鸿做解聘处理，学生则给予留校察看处分。 这个事把我的三观震碎了。一个试图教育学生的老师，被骂、被打、被开除，还要被挂到网上接受审判。她是犯了什么天条吗？ 我的第一反应，是赶紧把这条新闻发给我当老师的家人和朋友。因为他们大多都兢兢业业扎根三尺讲台十数年。 我叮嘱他们：责任心这个东西，只需要给值得的人，可千万别人到中年，因为这该死的责任心失业。 一场不对等的审判 这是一场不对等的审判。 老师的全名“姜秋鸿”被学校挂在通报标题上，被媒体一遍遍转发，被网友一遍遍点名，甚至有很多不明真相的人打电话、发私信骚扰；而那个学生，通报里只有一个“2026级信息工程学院学生”。 他是成年人，二十岁上下，在课堂上骂人、动手，却连名字都不必出现。烟台科技学院把成年的学生当孩子，把年过半百的老师当祭品。 更耐人寻味的是学校的操作节奏。12月8日先出一纸“解除合同”的说明",
     "publishedAt": "2026-12-22",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-aidc-hvdc-tob-1797911880000",
-    "title": "AIDC迎来供电革命，HVDC能成为解么？丨ToB产业观察",
-    "link": "https://www.tmtpost.com/8248997.html",
-    "summary": "对设备厂商而言，接下来几年，差距会落在交付能力上：谁能在真实负荷下缩短供电、制冷和投产的时间，谁就更有竞争力。",
+    "id": "news--1797936456000",
+    "title": "硬折扣赛道，开启巷战？",
+    "link": "https://www.tmtpost.com/8249337.html",
+    "summary": "硬折扣超市，加速开店",
     "publishedAt": "2026-12-22",
     "source": "钛媒体",
     "tags": [
@@ -239,11 +317,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-download-changing-hollywood-s-longevity-narrative-1797599400000",
-    "title": "The Download: Changing Hollywood’s longevity narrative",
-    "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;",
-    "publishedAt": "2026-12-18",
+    "id": "news-the-download-ai-8217-s-hidden-methane-problem-and-our-hunt-f-1797858600000",
+    "title": "The Download: AI&#8217;s hidden methane problem and our hunt for young innovators",
+    "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&#8230;",
+    "publishedAt": "2026-12-21",
     "source": "MIT Technology Review",
     "tags": [
       "ai",
@@ -251,11 +329,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-is-loosening-restrictions-on-its-models-for-cybersecu-1797888940000",
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "publishedAt": "2026-12-21",
+    "id": "news-are-we-in-the-middle-of-the-next-crypto-war-1797951600000",
+    "title": "Are we in the middle of the next crypto war?",
+    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+    "publishedAt": "2026-12-22",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -278,10 +356,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2026-1797910230000",
-    "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
-    "link": "https://www.qbitai.com/2026/12/518693.html",
-    "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
+    "id": "news-gpt-1797921075000",
+    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+    "link": "https://www.qbitai.com/2026/12/518786.html",
+    "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
     "publishedAt": "2026-12-22",
     "source": "量子位",
     "tags": [
@@ -291,10 +369,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-flash-1797919518000",
-    "title": " OpenAI都发最强模型了，月之暗面为何还在推首个Flash？ ",
-    "link": "https://www.huxiu.com/article/4915727.html?f=rss",
-    "summary": "本文来自微信公众号： 第四波 ，编辑：张猛邱慧，作者：王晨 12月22日，月之暗面发布首款Flash模型Kimi K3.2 Flash，面向文档处理、信息抽取等日常高频任务。新模型支持100万Token上下文，可直接接收图片和视频。 其中国API价格，K3.2 Flash每百万Token的常规输入、输出和缓存命中输入分别收费2元、8元和0.04元，三项均与DeepSeek V4.1 Flash的高峰时段价格相同。其中，输出单价约为Kimi旗舰模型K3.1 Pro的12%。 此前，Kimi的几次重要更新都围绕旗舰模型展开。K2发布时，总参数达到1万亿，跻身当时规模最大的主流开源大模型之列。到了K3，月之暗面将总参数推到2.8万亿。随后发布的K3.1 Pro沿用了这一规模。直到这次发布，Kimi才有了自己的Flash版本。 Kimi称，这是公司第一次尝试做Flash模型，努力在速度、成本和性能三者之间达到更好的平衡。 同日，OpenAI推出Voyager计划，并面向少数受邀企业开放新模型GPT-Ada的预览。OpenAI还用GPT-Ada优化了Kimi K3.1 Pro的推理代码。据OpenAI测算，在特定生成速度下，优化后处理同等流量所需的硬件投入最低可从1亿美元降至2800万美元。 OpenAI的实验展示了旗舰模型在部署上还有多少降本空间。月之暗面就是将另一种选择交给了用户。输出单",
+    "id": "news--1797955731000",
+    "title": " 聊聊最近突然爆火的“大睡理论” ",
+    "link": "https://www.huxiu.com/article/4915960.html?f=rss",
+    "summary": "本文来自微信公众号： 缸中之脑cybernetics ，作者：Preston 不知道你有没有像我一样，最近有一种，越来越强烈的疲惫感。 打开任何一个平台，满屏都是各种令人心跳加速的消息。今天又发布了哪个颠覆行业的模型，明天又冒出来能十倍提效的新工具。 动不动就震惊瘫坐，动不动就重构一切。 你一边点着收藏，一边心里发慌。别人都在拼命学、拼命赶，我是不是已经落后了？ 很多人陷入一种停不下来的紧绷。白天上班已经够累了，晚上回到家，还要强打精神，折腾新工具，追前沿资讯，不知不觉就熬到了凌晨两点。 但没过几天，发现自己刚花心思学会的技能，随着软件一次更新，居然已经用不上了。 就在这种集体焦虑，快要绷不住的时候，一个听起来有点荒诞、又有点好笑的词，突然火了起来。 它叫做“大睡理论”。 如果你还没听过，用一句话，就能概括它的核心主张：“AI负责卷，人负责睡。把更好的身体，留给更强的模型。” 其实这个理论，在国内社交平台已经火过一阵了。最近竟然火到了硅谷，还引来了不少大佬的公开支持。 比如Claude Code之父Boris Cherny，分享了他在硅谷观察到的现象。现在很多工程师，遇到一个做起来很费劲的新功能，不急着通宵硬啃了，而是默契地，把任务往后推迟一两个月。 因为大家发现，今天掉光头发写出来的代码，可能过两个月，新模型一升级，AI几分钟就能做得更好。他把这种现象，叫做“技术通缩”（Tech",
     "publishedAt": "2026-12-22",
     "source": "虎嗅",
     "tags": [
@@ -305,88 +383,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1797910392000",
-    "title": "AI短剧横扫海外，为什么还是不赚钱？",
-    "link": "https://www.tmtpost.com/8248926.html",
-    "summary": "分钟1000元的短剧，护城河还在模型之外",
-    "publishedAt": "2026-12-22",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-why-people-aren-t-always-on-board-with-longevity-research-1797588000000",
-    "title": "Why people aren’t always on board with longevity research",
-    "link": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll&#8230;",
-    "publishedAt": "2026-12-18",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-slate-auto-starts-production-of-its-low-cost-analog-ev-picku-1797888669000",
-    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-    "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-    "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-    "publishedAt": "2026-12-21",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-week-in-review-religious-accommodation-request-tied-to-gende-1797623880000",
-    "title": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
-    "link": "https://www.hrdive.com/news/religious-accommodation-tied-to-gender-expression-prompts-e/886313/",
-    "summary": "We&rsquo;re rounding up last week&rsquo;s stories, including a new rule regarding foreign worker wage tiers.",
-    "publishedAt": "2026-12-18",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce"
-    ]
-  },
-  {
-    "id": "news-38-1797909917000",
-    "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
-    "link": "https://www.qbitai.com/2026/12/518687.html",
-    "summary": "12月19日，“迈向2027：科技品牌之夜”活动在北京举行。",
-    "publishedAt": "2026-12-22",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1797919498000",
-    "title": " 雁默：明年若打“芯片战”，我方的成熟制程芯片“能打”吗？ ",
-    "link": "https://www.huxiu.com/article/4915730.html?f=rss",
-    "summary": "本文来自微信公众号： 底线思维 ，作者：雁默 《MATCH法案》（Multilateral Alignment of Technology Controls on Hardware Act，多边技术管制对齐法案）是美方针对中方的新一轮芯片战，涉及半导体制造设备（SME）出口管制升级，内含数项新规，并要求盟友对齐美国对中国的技术管制。 新规中最蛮横的一条是，连已售设备的维修保养也纳管，中方的制造设备（如光刻机）维修需求、零件供应、软件更新等等售后服务都要经过美国许可，实质上形同停止维修，对我方芯片厂影响甚巨。 为此，荷兰忍无可忍，数次公开要求美方撤销该法案，并联手德国、法国及欧盟协调应对。荷兰首相于本届G20峰会，当面向特朗普表达反对立场，美方安抚荷方，即便国会通过法案，也希望与荷方协商“明智处理”，避免过度干扰供应链。 不过，明年1月，胜选的民主党人大举进驻新国会后，特朗普政府与共和党无法主导法案走向，被包裹进2027财年国防授权法的《MATCH法案》有可能会通过，致使中美欧新一轮芯片战开打。 ASML预估2026年中国市场仍占其总营收约20%；若新禁令生效，摩根大通估计ASML到2028年的营收恐减少约10%。 这并不代表荷兰此前受美方唆使，“明抢”中国的姿态有所转向，只能说，《MATCH法案》已压缩荷商的获利空间，且有可能从此与中国市场绝缘，并遭到中方报复，按实力，荷兰虽乐意小",
-    "publishedAt": "2026-12-22",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-1-49-1-6-1797910083000",
-    "title": "三友联众可转债再扩产：前次项目未达预期，分红1.49亿再募1.6亿补流",
-    "link": "https://www.tmtpost.com/8248671.html",
-    "summary": "新增产能如何消化待解",
+    "id": "news-ai-1797936032000",
+    "title": "AI写歌五分钟一首，音乐工业链条里谁的岗位被偷了？",
+    "link": "https://www.tmtpost.com/8249319.html",
+    "summary": "AI消灭手艺人？",
     "publishedAt": "2026-12-22",
     "source": "钛媒体",
     "tags": [
@@ -400,345 +400,392 @@ export const generatedNews: NewsItem[] = [
 
 export const generatedPapers: ArxivPaper[] = [
   {
-    "id": "arxiv-2612.33699v1",
-    "title": "Insuring Agentic AI: Delegated Authority, Commercial Liability and Residual Financial Risk",
+    "id": "arxiv-2612.35528v1",
+    "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
     "authors": [
-      "Mohammad Saleh Torkestani",
-      "Taha Mansouri"
+      "Alexander Pondaven",
+      "Jenny Seidenschwarz",
+      "Sirish Srinivasan",
+      "Philip Torr",
+      "Jeffrey Hawke",
+      "Fabio Pizzati",
+      "Jesse Allardice"
     ],
-    "summary": "A manufacturer whose purchasing agent exceeds its authority may have to pay the supplier in full. Even if the parties agree that the software malfunctioned, what loss has the manufacturer suffered, and which part has it insured. This article argues that the appropriate unit of analysis is each head of loss arising from a delegated act. Drawing on English commercial law, selected European and North American comparisons and public insurance documents, it traces the consequences of an automated decision from the counterparty's entitlement through to the allocation of any recovery. Two otherwise identical orders illustrate the stakes. Under one trading agreement an internal approval failure leaves the buyer bound, while under another the supplier must await a second signature. Under a hypothet",
-    "link": "http://arxiv.org/abs/2612.33699v1",
-    "publishedAt": "2026-12-20",
+    "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and upda",
+    "link": "http://arxiv.org/abs/2612.35528v1",
+    "publishedAt": "2026-12-21",
     "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35527v1",
+    "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+    "authors": [
+      "Bin Xiao",
+      "Yuanhao Guo",
+      "Li Yuan",
+      "Yonghong Tian",
+      "Weihao Yu"
+    ],
+    "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation col",
+    "link": "http://arxiv.org/abs/2612.35527v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35519v1",
+    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+    "authors": [
+      "Jingbo Zhou",
+      "Huan Ma",
+      "Xinjiang Lu",
+      "Yihao Lv",
+      "Zhenghai Chen",
+      "Peixu Wang",
+      "Hua Wu",
+      "Haifeng Wang"
+    ],
+    "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to",
+    "link": "http://arxiv.org/abs/2612.35519v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.LG",
       "cs.AI"
     ]
   },
   {
-    "id": "arxiv-2612.33697v1",
-    "title": "The Direction of Feedback Can Determine Online Learnability",
+    "id": "arxiv-2612.35509v1",
+    "title": "Signals and Limits of Black-Box Text Watermark Detection",
     "authors": [
-      "Shaoang Li",
-      "Jian Li"
+      "Haonan Huang"
     ],
-    "summary": "We study prediction with expert advice under temporal feedback graphs, in which each decision may use the gains of a prescribed set of other rounds. We show that reversing every observation, while preserving the same pairs of linked rounds, can change whether no-regret learning is possible. We construct acyclic graphs on $n$ rounds with two experts for which one direction forces regret at least $n/24$, while the reverse admits $o(n)$ regret. This separation exposes a limitation of the order-based approach of Gatmiry and Schneider (2024). Their upper bound can exceed the minimax regret by an unbounded factor, and their algorithm can incur linear regret on learnable acyclic graphs. We further show that on triangle-free graphs of maximum degree at most $Δ$, the largest ratio between the regre",
-    "link": "http://arxiv.org/abs/2612.33697v1",
-    "publishedAt": "2026-12-20",
+    "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors need reliable tests based on model responses alone. One established black-box test, SRI, asks a model to choose a fruit in sentences such as \"I ate 1111 ___.\" A watermark that biases the next token using recent context can make the same digits favor the same fruit across verbs. SRI measures this agreement relative to variation across verbs. We show that the resulting threshold can conceal a watermark even with unlimited repetitions. On Qwen3-4B, SynthID changed fruit probabilities but fell below the threshold for 12 of 20 key mixtures. On Gemma 2-2B, intrinsic prefix preferences produced three",
+    "link": "http://arxiv.org/abs/2612.35509v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.CL",
+      "cs.CR"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35501v1",
+    "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+    "authors": [
+      "Homaira Huda Shomee",
+      "Dong Cao",
+      "Sourav Medya"
+    ],
+    "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a pretrained transformer as a directed weighted graph. In this graph, nodes represent selected attention heads and feed-forward neurons, while edges represent their forward interactions. We begin by testing whether these computation graphs contain sufficient information to distinguish behavioral class",
+    "link": "http://arxiv.org/abs/2612.35501v1",
+    "publishedAt": "2026-12-21",
     "categories": [
       "cs.LG"
     ]
   },
   {
-    "id": "arxiv-2612.33695v1",
-    "title": "Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs",
+    "id": "arxiv-2612.35488v1",
+    "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
     "authors": [
-      "Hugo Malard",
-      "Michel Olvera",
-      "Prem Seetharaman",
-      "Slim Essid",
-      "Gaël Richard",
-      "Juan Pablo Bello",
-      "Stéphane Lathuilière"
+      "Ming Chen",
+      "Chengrui Gao",
+      "Rong-Xi Tan",
+      "Peng Xie",
+      "Ruo-Tong Chen",
+      "Xi Lin",
+      "Haoyuan Xu",
+      "Haopu Shang",
+      "Siyuan Xu",
+      "Mingxuan Yuan",
+      "Ke Xue",
+      "Chao Qian"
     ],
-    "summary": "Encoder-free omnimodal models use a shared model for audio-visual representation learning and language processing. This end-to-end design adapts perceptual features to downstream tasks without coordinating separate modality networks. However, long sequences of raw audio and visual tokens make inference costly. Pruning could reduce this cost, but existing methods expect pre-encoded features and a clear encoder boundary; encoder-free models provide neither. We find that effective pruning must jointly consider modality ordering, which controls causal information flow, and depth-dependent token allocation, which follows changing token roles. These findings yield a training-free strategy that improves the accuracy-compute trade-off, retaining near-dense accuracy at roughly half the compute cost",
-    "link": "http://arxiv.org/abs/2612.33695v1",
-    "publishedAt": "2026-12-20",
+    "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely by PPA and verification feedback, GPT-6.3-Astra develops separate C++ tools for seven RISC-V designs at 45 nm and 7 nm, outperforming both baselines on all five PPA metrics with zero DRC and DRV violations. Our tools meet setup timing in 12 of 14 cases, compared with 10 for the commercial flow. (2)",
+    "link": "http://arxiv.org/abs/2612.35488v1",
+    "publishedAt": "2026-12-21",
     "categories": [
       "cs.LG",
-      "eess.AS",
-      "eess.IV"
+      "cs.AI",
+      "cs.CE",
+      "cs.SE"
     ]
   },
   {
-    "id": "arxiv-2612.33678v1",
-    "title": "Operator-Norm Robust LASSO: A Precise Analysis and an AMP-style Algorithm",
+    "id": "arxiv-2612.35479v1",
+    "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
     "authors": [
-      "Vikrant Malik",
-      "Babak Hassibi"
+      "Shenxi Wu",
+      "Zihe Ji",
+      "Xuansheng Wu",
+      "Guanting Dong",
+      "Yaojie Lu",
+      "Tao Gui",
+      "Dahua Lin",
+      "Qi Zhang",
+      "Yugang Jiang",
+      "Bowen Zhou",
+      "Zhecan Wang"
     ],
-    "summary": "In sparse signal recovery, uncertainty in the sensing matrix can significantly affect the estimator, even when the measurement noise is small. An approach to alleviate this issue is robust regression, which minimizes the worst-case residual over bounded perturbations of the data matrix. In this work, we use the Convex Gaussian Min-max Theorem (CGMT) to study an operator-norm robust LASSO for sparse linear regression with adversarial uncertainty in the measurement operator. The analysis yields a precise characterization of the asymptotic error of such robust estimators. Furthermore, the CGMT stationarity equations reveal a finite-dimensional fixed point for the robust estimator. While standard first-order methods can solve the robust objective, this fixed point naturally yields a nonseparab",
-    "link": "http://arxiv.org/abs/2612.33678v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "stat.ML",
-      "cs.LG",
-      "eess.SP"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33675v1",
-    "title": "When a Network Intrusion Detector Calibrates Its Threshold on Its Own Non-Alerts",
-    "authors": [
-      "Lakhdar Kachna",
-      "Noureddine Chaib",
-      "Sahraoui Dhelim"
-    ],
-    "summary": "A network monitor can retain a full reference buffer while its scores grow stale. We study a quantile threshold that admits only non-alerts to a finite first-in, first-out buffer. We prove that the implemented threshold cannot rise on any score path. With independent, identically distributed continuous negative scores in exact arithmetic, we bound its population quantile after each full replacement. Starting from a 2% population false-positive rate (FPR), we derive a sharp lower bound of 3.9029% on the probability of alerting on the next negative after 720 admissions. This bound is attained when updates begin at admission 720. Under the implemented rank schedule with updates beginning at admission 120, we derive a closed-form expression yielding 6.9854%. We compare threshold rules on 34,56",
-    "link": "http://arxiv.org/abs/2612.33675v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.NI",
-      "cs.CR",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33673v1",
-    "title": "IZ-TSP100: An Offline Dataset for Traffic Signal Control with Bus Priority at 100 IntersectionZoo Intersections",
-    "authors": [
-      "Philip-Roman Adam",
-      "Alexander Horn",
-      "Manas Gowda",
-      "Stefanie Schmidtner"
-    ],
-    "summary": "Learning traffic signal control from logged decisions often requires researchers to use the observations and rewards chosen during data collection. We introduce IZ-TSP100, an offline dataset that lets researchers reconstruct observations and rewards from vehicle records and study how bus priority affects other traffic. At 100 IntersectionZoo intersections with two to six signal phases, we evaluated 15 reinforcement learning policy configurations and 14 classical controller configurations on the same 20 demand realizations per intersection. The 58,000 two-hour episodes contain 104.4 million decisions with feasible-action masks, 6.26 billion vehicle observations within 250 m of the stop line on incoming lanes, and 194 million crossing records. We also audited the IntersectionZoo demand gener",
-    "link": "http://arxiv.org/abs/2612.33673v1",
-    "publishedAt": "2026-12-20",
+    "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a framework for recursive self-improvement (RSI) in which one model plays three nested roles -- it solves a task, improves the solver, and improves the improver. $R^3$ turns weight-space programming on itself, making the ability to improve models an explicit target of evolution. The editor that best repairs the solver rewrites its own weights to produce the next generation. We instantiate all three roles with Qwen3.8-27B. Over three generations, mean repair scores on MATH-Hard and BBH rise by 56.8% on ",
+    "link": "http://arxiv.org/abs/2612.35479v1",
+    "publishedAt": "2026-12-21",
     "categories": [
       "cs.AI"
     ]
   },
   {
-    "id": "arxiv-2612.33665v1",
-    "title": "Embodied Hygiene Inspection: Zero-Shot Mobile Swabbing in Poultry Processing Facilities with Vision-Language Foundation Models",
+    "id": "arxiv-2612.35477v1",
+    "title": "SyncStream: Implicit Two-View Video Streaming",
     "authors": [
-      "Chaitanya Pallerla",
-      "Shiva Paudel",
-      "Dongyi Wang"
+      "Edward Bartrum",
+      "Wonbong Jang",
+      "Iasonas Kokkinos",
+      "Jong Chul Ye"
     ],
-    "summary": "Environmental swabbing verifies sanitation in poultry processing plants, yet technicians still choose swab sites and collect samples by hand. We present a mobile swabbing robot that maps a pilot-scale poultry processing plant, uses a vision-language model (VLM) to label its surfaces and rate their hygiene risk without task-specific training, and swabs reachable high-risk sites. Because wet stainless steel corrupts depth and equipment moves between visits, map-derived targets can miss by centimeters or meters, so at every stop the VLM corrects the target in the live camera image. In a two-day field test, the day-1 map was reused unchanged at new day-2 spots to test robustness to scene changes. On day 1, map-derived targets lay 83-177 mm (mean 125 mm) from the intended surfaces, and after VL",
-    "link": "http://arxiv.org/abs/2612.33665v1",
-    "publishedAt": "2026-12-20",
+    "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat separately. It reconstructs no scene geometry at inference: a 3D network is used only in training, to reward the relative pose of the generated views. Training combines DMD distillation from a bidirectional two-view teacher with GRPO on the relative pose reward. With fixed cameras, the student has lower pose error than its teacher and produces an 81-frame two-view video 24x faster, and the reward, although defined on the first frame only, improves pose acc",
+    "link": "http://arxiv.org/abs/2612.35477v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35476v1",
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "authors": [
+      "Baiyang Dai",
+      "Yuanda Xu"
+    ],
+    "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9$ pp HarmBench across three seeds) where static localization baselines stall ($\\le +2.1$ pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage ze",
+    "link": "http://arxiv.org/abs/2612.35476v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35475v1",
+    "title": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python",
+    "authors": [
+      "Pablo Torrijos",
+      "Óscar Alcarria",
+      "José A. Gámez",
+      "José M. Puerta"
+    ],
+    "summary": "scikit-bayes provides a range of semi-naive Bayesian network classifiers in Python that conform to the scikit-learn API. They rely on reducing the estimation of all conditionals given attribute parents to Naive Bayes on suitably relabelled data, so that continuous attributes can keep Gaussian conditionals whatever the order. On this basis, scikit-bayes implements the Averaged n-Dependence Estimators (AnDE) of all orders, the Averaged n-Join Estimators (AnJE) that replace their arithmetic mean with a geometric one, the Tree-Augmented Naive Bayes (TAN) and the k-Dependence Bayesian classifier (KDB), each with hybrid versions whose discriminative weights are estimated at up to four levels of specificity. Also included are a Naive Bayes for attributes of mixed types and the discretisation algo",
+    "link": "http://arxiv.org/abs/2612.35475v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.LG",
+      "cs.MS"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35473v1",
+    "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+    "authors": [
+      "Yanru Jiang",
+      "Jay Patel"
+    ],
+    "summary": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitive to role construction. Nevertheless, agents' private scratchpads reveal measurable negative sentiments towards other agents. Our results highlight role framing and model choice as consequential desig",
+    "link": "http://arxiv.org/abs/2612.35473v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.MA",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35469v1",
+    "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
+    "authors": [
+      "Nebiyou Yismaw",
+      "M. Salman Asif"
+    ],
+    "summary": "Spatially-varying imaging operators arise naturally in many computational imaging systems, including miniaturized microscopes, metalenses, and atmospheric turbulence, where the point spread function (PSF) varies across the field of view. Accurately modeling such operators is critical for high-quality image reconstruction, yet the full operator is prohibitively expensive to store and apply explicitly. Existing approaches approximate operators using a large number of masked convolutions or (nonlinear) deep networks. We propose learning a compressed hierarchical matrix (H-matrix) representation of the spatially-varying operator directly from paired measurement and ground-truth image data, without requiring explicit per-pixel PSF measurement or analytical operator knowledge. The H-matrix parti",
+    "link": "http://arxiv.org/abs/2612.35469v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "eess.IV",
+      "cs.CV",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35464v1",
+    "title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
+    "authors": [
+      "Oriol Balló-Gimbernat",
+      "Marcelo Sánchez",
+      "Fernando Vilariño"
+    ],
+    "summary": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically with the maximum mean discrepancy (MMD), even when sampling from them is conjectured to be hard. Each training step estimates the loss from two Monte Carlo averages, drawing reference samples for circuit expectations and observables for the kernel, while floating-point precision governs rounding error. In practice, however, counts are chosen heuristically and arithmetic is kept at full precision. Here we derive data-driven sampling counts and relate the required numerical precision to the loss attainable with finite data. Drawing as many reference samples as training points matches the worst-case standard error of the targets, while the effective dimensionality of the data under the kernel sets how many observa",
+    "link": "http://arxiv.org/abs/2612.35464v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "quant-ph",
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35462v1",
+    "title": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models",
+    "authors": [
+      "Roy Abel",
+      "Shimon Ullman"
+    ],
+    "summary": "When the answer may use only $T$ visual tokens, a label-free gradient on a finer view that the answer never sees places those tokens better than uniform resize and better than relative attention. The model answers from two images: a low-resolution view of the whole image ($T/2$ tokens) and one square crop ($T/2$). The 1024-token view used to build the map is discarded. Choice log-odds $|e \\cdot \\partial J/\\partial e|$ and next-token entropy $\\|\\partial H/\\partial e\\|$ tie. On held-out V* ($n=95$) with Qwen2.5-VL-7B, choice log-odds reaches 76.8% at $T=256$, against 44.2% for uniform resize and 63.2% for relative attention on the same discarded view (21 items to 8, $p=0.024$). The entropy gradient reaches 73.7% and does not separate (6/9, $p=0.607$). The same placement gap appears on the si",
+    "link": "http://arxiv.org/abs/2612.35462v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35459v1",
+    "title": "The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation",
+    "authors": [
+      "Max Prior",
+      "Felix Fricke",
+      "Niklas Wais",
+      "Julius Vernie",
+      "Matthias Grabmair"
+    ],
+    "summary": "Legal analysis requires the statute text in force on the relevant date. In Germany, amendment laws specify changes, while Laws on the Internet (LotI) publishes consolidated texts that may update late. We link 1,862 amendment units from 130 Federal Law Gazette (German: Bundesgesetzblatt) documents to changes across 149 dated LotI snapshot pairs of four statutes (June 2019 to July 2025). Among 1,776 units effective on or after publication, LotI still showed old text after the effective date for at least 32.5% (Income Tax Act 52.5%, Criminal Code 26.5%, Commercial Code 9.0%, Civil Code 6.1%). Because automatic consolidation is not yet error-free, we target selective automation: our staged large language model (LLM) pipeline records the failing stage of 350 unapplied units for manual completio",
+    "link": "http://arxiv.org/abs/2612.35459v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35455v1",
+    "title": "Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13",
+    "authors": [
+      "Jinsong Chen",
+      "Yifan Deng",
+      "Xingyu Chen"
+    ],
+    "summary": "A learning goal states what pupils should know and be able to do, on the assumption that the work is the pupil's own. Generative artificial intelligence (AI) weakens this assumption, because a summary, explanation, calculation, or draft can now be supplied for almost any school task. This article argues that a learning goal should therefore state the intellectual work that pupils must undertake themselves, the knowledge and evidence on which that work depends, and the support available to them. Developing the capacity for justified judgment is a central aim across the curriculum, grounded in understanding and exercised in reasoning and in constructing and refining a response. A conceptual curriculum framework for ages 6-13 is proposed, informed by a purposive synthesis of developmental and",
+    "link": "http://arxiv.org/abs/2612.35455v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35454v1",
+    "title": "Martel: A Persistent 3D World Generator",
+    "authors": [
+      "Martel Team",
+      "Zixuan Huang",
+      "Shreya Sharma",
+      "Mandy Xia",
+      "Paul Zhang",
+      "Jerry Chen",
+      "Nikunj Gupta",
+      "Eetu Martola",
+      "Chongjie Ye",
+      "Li Fei-Fei",
+      "Justin Johnson"
+    ],
+    "summary": "In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen views are correctly resolved. We introduce Martel, a generative model that turns a single image into an explicit, persistent 3D world. Starting from Atlas, an autoregressive diffusion model trained to generate posed images, we extend the same generative framework to directly model 3D geometry and appearance. A central challenge in scaling native 3D generation is the scarcity of 3D training data. We address this limitation by bringing both 3D assets and RGB-D captures into a common volumetric representation, granting us access to a larger training set than with explicit 3D assets alone. Martel generates worlds hier",
+    "link": "http://arxiv.org/abs/2612.35454v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35451v1",
+    "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+    "authors": [
+      "Eric Qu",
+      "Tobias Kreiman",
+      "Kelvin Lee",
+      "Atul Thakur",
+      "Yutong Bai",
+      "Aditi S. Krishnapriyan"
+    ],
+    "summary": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale. To study these scaling laws and efficiently leverage modern hardware, we develop $χ_0$, a graph-free model that learns atomic locality from data. With a single set of weights, $χ_0$ achieves state-of-the-art performance on both experimental and computational evaluations covering molecules, catalysts, and materials. We show that $χ_0$ deploys practi",
+    "link": "http://arxiv.org/abs/2612.35451v1",
+    "publishedAt": "2026-12-21",
+    "categories": [
+      "cs.LG",
+      "cond-mat.mtrl-sci",
+      "physics.chem-ph",
+      "physics.comp-ph",
+      "q-bio.BM"
+    ]
+  },
+  {
+    "id": "arxiv-2612.35449v1",
+    "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+    "authors": [
+      "Sharpa",
+      ":",
+      "Shuai Chen",
+      "Yiming Chen",
+      "Yiyang Chen",
+      "Zhongxi Chen",
+      "Zhijie Deng",
+      "Xiaoyang Du",
+      "Haotian He",
+      "Xiao Huang",
+      "Jiachun Jin",
+      "Jiacheng Li",
+      "Yaping Li",
+      "Zhanhui Lin",
+      "Xiangcheng Liu",
+      "Zhihong Liu",
+      "Haonan Wang",
+      "Yiqing Wang",
+      "Xiaoqian Wu",
+      "Ziheng Xi",
+      "Xiao Xia",
+      "Wei Xiao",
+      "Congsheng Xu",
+      "Yi Yang",
+      "Mingzhe Ye",
+      "Wenchao Yue",
+      "Qi Zhang",
+      "Zhisheng Zheng",
+      "Jianbo Zhou",
+      "Zetong Zhou"
+    ],
+    "summary": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA around three core capabilities: (i) multi-granularity instruction following with diverse linguistic and visual prompts, (ii) heterogeneous data integration, from egocentric videos to teleoperated tact",
+    "link": "http://arxiv.org/abs/2612.35449v1",
+    "publishedAt": "2026-12-21",
     "categories": [
       "cs.RO",
       "cs.AI"
     ]
   },
   {
-    "id": "arxiv-2612.33664v1",
-    "title": "The Quadratic Price of Coverage in Forward KL Contextual Bandits",
+    "id": "arxiv-2612.35444v1",
+    "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
     "authors": [
-      "Melihcan Erol",
-      "Chenghao Guo"
+      "Bo Yan",
+      "Qi Zhang",
+      "Ziwen Kan",
+      "Zhen Tan",
+      "Tianlong Chen",
+      "Song Wang"
     ],
-    "summary": "In their recent work, Zhao et al. established fast rates for offline contextual bandits with forward KL regularization, but left open whether the quadratic dependence on single-policy coverage in their tabular upper bound is unavoidable. We answer this question affirmatively and identify the geometry behind this cost. For $S$ contexts, $A\\ge3$ actions, inverse regularization strength $η$, and coverage budget $C$, we show that the minimax expected regularized suboptimality is $Θ(ηSAC^2/n)$ when $η,C\\ge4$ and $n\\geη^2S\\lfloor(A-1)/2\\rfloor C^3$, with the logging policy and coverage budget known to the learner. The proof rests on a common Bregman viewpoint. Under bounded density ratios, forward KL is strongly convex in a norm weighted by the logging policy; this converts reward estimation err",
-    "link": "http://arxiv.org/abs/2612.33664v1",
-    "publishedAt": "2026-12-20",
+    "summary": "Planning with a learned world model has become a common way for robots to act: the planner imagines the outcomes of many candidate plans and executes the one with the best imagined score, called the leader. However, imagination is imperfect, and near contact a small imagination error can make the leader fail when executed. A slower but more accurate checker, such as a simulator, a digital twin or a larger world model, can expose such failures, yet its cost allows only a few checks per decision. The planner must therefore decide which candidates to check before knowing which of them can improve on the leader. Existing allocation rules check the candidates that the world model ranks highest, re-imagine them, or rerank them using the world model's own outputs. All of these share the world mod",
+    "link": "http://arxiv.org/abs/2612.35444v1",
+    "publishedAt": "2026-12-21",
     "categories": [
-      "cs.LG",
-      "cs.IT"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33658v1",
-    "title": "Deep Graph Coarsening: Learning to Contract Edges",
-    "authors": [
-      "Moritz Marsch",
-      "Andreas Bergmeister",
-      "Stefanie Jegelka"
-    ],
-    "summary": "Graph coarsening reduces the number of nodes in a graph while preserving the structural properties that downstream tasks rely on. Classical coarsening methods are fixed algorithms designed heuristically to preserve a particular property of the graph, such as the low end of the Laplacian spectrum. They do not adapt to the graph domain at hand, and targeting a different property requires designing a new heuristic. We propose to learn the coarsening operator instead, directly from the objective it should optimize. We demonstrate that this is possible. Our general framework lets a graph neural network assign scores to the edges of a graph, and then contract a maximum-weight forest with a given number of edges. To address that the coarsening operation is discrete and non-differentiable, we use ",
-    "link": "http://arxiv.org/abs/2612.33658v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33656v1",
-    "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-    "authors": [
-      "Maria Ivanova",
-      "Vitaly Kadulin",
-      "Dmitrii Babaev"
-    ],
-    "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-super",
-    "link": "http://arxiv.org/abs/2612.33656v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.AI",
-      "cs.SE"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33654v1",
-    "title": "Affine Concept Fields: A Unified Framework for Activation Steering",
-    "authors": [
-      "Luqing Wang",
-      "Xinyue Xu",
-      "Lijie Hu"
-    ],
-    "summary": "Activation steering has been considered a promising way to control language models at inference time, typically by adding a constant vector. However, constant translation can even have the opposite effect, pushing activations away from the target. Representation studies offer one explanation, showing that many concepts lie on nonlinear manifolds such as circles, helices, and cones. This spurs nonlinear steering methods, yet they typically assume a specific geometry or fit local curves, and lack a general model of concept change that would broaden their applicability. We propose a unified theoretical framework based on the composition and linear readability of concepts: concept change follows an affine vector field organized around a pole or polar axis. As a result, observed manifolds emerg",
-    "link": "http://arxiv.org/abs/2612.33654v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.CL"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33653v1",
-    "title": "UConStance: From Utterance-Level to Evidence-Grounded User-Level Conversational Stance Detection",
-    "authors": [
-      "Yifan Xiang",
-      "Bin Liang",
-      "Yuqi Huang",
-      "Ruifeng Xu",
-      "Kam-Fai Wong"
-    ],
-    "summary": "Conversational stance detection aims to interpret attitudes toward specific targets in discussions, yet understanding a user's overall stance requires identifying evidence across turns rather than in an isolated utterance. However, existing studies largely focus on utterance-level stance toward predefined topics or entities, leaving users' overall stances in the conversation and their evidence underexplored. To address this gap, we introduce UConStance, a user-level conversational stance detection benchmark containing 2,250 conversations, 204,803 utterances, 10,328 annotated users, and 19,648 evidence annotations. UConStance uses natural-language claims from social-media discussions as targets, annotates a user's overall stance across the conversation, and grounds a stance in the user's ow",
-    "link": "http://arxiv.org/abs/2612.33653v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.AI",
-      "cs.CL"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33648v1",
-    "title": "Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation",
-    "authors": [
-      "Joel Janek Dabrowski",
-      "Harry Bowman",
-      "Reena Kapoor",
-      "Thevindu Weerasuriya",
-      "Josh Pinskier"
-    ],
-    "summary": "Accurate state estimation of deformable materials remains challenging due to model uncertainty, contact interactions, and limited observational data. We apply a physics-informed neural network for state estimation in fabric-forming processes. Carbon-fibre fabric is modelled as a mesh of damped springs with frictional contact against a rigid tool over continuous-time. The approach is experimentally validated on a hemispherical tool and a fabric with a 15-by-15 grid of tracked markers by 3D vision. Sparse marker observations are assimilated during training, and performance is evaluated on held-out marker locations. In a ten-fold cross validation, the approach reduces prediction errors at unseen locations by 81.6% compared to the physics baseline. Furthermore, we show how accuracy increases w",
-    "link": "http://arxiv.org/abs/2612.33648v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33636v1",
-    "title": "LLM-Guided Factor Evolution via Fertility-Aware Selection and Structured Program Variation",
-    "authors": [
-      "Ruitao Feng",
-      "Qinhong Lin",
-      "Hongwei Mo",
-      "Yukun Chen",
-      "Zhongliang Yang",
-      "Linna Zhou",
-      "Binjie Fei",
-      "Jiaqi Liu",
-      "Yu Li"
-    ],
-    "summary": "Large language models can discover alpha factors by translating financial hypotheses into executable programs and revising them under evaluation feedback. However, two fundamental limitations constrain this evolution: fitness-based parent selection ignores lineage stagnation, concentrating effort on parents whose offspring plateau, and single-implementation proposals force enumeration of alternatives that joint search could resolve. We address them with two components. Fertility-aware lineage selection combines a lineage-trajectory prior with Beta--Bernoulli estimates of offspring improvement and a recoverable reuse discount, allocating evolution to parents whose offspring improve. Joint VariantTree Search lets the language model declare code alternatives that a local optimizer resolves jo",
-    "link": "http://arxiv.org/abs/2612.33636v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.LG",
-      "cs.AI",
-      "cs.SE"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33629v1",
-    "title": "PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues",
-    "authors": [
-      "Shuheng Cao",
-      "Ruiqi Chen",
-      "Renjie Cao",
-      "Weijia Zhang",
-      "Zhenhao Zhang",
-      "Siyu Zhang",
-      "Hanqing Wang",
-      "Edward Wang",
-      "Yunze Xiao"
-    ],
-    "summary": "Multi-LLM extraction often surfaces more biomedical entity candidates than experts can review, making review order consequential. Raw vote counts tie distinct candidates, while strict consensus drops valid minority mentions. We introduce PAVER (Panel-Aware Verification for Entity Review), a lightweight supervised scorer combining panel support with gold-free candidate metadata (mention form, surface availability, and entity type) to predict corpus-convention compatibility. On our five-corpus benchmark of 23,700 aligned candidate rows from eight LLMs across 2,500 documents, PAVER-base beats voting, probabilistic aggregators, and zero-shot LLM verification. At 1,275 reviews, it surfaces 1,207 corpus-compatible rows versus 1,015 for agreement-of-four (74% fewer false positives), with gains pe",
-    "link": "http://arxiv.org/abs/2612.33629v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.CL"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33628v1",
-    "title": "Cut Where Tokens Conflict, Keep What Will Be Read:Learned First-Stage KV Compression for Sparse Attention",
-    "authors": [
-      "Yanxi Xu"
-    ],
-    "summary": "Compressed sparse attention first compresses the key-value cache into fewer entries and then reads only the entries a query needs; the second stage can only retrieve what the first preserved, yet the first stage usually pools tokens at a fixed stride. We study first-stage compression of a frozen model under an exact entry budget, applied causally while the text is read and without knowing the question. Our method places run borders where merging would mix tokens with conflicting keys and values, sharing the budget across layers and heads by marginal gain; keeps half of the budget as exact tokens chosen by a write-time scorer that uses the token's hidden state and the attention it has already received inside the exact window; and merges the rest with a merger retrained for each layout, also",
-    "link": "http://arxiv.org/abs/2612.33628v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.CL"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33623v1",
-    "title": "Designing Pooled Models for Families of Small Regression Tasks",
-    "authors": [
-      "Sarah Grewe",
-      "Jörg Frochte"
-    ],
-    "summary": "For related regression tasks with few experiments each, one can train one single-task model per task or one pooled model that receives a description of the task as input. We argue that the gain of the pooled model is determined by its design. We derive two conditions: the inputs must have the same meaning in every task, and the order that the task encoding carries must be meaningful, as measured descriptors can provide. A counting argument shows that K tasks with d descriptors in general position cannot test even an affine dependence of the response level on the descriptors as long as K <= d+1. Splitting the response into shape and level gives expectations for a target task with full, few and no data. We test them on abrasive waterjet milling experiments with four materials, evaluated per ",
-    "link": "http://arxiv.org/abs/2612.33623v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33620v1",
-    "title": "Videopus: Parallel Multimodal Evidence Seeking for Long-Horizon Video Understanding",
-    "authors": [
-      "Chengyu Fang",
-      "Chunguang Qie",
-      "Zhihan Yin",
-      "Dongdong Yang",
-      "Chunming He",
-      "Xing Zhou",
-      "Xiu Li",
-      "Hengshuang Zhao"
-    ],
-    "summary": "Long-horizon video understanding requires models to locate sparse evidence across extended timelines while preserving the visual detail needed for accurate reasoning. Existing agentic systems often inspect candidate intervals sequentially, repeatedly processing an interaction history. Moreover, local observations are usually summarized in text, making it difficult for the global reasoner to verify fine-grained visual details or connect evidence across intervals. We introduce Videopus, a multi-agent framework in which an Orchestrator coordinates interval-specific Executors. It has two components. Parallel Task Spawn groups inspections derived from the same evidence state into a concurrently executable batch. Multimodal Evidence Aggregation returns structured local findings with a compact se",
-    "link": "http://arxiv.org/abs/2612.33620v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.CV",
-      "cs.AI",
-      "cs.CL"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33618v1",
-    "title": "Beyond Correctness: Measuring Reasoning Diversity in Large Language Models",
-    "authors": [
-      "Itai Mondshine",
-      "Ido Amos",
-      "Liat Ein-Dor",
-      "Guy Uziel",
-      "Ateret Anaby Tavor",
-      "Roy Schwartz"
-    ],
-    "summary": "Reasoning benchmarks are evaluated primarily with correctness-based metrics such as pass@k, which measure whether a model can solve a problem but not whether its solutions use different strategies, e.g., solving a quadratic equation by factoring or by the quadratic formula. We study this overlooked dimension as reasoning diversity: the ability to solve the same problem in multiple valid ways. Automatic metrics mostly capture surface variation, while human and LLM judgments require a new inference per solution and yield no shared strategy representation. We instead learn a strategy-organized embedding space. We introduce the Mathematical Reasoning Strategies corpus (MaRS), 7,626 solutions labeled under a shared taxonomy of 71 strategies, and use it to train an encoder that represents soluti",
-    "link": "http://arxiv.org/abs/2612.33618v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.CL",
-      "cs.AI",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.33609v1",
-    "title": "DP-Diffuse: Differentially Private Inference for Masked Diffusion Language Models",
-    "authors": [
-      "Rushil Thareja",
-      "Yulian Wu",
-      "Praneeth Vepakomma",
-      "Nils Lukas"
-    ],
-    "summary": "Sensitive text is increasingly processed by external models and services. The common safeguard, removing Personally Identifiable Information (PII), leaves surrounding tokens that can still reveal what was removed, and removing more of them destroys utility. Paraphrasing with a local language model preserves utility but gives no control over how much private information reaches the output. Differentially private inference (DPI) provides this control: the sensitivity of the paraphrase to the private input is bounded by a budget ε that the data owner sets. Its cost is compute and latency, since a model must generate every document and autoregressive models emit one token per forward pass. Masked diffusion language models such as LLaDA and Dream commit multiple tokens per pass, but DPI has not",
-    "link": "http://arxiv.org/abs/2612.33609v1",
-    "publishedAt": "2026-12-20",
-    "categories": [
-      "cs.CR",
-      "cs.AI",
-      "cs.CL",
-      "cs.LG"
+      "cs.AI"
     ]
   }
 ];
@@ -1013,27 +1060,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
     "postedAt": "2026-12-17",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1139100",
-    "title": "AI Business Architect -Global Performance Solutions",
-    "company": "Guidewire",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Summary We are looking for an AI Business Architect who builds agents and workflows that replace manual work in the business functions they support",
-      "You will partner with business, IT and Engineering leaders to define the business outcomes a function needs, redesign how the work gets done with AI, a"
-    ],
-    "skills": [
-      "LLM",
-      "RAG",
-      "Agent"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100",
-    "postedAt": "2026-12-17",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-22T06:30:06.657Z';
+export const dataFetchedAt = '2026-12-22T18:42:16.942Z';

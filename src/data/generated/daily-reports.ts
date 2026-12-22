@@ -2,6 +2,140 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-23-auto",
+    "date": "2026-12-23",
+    "session": "auto",
+    "title": "2026-12-23 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-23-auto-1",
+        "emoji": "⚠️",
+        "title": "The Download: The year&#8217;s worst tech and biology&#8217;s AI reckoning",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is&#8230;",
+        "detail": "来源: MIT Technology Review。This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
+      },
+      {
+        "id": "sig-2026-12-23-auto-2",
+        "emoji": "⚠️",
+        "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+        "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+        "detail": "来源: TechCrunch。WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+        "priority": "medium",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+      },
+      {
+        "id": "sig-2026-12-23-auto-3",
+        "emoji": "💡",
+        "title": "Lack of L&D means companies may have to limit the scope of their work",
+        "summary": "Critical expertise is increasingly limited to fewer people, while the hope for short-term gains leads companies to opt out of talent development, a report said.",
+        "detail": "来源: HR Dive。Critical expertise is increasingly limited to fewer people, while the hope for short-term gains leads companies to opt out of talent development, a report said.",
+        "priority": "low",
+        "tags": [
+          "ai",
+          "ai-hr"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/lack-of-ld-means-companies-may-have-to-limit-the-scope-of-their-work/886547/"
+      },
+      {
+        "id": "sig-2026-12-23-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：Atlas: Persistent Spatial Memory for Map-Grounded World Gene...",
+        "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to ",
+        "detail": "作者: Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan。Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and upda",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.35528v1"
+      },
+      {
+        "id": "sig-2026-12-23-auto-5",
+        "emoji": "💼",
+        "title": "CrowdStrike 正在招募 Sr. Director, Technical Program Management - AI Systems (Remote)",
+        "summary": "岗位类型：业务+AI 复合岗。As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations",
+        "detail": "技能要求: LLM, RAG, Agent。As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "CrowdStrike"
+        ],
+        "sourceType": "tech",
+        "sourceName": "CrowdStrike",
+        "link": "https://remoteOK.com/remote-jobs/remote-sr-director-technical-program-management-ai-systems-remote-crowdstrike-1139352"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-23-1",
+        "priority": "medium",
+        "action": "关注「The Download: The year&#8217;s worst tec」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-23-2",
+        "priority": "medium",
+        "action": "关注「Uber and WeRide expand self-driving vehi」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-23-3",
+        "priority": "low",
+        "action": "关注「Lack of L&D means companies may have to 」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-23-4",
+        "priority": "medium",
+        "action": "关注「研究速递：Atlas: Persistent Spatial Memory fo」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-23-5",
+        "priority": "medium",
+        "action": "关注「CrowdStrike 正在招募 Sr. Director, Technical」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "CrowdStrike"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 64,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-23 生成，聚合了 30 条新闻、20 篇论文、14 个岗位。",
+    "fetchWindow": "2026-12-23 00:00 - 2026-12-23 23:59"
+  },
+  {
     "id": "report-2026-12-22-auto",
     "date": "2026-12-22",
     "session": "auto",
