@@ -2,6 +2,139 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-24-auto",
+    "date": "2026-12-24",
+    "session": "auto",
+    "title": "2026-12-24 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-24-auto-1",
+        "emoji": "💡",
+        "title": "The problem with crop-based jet fuel",
+        "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;",
+        "detail": "来源: MIT Technology Review。Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+      },
+      {
+        "id": "sig-2026-12-24-auto-2",
+        "emoji": "⚠️",
+        "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+        "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "detail": "来源: TechCrunch。\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      },
+      {
+        "id": "sig-2026-12-24-auto-3",
+        "emoji": "💡",
+        "title": "7 state and local updates to know from 2026",
+        "summary": "Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
+        "detail": "来源: HR Dive。Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/"
+      },
+      {
+        "id": "sig-2026-12-24-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：Nested-MoE: Learning a Model Family Across Memory Budgets fr...",
+        "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie",
+        "detail": "作者: Chongjun Tu, Wei Cheng, Peng Ye。Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.37744v1"
+      },
+      {
+        "id": "sig-2026-12-24-auto-5",
+        "emoji": "💼",
+        "title": "Thomson Reuters 正在招募 Audit/Accounting AI Solutions Specialist",
+        "summary": "岗位类型：业务+AI 复合岗。Audit/Accounting AI Solutions Specialist Job Description: We are building the next generation of AI-powered platforms for tax, audit, and accounting professiona",
+        "detail": "技能要求: AWS。Audit/Accounting AI Solutions Specialist Job Description: We are building the next generation of AI-powered platforms for tax, audit, and accounting professiona",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "Thomson Reuters"
+        ],
+        "sourceType": "tech",
+        "sourceName": "Thomson Reuters",
+        "link": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-24-1",
+        "priority": "low",
+        "action": "关注「The problem with crop-based jet fuel」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-24-2",
+        "priority": "medium",
+        "action": "关注「Sam Altman proposes a new federal agency」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-24-3",
+        "priority": "low",
+        "action": "关注「7 state and local updates to know from 2」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-24-4",
+        "priority": "medium",
+        "action": "关注「研究速递：Nested-MoE: Learning a Model Family」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-24-5",
+        "priority": "medium",
+        "action": "关注「Thomson Reuters 正在招募 Audit/Accounting AI」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "Thomson Reuters"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 64,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-24 生成，聚合了 30 条新闻、20 篇论文、14 个岗位。",
+    "fetchWindow": "2026-12-24 00:00 - 2026-12-24 23:59"
+  },
+  {
     "id": "report-2026-12-23-auto",
     "date": "2026-12-23",
     "session": "auto",
