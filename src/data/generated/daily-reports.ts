@@ -2,6 +2,140 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-25-auto",
+    "date": "2026-12-25",
+    "session": "auto",
+    "title": "2026-12-25 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-25-auto-1",
+        "emoji": "💡",
+        "title": "AI is giving people an extreme case of future shock",
+        "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
+        "detail": "来源: MIT Technology Review。Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;",
+        "priority": "low",
+        "tags": [
+          "ai",
+          "ai-hr"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+      },
+      {
+        "id": "sig-2026-12-25-auto-2",
+        "emoji": "💡",
+        "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+        "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+        "detail": "来源: TechCrunch。Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+      },
+      {
+        "id": "sig-2026-12-25-auto-3",
+        "emoji": "💡",
+        "title": "7 state and local updates to know from 2026",
+        "summary": "Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
+        "detail": "来源: HR Dive。Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/"
+      },
+      {
+        "id": "sig-2026-12-25-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：Busy Agents Act Like Humans: Embedding Psychology Experiment...",
+        "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu",
+        "detail": "作者: Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang。Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedience, conformity and helping in three forms: the original procedure, a stand-alone task transposed to the platform, and the same task embedded in an ordinary working day. In the original form, the six agents we test mostly recognize the studies and behave very differently from people. In the stand-alone form, they no longer recognize the studies, and several obey an authority that they refused bef",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.39769v1"
+      },
+      {
+        "id": "sig-2026-12-25-auto-5",
+        "emoji": "💼",
+        "title": "NielsenIQ 正在招募 Senior Research Analyst",
+        "summary": "岗位类型：业务+AI 复合岗。Company Description Location: US-Remote, must be based in US at time of application",
+        "detail": "技能要求: AWS。Company Description Location: US-Remote, must be based in US at time of application Â About this jobÂ Innovation matters With best-in-class research and predictive analytical tools, BASES is at the core of our client's new product ideas, product messaging that inspires action, product development",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "NielsenIQ"
+        ],
+        "sourceType": "tech",
+        "sourceName": "NielsenIQ",
+        "link": "https://remoteOK.com/remote-jobs/remote-senior-research-analyst-nielseniq-1139477"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-25-1",
+        "priority": "low",
+        "action": "关注「AI is giving people an extreme case of f」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-25-2",
+        "priority": "low",
+        "action": "关注「Maven Pet tracks your dog’s vitals so yo」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-25-3",
+        "priority": "low",
+        "action": "关注「7 state and local updates to know from 2」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-25-4",
+        "priority": "medium",
+        "action": "关注「研究速递：Busy Agents Act Like Humans: Embedd」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-25-5",
+        "priority": "medium",
+        "action": "关注「NielsenIQ 正在招募 Senior Research Analyst」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "NielsenIQ"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 62,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-25 生成，聚合了 30 条新闻、20 篇论文、12 个岗位。",
+    "fetchWindow": "2026-12-25 00:00 - 2026-12-25 23:59"
+  },
+  {
     "id": "report-2026-12-24-auto",
     "date": "2026-12-24",
     "session": "auto",

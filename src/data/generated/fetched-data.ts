@@ -14,11 +14,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-sam-altman-proposes-a-new-federal-agency-says-ai-safety-8216-1798064378000",
-    "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
-    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "publishedAt": "2026-12-23",
+    "id": "news-maven-pet-tracks-your-dog-s-vitals-so-you-can-chew-them-over-1798130282000",
+    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+    "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+    "publishedAt": "2026-12-24",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -53,10 +53,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1500-ai-1798117288000",
-    "title": " 给AI当老师，一道题能挣1500元：他们正在训练可能替代自己的AI ",
-    "link": "https://www.huxiu.com/article/4916732.html?f=rss",
-    "summary": "本文来自微信公众号： 深圳微时光 ，作者：黄小邪，原文标题：《给AI当老师，一道题能挣1500元：他们正在训练可能替代自己的 AI》 今年9月份，处于空窗期的方映真，在深圳的一场内部分享会上听到了一个新鲜的职业——训练AI大模型。这一岗位被称为“标注专家”，花三四个小时完成一条训练任务，标注专家或许能拿到数百元到数千元的报酬。 通俗点讲，标注专家要做的任务，就是给AI大模型当老师。比如基于真实的工作内容，给AI出题，题目要能难住AI。当AI答错了，标注专家要对错误做出详细的点评，给出足够详细的标准答案、解题思路和评分标准，供AI学习。 “说白了，AI大模型现在已经把公共领域的信息和数据‘吃’得差不多了。现在它要‘吃’的，是每个人的私人工作数据，你的工作报表、工作经历、项目经验。”方映真解释标注专家的价值。换句话说，标注专家要把自己的专业能力和经验，投喂给AI，这是一份“蒸馏自己”的工作。 在标注专家这一职业兴起之前，还有一个叫做众包标注的工作，同样是训练AI，众包标注更像一个体力活，比如在图片上框出某个图案，告诉AI“这是一棵树”，随着AI越来越智能，众包标注的时薪愈加低廉，有从业者形容薪酬“相当于摇奶茶”。 而标注专家则是一份薪资颇有诱惑力的工作，不少入行者的月收入达到上万元甚至更高。当然门槛也不低，平台对标注专家的学历、行业、工作经验和项目经验，都有一定的要求。 要完成一项任务",
+    "id": "news--1798150026000",
+    "title": " 人工智能时代的企业家精神与产业创新 ",
+    "link": "https://www.huxiu.com/article/4916776.html?f=rss",
+    "summary": "本文来自微信公众号： 清华管理评论 ，责编：高菁阳，作者：喻登科、张梦琴 在人工智能引发技术范式变革、产业创新模式重构的背景下，企业家精神作为企业家开展创新活动的动力源泉，其内涵与赋能机制呈现新的特征。将人工智能时代企业家精神解构为理解并信仰：“理解”聚焦对生产效率本质、企业利润源泉、人与AI关系的系统性认知，“信仰”涵盖技术信仰、价值信仰与精神信仰的核心价值坚守。基于理解与信仰，企业家精神通过认知赋能和情感赋能实现对产业创新的驱动：“理解”主导产业创新底层逻辑的重构，“信仰”提供产业创新的长期动力支撑。通过重构AI时代企业家精神的理论分析框架，厘清企业家精神与产业创新的内在关联，为培育新时代企业家、弘扬企业家精神和推动产业高质量发展提供理论参考。 新一轮科技革命与产业变革蓬勃兴起，人工智能（AI）作为最具代表性的颠覆性技术和驱动产业变革的核心力量，正在重塑全球经济结构和竞争格局。积极推动AI赋能科技与产业创新成为战略共识。习近平总书记指出，抓住科技创新，就抓住了牵动经济社会发展全局的牛鼻子。然而，宏观认知与战略部署的实现依赖于微观经济主体的共同实践，企业作为连接技术和市场的关键节点，当之无愧成为科技与产业创新的主体。 一个优秀企业的成长，离不开优秀的企业家，而企业家从事创新工作的动机来源于企业家精神。在市场竞争加剧与技术加速迭代的时代，企业家精神是驱动创新、整合资源、承担风险并引",
     "publishedAt": "2026-12-24",
     "source": "虎嗅",
     "tags": [
@@ -67,10 +67,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798116773000",
-    "title": "大秦数能：股权转让存疑，业务重心持续押注欧洲，核心业务曾亏本销售",
-    "link": "https://www.tmtpost.com/8249968.html",
-    "summary": "大秦数能前期持续大额亏损，直至2025年才实现盈利，而作为核心收入来源的户用ESS毛利率波动剧烈，2024年一度陷入负毛利、亏本销售。另外，公司市场结构快速切换，收入重心由国内转向欧洲，2025年欧洲收入占比升至61%。",
+    "id": "news--1798123108000",
+    "title": "国际复材定增获受理：电子布“第二曲线”上马，瓶颈与产能过热待解",
+    "link": "https://www.tmtpost.com/8252561.html",
+    "summary": "供给释放前夜",
     "publishedAt": "2026-12-24",
     "source": "钛媒体",
     "tags": [
@@ -93,11 +93,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-tesla-delivers-its-first-cybercab-to-a-private-customer-1798054021000",
-    "title": "Tesla delivers its first Cybercab to a private customer",
-    "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-    "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
-    "publishedAt": "2026-12-23",
+    "id": "news-why-tech-made-us-feel-insane-this-year-1798128088000",
+    "title": "Why tech made us feel insane this year",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "publishedAt": "2026-12-24",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -133,23 +133,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798116876000",
-    "title": " 丰田和本田，为什么都来找日产？ ",
-    "link": "https://www.huxiu.com/article/4916728.html?f=rss",
-    "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：|黄大路，作者：推动新汽车向前进 日产手里还有300万辆 美国亚利桑那州的玛丽安·谢弗（MaryAnn Schaefer）从2003年起就开日产车。今年换车，她买了一辆2026款丰田RAV4混动版。 买车三天后，她才听说日产也出了新款Rogue混动版。 她去试驾了一次，随后把刚买不久的RAV4置换成了日产Rogue。 “试驾的时候，我都不想下车了。”谢弗说。 11月20日，日产美国官网刊登了谢弗的故事。她是全美第一位2027款Rogue Hybrid车主。车上用的是日产自己开发的混合动力系统。 一个多月后，传出了丰田有意向日产供应混合动力系统的消息。 2026年12月24日，日产汽车股价在东京市场盘中一度上涨14.55%，收盘上涨12.8%。 路透社援引知情人士的话说，丰田向日产提出在发动机和混合动力系统方面开展合作，方案之一是通过丰田参股的企业向日产供货。 丰田表示，目前尚无具体决定，也没有考虑资本合作。日产对市场猜测不予置评。 同一天，日本放送协会（NHK）报道，本田也向日产提出加强合作，包括资本合作。英国《金融时报》则称，本田和日产重启了合并谈判。 2024年12月23日，本田和日产曾签署谅解备忘录，探讨合并事宜。不到两个月，谈判告吹。 这一次，双方尚未证实重启合并谈判。不过，两家公司今年8月已经签下共同开发车载软硬件的合同。 11",
+    "id": "news-2026-1798148790000",
+    "title": " 世界模型不是新词，为什么偏偏2026年火了 ",
+    "link": "https://www.huxiu.com/article/4916775.html?f=rss",
+    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个被\"降级\"的Sora，和一个被\"平反\"的老概念。 2024年，Sora横空出世。两艘海盗船在一杯咖啡里激战，海浪起伏、光影流转，画面逼真到让人以为AI已经\"理解\"了物理世界。OpenAI当时给它的定位是——\"世界模拟器\"。 两年后的2026年6月，李飞飞在一篇长文里，亲手把这个称号摘了。她把Sora这类模型归为\"渲染器\"，一句话判了它的性质：\"它们的输出很美，但你无法信任它们去设计一栋建筑或训练一个机器人。\" 一个词的升降之间，藏着这篇要讲的事。世界模型根本不是新概念——它的思想最早能追到1943年，2018年那篇《World Models》论文就引发过学术热潮。可它偏偏在2026年，成了VC砸几十亿美元、巨头ALL IN、人人挂在嘴边的热词。 为什么是今年？答案不在\"技术突然突破了\"，而在三件各自不相关的事，今年同时成熟了。而看清这一点，才能把世界模型从\"通用智能\"的叙事神坛上请下来，放回它真正该待的位置——一个解决具体问题的工具。 一、先把概念拆了：你以为的\"世界模型\"，其实是三种东西 要理解2026年，得先破一个最大的认知障碍：现在被叫作\"世界模型\"的东西，根本不是同一件事。 这是当下这个赛道最混乱的地方。一个能生成绚丽但物理上不可能的火焰的视频模型、一个能即兴生成可玩游戏的语言模型、一个能精确模拟燃烧过程的物理引擎—",
     "publishedAt": "2026-12-24",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-ai-1798116360000",
-    "title": "英伟达腰斩兔死狐悲——AI产业链的股权、订单与风险传导",
-    "link": "https://www.tmtpost.com/8252449.html",
-    "summary": "对处于该链条上的每一家企业而言，风险管理的重心均在其自身资产负债表：对单一客户的股权、担保与应收账款，能否承受该客户一次再融资失败所带来的冲击。",
+    "id": "news-ai-1798122567000",
+    "title": "三代模型，一条长线：面壁智能要把AI带进生活现场",
+    "link": "https://www.tmtpost.com/8252328.html",
+    "summary": "全球首个原生全双工全模态智能体模型MiniCPM-o 5.5正式亮相。",
     "publishedAt": "2026-12-24",
     "source": "钛媒体",
     "tags": [
@@ -172,17 +173,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-inside-anthropic-ai-agents-run-the-show-and-humans-try-to-ca-1798051870000",
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-    "publishedAt": "2026-12-23",
+    "id": "news-roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit-1798126817000",
+    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+    "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+    "publishedAt": "2026-12-24",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai",
-      "ai-hr"
+      "ai"
     ]
   },
   {
@@ -213,23 +213,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798116254000",
-    "title": " 一桶地沟油，三大赛道争抢，中国生物燃料变天了？ ",
-    "link": "https://www.huxiu.com/article/4916723.html?f=rss",
-    "summary": "本文来自微信公众号： 环球零碳 ，编辑：小澜，作者：环球零碳研究中心 摘要： 中国废弃食用油脂理论年产生量超过1000万吨，CCER方法学落地后，地沟油身价再次暴涨，航空、航运、碳市场，几股力量交汇，SAF、船燃料、生物柴油，三大赛道都开始争抢。 →这是《环球零碳》的第2254篇原创 一桶从餐馆里收集来的废弃食用油，俗称地沟油，现在变得越来越值钱了。 过去的出路，主要被加工成生物柴油，卖往欧洲；后来，随着航空业寻找可持续航空燃料（SAF），它又成为航空燃料产业争抢的原料。 现在，新的变化来了。 生态环境部刚刚发布的两项CCER方法学，直接让利用废弃油脂生产烃基和酯基生物柴油、并在国内作为燃料使用的项目，有机会通过减排量交易进入全国碳市场，并获得额外卖碳收入。 来源：生态环境部 来源：生态环境部 这意味着，同一桶地沟油，除了可以卖燃料，还可卖碳赚钱。 与此同时，对这一原料的争夺也随之而来。出口企业、航空公司、船运企业和能源公司都纷至沓来，开启了一场废弃油脂供应链之间的资源争夺战。 但对企业来说，也面临不同选择。同一桶地沟油，究竟应该拿去生产航空燃料、船舶燃料，还是留在国内生产生物柴油，赚取碳收益？ 01 出口连降的节点，CCER方法学来了 如果结合欧盟最近对中国生物柴油征收10%至35.6%的反倾销税，会发现两项方法学的分量极为特殊。 2025年，生物柴油国内产能约300万吨/年，产",
+    "id": "news-400-steam-1798148347000",
+    "title": " 神秘人做的400万销量Steam爆款，原来是“满级大佬开小号” ",
+    "link": "https://www.huxiu.com/article/4916579.html?f=rss",
+    "summary": "本文来自微信公众号： 游戏研究社 ，作者：藻起 他成功骗过了TGA，却没能瞒过自己的粉丝。 12月18日，停更四年多的油管游戏博主Dani，突然在自己的370万粉主频道更新了一条41分钟的长视频，名字叫《我偷偷做了一款爆火的游戏》。 这款游戏，就是去年9月在Steam上大杀四方的3D类吸血鬼幸存者肉鸽《Megabonk》。 《Megabonk》发售两周就卖了100万份，最高同时在线逼近12万，至今总销量已经突破400万。而在过去一年多里，外界只知道它的开发者叫“Vedinad”，没人想到背后竟藏着这位失踪已久的顶流游戏博主。 为了彻底隐身，Dani不仅没在主频道发过一条宣传，还专门注册了全新账号、全程用变声器配音，甚至在游戏拿到去年TGA最佳独立游戏处女作提名时，他还主动退出评奖。 当时的“Vedinad”给出的退选理由很简单，因为他过去曾以不同工作室的名义制作过游戏，所以《Megabonk》严格来说并不是他的处女作。 至于他为什么要费这么大劲自断流量，原因简单得有点赌气：过去总有网友嘲讽，他的游戏能火全靠百万粉丝捧场。于是他干脆把名字和流量全清零，想看看只靠自己，到底能不能再做出一款爆款。 满级大佬开小号，真的能用纯实力堵住黑子的嘴吗？ 还真行。 1 油管上，Dani算得上是最受欢迎的游戏开发博主之一。 他的视频只有一种内容，那就是把自己从零开始制作一款游戏的过程，拍下来给大家看",
     "publishedAt": "2026-12-24",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "organization"
     ]
   },
   {
-    "id": "news--1798114936000",
-    "title": "从论坛到全球市场，一门“创客”生意的十余年",
-    "link": "https://www.tmtpost.com/8252423.html",
-    "summary": "事实上，数字化建设的成本很大程度上取决于实施与应用方式。SAP ERP云采用基于订阅的定价模式，企业可以根据当前业务需求选择相应功能，并随着业务发展逐步扩展。预配置的标准化卓越实践，也有助于减少成本高昂的定制开发，提高实施成本的可预测性。",
+    "id": "news--1798122293000",
+    "title": "北大国际医生落地：普通人看病的难题，有了一站式答案",
+    "link": "https://www.tmtpost.com/8250297.html",
+    "summary": "专业AI打底、专家接力护航，把“看病难”拆成可落地的服务。",
     "publishedAt": "2026-12-24",
     "source": "钛媒体",
     "tags": [
@@ -252,17 +253,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-palo-alto-networks-to-acquire-terra-security-to-tackle-ai-se-1798049530000",
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "publishedAt": "2026-12-23",
+    "id": "news-popular-to-do-app-things-now-works-with-chatgpt-and-claude-1798124400000",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "publishedAt": "2026-12-24",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai",
-      "organization"
+      "ai"
     ]
   },
   {
@@ -294,10 +294,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798115976000",
-    "title": " 特斯拉是如何做经营分析的？ ",
-    "link": "https://www.huxiu.com/article/4916722.html?f=rss",
-    "summary": "本文来自微信公众号： 领导者管理笔记 ，作者：张三峯 数字本身不是结论，数字之间的落差才是。 2026年第三季度，特斯拉交出一份看着自相矛盾的成绩单：总毛利率19.6%，比去年同期高1.6个百分点；营业利润7.18亿美元，比去年同期少了56%。 毛利好看了，利润更难看。两句话同时成立，而且来自同一份报表。 多数企业做经营分析，卡就卡在这里——把两个数字分别解释一遍，然后收工。真正要做的，是解释这两者之间那段距离由什么构成。 01 THE GAP 毛利的改善，盖不住费用的增量 先比量级，再讲原因；量级不对，原因都是猜。 特斯拉2026年第三季度的报表里，有两个方向相反的数字。总毛利54.9亿美元，比去年同期多4.4亿；总毛利率19.6%，高了1.6个百分点。营业利润7.18亿美元，比去年同期少9亿，降幅56%。 一升一降，同出一份报表。 多数经营分析到这里会分成两段写：一段讲毛利率为什么改善，一段讲利润为什么下滑。两段都单独成立，合起来却不解释任何事。真正该问的是另一句：改善的那4.4亿，为什么没能托住利润？ 答案在费用端。同期运营支出从34.3亿涨到47.8亿，多了13.5亿。毛利改善4.4亿，费用增量13.5亿，前者只能覆盖后者的三分之一。 —两块面积并排，左边窄、右边宽，中间一条等号线，下方压着营业利润的降幅 核心判断 毛利改善的量级，只有费用增量的三分之一。 这就是第一道工序",
+    "id": "news--1798148286000",
+    "title": " 把量子传感器推进病房：心磁、脑磁与“进医保”的生意经 ",
+    "link": "https://www.huxiu.com/article/4916773.html?f=rss",
+    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一枚指甲盖大小的传感器，贴在人胸口，不用通电、不用接触皮肤，就能捕捉心脏跳动产生的极微弱磁场。它已经躺在天坛、华山、安贞等40多家三甲医院的病房里，而且——心磁检查，进了医保。 这是量子测量这条线上，想象力最大、也最\"性感\"的一个战场。当量子计算还在讲\"2029年之后\"、量子通信还在啃\"成本与标准\"时，量子医疗已经把设备开进了病房、把检查项目写进了医保目录。 但这里有个必须先说破的判断：医疗量子的胜利，是\"仪器工程化\"的胜利，不是\"量子优越性\"的胜利。客户买单，买的不是\"量子\"两个字，是\"无创、早期、看得清\"。这篇想把量子医疗这盘生意摊开——它到底解决了什么临床问题、降本曲线是怎么走出来的、以及决定生死的到底是什么。 一、先讲清楚：心磁、脑磁，到底在测什么 要理解这门生意，先得理解它卖的东西跟心电图、脑电图有什么不一样。 传统心电图测的是电信号——心脏的电活动传到体表，被电极捕捉。但电信号有一个先天毛病：它要穿过人体组织（皮肤、脂肪、骨骼），一路衰减、一路畸变。等它传到体表，已经\"失真\"了一部分。 心磁图测的是磁场。电流必然产生磁场，而磁场几乎不受人体组织影响——它穿过组织时几乎不衰减、不畸变。这意味着什么？意味着一些\"电信号还很微弱、体表心电图还看不出异常\"的早期病变，它的磁场信号可能已经出现了特征性改变。这就是磁信号的最大价",
     "publishedAt": "2026-12-24",
     "source": "虎嗅",
     "tags": [
@@ -307,10 +307,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ipo-1798110316000",
-    "title": "北交所最贵新股来了，中际旭创供应商IPO，业绩狂飙现金流却承压",
-    "link": "https://www.tmtpost.com/8251652.html",
-    "summary": "两大光模块巨头参与战配。",
+    "id": "news-china-s-e-commerce-giant-jd-com-s-bailout-for-dreame-1798120175000",
+    "title": "China's E-commerce Giant JD.com's Bailout for Dreame",
+    "link": "https://www.tmtpost.com/8252506.html",
+    "summary": "Dreame is in a major transition phase — receiving a bailout from JD.com, pausing its planned Hong Kong IPO, and shifting focus after cutting jobs, closing its car business and expanding into new product lines and markets.",
     "publishedAt": "2026-12-24",
     "source": "钛媒体",
     "tags": [
@@ -333,11 +333,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-cloudflare-reports-3-000-jump-in-cyberattack-response-calls--1798044209000",
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "publishedAt": "2026-12-23",
+    "id": "news-dutch-court-bans-sale-of-meta-8216-pervert-glasses-8217-citi-1798119926000",
+    "title": "Dutch court bans sale of Meta &#8216;pervert glasses,&#8217; citing public privacy risks",
+    "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+    "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+    "publishedAt": "2026-12-24",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -373,10 +373,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-hbm-sk-1798115912000",
-    "title": " HBM营收冠军，明年可能不是SK海力士了 ",
-    "link": "https://www.huxiu.com/article/4916721.html?f=rss",
-    "summary": "本文来自微信公众号： 财联社 ，作者：牛占林 全球高带宽内存(HBM)市场的竞争格局可能迎来重要变化，新一代产品逐步放量之际，三星电子有望在2027年重新夺回全球HBM营收第一的位置，而此前长期领先的SK海力士，市场份额则可能明显下滑。 TrendForce集邦咨询周四发布的最新预测显示，三星2027年HBM营收份额有望从2026年的34%升至40%，超过SK海力士的32%；美光份额预计从21%升至23%。这意味着，三星可能时隔数年重新登上HBM营收榜首。 需要注意的是，上述数据衡量的是营收份额，而非出货量份额。 TrendForce认为，三星市场份额提升的主要动力来自产品迭代和客户需求增长。 在产品布局方面，三星有望受益于HBM4产品逐步成熟，以及英伟达Rubin Ultra平台和AMD MI500系列于2027年推进量产。此外，谷歌定制AI芯片项目对HBM3E的需求，也将为三星相关产品出货提供支撑。 在此前的HBM竞争中，三星一度落后于SK海力士，尤其是在高端产品认证和客户拓展方面承受压力。如今，随着新一代产品推进，三星正试图凭借存储芯片研发和制造能力重新争取市场份额。 SK海力士仍是HBM市场的重要供应商，预计将继续扩大产能，并受益于英伟达新一代平台以及谷歌等客户的需求增长。 不过，TrendForce指出，客户结构和合同定价可能限制其营收增长。SK海力士与英伟达保持长期合作",
+    "id": "news-1-1-2-1-1-n-1798147263000",
+    "title": " 消费股拥抱科技：1+1>2，还是1+1<N？ ",
+    "link": "https://www.huxiu.com/article/4916771.html?f=rss",
+    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 速览：消费股集体冲进AI，方向没悬念，姿势才是胜负手。差别不在决心，而在三件事：用谁的钱、押在哪一层、能不能把技术灌回主业——它决定了这是1+1&gt;2的协同增值，还是滑向1+1 方向没悬念，姿势定成败 消费股这两年很焦虑：账面不缺钱，主业却难增长，调味品、保健品、白酒流通、户外服饰、果汁、百货、家电几乎全是存量博弈。于是集体把目光投向AI。 同样是“拥抱科技”，一家户外装备公司花五年并购五家芯片公司，把自研芯片塞进1.8公斤的智能外骨骼；一家白酒流通公司的新子公司，却签下相当于账面现金七成以上的“计算机部件”采购合同。一个把技术缝进产品，一个把现金押进说不清的设备——这两种动作，不该被“转型”两个字打包成同一件事。 本文不讨论“该不该拥抱”，只回答“怎么拥抱胜算更高”。因为方向早已没有悬念，姿势比决心更能决定成败。 观察样本：五类打法与资金性质 表1参股·合资·自建·表外（用场景/小钱换技术，或另起炉灶） 打法 代表企业 动作 资金性质 状态 场景方控股合资 千味央厨×灵心巧手 合资做食品具身智能装备 自有（控股66%） 已设合资公司，2027进厂实测 CVC/少数股权 汤臣倍健(300146) 年内投大模型与芯片近5亿 自有；直投部分关联交易 公司称“纯财务性投资” 重资产自建 华致酒行(300755) 采购“计算机部件”",
     "publishedAt": "2026-12-24",
     "source": "虎嗅",
     "tags": [
@@ -387,10 +387,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-7-84-1798108072000",
-    "title": "前次募投未达预期又要押注机器人，瑞松科技拟再募资7.84亿",
-    "link": "https://www.tmtpost.com/8251986.html",
-    "summary": "再募七亿押注机器人",
+    "id": "news-ces-ces-2027-1798120147000",
+    "title": "CES首发之后，中国品牌绕不开的五个问题 ｜ 钛媒体 CES 2027",
+    "link": "https://www.tmtpost.com/8252359.html",
+    "summary": "钛媒体 CES 2027「Talk to the World」系列活动之「中国品牌出海实战日」开放报名。",
     "publishedAt": "2026-12-24",
     "source": "钛媒体",
     "tags": [
@@ -834,6 +834,25 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1139477",
+    "title": "Senior Research Analyst",
+    "company": "NielsenIQ",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Company Description Location: US-Remote, must be based in US at time of application",
+      "Â About this jobÂ Innovation matters",
+      "With best-in-class research and predictive analytical tools, BASES is at the core of our client's new product ideas, product messaging that inspires action, product development"
+    ],
+    "skills": [
+      "AWS"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-research-analyst-nielseniq-1139477",
+    "postedAt": "2026-12-23",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1139454",
     "title": "VP, AI Safety",
     "company": "CrowdStrike",
@@ -850,36 +869,6 @@ export const generatedJobs: JobPosting[] = [
     "location": "US Only",
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
-    "postedAt": "2026-12-23",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1139439",
-    "title": "Senior Data Scientist, Marketing Analytics (copy)",
-    "company": "TTEC Digital",
-    "category": "pure_ai",
-    "responsibilities": [
-      "At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process",
-      "Our vision is the same, a place where employees know they can thrive",
-      "The Senior Data Scientist, Marketing Analytics (Senior Consultant)"
-    ],
-    "skills": [
-      "Python",
-      "PyTorch",
-      "TensorFlow",
-      "LLM",
-      "RAG",
-      "Agent",
-      "AWS",
-      "GCP",
-      "SQL",
-      "LangChain",
-      "MLOps",
-      "NLP"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-marketing-analytics-copy-ttec-digital-1139439",
     "postedAt": "2026-12-23",
     "isNew": true
   },
@@ -1076,47 +1065,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-manager-product-design-ai-buildertrend-1139332",
     "postedAt": "2026-12-20",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1139294",
-    "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
-    "company": "GitLab",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "GitLab is the intelligent orchestration platform for DevSecOps",
-      "GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation",
-      "More than 50 million registered users and more than 50% of the"
-    ],
-    "skills": [
-      "Python",
-      "Agent",
-      "Kubernetes"
-    ],
-    "location": "North America",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
-    "postedAt": "2026-12-20",
-    "isNew": true
-  },
-  {
-    "id": "job-remoteok-1139291",
-    "title": "Senior Retail and CPG Account Manager",
-    "company": "NVIDIA",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years",
-      "It’s a unique legacy of innovation that’s fueled by great technology—and amazing people",
-      "Today, we’re tapping into the unlimited potential of AI to define the next era of computing"
-    ],
-    "skills": [
-      "RAG"
-    ],
-    "location": "UK Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-retail-and-cpg-account-manager-nvidia-1139291",
-    "postedAt": "2026-12-19",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-24T13:10:49.957Z';
+export const dataFetchedAt = '2026-12-24T22:27:35.712Z';
