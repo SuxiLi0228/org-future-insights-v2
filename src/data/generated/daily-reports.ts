@@ -2,6 +2,140 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-26-auto",
+    "date": "2026-12-26",
+    "session": "auto",
+    "title": "2026-12-26 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-26-auto-1",
+        "emoji": "💡",
+        "title": "Tiny trackers are unlocking the lives of insects",
+        "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
+        "detail": "来源: MIT Technology Review。In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+      },
+      {
+        "id": "sig-2026-12-26-auto-2",
+        "emoji": "💡",
+        "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "detail": "来源: TechCrunch。These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "priority": "low",
+        "tags": [
+          "ai",
+          "agent"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+      },
+      {
+        "id": "sig-2026-12-26-auto-3",
+        "emoji": "💡",
+        "title": "7 state and local updates to know from 2026",
+        "summary": "Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
+        "detail": "来源: HR Dive。Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/"
+      },
+      {
+        "id": "sig-2026-12-26-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：WorldShop: Training-Free Scene Editing for Interactive World...",
+        "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con",
+        "detail": "作者: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag。Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchro",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.41455v1"
+      },
+      {
+        "id": "sig-2026-12-26-auto-5",
+        "emoji": "💼",
+        "title": "Solvative 正在招募 AI/ML Engineer",
+        "summary": "岗位类型：纯 AI 岗。The ideal candidate should have s",
+        "detail": "技能要求: LLM, RAG, AWS, GCP, LangChain, MLOps。The ideal candidate should have s",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "Solvative"
+        ],
+        "sourceType": "tech",
+        "sourceName": "Solvative",
+        "link": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-26-1",
+        "priority": "low",
+        "action": "关注「Tiny trackers are unlocking the lives of」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-26-2",
+        "priority": "low",
+        "action": "关注「In defense of OpenAI&#8217;s anti-capita」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-26-3",
+        "priority": "low",
+        "action": "关注「7 state and local updates to know from 2」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-26-4",
+        "priority": "medium",
+        "action": "关注「研究速递：WorldShop: Training-Free Scene Edit」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-26-5",
+        "priority": "medium",
+        "action": "关注「Solvative 正在招募 AI/ML Engineer」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "Solvative"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 60,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-26 生成，聚合了 30 条新闻、20 篇论文、10 个岗位。",
+    "fetchWindow": "2026-12-26 00:00 - 2026-12-26 23:59"
+  },
+  {
     "id": "report-2026-12-25-auto",
     "date": "2026-12-25",
     "session": "auto",
