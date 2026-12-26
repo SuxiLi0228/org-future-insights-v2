@@ -14,11 +14,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-a-look-back-at-the-european-unicorns-of-2026-1798242300000",
-    "title": "A look back at the European unicorns of 2026",
-    "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-    "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-    "publishedAt": "2026-12-25",
+    "id": "news-it-s-a-tough-time-for-influencers-1798318598000",
+    "title": "It’s a tough time for influencers",
+    "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+    "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+    "publishedAt": "2026-12-26",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -53,10 +53,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ilya-ssi-1798286732000",
-    "title": " Ilya第一个产品，终于要来了？SSI连申多国商标 ",
-    "link": "https://www.huxiu.com/article/4917263.html?f=rss",
-    "summary": "本文来自微信公众号： 新智元 ，编辑：大卫Aeneas，作者：ASI启示录 原OpenAI首席科学家Ilya Sutskever终于要亮出底牌了？ 他创立了Safe Superintelligence Inc.（SSI），一家估值高达320亿美元的超级独角兽，却零公开模型、零学术论文、零商业产品。 嘴上说着不急着做产品的SSI，过去一年半里被被曝竟在暗中横跨美国、英国、欧盟三大司法管辖区，密集织起了一张指向「商业软件与AI云服务」的大网。 更魔幻的是，他们甚至还在欧洲一口气抢注了「法国超级智能」、「德国超级智能」和「瑞典超级智能」。 一直闭关修仙的Ilya，到底在酝酿什么？ 顺着美国专利商标局（USPTO）、欧盟知识产权局（EUIPO）和英国知识产权局（UKIPO）的原始注册档案，我们把这条隐藏在水面之下的时间线完整拼了出来。 美国档案里的野心与「2027年7月6日」节点 要看懂SSI的棋局，第一站必须回到美国专利商标局的官方数据库。 2025年5月15日，SSI正式提交了标准字符商标SAFE SUPERINTELLIGENCE的注册申请。 注意，这次申请采用的法律依据是美国商标法中非常经典的「意图使用」（Intent-to-Use，简称1b类）。 用大白话说，「意图使用」的意思就是：我目前还没正式拿这个名字出来卖产品、收钱，但我已经认真打算在未来用它开展商业活动了，先向国家把坑占",
+    "id": "news--1798314638000",
+    "title": " 设计端卷到原子级，制造端还是一片蛮荒 ",
+    "link": "https://www.huxiu.com/article/4917296.html?f=rss",
+    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 2026年，AI在生命科学上交出了一份漂亮得不像话的成绩单。 分子之心披露，跨5类靶点的19个分子设计项目，18个拿到了经实验确认的结合分子，成功率94.7%，每个项目实际测试的候选分子不超过50个。六大GPCR靶点全部命中，其中NK3R靶点设计了30个，全部成功。上海交大洪亮团队的“启明星”（VenusPod）蛋白质数据集，已经堆到150亿条序列、65亿条带功能标签，是美国ESM-C训练数据的7倍，把过去2到5年的研发周期，压到2到6个月。 量子这条线更猛。IBM联合日本理化学研究所和克利夫兰诊所，用量子-经典混合方案，模拟的蛋白-配体复合物从2025年底的303个原子，一路推到T4溶菌酶的11608个原子、再到胰蛋白酶的12635个原子——6个月时间，规模涨了40倍，精度涨了200倍，过程中动用了156个量子比特里的94个，跑了近6000次量子模拟。 设计端的一切，都在朝原子级精度狂奔。 但如果你拿着这些原子级完美的分子，走进一座50吨的发酵罐，大概率会收获一个尴尬的结果：它不干活，或者干不利索。 这就是这个系列要讲的那道墙。设计端卷到原子级，制造端还是一片蛮荒。 两个世界 今天，生物制造事实上被撕成了两个世界。 设计端是算力狂欢。分子之心把融合了AI与量子力学的QuantaMind，用在了一个极端的对比上：一个10万原子的",
     "publishedAt": "2026-12-26",
     "source": "虎嗅",
     "tags": [
@@ -67,10 +67,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-app-1798276763000",
-    "title": "个人所得税APP更名",
-    "link": "https://www.tmtpost.com/8254008.html",
-    "summary": "个人所得税APP更名",
+    "id": "news--1798290498000",
+    "title": "火箭运力？撑不起商业航天的万亿资本故事",
+    "link": "https://www.tmtpost.com/8253391.html",
+    "summary": "OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高",
     "publishedAt": "2026-12-26",
     "source": "钛媒体",
     "tags": [
@@ -93,11 +93,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2026-was-the-year-ai-pace-quitting-became-a-thing-1798241129000",
-    "title": "2026 was the year AI pace-quitting became a thing",
-    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-    "publishedAt": "2026-12-25",
+    "id": "news-study-finds-ai-chatbots-abandon-safe-medical-advice-when-use-1798309512000",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "publishedAt": "2026-12-26",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -133,24 +133,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-qoder-qbot-1798286323000",
-    "title": " 实测Qoder“QBot”：托管编程、黑盒路由以及阿里的成本控制方案 ",
-    "link": "https://www.huxiu.com/article/4917262.html?f=rss",
-    "summary": "本文来自微信公众号： Z Finance ，作者：ZF编辑部，原文标题：《ZPedia｜实测 Qoder「QBot」：托管编程、黑盒路由以及阿里的成本控制方案》 2026年12月2日，在阿里云“码上2027”大会上，AI编程平台Qoder正式推出了新功能QBot。官方给它的定位是一支7×24小时在线的AI团队，能够在云端自主分工、持续推进任务。 如果把过去两年快速进化的Qoder看作一个不断变强的编程智能体，那QBot这次想做的，更像是编程垂直领域里的Personal Agent。按照这套设想，用户不再需要自己盯着多个任务窗口来回切换、推进度、做交接，而是把目标交给一个总管，或者由它拉起一支协作班底去分头推进。 过去几天，ZF围绕几个真实的使用场景对QBot做了一轮深度实测，想看看这套模式落到实际干活时，到底能做到什么程度。 「QBot」实测 进入Qoder桌面端，在左侧导航栏就能直接找到QBot入口。 创建第一个Bot后，我先让它自我介绍了一番。它对外是单一入口，接下需求后自动拆解并派发给云电脑或本地会话，全程负责跟进、验收与交付；对内则是协调层，支持定时巡检、增量简报和多Bot转交。 随后我手动完成了设备授权。在明确权限边界的前提下，QBot可以获得控制整个本地电脑的权限。 为了测试它的多线调度能力，我直接一口气派了三个互不相同、但又存在一定关联的本地开发任务： 第一，写一个M",
+    "id": "news--1798309280000",
+    "title": " 非洲的铜，究竟应该运往大西洋还是印度洋？ ",
+    "link": "https://www.huxiu.com/article/4917295.html?f=rss",
+    "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 12月17日，美国国际开发金融公司（DFC）专门举办了一场庆祝活动，迎接一批来自非洲的铜。 八天前，一艘从安哥拉洛比托港出发的散货船抵达美国新奥尔良，船上装载着约1.2万吨阴极铜。这是美国出资支持洛比托铁路改造以来，首批经由这条铁路运输、再从洛比托港乘散货船直航美国的铜。 为了打通这条运输通道，美国国际开发金融公司向铁路运营商提供了5.53亿美元贷款。降低关键矿产供应链对中国的依赖，是美国政府支持这一项目的重要原因。 几天后，美国媒体Semafor查阅了这批货物的进口记录，发现了一件颇为有趣的事。 船上的12143吨阴极铜，来自中国上市公司盛屯矿业在刚果（金）南部经营的企业，包括兄弟矿业和卡隆威矿业。 负责海运的是全球大宗商品贸易巨头托克集团旗下的航运公司。托克还有另外两重身份，洛比托铁路运营商的股东，以及盛屯矿业2024年最大的境外客户。 美国政府出了钱，中国企业生产了铜，欧洲贸易商负责把铜送到美国。 围绕这条铁路的讨论已经持续了好几年。 美国支持的洛比托走廊向西通往大西洋，中国援建的坦赞铁路向东通往印度洋。两条铁路深入非洲大陆腹地，争夺全球最重要的铜钴矿产区之一。 向西，经安哥拉洛比托港进入大西洋；向东，经坦桑尼亚达累斯萨拉姆港进入印度洋。橙色虚线为拟建的831公里铁路连接线。 今年12月16日，《国际铁路杂志》披",
     "publishedAt": "2026-12-26",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-35gw-1-1798276718000",
-    "title": "35GW储能、超1亿千瓦光伏！浙江“十五五”要干哪些大事？",
-    "link": "https://www.tmtpost.com/8253939.html",
-    "summary": "能源资源小省，如何支撑经济大省的用电需求？浙江给出了一份涵盖电源建设、储能布局和电力市场改革的五年规划。",
+    "id": "news--1798289471000",
+    "title": "从矿山到反应釜，高纯石英砂的第二条路线值得重看吗？",
+    "link": "https://www.tmtpost.com/8253947.html",
+    "summary": "入场者在热的时候立产线，立起来的往往是估值；冷的时候立产线，立起来的更多是产能。",
     "publishedAt": "2026-12-26",
     "source": "钛媒体",
     "tags": [
@@ -173,11 +172,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-in-defense-of-openai-8217-s-anti-capitalist-poet-ai-agents-1798151562000",
-    "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-    "publishedAt": "2026-12-24",
+    "id": "news-the-17-top-automotive-transportation-space-and-defense-tech--1798300800000",
+    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "publishedAt": "2026-12-26",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -213,24 +212,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798286303000",
-    "title": " 晚安，学妹：关于职场霸凌和优绩主义 ",
-    "link": "https://www.huxiu.com/article/4917258.html?f=rss",
-    "summary": "本文来自微信公众号： BurNingSelf ，作者：Burning，头图来自：AI生成 读到许艺馨坠亡的新闻，作为她在CU的学长，我很愤怒。 我们都读过商科，做过相似的工作。 在她家人讲述的那些遭遇里，我也看到了多年前被霸凌的自己。 职场霸凌的可怕之处在于，身处其中的你，甚至意识不到自己正在遭受霸凌。 面对带教的打压与轻视、同事的孤立，你会把这一切归咎于自己，是不是不够强大，不够努力，认知太差，社会化程度低&hellip;&hellip; 他们不会告诉你的是，你被霸凌的真实原因，可能仅仅是你和领导没有眼缘，性格不合。 可能是你的学历在对方眼里不入流，也可能是对方看完你填写的家庭信息，觉得你好拿捏。 甚至可能根本没有原因。对方只是发现，他有权力这样对待你，不必付出代价。 当一个对你心怀恶意的人，同时握有决定你去留的权力时，你就会反复审视自己究竟哪里做错了。 学妹尝试过自救，她凌晨5点45分就起床背书，给同事们主动带咖啡，融入团队。 在一个正常的职场环境中，这样的新人简直是公司梦寐以求的员工。 但如果是职场霸凌，她就是推石头的西西弗斯。 一 昨天和父母聊天，我们聊到了这件事。 他们说，年轻人面对职场霸凌，一定要学会向别人求助，大不了辞职，千万不要把自己逼到绝境。 其实很多年前，我也向他们求助过。 那时候，我在某投行工作。 刚入职那会，我的带教开组会不喊我，我当时忙着做PPT也没在意。",
+    "id": "news--1798308551000",
+    "title": " 国资巨象与平台的终局博弈 ",
+    "link": "https://www.huxiu.com/article/4917294.html?f=rss",
+    "summary": "本文来自微信公众号： 超先声 ，作者：超先声 12月24日，上海人的手机多了一个新入口。 在高德打车里，一个名为“上海的士”的聚合页面悄然上线。牵头的是上海市出租汽车暨汽车租赁行业协会，站台的是强生、锦江、大众、银建这几家老牌骨干车企。 规则写得很明白：巡游出租车接网约单，司机可以在打表计价和线上计价之间自由切换。 四天前，新版《上海市出租汽车条例》刚刚落地。一边是不合规网约车被勒令退场，另一边是“国家队”携老牌车企和高德联手入场。 国资套上了互联网的马甲，底色会有变化吗？ 表面上，这是一次以“反内卷”为名的运力出清；放进十余年的政经周期里看，它是地方行政权力与本土持牌资本，同经历过“政治折旧”的全国性平台之间，一场力量悬殊的规则重排。 1、一阵“反内卷”的阵痛 12月20日新规实施后的头三天，上海市民最直观的体感只有四个字：车难打了。 官方很快公布了运行数据。12月20日至22日，上海网约车在线车辆分别为10.2万辆、11.09万辆和11.49万辆，较上周同期分别下降11.1%、14.4%和11.6%。 代价立竿见影。平台抽样统计显示，平均接驾时长拉长到了约15分钟，较上周同期增长28%。特惠低价订单骤降约60%，不含专车的每公里运价小幅上涨了约0.2元。 监管层的口径很坚定。交通委将其定调为“改革阵痛期”，并强调“执法没有松紧周期”。截至23日傍晚，累计查处违法违规案件66件，",
     "publishedAt": "2026-12-26",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-ai-anthropic-1798273050000",
-    "title": "AI圈发起“反Anthropic”运动，中国公司也下场了",
-    "link": "https://www.tmtpost.com/8253935.html",
-    "summary": "StartLux（原点星辉）成为国内首家明确表态“去Anthropic”的AI公司。",
+    "id": "news-app-1798276763000",
+    "title": "个人所得税APP更名",
+    "link": "https://www.tmtpost.com/8254008.html",
+    "summary": "个人所得税APP更名",
     "publishedAt": "2026-12-26",
     "source": "钛媒体",
     "tags": [
@@ -253,11 +251,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-maven-pet-tracks-your-dog-s-vitals-so-you-can-chew-them-over-1798130282000",
-    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-    "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-    "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-    "publishedAt": "2026-12-24",
+    "id": "news-the-18-top-ag-food-energy-and-clean-tech-startups-from-disru-1798297200000",
+    "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+    "publishedAt": "2026-12-26",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -294,24 +292,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1798285420000",
-    "title": " 人人都是 AI 建设者 ",
-    "link": "https://www.huxiu.com/article/4917259.html?f=rss",
-    "summary": "本文来自微信公众号： 山上 ，作者：山上团队，原文标题：《人人都是 AI 建设者》 说好的门槛呢？ 作者I薛星星 编辑I何简 封面I AI生成 今年5月，DeepSeek首次对外开放融资。投资人们挥舞着钞票奔赴杭州，却连面圣的资格都没有。 《财经》报道称，有一家投资机构以30亿元的投资意向接触，最后只拿到了一个DeepSeek的公司邮箱。还有投资人付了500万元的见面费，三次跑到杭州蹲点，也没能见到梁文锋。 国运面前，想上车也得看脸。据The Information报道，梁文锋要求核实所有参与融资的LP身份，避免份额落到不知名投资者手中。媒体们称，DeepSeek的投资方多为梁圣主动邀请。 但似乎总有漏网之鱼。 两个月后，做箱包生意的开润股份发布公告，宣称公司以4000万元间接投资了DeepSeek，持股比例约为0.0114%。虽然持股只有万分之一，但已足够让开润股份成为DeepSeek概念股。公告次日，开润股份开盘即涨停，市值飙涨8亿多元。 不只是开润股份。翻开DeepSeek的投资名单，你会发现一大批与AI毫无关联的“老登公司”——做服装的雅戈尔、做抽油烟机的老板电器、卖保健品的汤臣倍健乃至你爱我我爱你的蜜雪冰城。 押中了DeepSeek还不够。12月21日，汤臣倍健发布公告，称正式以7000万元追加投资月之暗面。这是它今年第三次投资Kimi，累计投资金额达1.75亿元。除了D",
+    "id": "news--1798301475000",
+    "title": " 慢慢地，强烈地 ",
+    "link": "https://www.huxiu.com/article/4917292.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 2026年，只剩下最后几天了。站在年底往回看，总觉得有点恍惚。 就在今年6月，我们身边的群里还满是关于韩国街头繁华盛景的段子：“有个韩国女孩发信息给我，说这是她成年以来最好的夏天。这一年她找到了工作，把所有的工资都扔进了股市赚了5年的薪水，机票到处打折，随便飞个海岛游泳只要攒一周的薪水就够。前天在首尔走路，大街上突然所有人停下手头的事拥抱在一起欢呼，她说很开心，有种人类黄金时代的错觉。” 随后到了7月份，段子就变成：“今天有个韩国男孩发信息给我说，刚刚韩股又熔断，三星电子、SK海力士跌了10%……这是他成年以来最糟糕的夏天，这一年他眼红身边同事都赚了大钱，把所有存款都扔进了股市，还加了五倍杠杆，结果碰上韩股熔断，直接爆仓，亏掉了五年的积蓄，韩元今年贬值了20%，身边同事纷纷取消了出国计划，而他连下周的房租都凑不齐。今天在首尔走路，街上突然所有人停下手头的事蹲在路边抱头痛哭。他说很难过，感觉掉进了人类的至暗时代……” 段子当然带着网络情绪的夸张，把早前的汇率跌幅和极端杠杆揉在了一起，但那种一脚从云端踩空的眩晕感，却是2026年最真实的底色。 因为硕士以上学历办韩国十年多次往返签证极容易，6月那会儿，我就顺手办了一张，甚至动笔写了几篇东亚四小龙相隔60年的观察系列。 没想到签证刚到手、稿子刚写完没多久——幸好当时隐约觉得不对劲没发出去——",
     "publishedAt": "2026-12-26",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news--1798266424000",
-    "title": "造模型的人在劝大家睡大觉",
-    "link": "https://www.tmtpost.com/8250663.html",
-    "summary": "“易通缩的事”与“抗通缩的事”。",
+    "id": "news-35gw-1-1798276718000",
+    "title": "35GW储能、超1亿千瓦光伏！浙江“十五五”要干哪些大事？",
+    "link": "https://www.tmtpost.com/8253939.html",
+    "summary": "能源资源小省，如何支撑经济大省的用电需求？浙江给出了一份涵盖电源建设、储能布局和电力市场改革的五年规划。",
     "publishedAt": "2026-12-26",
     "source": "钛媒体",
     "tags": [
@@ -334,11 +331,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-why-tech-made-us-feel-insane-this-year-1798128088000",
-    "title": "Why tech made us feel insane this year",
-    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-    "publishedAt": "2026-12-24",
+    "id": "news-a-look-back-at-the-european-unicorns-of-2026-1798242300000",
+    "title": "A look back at the European unicorns of 2026",
+    "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+    "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+    "publishedAt": "2026-12-25",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -374,10 +371,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-600-1798285174000",
-    "title": " 人均600元，演唱会吃席，带火一批传统老酒楼 ",
-    "link": "https://www.huxiu.com/article/4917260.html?f=rss",
-    "summary": "本文来自微信公众号： 红餐网 ，作者：红餐编辑部，编辑：李唐，原文标题：《人均600元！演唱会吃席，带火一批传统老酒楼》 将演唱会吃成席，银发族追星，带火了一批传统酒楼？ 近日，79岁的香港歌星汪明荃在佛山南海一家酒店的国宴厅里，举办了一场打破常规的演唱会。整场演出采用“宴席+观演”的模式落地，全场共设139桌席位，歌迷可以一边围坐用餐一边欣赏演出。 △图片来源：小红书截图 区别于传统的演唱会，据红餐网了解，这场在酒楼办的演唱会，不按座位卖票，而是按桌出售：VIP特等席6988元/桌，一等席6688元/桌，二等席6288元/桌；每桌10人，人均600多元；亲朋好友可结伴围坐，独自前来的歌迷也可选择拼桌。 菜品方面，鸿运脆皮大金猪、清蒸游水东星斑、陈皮蒸六头鲜鲍、焦糖罗氏虾等十余道粤式硬菜悉数上桌，口味与分量均向婚宴、寿宴看齐。 演出环节，汪明荃接连献唱十余首经典曲目，并主动走下舞台，与歌迷近距离互动、合影，现场氛围热闹又松弛。相关视频在社交平台上迅速走红，不少去到现场的网友评价“吃得不比普通宴席差”“体验感和音质要比大型场馆好很多”“适合一家人一起去”。甚至还有网友直呼“这才是我想去的演唱会！”。 △图片来源：小红书截图 事实上，这类将演出地点定在酒楼的宴席演唱会，在珠三角地区早有先例。 比如此前歌手朱咪咪，就陆续在东莞、中山等地的酒楼登台演出，其中东莞场演出公开宣传的席位价格为4",
+    "id": "news--1798301384000",
+    "title": " 肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记 ",
+    "link": "https://www.huxiu.com/article/4917291.html?f=rss",
+    "summary": "本文来自微信公众号： 南瞻 ，作者：南瞻，原文标题：《肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记》 全篇阅读时间约2-3分钟 南瞻： “ 按过去的经验，小储户大多能拿回钱，大额储户和企业可能要等好几年，而且有可能最后只能拿回一部分 ” 如果只说一句：选择大一些的银行，终究还是稳健一些 本周初12月14日，肯尼亚央行宣布把ABC银行（非洲银行有限公司）交给肯尼亚存款保险公司（KDIC）接管，期限先定12个月。于是网络中出现了非常多的10~20秒的短视频，惊呼肯尼亚有银行破产了。但几乎所有视频也仅限于“惊呼”，之后就没有下文了。所以我们琢磨着是不是应该做一些研究，看看是怎么回事 这一篇讲两件事 ABC是怎么一步步走到被接管这一步的 钱接下来怎么拿回来 01 — ABC是怎么一步步走到被接管这一步的 ABC银行是怎样的规模：占肯尼亚商业银行市场份额约0.5% 肯尼亚现在有39家商业银行。央行每年会按资产、存款、资本、存款账户数和贷款账户数这几样给每家银行算一个综合的市场份额，再分成大、中、小三档。于是我们按肯尼亚央行今年发布的《2025年银行监管年报》的数据来看，截至去年底，ABC银行的份额大约是0.5%，在39家里排第24位，属于小银行那一档。与排第一的KCB相比，KCB相当于ABC银行的35倍。换成钱来看，ABC去年底的总资产大约500亿肯尼亚先令，按现在的汇率约合26亿",
     "publishedAt": "2026-12-26",
     "source": "虎嗅",
     "tags": [
@@ -387,10 +384,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-v-1798255456000",
-    "title": "两位财经大V非法荐股被查，账号已被清理或禁言",
-    "link": "https://www.tmtpost.com/8254013.html",
-    "summary": "两位财经大V非法荐股被查，账号已被清理或禁言",
+    "id": "news-ai-anthropic-1798273050000",
+    "title": "AI圈发起“反Anthropic”运动，中国公司也下场了",
+    "link": "https://www.tmtpost.com/8253935.html",
+    "summary": "StartLux（原点星辉）成为国内首家明确表态“去Anthropic”的AI公司。",
     "publishedAt": "2026-12-26",
     "source": "钛媒体",
     "tags": [
@@ -837,6 +834,24 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1139529",
+    "title": "Program Manager, Customer Data & AI Enablement",
+    "company": "Thomson Reuters",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Key Responsibilities: Program leadership: Ow"
+    ],
+    "skills": [
+      "Agent",
+      "AWS"
+    ],
+    "location": "Canada Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
+    "postedAt": "2026-12-25",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1139508",
     "title": "AI/ML Engineer",
     "company": "Solvative",
@@ -1034,4 +1049,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-26T12:22:06.474Z';
+export const dataFetchedAt = '2026-12-26T21:20:46.894Z';
