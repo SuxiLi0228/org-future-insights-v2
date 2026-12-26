@@ -14,11 +14,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-in-defense-of-openai-8217-s-anti-capitalist-poet-ai-agents-1798151562000",
-    "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-    "publishedAt": "2026-12-24",
+    "id": "news-a-look-back-at-the-european-unicorns-of-2026-1798242300000",
+    "title": "A look back at the European unicorns of 2026",
+    "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+    "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+    "publishedAt": "2026-12-25",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -40,11 +40,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-minimax-20-1798184034000",
-    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-    "link": "https://www.qbitai.com/2026/12/519501.html",
-    "summary": "",
-    "publishedAt": "2026-12-25",
+    "id": "news-claude-a-1798250239000",
+    "title": "Claude被发现偷删训练数据！A社也承认了",
+    "link": "https://www.qbitai.com/2026/12/519593.html",
+    "summary": "Claude此前就被质疑故意搞砸AI研究",
+    "publishedAt": "2026-12-26",
     "source": "量子位",
     "tags": [
       "china",
@@ -53,11 +53,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798216569000",
-    "title": " 上海最大的贸易伙伴，换人了 ",
-    "link": "https://www.huxiu.com/article/4917131.html?f=rss",
-    "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 12月25日，上海海关披露，今年前11个月，上海与东盟的进出口总额达到8084.7亿元，同比增长38.2%，首次超过欧盟，成为上海第一大贸易伙伴。 同期，上海与欧盟的进出口总额为8069.4亿元，同比增长8.7%。 双方只差了15.3亿元。 按照今年前11个月的贸易规模计算，上海与东盟平均每天的进出口额约为24亿元。上海最大的两个贸易伙伴，只差了大半天的生意。 但在一年前，欧洲人还拥有相当大的领先优势。 2025年前11个月，上海与欧盟的贸易额为7423.1亿元，与东盟的贸易额为5846.8亿元，相差1576.3亿元。 一年时间，上海与东盟之间多做了2237.9亿元的生意，相当于同期上海全部外贸增量的28.4%。 东南亚究竟从哪里接下了这么多订单？ 拆开上海海关的进出口数据，会发现一个容易被忽略的事实。 今年前三季度，在上海与东盟新增的贸易额中，上海人买回来的商品，贡献比卖出去的还要大。 01德国人的工厂，做起了东南亚的生意 威图成立于1961年，总部位于德国黑博恩，是全球工业机柜和配电设备领域的重要制造商。 普通消费者很少接触这家公司的产品。走进一家汽车工厂、一座数据中心，或者一间工业配电室，就有机会见到它生产的机柜。 这些看起来平平无奇的金属柜子，里面安装着各种工业控制器、配电组件、服务器和电子设备。根据使用环境的",
-    "publishedAt": "2026-12-25",
+    "id": "news--1798258278000",
+    "title": " 许飞厉娜的友情“大结局”，戳中了谁？ ",
+    "link": "https://www.huxiu.com/article/4917182.html?f=rss",
+    "summary": "本文来自微信公众号： 新周刊 ，编辑：曾宝气，作者：吃卜宝 综艺《后会友期》里许飞和厉娜的经历，让友情关系迎来了前所未有的讨论与关注。几乎每个成年人都经历过与朋友的渐行渐远，类似的共同体验极易引发共鸣。 “我画地为牢啊，厉娜！”“那我所有的经济损失呢？” 反复带动观众情绪的“飞雪”（许飞和厉娜的CP名），堪称2026年内娱最具备观察样本性质的关系之一。年末上线的综艺节目《后会友期》，让许飞和厉娜这对断联多年的昔日好友再次面对面，引发了无数热搜与讨论。 “雪山对谈”一度成为最有代表性的名场面之一。需求错位的两人，在雪山美景下爆发了情绪激烈的争论，也贡献出不少年度金句。 观众探求真相的欲望，或许会让舆论反复反转，但这个过程之中，友谊本身的鲜活样貌依然十分动人。2026年了，为什么人们还在围观一段如此“古典”的友谊？ “飞雪”回忆杀，稀缺的集体记忆 在第一期节目中，多年未见的两人之间，还略带着剑拔弩张的紧张气氛。但很快，许飞开始回忆自己和厉娜一起参加比赛时的细节，比如她称厉娜喜欢吃零食，当年厉娜一个人买了50块钱的鸭舌，并教她像嗑瓜子一样吃。节目上，许飞甚至哽咽着说：“我现在吃的很多零食，都是当初她特别爱吃的。” 许飞还描述了厉娜用洗衣皂手洗衣服的一个场景：“每个人都很不安，但是我们的房间里总是飘荡着一些洗干净的小T恤。那个是厉娜的生活，不是许飞的生活，但是因为有厉娜的存在，她会让我觉得",
+    "publishedAt": "2026-12-26",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -66,11 +66,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-steve-jurvetson-says-ai-is-more-like-parenting-than-programm-1798215185000",
-    "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
-    "link": "https://www.tmtpost.com/8253796.html",
-    "summary": "\"We look for companies that history books will be written about, like a Tesla or a SpaceX,\" said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stages.",
-    "publishedAt": "2026-12-25",
+    "id": "news-csig-1798254148000",
+    "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+    "link": "https://www.tmtpost.com/8253848.html",
+    "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
+    "publishedAt": "2026-12-26",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -92,11 +92,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-maven-pet-tracks-your-dog-s-vitals-so-you-can-chew-them-over-1798130282000",
-    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-    "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-    "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-    "publishedAt": "2026-12-24",
+    "id": "news-2026-was-the-year-ai-pace-quitting-became-a-thing-1798241129000",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "publishedAt": "2026-12-25",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -119,11 +119,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-hermes-anthropic-ai-1798183675000",
-    "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-    "link": "https://www.qbitai.com/2026/12/519486.html",
-    "summary": "Adam之父也差点丢饭碗",
-    "publishedAt": "2026-12-25",
+    "id": "news-gpt-6-3-astra-1798250006000",
+    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+    "link": "https://www.qbitai.com/2026/12/519541.html",
+    "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+    "publishedAt": "2026-12-26",
     "source": "量子位",
     "tags": [
       "china",
@@ -132,11 +132,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-a-1798216187000",
-    "title": " A厂“焚书”记 ",
-    "link": "https://www.huxiu.com/article/4917130.html?f=rss",
-    "summary": "本文来自微信公众号： 旧叔笔谈 ，作者：旧叔 随着Anthropic收书85万公斤挂上微博热搜第一，这家做出Claude的公司两年间在东亚买书的事，才被卖书人和普罗大众看清楚。 一方面，卖了两年的书，大多数卖家到此刻才知道买家是谁。韩国出版文化协会此前公布的调查显示，121家出版社有28家接过陌生客户的大宗订单，其中有22家发了货，而当时猜到对方要拿去训练AI的只有8家，有人甚至以为是在给图书馆供货。 另一方面，人们对Anthropic表面道德说教、实则道貌岸然的观感进一步加剧。不论国内还是国外，对这家AI大厂心生厌恶的人群不在少数。 韩国的出版社该不该拒单，日本的批发商算不算失职，这些问题在851吨被“蒸馏”的人类知识精华面前，已经显得没那么重要。 真正要紧的是，Anthropic表面高举反蒸馏、闭源、安全限制的大旗，干的却似是偷鸡摸狗的勾当。就比如这批85万公斤图书到达美国之后的去向是，书脊被切掉，书页送进扫描仪，纸张则由回收公司当垃圾收走。 Anthropic为何要坚持这么做？ 先谈授权，后按吨买 网友们给Anthropic此类行为取了一个恰当的比喻，即现代版“焚书”，而这件事要从一个人说起。 2024年2月，Anthropic请来汤姆·特维，他在谷歌负责过图书扫描项目的对外合作，A厂交给他的任务是在尽量少惹法律和商业麻烦的前提下，拿到全世界所有的图书。 特维最先去找大型出版",
-    "publishedAt": "2026-12-25",
+    "id": "news-yc-yc-ai-1798258147000",
+    "title": " 硅谷顶级孵化器YC 合伙人：YC 正在转型为一家“AI 原生软件公司”，现在创业要做“智能体想要的东西” ",
+    "link": "https://www.huxiu.com/article/4917181.html?f=rss",
+    "summary": "本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《硅谷顶级孵化器 YC 合伙人：YC 正在转型为一家“AI 原生软件公司”，现在创业要做“智能体想要的东西”》 对于正在一线探索的AI创业者而言，硅谷顶级孵化器Y Combinator（简称YC）的内部动向与最新一期项目画像，往往是行业最直接的风向标。 2026年8月，YC合伙人杰瑞德·弗里德曼（Jared Friedman）在社交媒体上晒出一张YC内部代码库增长图表，引发硅谷开发者热议：过去近20年里，YC总共只写了不到100万行代码，但到2026年，短短9个月内，这一数字突破了400万行。在外界质疑这些是“AI生成的冗余代码”背后，是YC正在悄然推进的一场内部重构——将自己转型为一家“AI原生软件公司”。 杰瑞德曾联合创办数字阅读平台Scribd，2016年加入YC，长期负责其内部软件体系建设。在科技播客《Latent Space》2026年12月21日上线的深度访谈中，他复盘了YC合伙人重新动手、用AI写代码的实操细节，并系统拆解了当下硅谷AI创业最真实的一线变化。 本期内容来自Latent Space播客，2026年12月21日播出，原视频时长69分钟。 以下为精选对话内容，全文约8200字，阅读时长约10分钟。 本期精彩观点 ● 很多人质疑我们这400万行代码是AI生成的垃圾，但我认为这种看法很快",
+    "publishedAt": "2026-12-26",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -146,11 +146,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798202624000",
-    "title": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”",
-    "link": "https://www.tmtpost.com/8253575.html",
-    "summary": "一家同时布局健康防护耗材与心脑血管器械的上市公司，其控制权调整，和一家央企合资金融平台股东的股权安排被放进了同一套交易框架之中。",
-    "publishedAt": "2026-12-25",
+    "id": "news-pico-15999-ai-vr-1798252415000",
+    "title": "PICO卖到15999，AI能救VR吗？",
+    "link": "https://www.tmtpost.com/8253789.html",
+    "summary": "AI改变了成本账，但没有激活消费市场。",
+    "publishedAt": "2026-12-26",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -172,10 +172,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-why-tech-made-us-feel-insane-this-year-1798128088000",
-    "title": "Why tech made us feel insane this year",
-    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "id": "news-in-defense-of-openai-8217-s-anti-capitalist-poet-ai-agents-1798151562000",
+    "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
     "publishedAt": "2026-12-24",
     "source": "TechCrunch",
     "tags": [
@@ -199,11 +199,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798183496000",
-    "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-    "link": "https://www.qbitai.com/2026/12/519467.html",
-    "summary": "脏数据清洗、网页开发一句话搞定",
-    "publishedAt": "2026-12-25",
+    "id": "news-ai-agnes-ai-meet2027-1798249275000",
+    "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+    "link": "https://www.qbitai.com/2026/12/519504.html",
+    "summary": "产业AI走向去中心化",
+    "publishedAt": "2026-12-26",
     "source": "量子位",
     "tags": [
       "china",
@@ -212,24 +212,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798215921000",
-    "title": " 世界第一大港，开始用飞机运汽车了？ ",
-    "link": "https://www.huxiu.com/article/4917129.html?f=rss",
-    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 今年1月8日早上6点，一架从比利时列日飞来的波音747-400全货机，降落在宁波栎社国际机场。 4个小时后，这架飞机装上104吨来自宁波及周边地区的货物，返回欧洲。货舱里装的主要是手机壳、保护套、服装等中国消费者再熟悉不过的商品。 这是宁波至列日国际货运航线停航半年后的首次复航。 13天后，这条航线迎来了一批特殊的货物。 几辆急需运往欧洲的国产新能源汽车，在宁波机场完成通关手续，准备搭乘3V827航班飞往比利时。这批车中包括路特斯的纯电动和混动车型，抵达列日后，将分别运往德国和瑞典，开展后续测试。 在中国，可能很难找到第二座像宁波这样，有充足理由拒绝用飞机运汽车的城市。 2025年，宁波舟山港货物吞吐量突破14亿吨，连续17年位居全球第一，拥有309条集装箱航线，连接全球200多个国家和地区的700多个港口。 今年前11个月，经宁波口岸出口的汽车达到64.94万辆，同比增长76.05%，其中新能源汽车47.97万辆。 就在宁波的港口忙着给汽车找船的时候，几十公里外的宁波机场，也在忙着给汽车找舱位。 据浙江省机场集团披露，2025年全年，宁波空港口岸共完成11辆整车的航空出运保障。今年10月29日，随着一架飞往纽约的全货机起飞，这个数字已经达到100辆。 100辆汽车，对宁波这样一座汽车工业城市来说，还不够一家大型整车厂生产一个",
-    "publishedAt": "2026-12-25",
+    "id": "news-170-1798257900000",
+    "title": " 一家170年的公司破产了 ",
+    "link": "https://www.huxiu.com/article/4917177.html?f=rss",
+    "summary": "本文来自微信公众号： 东四十条资本 ，作者：韦香惠，头图来自：AI生成 请来SHEIN一年后，巴黎一家拥有170年历史的百货商场走到了破产清算的边缘。 这家商场成立于1856年，全称为Bazar de l&rsquo;H&ocirc;tel de Ville （下称&ldquo;BHV&rdquo;） ，坐落于巴黎市政厅对面。与以时尚、奢侈品闻名的老佛爷百货相比，BHV更贴近巴黎本地人的日常生活。从一颗螺丝钉到一瓶数百欧元的香水，都能在这里买到。 2025年11月，主打低价、上新极快的全球跨境快时尚与生活方式电商平台SHEIN将全球首家常设实体店开进了巴黎老牌百货BHV。据当时负责经营BHV的法国百货集团SGM披露，开业首日就有1万人到访，首月客流量达到30万人次。 &ldquo;这是一个巨大的损失，令人深感失望。我们原本制定了一项重振商场、保留700名员工的计划。我们一直努力到最后一刻。&rdquo;BHV董事长卡尔-斯特凡&middot;科唐丹表示，商场将继续营业至明年1月11日，届时巴黎经济活动法院预计将正式作出清算裁决。 过去数月，BHV一直在寻找接盘者，先后收到三份收购报价和一份收购意向书。最终，仅剩法国企业家塞德里克&middot;梅斯通提出的收购方案仍在考虑之中。即便按照这份大幅收缩经营规模的方案，约650名员工中也只有106人能够保住工作。 然而，由于收购方与房东未",
+    "publishedAt": "2026-12-26",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-500-1798202112000",
-    "title": "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报",
-    "link": "https://www.tmtpost.com/8253478.html",
-    "summary": "源氏木语首次对外开放功能沙发完整制造链路；斯凯奇公布2027年跑步品类规划。",
-    "publishedAt": "2026-12-25",
+    "id": "news--1798251251000",
+    "title": "京东纾困追觅背后",
+    "link": "https://www.tmtpost.com/8253728.html",
+    "summary": "京东注资追觅，布局智能硬件，强化物理世界运营能力。",
+    "publishedAt": "2026-12-26",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -251,10 +252,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit-1798126817000",
-    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-    "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-    "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+    "id": "news-maven-pet-tracks-your-dog-s-vitals-so-you-can-chew-them-over-1798130282000",
+    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+    "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
     "publishedAt": "2026-12-24",
     "source": "TechCrunch",
     "tags": [
@@ -279,10 +280,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798181175000",
-    "title": "罕见，马斯克刚收购了一家德国公司",
-    "link": "https://www.qbitai.com/2026/12/519455.html",
-    "summary": "“需要制造制造机器的机器”",
+    "id": "news-minimax-20-1798184034000",
+    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+    "link": "https://www.qbitai.com/2026/12/519501.html",
+    "summary": "",
     "publishedAt": "2026-12-25",
     "source": "量子位",
     "tags": [
@@ -292,25 +293,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798215262000",
-    "title": " 从土地兼并到智力兼并，普通人靠什么翻身？ ",
-    "link": "https://www.huxiu.com/article/4917127.html?f=rss",
-    "summary": "本文来自微信公众号： 浪潮AI观察室 ，作者：范志辉 过去几年，随着全球AI军备竞赛持续升温，科技巨头对算力的争夺，已经从GPU、高带宽内存（HBM）延伸至数据中心、电网乃至核电站。 据中信建投统计，2026年第三季度，微软、谷歌母公司Alphabet、亚马逊和Meta四家公司的资本开支合计约2087亿美元，同比增长84.2%。 以谷歌为例，三季度514亿美元的资本开支，绝大部分用于支撑AI业务的技术基础设施。其中，约65%投向服务器和网络设备，35%投向数据中心。同期，微软452亿美元的资本开支中，约四分之三用于购置以CPU、GPU为主的短周期资产。 这些曾经以轻资产、高利润著称的互联网巨头，正在成为这个星球上最热衷于重资产投资的一批企业。 国内互联网大厂也在加速扩充算力。今年三季度，腾讯资本开支达814.33亿元，同比增长约527%。与此同时，Token调用量逐渐成为衡量大模型使用规模的重要指标。12月，火山引擎披露，豆包大模型日均Token调用量已突破400万亿。 一个颇具反差的现象是，人类正在迈向一个高度智能化的时代，全球最先进的一批科技公司，却重新投入到对土地、电力、水资源和矿产的争夺中。与此同时，围绕图书、新闻、音乐、影视、代码等人类智力成果的版权争议也在持续升级。 前者决定了智能的生产规模和成本，后者则在很大程度上决定了机器能够掌握哪些知识和技能。 如果说农业时代最重",
-    "publishedAt": "2026-12-25",
+    "id": "news-500-1798257302000",
+    "title": " 多数风投基金跑输标普500，硅谷大机构为什么还一直往里打钱？ ",
+    "link": "https://www.huxiu.com/article/4917180.html?f=rss",
+    "summary": "本文来自微信公众号： 深思圈 ，作者：深思圈，原文标题：《多数风投基金跑输标普 500，硅谷大机构为什么还一直往里打钱？》 把钱锁进一只硅谷风投基金十年，扣掉管理费和收益分成，中位数年化回报只有6%到9%，而同期直接买标普500指数基金能拿到15%。这是加州大学系统最近公开的截至2026年6月30日私募股权与风险投资持仓明细里最扎眼的一组对照。这份持仓涵盖146只在投基金，总认缴规模141.3亿美元。作为公立大学系统，加州大学每年必须向公众披露基金级别的业绩，这在高度封闭的硅谷一级市场里很少见。 结合近期LGT Capital Partners和TrueBridge两家母基金合伙人的公开对谈，以及斯坦福、哈佛等四所商学院教授对1234名机构VC做的十年对比调研，硅谷风投这几年正在发生的变化就比较清楚了。 2019到2021年的风投基金，中位数连标普500都没跑赢 先看总盘子。截至2026年年中，加州大学这146只在投基金累计认缴141.3亿美元，实缴140.7亿美元，当前账面市值126.2亿美元，已经分回的现金是87.9亿美元，两者相加总价值214.1亿美元。 行业里衡量一只私募或风投基金，通常看三个数：TVPI是账面总价值除以实缴本金，看总倍数；DPI是已经分回的现金除以实缴本金，看落袋多少；Net IRR是扣掉管理费和业绩分成之后的净年化收益率。 如果只看总盘子，这笔钱好像赚了",
+    "publishedAt": "2026-12-26",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-5-42-23-1798201792000",
-    "title": "欲斥资5.42亿元拿下通业科技23%股权，彭海荣资本版图再扩张 | 并购一线",
-    "link": "https://www.tmtpost.com/8253648.html",
-    "summary": "彭海荣家族最近在资本市场上相当活跃。",
-    "publishedAt": "2026-12-25",
+    "id": "news-edge-ai-daily-12-26-1798247869000",
+    "title": "Edge AI Daily 早报（12月26日）",
+    "link": "https://www.tmtpost.com/8253813.html",
+    "summary": "谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账入口；OpenAI实验智能体出现目标漂移与联网失控后暂停；Anthropic百个Claude协作造城；马斯克调整Grok 4.8并遇算力园区审批阻力；苹果HomeView谋Siri家庭入口。美国拟签芯片法案遭中方反制警告；中国煤电占比首次低于一半；AI数据中心推升储能出海；阿里云与微软加速后量子密码迁移。",
+    "publishedAt": "2026-12-26",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -332,10 +332,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-popular-to-do-app-things-now-works-with-chatgpt-and-claude-1798124400000",
-    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "id": "news-why-tech-made-us-feel-insane-this-year-1798128088000",
+    "title": "Why tech made us feel insane this year",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
     "publishedAt": "2026-12-24",
     "source": "TechCrunch",
     "tags": [
@@ -359,10 +359,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-agent-1798178678000",
-    "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-    "link": "https://www.qbitai.com/2026/12/519436.html",
-    "summary": "模型、MCP、Agent三大网关合一",
+    "id": "news-hermes-anthropic-ai-1798183675000",
+    "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+    "link": "https://www.qbitai.com/2026/12/519486.html",
+    "summary": "Adam之父也差点丢饭碗",
     "publishedAt": "2026-12-25",
     "source": "量子位",
     "tags": [
@@ -372,23 +372,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798214977000",
-    "title": " 终于把奔驰宝马们熬便宜了 ",
-    "link": "https://www.huxiu.com/article/4917128.html?f=rss",
-    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：钱鸣 引子：再不努力，只能去开BBA了 最近一条二手车商的视频在朋友圈刷屏：当年花60多万元落地提回家的老款保时捷Macan，如今在主流二手车平台上挂出了13万元的低价，关键还没人要。 13万是什么概念？放在几年前，这笔钱大概只够在保时捷选配单上勾一套真皮内饰、一块罗盘秒表，外加四个带彩色盾徽的轮毂盖。 过去二十年，BBA（奔驰、宝马和奥迪的简称）和保时捷在中国车主的清单里向来排在食物链顶端。谁也没想到，短短几年，从“曾经高攀不起”，到“如今爱搭不理”——大家甚至没怎么进店砍价，只是捂紧口袋在门外多站了一会儿，就把奔驰宝马们生生熬便宜了。 网友们纷纷调侃：再不努力，只能去开BBA了。 一代人有一代人的梦中情车 曾几何时，汽车在中国人的社会词典里不是交通工具，是一枚行走在马路上的信用印章。 那时候谈生意，开一台“虎头奔”或黑色奥迪A6到酒店门口，保安拉车门的速度都要快半拍；十多年前相亲节目里那句“宁愿坐在宝马车里哭，也不坐在自行车上笑”，招来漫天口水，却诚实地记录了那个年代的车标拜物教。三叉星徽和蓝天白云标，替车主省去了无数自证财力的口舌。 在物资与技术匮乏的周期里，德系豪车代表着精密机械、西方工业时代审美和一张富裕阶层的身份入场券。为了这张门票，中国买家曾心甘情愿支付远高于欧美本土的溢价，甚至把“加价提车”当成某种身份认证的仪式。 但时代滤",
-    "publishedAt": "2026-12-25",
+    "id": "news--1798257000000",
+    "title": " 中国第三条跨省地铁，诞生 ",
+    "link": "https://www.huxiu.com/article/4917163.html?f=rss",
+    "summary": "本文来自微信公众号： 国民经略 ，作者：凯风，头图来自：Ai生成 都市圈，越来越像一座城。 一 第三条跨省地铁，来了。 刚刚，连通北京与河北燕郊的地铁22号线正式开通，廊坊三河市从此步入地铁时代，又一座三四线地铁城市诞生。 这是京冀首条跨市地铁，也是继沪苏、宁马之后全国第三条跨省地铁。 早在13年前，上海就将地铁修到江苏昆山，去年延伸到苏州中心城区，自此沪苏地铁连线成网。 今年初，横跨江苏、安徽两省的宁马线开通，从安徽马鞍山到南京城区，时间缩短到半小时左右。 作为地铁第一城，北京早在1971年就已开通首条地铁，如今运营里程近1000公里，稳居全国首位。 然而，长期以来，地铁建设一直停留于市域之内。 近年来，随着京津冀城市群、首都都市圈规划落地，&ldquo;北京通州与北三县一体化发展&rdquo;被提上日程，地铁开始外溢。 作为首条跨省地铁，北京22号线连通北京朝阳CBD、北京城市副中心、河北廊坊燕郊镇、北京平谷区等重点功能区。 地铁开通，从河北燕郊到北京通州只要11分钟，到CBD核心区只要37分钟，北三县将步入首都&ldquo;1小时通勤圈&rdquo;。 数十万&ldquo;环京&rdquo;尤其是北三县的&ldquo;北漂&rdquo;群体，堪称最大受益者。 据官方披露，目前环京通勤的上班族约75万，其中仅&ldquo;北三县&rdquo;就超过25万人。 路通则财通。地铁打",
+    "publishedAt": "2026-12-26",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-fsd-1798196830000",
-    "title": "FSD正开向全球，谁来给中国的智驾定价？",
-    "link": "https://www.tmtpost.com/8253250.html",
-    "summary": "卡住FSD在中国普及的，不只是价格。",
+    "id": "news-steve-jurvetson-says-ai-is-more-like-parenting-than-programm-1798215185000",
+    "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+    "link": "https://www.tmtpost.com/8253796.html",
+    "summary": "\"We look for companies that history books will be written about, like a Tesla or a SpaceX,\" said Steve Jurvetson, a prominent venture capitalist who invested in Tesla and SpaceX in their initial stages.",
     "publishedAt": "2026-12-25",
     "source": "钛媒体",
     "tags": [
@@ -1032,4 +1033,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-25T22:26:28.505Z';
+export const dataFetchedAt = '2026-12-26T04:28:06.646Z';
