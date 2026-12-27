@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-it-s-a-tough-time-for-influencers-1798318598000",
-    "title": "It’s a tough time for influencers",
-    "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-    "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+    "id": "news-north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-s-1798320632000",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "publishedAt": "2026-12-26",
     "source": "TechCrunch",
     "tags": [
@@ -53,11 +53,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798314638000",
-    "title": " 设计端卷到原子级，制造端还是一片蛮荒 ",
-    "link": "https://www.huxiu.com/article/4917296.html?f=rss",
-    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 2026年，AI在生命科学上交出了一份漂亮得不像话的成绩单。 分子之心披露，跨5类靶点的19个分子设计项目，18个拿到了经实验确认的结合分子，成功率94.7%，每个项目实际测试的候选分子不超过50个。六大GPCR靶点全部命中，其中NK3R靶点设计了30个，全部成功。上海交大洪亮团队的“启明星”（VenusPod）蛋白质数据集，已经堆到150亿条序列、65亿条带功能标签，是美国ESM-C训练数据的7倍，把过去2到5年的研发周期，压到2到6个月。 量子这条线更猛。IBM联合日本理化学研究所和克利夫兰诊所，用量子-经典混合方案，模拟的蛋白-配体复合物从2025年底的303个原子，一路推到T4溶菌酶的11608个原子、再到胰蛋白酶的12635个原子——6个月时间，规模涨了40倍，精度涨了200倍，过程中动用了156个量子比特里的94个，跑了近6000次量子模拟。 设计端的一切，都在朝原子级精度狂奔。 但如果你拿着这些原子级完美的分子，走进一座50吨的发酵罐，大概率会收获一个尴尬的结果：它不干活，或者干不利索。 这就是这个系列要讲的那道墙。设计端卷到原子级，制造端还是一片蛮荒。 两个世界 今天，生物制造事实上被撕成了两个世界。 设计端是算力狂欢。分子之心把融合了AI与量子力学的QuantaMind，用在了一个极端的对比上：一个10万原子的",
-    "publishedAt": "2026-12-26",
+    "id": "news-ai-1798344077000",
+    "title": " 学习平板卖不动了，AI学习机均价却在涨 ",
+    "link": "https://www.huxiu.com/article/4917339.html?f=rss",
+    "summary": "本文来自微信公众号： 知形局 ，作者：武占国 今年新学期开学，广东六年级学生家长陈女士花4800元买了一台AI学习机。一个月后，她告诉《齐鲁晚报》，最核心的作业批改功能“完全就是个摆设”：孩子写的“7”被认成“9”，作文评语只会给出“结构完整、语言流畅”这类模板话，奥数题直接标“题目超纲”。现在，这台机器“基本上就是放在家里落灰”。 她想不通的是，为什么花近五千元买回来的“AI私教”，还不如几十块钱的教辅书。 另一边，二手平台上的价格也在往下掉。据Tech星球报道，官方售价7499元的科大讯飞T30 Lite，在闲鱼不到4000元便有成交。 同一篇报道里，一台原价近五千元的学而思X5，二手成交在两千多到三千多元之间，卖家说“没用过几次”。 陈女士不是孤例。截至2026年11月，黑猫投诉平台上“学习机”相关投诉累计超过1.2万条，几乎覆盖市面上主要头部品牌。 把这两组画面放在一起，才好看懂今年的学习平板市场：一台新机器卖得少了，均价却更高（不是每台都涨）；一台旧机器买回家没多久，就折价流向二手。 洛图科技的数据显示，2026年第三季度，中国学习平板全渠道销量125.0万台，同比下滑30.8%；销售额45.0亿元，同比下降17.1%。 但同一季度，全渠道均价涨到3601元，同比上涨19.8%。 双十一也没有把价格打下来。洛图科技统计，2026年双十一促销期，学习平板线上销量37.6万台",
+    "publishedAt": "2026-12-27",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -67,11 +67,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798290498000",
-    "title": "火箭运力？撑不起商业航天的万亿资本故事",
-    "link": "https://www.tmtpost.com/8253391.html",
-    "summary": "OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高",
-    "publishedAt": "2026-12-26",
+    "id": "news-anthropic-metr-85-1798338247000",
+    "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+    "link": "https://www.tmtpost.com/8252991.html",
+    "summary": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。",
+    "publishedAt": "2026-12-27",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -93,10 +93,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-study-finds-ai-chatbots-abandon-safe-medical-advice-when-use-1798309512000",
-    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "id": "news-it-s-a-tough-time-for-influencers-1798318598000",
+    "title": "It’s a tough time for influencers",
+    "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+    "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
     "publishedAt": "2026-12-26",
     "source": "TechCrunch",
     "tags": [
@@ -133,11 +133,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798309280000",
-    "title": " 非洲的铜，究竟应该运往大西洋还是印度洋？ ",
-    "link": "https://www.huxiu.com/article/4917295.html?f=rss",
-    "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 12月17日，美国国际开发金融公司（DFC）专门举办了一场庆祝活动，迎接一批来自非洲的铜。 八天前，一艘从安哥拉洛比托港出发的散货船抵达美国新奥尔良，船上装载着约1.2万吨阴极铜。这是美国出资支持洛比托铁路改造以来，首批经由这条铁路运输、再从洛比托港乘散货船直航美国的铜。 为了打通这条运输通道，美国国际开发金融公司向铁路运营商提供了5.53亿美元贷款。降低关键矿产供应链对中国的依赖，是美国政府支持这一项目的重要原因。 几天后，美国媒体Semafor查阅了这批货物的进口记录，发现了一件颇为有趣的事。 船上的12143吨阴极铜，来自中国上市公司盛屯矿业在刚果（金）南部经营的企业，包括兄弟矿业和卡隆威矿业。 负责海运的是全球大宗商品贸易巨头托克集团旗下的航运公司。托克还有另外两重身份，洛比托铁路运营商的股东，以及盛屯矿业2024年最大的境外客户。 美国政府出了钱，中国企业生产了铜，欧洲贸易商负责把铜送到美国。 围绕这条铁路的讨论已经持续了好几年。 美国支持的洛比托走廊向西通往大西洋，中国援建的坦赞铁路向东通往印度洋。两条铁路深入非洲大陆腹地，争夺全球最重要的铜钴矿产区之一。 向西，经安哥拉洛比托港进入大西洋；向东，经坦桑尼亚达累斯萨拉姆港进入印度洋。橙色虚线为拟建的831公里铁路连接线。 今年12月16日，《国际铁路杂志》披",
-    "publishedAt": "2026-12-26",
+    "id": "news-240-1798343799000",
+    "title": " 割草机器人卖到240万台，货不一定都在草坪上 ",
+    "link": "https://www.huxiu.com/article/4917338.html?f=rss",
+    "summary": "本文来自微信公众号： 知形局 ，作者：武占国 割草机器人不是卖不动，是卖得太快；货有没有到草坪上，比出货量更重要。 库存不是一定爆，需求也不是一定弱。真正的答案，在2027年春天。 2026年前三季度，全球割草机器人出货约240万台。这个数字，已经超过2025年全年的199.2万台，多出约40万台。 把三个季度拆开看：2026年一季度，全球割草机器人出货量同比增长97%，达到92.7万台；二季度，全球割草机器人出货量同比增长59.7%，达到93.9万台。 2026年三季度，全球割草机器人出货量同比增长24.3%，达到53.4万台。增速从接近翻倍，回落到两成多，但仍在增长。 增长主要来自产品换代。传统割草机器人要在草坪边埋一圈边界线，安装麻烦；无边界机型靠RTK、激光雷达、视觉导航，开箱就能用。2025年，全球无边界割草机器人出货量同比增长182.4%，达到131.8万台，占全部割草机器人的66.2%（IDC数据）。2026年一季度，无边界激光导航机型占出货的82.5%；三季度，无边界机型占出货约77.4%（IDC口径，两个季度统计的是不同细分指标）。2025年无边界出货量排名前六的品牌，全部来自中国。 但出海圈最近聊得最多的，不是“卖爆”，而是“库存”。 据雷峰网11月报道，一位清洁机器人从业者说，今年卖出去的产品里，有一部分是上一年留下的库存；有的品类，去年还有三分之一到一半没卖",
+    "publishedAt": "2026-12-27",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -146,11 +146,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798289471000",
-    "title": "从矿山到反应釜，高纯石英砂的第二条路线值得重看吗？",
-    "link": "https://www.tmtpost.com/8253947.html",
-    "summary": "入场者在热的时候立产线，立起来的往往是估值；冷的时候立产线，立起来的更多是产能。",
-    "publishedAt": "2026-12-26",
+    "id": "news-2027-1798334278000",
+    "title": "未来会不会出现“天网灭世”，2027年可能是关键奇点",
+    "link": "https://www.tmtpost.com/8254224.html",
+    "summary": "人类应该利用这个时间窗口做什么？",
+    "publishedAt": "2026-12-27",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -172,10 +172,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-17-top-automotive-transportation-space-and-defense-tech--1798300800000",
-    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-    "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "id": "news-study-finds-ai-chatbots-abandon-safe-medical-advice-when-use-1798309512000",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
     "publishedAt": "2026-12-26",
     "source": "TechCrunch",
     "tags": [
@@ -212,24 +212,26 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798308551000",
-    "title": " 国资巨象与平台的终局博弈 ",
-    "link": "https://www.huxiu.com/article/4917294.html?f=rss",
-    "summary": "本文来自微信公众号： 超先声 ，作者：超先声 12月24日，上海人的手机多了一个新入口。 在高德打车里，一个名为“上海的士”的聚合页面悄然上线。牵头的是上海市出租汽车暨汽车租赁行业协会，站台的是强生、锦江、大众、银建这几家老牌骨干车企。 规则写得很明白：巡游出租车接网约单，司机可以在打表计价和线上计价之间自由切换。 四天前，新版《上海市出租汽车条例》刚刚落地。一边是不合规网约车被勒令退场，另一边是“国家队”携老牌车企和高德联手入场。 国资套上了互联网的马甲，底色会有变化吗？ 表面上，这是一次以“反内卷”为名的运力出清；放进十余年的政经周期里看，它是地方行政权力与本土持牌资本，同经历过“政治折旧”的全国性平台之间，一场力量悬殊的规则重排。 1、一阵“反内卷”的阵痛 12月20日新规实施后的头三天，上海市民最直观的体感只有四个字：车难打了。 官方很快公布了运行数据。12月20日至22日，上海网约车在线车辆分别为10.2万辆、11.09万辆和11.49万辆，较上周同期分别下降11.1%、14.4%和11.6%。 代价立竿见影。平台抽样统计显示，平均接驾时长拉长到了约15分钟，较上周同期增长28%。特惠低价订单骤降约60%，不含专车的每公里运价小幅上涨了约0.2元。 监管层的口径很坚定。交通委将其定调为“改革阵痛期”，并强调“执法没有松紧周期”。截至23日傍晚，累计查处违法违规案件66件，",
-    "publishedAt": "2026-12-26",
+    "id": "news-ai-1798343570000",
+    "title": " 算力基建大变局，AI竞赛迎来新拐点？ ",
+    "link": "https://www.huxiu.com/article/4917337.html?f=rss",
+    "summary": "本文来自微信公众号： 硅碳变量 ，作者：温宁 前几日，美国科技倡导组织“美国优势项目”（American Edge Project）发布报告，称美国在人工智能领域对中国的领先只剩算力一项。然而，这仅剩的优势可能也要消失了。 过去几个月，美国各地的大型数据中心项目接连被按下暂停键。如黑石旗下的数据中心运营商QTS叫停了威廉王子县的“Digital Gateway”项目，该项目曾号称要建成全球最大的数据中心园区；亚马逊10月20日撤销了在弗吉尼亚州劳登县建设四座数据中心的方案，它此前已花4.27亿美元买下相应土地。 据标普全球统计，美国已有182个数据中心项目被延期或取消。 当AI基建的跃进不断挤占民众生活所需的土地、电、水等资源，一场抵制数据中心的风暴席卷各州，它所掀起的“蓝潮”更是直接影响了美国的政治。更让科技巨头焦虑的是，这种反对之声几乎是全球性的。 AI基建大退潮已经开始，而这可能也将直接影响未来数年各国在AI技术浪潮中的博弈与较量，以及那些科技巨头们的命运。 01.无法阻挡的退潮 数据中心项目被延期、取消的理由，藏在当地居民一张张的账单中。 “举家搬到加州半年，家里没怎么开空调，电费就涨到了500＄左右。以前在佛州住的时候，水电加起来都没上过300＄”“今年夏天全天开着空调，没想到电费一个月最高飙到接近700多刀，从来没这么高过”… 在美国电力高度市场化，数据中心消耗巨量电力",
+    "publishedAt": "2026-12-27",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai",
+      "strategy"
     ]
   },
   {
-    "id": "news-app-1798276763000",
-    "title": "个人所得税APP更名",
-    "link": "https://www.tmtpost.com/8254008.html",
-    "summary": "个人所得税APP更名",
-    "publishedAt": "2026-12-26",
+    "id": "news--1798334273000",
+    "title": "孙正义，危如累卵",
+    "link": "https://www.tmtpost.com/8253999.html",
+    "summary": "如今的AI融资市场，让他想起了26年前的互联网泡沫。",
+    "publishedAt": "2026-12-27",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -251,10 +253,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-18-top-ag-food-energy-and-clean-tech-startups-from-disru-1798297200000",
-    "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-    "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+    "id": "news-the-17-top-automotive-transportation-space-and-defense-tech--1798300800000",
+    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
     "publishedAt": "2026-12-26",
     "source": "TechCrunch",
     "tags": [
@@ -292,11 +294,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798301475000",
-    "title": " 慢慢地，强烈地 ",
-    "link": "https://www.huxiu.com/article/4917292.html?f=rss",
-    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：水姐 2026年，只剩下最后几天了。站在年底往回看，总觉得有点恍惚。 就在今年6月，我们身边的群里还满是关于韩国街头繁华盛景的段子：“有个韩国女孩发信息给我，说这是她成年以来最好的夏天。这一年她找到了工作，把所有的工资都扔进了股市赚了5年的薪水，机票到处打折，随便飞个海岛游泳只要攒一周的薪水就够。前天在首尔走路，大街上突然所有人停下手头的事拥抱在一起欢呼，她说很开心，有种人类黄金时代的错觉。” 随后到了7月份，段子就变成：“今天有个韩国男孩发信息给我说，刚刚韩股又熔断，三星电子、SK海力士跌了10%……这是他成年以来最糟糕的夏天，这一年他眼红身边同事都赚了大钱，把所有存款都扔进了股市，还加了五倍杠杆，结果碰上韩股熔断，直接爆仓，亏掉了五年的积蓄，韩元今年贬值了20%，身边同事纷纷取消了出国计划，而他连下周的房租都凑不齐。今天在首尔走路，街上突然所有人停下手头的事蹲在路边抱头痛哭。他说很难过，感觉掉进了人类的至暗时代……” 段子当然带着网络情绪的夸张，把早前的汇率跌幅和极端杠杆揉在了一起，但那种一脚从云端踩空的眩晕感，却是2026年最真实的底色。 因为硕士以上学历办韩国十年多次往返签证极容易，6月那会儿，我就顺手办了一张，甚至动笔写了几篇东亚四小龙相隔60年的观察系列。 没想到签证刚到手、稿子刚写完没多久——幸好当时隐约觉得不对劲没发出去——",
-    "publishedAt": "2026-12-26",
+    "id": "news--1798343183000",
+    "title": " 明年最硬的赛道或许是网络安全 ",
+    "link": "https://www.huxiu.com/article/4917278.html?f=rss",
+    "summary": "出品｜虎嗅ESG组 作者｜陈玉立、Wind ESG 头图｜视觉中国 本文是#ESG进步观察#系列第181篇文章 本次观察关键词：网络安全 一个漏洞从被公开披露到攻击者做出能攻破的&ldquo;武器&rdquo;，需要多久？ 微软 2026 年数字防御报告给出的实测答案是：中位时间不到 24 小时。一个容器（云端运行应用的标准化单元）在云端启动后，平均 5.3 小时就会迎来第一次探测和攻击。2026 年全年新增的通用漏洞披露编号预计达到 7.2 万条，创下历史纪录。 漏洞越来越多，留给企业修补的时间却越来越短。过去，企业可以等厂商发布补丁、安排维护窗口，再分批修复；如今补丁刚上线，自动化扫描工具已经在全网寻找没来得及更新的主机。贝恩的估算把这种变化放到了整轮攻击中：人工智能把一次典型攻击序列的时间从大约四周压缩到了十八小时。 当攻击以小时计，防御就很难再靠出事后临时调人、调预算。 微软 CEO 萨蒂亚&middot;纳德拉把企业为此承担的长期成本称为&ldquo;永久性税负&rdquo;。攻击每天都在发生，应对攻击也成了企业必须持续投入的日常工作。 企业眼里的长期负担，在投资人眼里却是一条需求曲线。FirstMark Capital 创始合伙人里克&middot;海茨曼把网络安全列为 2027 年头号投资主题，追踪网络安全板块的 Global X 网安 ETF 年内回报超过 100%",
+    "publishedAt": "2026-12-27",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -305,11 +307,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-35gw-1-1798276718000",
-    "title": "35GW储能、超1亿千瓦光伏！浙江“十五五”要干哪些大事？",
-    "link": "https://www.tmtpost.com/8253939.html",
-    "summary": "能源资源小省，如何支撑经济大省的用电需求？浙江给出了一份涵盖电源建设、储能布局和电力市场改革的五年规划。",
-    "publishedAt": "2026-12-26",
+    "id": "news-ai-1798334268000",
+    "title": "沉迷AI的老板们，生意更好做了吗？",
+    "link": "https://www.tmtpost.com/8254088.html",
+    "summary": "活干快了，钱没多赚。",
+    "publishedAt": "2026-12-27",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -331,11 +333,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-a-look-back-at-the-european-unicorns-of-2026-1798242300000",
-    "title": "A look back at the European unicorns of 2026",
-    "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-    "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-    "publishedAt": "2026-12-25",
+    "id": "news-the-18-top-ag-food-energy-and-clean-tech-startups-from-disru-1798297200000",
+    "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+    "publishedAt": "2026-12-26",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -371,24 +373,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798301384000",
-    "title": " 肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记 ",
-    "link": "https://www.huxiu.com/article/4917291.html?f=rss",
-    "summary": "本文来自微信公众号： 南瞻 ，作者：南瞻，原文标题：《肯尼亚一家银行被接管，储户的钱要等多久 | 长颈鹿笔记》 全篇阅读时间约2-3分钟 南瞻： “ 按过去的经验，小储户大多能拿回钱，大额储户和企业可能要等好几年，而且有可能最后只能拿回一部分 ” 如果只说一句：选择大一些的银行，终究还是稳健一些 本周初12月14日，肯尼亚央行宣布把ABC银行（非洲银行有限公司）交给肯尼亚存款保险公司（KDIC）接管，期限先定12个月。于是网络中出现了非常多的10~20秒的短视频，惊呼肯尼亚有银行破产了。但几乎所有视频也仅限于“惊呼”，之后就没有下文了。所以我们琢磨着是不是应该做一些研究，看看是怎么回事 这一篇讲两件事 ABC是怎么一步步走到被接管这一步的 钱接下来怎么拿回来 01 — ABC是怎么一步步走到被接管这一步的 ABC银行是怎样的规模：占肯尼亚商业银行市场份额约0.5% 肯尼亚现在有39家商业银行。央行每年会按资产、存款、资本、存款账户数和贷款账户数这几样给每家银行算一个综合的市场份额，再分成大、中、小三档。于是我们按肯尼亚央行今年发布的《2025年银行监管年报》的数据来看，截至去年底，ABC银行的份额大约是0.5%，在39家里排第24位，属于小银行那一档。与排第一的KCB相比，KCB相当于ABC银行的35倍。换成钱来看，ABC去年底的总资产大约500亿肯尼亚先令，按现在的汇率约合26亿",
-    "publishedAt": "2026-12-26",
+    "id": "news-ai-1798342442000",
+    "title": " AI时代最残酷的淘汰，可能从你提出的问题开始 ",
+    "link": "https://www.huxiu.com/article/4917328.html?f=rss",
+    "summary": "本文来自微信公众号： Z Potentials ，作者：Marina Mogilko，原文标题：《深度｜Google Research负责人Yossi ：AI时代最残酷的淘汰，可能从你提出的问题开始》，题图来自：AI生成 AI co-scientist仅用三天，就提出了科学家耗时数年才得出的假说；Deep Review评阅了1.6万篇论文，帮助研究人员发现证明漏洞；一度被专家认为&ldquo;做不到&rdquo;的洪水预报，如今已覆盖全球150个国家的20亿人。这些曾经难以想象的技术进展，让Google Research负责人Yossi Matias开始思考另一个问题： 当AI的能力边界不断拓展，人类提出问题的能力是否跟上了？ 在Yossi看来， AI能做的事情越多，人的判断力就越重要 ：什么问题值得解决，怎样的答案才算足够好？但判断力恰恰是最难速成的能力。过去，科研人员需要经过数年的基础训练才能独立开展研究，如今，一个25岁的年轻人可能刚入行就要扮演导师的角色，指导AI助手开展研究；去年看来足够大胆的目标，今天可能已经不够有挑战性。当技术的进化速度超越人才的成长速度，传统的人才培养体系与创新方式也面临新的挑战。 近日，《Silicon Valley Girl》播客主持人Marina Mogilko与Google副总裁、Google Research负责人Yossi Matias展",
+    "publishedAt": "2026-12-27",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-ai-anthropic-1798273050000",
-    "title": "AI圈发起“反Anthropic”运动，中国公司也下场了",
-    "link": "https://www.tmtpost.com/8253935.html",
-    "summary": "StartLux（原点星辉）成为国内首家明确表态“去Anthropic”的AI公司。",
-    "publishedAt": "2026-12-26",
+    "id": "news--1798333860000",
+    "title": "让老外排队的观夏，自己还在找路",
+    "link": "https://www.tmtpost.com/8254218.html",
+    "summary": "东方意境，也要被算“功效”账。",
+    "publishedAt": "2026-12-27",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -834,6 +837,48 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1139534",
+    "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+    "company": "CrowdStrike",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations",
+      "Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform"
+    ],
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "Agent",
+      "AWS"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+    "postedAt": "2026-12-26",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1139531",
+    "title": "Staff Machine Learning Scientist (R14406)",
+    "company": "Oportun",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach",
+      "With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future",
+      "Since inception, Opo"
+    ],
+    "skills": [
+      "RAG",
+      "AWS"
+    ],
+    "location": "Worldwide",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+    "postedAt": "2026-12-26",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1139529",
     "title": "Program Manager, Customer Data & AI Enablement",
     "company": "Thomson Reuters",
@@ -1049,4 +1094,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-26T21:20:46.894Z';
+export const dataFetchedAt = '2026-12-27T04:07:33.939Z';
