@@ -2,6 +2,139 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-28-auto",
+    "date": "2026-12-28",
+    "session": "auto",
+    "title": "2026-12-28 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-28-auto-1",
+        "emoji": "💡",
+        "title": "Tiny trackers are unlocking the lives of insects",
+        "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
+        "detail": "来源: MIT Technology Review。In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+      },
+      {
+        "id": "sig-2026-12-28-auto-2",
+        "emoji": "⚠️",
+        "title": "Elizabeth Holmes has a new legal team",
+        "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+        "detail": "来源: TechCrunch。Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+        "priority": "medium",
+        "tags": [
+          "organization"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/"
+      },
+      {
+        "id": "sig-2026-12-28-auto-3",
+        "emoji": "💡",
+        "title": "7 state and local updates to know from 2026",
+        "summary": "Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
+        "detail": "来源: HR Dive。Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/"
+      },
+      {
+        "id": "sig-2026-12-28-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：WorldShop: Training-Free Scene Editing for Interactive World...",
+        "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con",
+        "detail": "作者: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag。Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchro",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.41455v1"
+      },
+      {
+        "id": "sig-2026-12-28-auto-5",
+        "emoji": "💼",
+        "title": "CrowdStrike 正在招募 Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+        "summary": "岗位类型：业务+AI 复合岗。As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations",
+        "detail": "技能要求: Python, LLM, RAG, Agent, AWS。As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "CrowdStrike"
+        ],
+        "sourceType": "tech",
+        "sourceName": "CrowdStrike",
+        "link": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-28-1",
+        "priority": "low",
+        "action": "关注「Tiny trackers are unlocking the lives of」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-28-2",
+        "priority": "medium",
+        "action": "关注「Elizabeth Holmes has a new legal team」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-28-3",
+        "priority": "low",
+        "action": "关注「7 state and local updates to know from 2」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-28-4",
+        "priority": "medium",
+        "action": "关注「研究速递：WorldShop: Training-Free Scene Edit」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-28-5",
+        "priority": "medium",
+        "action": "关注「CrowdStrike 正在招募 Professional Services T」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "CrowdStrike"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 63,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-28 生成，聚合了 30 条新闻、20 篇论文、13 个岗位。",
+    "fetchWindow": "2026-12-28 00:00 - 2026-12-28 23:59"
+  },
+  {
     "id": "report-2026-12-27-auto",
     "date": "2026-12-27",
     "session": "auto",

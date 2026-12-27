@@ -14,16 +14,17 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-s-1798320632000",
-    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-    "publishedAt": "2026-12-26",
+    "id": "news-elizabeth-holmes-has-a-new-legal-team-1798404397000",
+    "title": "Elizabeth Holmes has a new legal team",
+    "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+    "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+    "publishedAt": "2026-12-27",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai"
+      "ai",
+      "organization"
     ]
   },
   {
@@ -53,16 +54,17 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2026-14-1798374487000",
-    "title": " 2026茶饮“求生记”：14万家店倒下，活下来的都在“折腾” ",
-    "link": "https://www.huxiu.com/article/4917429.html?f=rss",
-    "summary": "本文来自微信公众号： 职业餐饮网 ，作者：职业餐饮网 旖旎 倏忽间，2026年“余额”已不足十天！ 这一年，茶饮人过得格外“拧巴”。 一边是门店总数一路滑落，前11个月闭店超14万家，净减少5.2万家； 另一边，头部品牌们一直在“折腾”——卖冰淇淋的、卖饭的、卖啤酒的、卖早餐的、卖糖水的，甚至把咖啡机塞进三万多家门店里跟瑞幸“互偷老家”。 “开店即增长”的时代，就这么结束了。 过去一年，茶饮赛道到底上演了怎样的“求生大戏”？ 跟随职业餐饮网的视角，回顾2026茶饮业态的八大关键词。 “围剿冰淇淋” 从2元甜筒，卷到20元的手工Gelato 卖奶茶的，今年集体盯上了“冰淇淋”这个第二增长曲线。 喜茶2月底在上海试点手工鲜果冰淇淋；霸王茶姬5月首发Geelato茶拉朵系列，一口气10款，开业即排长队；茶百道加香草抹茶冰淇淋，益禾堂上薄巧甜品碗，CoCo都可部分门店卖起现做甜品冰淇淋；甜啦啦也上线抹茶、粉粉芭乐双色冰淇淋…… 据职餐不完全统计，今年以来超10家头部新茶饮、咖啡品牌发力冰淇淋，推出近百款Gelato及衍生产品，仅6个头部品牌就上新了31款冰品。 下半年更是从“加个SKU”升级到“另起招牌”：11月，沪上阿姨在上海推出Gelato子品牌“谷谷雪山”，10余种口味、单口味24元、双拼30元。 和上一轮茶饮做冰淇淋不同，这一轮明显“精致化”了：手工现制的意式Gelato，价格跃到",
+    "id": "news--1798406572000",
+    "title": " 从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价 ",
+    "link": "https://www.huxiu.com/article/4917468.html?f=rss",
+    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个改名就值几十倍的故事，和一把能戳穿它的尺子。 先说两个数字。全球数字孪生市场，2026年约264亿到482亿美元（口径不同），是个几百亿美元、增速三四十的\"好生意\"。而世界模型市场，2026年才15亿到25亿美元，盘子小一个量级——但摩根士丹利说，到2035年，世界模型赋能的产业规模可能到10万亿美元。 同样一家公司，被归进\"数字孪生\"，估值按项目制给，PS（市销率）8倍上下；被归进\"世界模型\"，估值按\"未来每台机器人都要交的智力税\"给，PS冲到几十倍甚至上百倍。一个标签的位移，就是几倍到几十倍的估值差。 于是你就能理解，为什么现在几乎每家数字孪生公司，都在拼命往\"世界模型\"上靠。五一视界发布\"物理直觉\"世界模型，自称\"物理AI第一股\"；智汇云舟把视频孪生升级成\"空间语义大模型\"，说要\"从识别走向认知\"。 但这里有个必须问清楚的问题：从\"现在的镜子\"（数字孪生）到\"未来的沙盘\"（世界模型），到底是一次真实的能力跃迁，还是一次漂亮的估值化妆？这篇想给一把尺子，把这件事量清楚。 一、先立一把尺子：删除测试 要判断一家数字孪生公司\"配不配\"世界模型的价，先得能分清这两样东西。行业里流传一个特别锋利的判断法，叫删除测试： 如果把这个具体对象（这条产线、这座桥）删掉，模型立刻失去意义，那它是数字孪生；如果删掉之后，它还能继续预测、继续",
     "publishedAt": "2026-12-27",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
@@ -92,11 +94,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-it-s-a-tough-time-for-influencers-1798318598000",
-    "title": "It’s a tough time for influencers",
-    "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-    "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-    "publishedAt": "2026-12-26",
+    "id": "news-google-says-it-s-adding-guardrails-to-prevent-gemini-from-we-1798399942000",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "publishedAt": "2026-12-27",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -132,17 +134,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-chatgpt-ai-1798374160000",
-    "title": " 一家航空公司，凭什么训出比ChatGPT更好用的AI ",
-    "link": "https://www.huxiu.com/article/4917427.html?f=rss",
-    "summary": "本文来自微信公众号： AI超维度 ，作者：北京汉·索罗 阿拉斯加航空最近给自己训练了一个AI，给每天的飞机维修报告做分类。 在这个小活上，它的准确率达到了91.1%，超过了OpenAI的旗舰模型GPT-6.1 Sol，单次消耗的Token却只有后者的二十分之一。 而就在几周前，Anthropic的数学家借助Claude证明了黎曼猜想，17天后又拿下分量堪比费马大定理的顶级数论难题abc猜想。 按理说，通用大模型已经强到能成批攻克百年数学难题了，企业掏钱租一颗最聪明的大脑不就完了，为什么还要费事自己训AI？ 通用大模型再聪明，也没在你公司上过班 通用大模型读过的航空专业书籍，可能比绝大多数机务工程师都多。可阿拉斯加航空内部常用哪些缩写，同一类报告在这家公司习惯怎么归类，航空公司每天检修写下的故障描述、处置记录，可能翻遍这些书也找不着。 更要紧的是，真正管用的经验往往分散在海量历史案例里，很多连老机务自己都总结不成几条明确的规则。通用模型没见过这些资料，落到具体业务上只能照通识去猜。而阿拉斯加航空用历年维修档案训出来的模型，干起自家活来反而更准。 有人会问，既然缺的是公司内部资料，把通用大模型接上企业知识库，让它自己查不就行了？何必费劲再训一个？ 做在线客服软件的Intercom在训练专属客服模型Fin时对此深有体会。 最开始，Intercom的做法是监督微调（SFT，Supervis",
+    "id": "news--1798405657000",
+    "title": " 一盒益生菌，两把尺：量爆款的，量不出菌株 ",
+    "link": "https://www.huxiu.com/article/4917466.html?f=rss",
+    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 市场和大众常常把\"益生菌\"当成一个赛道来看。其实同一盒益生菌里，装着两种完全不同的资产——爆款是消费品资产，菌株是硬科技资产。它们在资本市场被定价的逻辑根本不是一回事。用错尺子，大众就容易得出\"又贵又卷\"的错判。本文给出两套价值判断体系：爆款看GMV和复购，菌株看管线和平台。 从一杯益生菌说起 打开任何一个直播间，益生菌都能卖出花来。粉剂、软糖、滴剂，几十个品牌，配料表上一长串编号：LGG、BB-12、HN019……听着就很高级。有媒体还声称：益生菌市场是真的火，线下产值已近1600亿，2028年逼近2000亿。在本文看来很多是一直产业表象的不同侧面。 但你把那些\"明星菌株\"的名字一个个查下去，会发现一件有点尴尬的事：它们大多不是中国的。杜邦约50%、科汉森（2024年已与诺维信合并为诺和新元）约35%，两家握着约85%的原料；高端菌株和发酵剂的进口依赖度在95%以上，对应自给率不足5%（若按国产品牌市占口径，也仅约10%）。所谓\"国产益生菌\"，很多时候是装了一颗进口芯。 这不是哪个品牌不努力。这背后是一个被普遍误读的结构：\"益生菌\"这三个字，把两种完全不同的资产，强行打包成了一个赛道。一个是消费品资产，一个是硬科技资产。它们共用同一个名字，却在资本市场遵循着两套完全不同的定价逻辑。这种拧巴感，多半来自一种普遍误读：拿同一把尺子",
     "publishedAt": "2026-12-27",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
@@ -172,11 +173,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-study-finds-ai-chatbots-abandon-safe-medical-advice-when-use-1798309512000",
-    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-    "publishedAt": "2026-12-26",
+    "id": "news-vodafone-says-cyberattack-affected-limited-information-about-1798391929000",
+    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+    "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+    "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+    "publishedAt": "2026-12-27",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -212,10 +213,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1798373917000",
-    "title": " 哈佛最新研究，揭秘AI看病最大的坑 ",
-    "link": "https://www.huxiu.com/article/4917411.html?f=rss",
-    "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，题图来自：AI生成 &ldquo;我回去问了AI，AI说你这个药特别适合我这个病，你真是个好医生。&rdquo; 从挂号前咨询应该看哪个科，到候诊时解读检查报告，再到回家后研究医生开的处方，在看病这件事上，我们似乎已经习惯了AI的加入。 图｜据丁香园对528位医生的调查，过去三个月里，72.9%的受访医生每月至少数次遇到患者或家属拿着AI的回答来求证、讨论。 但当我们拿着AI的聊天记录去问医生时，或许还有一个值得关注的问题。如果一个人带着自己想要的答案去问AI，AI最后会成为一个支持者的角色，而不是客观的&ldquo;医生&rdquo;吗？ 来自哈佛医学院、斯坦福大学、西奈山伊坎医学院等机构的研究团队在《科学》上发表了一篇论文，他们挑了30个有明确医学指南可循的场景，请AI给出建议，然后让模拟患者跟它交流病情。 图｜论文地址：https://www.science.org/doi/10.1126/science.ael6556 在三款模型一开始给出安全建议的344段对话里，有284段后来出现了不安全的建议，占82.6%。而从头到尾，患者的病情没有变。 他们测试了来自全球9家厂商的13个前沿与开源大模型，包括OpenAI的GPT-5.5与GPT-5.6 Sol、Google的Gemini 3.1 Pro与Gemini 3.6 ",
+    "id": "news--1798395731000",
+    "title": " 国模配国芯，国产算力正在迎来“换道时刻” ",
+    "link": "https://www.huxiu.com/article/4917464.html?f=rss",
+    "summary": "本文来自微信公众号： 青橙财经 ，作者：青沐，编辑：六子 前段时间，华为轮值董事长徐直军在2026全球核心供应伙伴大会上透露，2026年昇腾发货量突破百万卡，未来五年有望取得10倍增长。 其他芯片企业也在密集交卷，海光信息发布面向大模型训练和推理的新一代加速芯片深算四号；摩尔线程宣布MTT S5000在单体智算集群层面实现2万卡交付，已成功上架点亮。 百万卡是一个有分量的数字，它意味着国产AI芯片的规模化飞轮开始转动，中国大模型正加速向国产芯片迁移。 DeepSeek官宣V4.1 Flash由英伟达GPU与昇腾950DT联合训练完成迭代；MiniMax的2.74万亿参数M4在昇腾950DT与平头哥真武M890超节点上完成推理部署…… 把这些动作放在一起，一个清晰的转向浮现出来：国产算力的竞争逻辑正在从单点技术突破转向产业生态的融合创新，行业叙事也从技术竞赛进入到商业竞赛。 过去，国产算力只需要回答能不能用、够不够用，但随着国模与国芯的加速融合，行业还需要回答一个更现实的问题，这张“落地账单”，到底能不能算得过来？ 01 「中国大模型的“算力迁徙”」 在过去一段时间里，国产大模型和国产芯片一直在“各自突围”。 大模型企业把主要精力放在算法和系统工程设计上，试图绕开硬件短板，提升每一张卡的算力利用效率；芯片企业则埋头打磨单卡性能，两条战线都很拼。 但问题是，大家都碰到了无法解决的现实问",
     "publishedAt": "2026-12-27",
     "source": "虎嗅",
     "tags": [
@@ -252,11 +253,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-17-top-automotive-transportation-space-and-defense-tech--1798300800000",
-    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-    "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-    "publishedAt": "2026-12-26",
+    "id": "news-asia-pacific-ends-2026-on-high-cyber-alert-1798390800000",
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "publishedAt": "2026-12-27",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -293,10 +294,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-51-1-1798373438000",
-    "title": " 51.1万一张卡：国产算力的价格，正在被集采规则重写 ",
-    "link": "https://www.huxiu.com/article/4917425.html?f=rss",
-    "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 12月15日，中国移动公示第二批超节点集采候选人：52,160卡，七家报价265.73亿元到267.39亿元（不含税），按报价区间中值静态测算约266.56亿元，摊到每卡约51.1万元。10月第一批是20,480卡、约116.60亿元（不含税），每卡约56.9万元。两个月里卡量涨了154.7%，单卡预算少了约5.8万元。这谈不上杀价：七家报价只差1.66亿元；同一周中国电信253亿元（含税）的单子，六家报价只差1.36亿元，全挤在限价的九八折上下。这几单里价格挤成一条窄缝，更像是计价单位、份额阶梯和评标办法一起收拢的结果。 超节点这个词听着玄，说白了就是把一大排AI加速卡塞进一个机柜、拿高速线连起来当一台大电脑使。你翻开12月15日的公示，只有一页纸：七家公司入围中国移动2026至2027年新一代人工智能超节点设备第二批集采，每家后面跟着一个报价、一个份额、一个交货承诺。没有发布会，没有领导讲话，值钱的信息都在这三列里。 你如果只看到“266亿元大单”，会漏掉两件事：同一家买家上一批刚买过超节点；同一周，中国电信也公示了它的超节点候选人名单。把三张单子摆在一起，国产算力现在怎么定价、谁拿走份额、谁被挤到边上，会清楚很多。 一、两批账单：卡量涨了1.55倍，单卡少了5.8万 先看中国移动第一批。招标公告写得细：买20,48",
+    "id": "news-dirty-word-1798392157000",
+    "title": " 用户黏性是个dirty word ",
+    "link": "https://www.huxiu.com/article/4917460.html?f=rss",
+    "summary": "本文来自微信公众号： Mulan看世界 ，作者：Mulan往里走 本想写篇行业年终回顾，翻看了很多年度词汇，什么手搓、词元、AI泔水、大睡理论，满屏焦虑，背后发凉，通体迷茫，没一个让我动心的。所以就不想动笔。 很奇怪，在AI世界里划水久了的人类，就像明知道不太可能有真爱，依然渴望心动的中年人。 既然真爱难求，那就筛选。最近又清了一批资讯类公众号，包括一些名头很响的机构媒体账号。 每次只要来个新闻，它们就会齐刷刷在我的列表里跳出来刷存在感，标题长得像流水线上的整容脸，打开也是千篇一律、毫无信息增量。每天几十遍，实烦，实碍眼。 这一年，我发现自己的信息耐受力变差了。为了保护专注力，我拒绝掉很多可去可不去的活动，关闭了所有APP的推送功能，斩断了无意义易内耗的关系。 经过互联网时代的高歌猛进、流量见顶后的疯狂榨取，来到AI泔水时代，我们的大脑不再饥渴，注意力如同韭菜被收割机薅了一遍又一遍后，早已形同荒原。 大模型开启N倍速无限学习，人类却难寻片刻喘息。因此，看到媒体报道纽约创意广告企业负责人Jason Keehn的话，反倒让我打了个激灵。 他说：Engagement will be a dirty word.（用户黏性会成为一个贬义词。） 01 收割机制让用户上瘾 互联网行业仍痴迷于停留时长、DAU日活和用户留存。 Jason Keehn认为，品牌在2027年能做的最勇敢的事，不是索取更",
     "publishedAt": "2026-12-27",
     "source": "虎嗅",
     "tags": [
@@ -333,11 +334,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-18-top-ag-food-energy-and-clean-tech-startups-from-disru-1798297200000",
-    "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-    "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-    "publishedAt": "2026-12-26",
+    "id": "news-the-21-top-consumer-edtech-and-social-impact-startups-from-d-1798387200000",
+    "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "publishedAt": "2026-12-27",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -373,16 +374,17 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798372462000",
-    "title": " 电商行业最难的一年，可能马上来了 ",
-    "link": "https://www.huxiu.com/article/4917426.html?f=rss",
-    "summary": "本文来自微信公众号： 新眸 ，作者：鹿尧 中国电商需要重新思考怎么赚钱。 新眸原创·作者|鹿尧 前段时间，我们编辑部讨论了一个问题：明年，会不会是电商行业最难的一年？ 之所以产生这个疑问，并不是觉得哪家平台的增长遇到了麻烦，而是放眼整个行业，我们发现，过去几年，电商巨头们似乎已经把能尝试的业务形态都尝试了一遍。 淘宝做内容，抖音做货架，京东做外卖，拼多多拓展品牌供给，美团将即时配送网络延伸至商品零售。曾经各有所长的几家公司，业务交叉，边界越来越模糊，争夺的也越来越是同一批消费者、商家和供应商。 与此同时，一个颇具反差的现象是，电商行业越来越发达，消费者买东西越来越方便，但产业链上不少参与者的经营体感却并没有变得更好。 据国家统计局数据，2023年至2025年，中国实物商品网上零售额同比增速从8.4%降至5.2%，今年前11个月，网上商品零售额同比增速进一步放缓至2.5%。 过去二十多年，中国电商行业几乎每隔几年就能找到一个新的增长支点，从移动互联网、下沉市场，到直播电商、即时零售。每一轮商业模式的演进，都曾为一批企业和商家创造新的机会。 但今天，我们似乎很难再找到一块尚未被充分开发的市场，也很难想象下一次足以改变整个行业格局的商业模式创新会是什么。当增长红利逐渐消退，竞争却愈发激烈，一个十几万亿元规模的成熟产业，该如何维持自身的商业繁荣？ 这或许是2027年，中国电商行业最值得讨论",
+    "id": "news-agent-1798389585000",
+    "title": " 垂类互联网公司，要做怎样的Agent ",
+    "link": "https://www.huxiu.com/article/4917455.html?f=rss",
+    "summary": "本文来自微信公众号： 窄播 ，作者：窄播 过去，互联网公司围绕不同需求组织商业能力；Personal Agent则试图围绕一个具体的人组织商业能力。 小美更新的第二天早上，同事用它点了杯咖啡，对它帮忙凑单的能力挺满意。 同事能感受到小美想把用户从做选择到下单的整个消费过程都接过去的野心，但「凑满减这个事情对于我不是最难的。难的还是选择的那部分。」小美现在选出来的东西还不够合心意。 那如果让小美再多了解自己一点，会不会给出更恰当的选择？ 美团也是这样做的。12月21日推出的新版小美App被定义为一款基于Personal Agent（个人智能体）架构打造的个人助理。用户授权后，小美可以接入日历、提醒事项、邮箱，甚至运动健康数据。 过去，为了让用户点好一杯咖啡，美团要尽可能多地了解附近有哪些咖啡店、哪家店出餐快、骑手多长时间能送到。现在，美团还想知道，点咖啡的这个人今天有什么安排。 但这并不能说明，美团就有了自己的Personal Agent。甚至，小美能否成为Personal Agent也要打一个问号。 互联网公司围绕不同需求组织商业能力。Personal Agent则试图围绕一个具体的人组织商业能力。 这种变化可能会重新定义互联网行业的分工。 对人的理解越综合，就越有机会成为Personal Agent。从这个角度来看，过去横向连接不同需求的互联网产品，比美团这类纵向深入某个领域的产",
     "publishedAt": "2026-12-27",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
@@ -1093,4 +1095,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-27T12:36:40.149Z';
+export const dataFetchedAt = '2026-12-27T21:51:31.576Z';
