@@ -2,6 +2,165 @@ import type { NewsItem, ArxivPaper, JobPosting } from '@/types';
 
 export const generatedNews: NewsItem[] = [
   {
+    "id": "news-this-invisible-light-could-make-indoor-air-safer-1798452000000",
+    "title": "This invisible light could make indoor air safer",
+    "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;",
+    "publishedAt": "2026-12-28",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-the-20-top-cybersecurity-government-legal-and-regulatory-sta-1798470000000",
+    "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "publishedAt": "2026-12-28",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-7-state-and-local-updates-to-know-from-2026-1798047360000",
+    "title": "7 state and local updates to know from 2026",
+    "link": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/",
+    "summary": "Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
+    "publishedAt": "2026-12-23",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce"
+    ]
+  },
+  {
+    "id": "news-gemini-1798443164000",
+    "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+    "link": "https://www.qbitai.com/2026/12/519945.html",
+    "summary": "巨头集体拉闸",
+    "publishedAt": "2026-12-28",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1798471003000",
+    "title": " 台积电、三星，争相“改圆为方” ",
+    "link": "https://www.huxiu.com/article/4917831.html?f=rss",
+    "summary": "本文来自微信公众号： 财联社 ，作者：史正丞 随着AI芯片的尺寸不断膨胀，全球半导体巨头们正试图通过一个看似简单的几何变化，解决日益严峻的制造成本问题——将先进封装的加工载体从圆形变成方形。 围绕着这项名为面板级封装（PLP）的技术，台积电、三星电子等半导体巨头近期动作频频，一轮新的设备投资浪潮也在悄然拉开帷幕。 台积电遴选设备商，三星拉上博通 据韩媒上周日报道，台积电正在加紧构建旗下CoPoS（面板级先进封装技术）的供应链，已与多家材料、零部件及设备供应商展开工艺测试，目前尤其专注于关键生产设备的遴选。 设备行业人士透露，部分主要厂商已经开始与台积电洽谈供货事宜。考虑到CoPoS预计将在2028年前后量产，台积电有望在2027年加大相关设备投资力度。 与此同时，英特尔也在加快扩充面板级封装产能。其新一代嵌入式多芯片互连桥技术（EMIB-T）已完成首个客户流片，计划于明年进入量产爬坡阶段，相关设备投资也已近在眼前。 上周曾有消息称，美国定制AI芯片巨头博通正在三星位于韩国天安的第五工厂（C5）验证下一代AI芯片的面板级封装工艺。三星目前拥有一条PLP产线，正考虑增设第二条。 根据博通提出的下一代先进封装方案，一块长宽各10厘米的封装内，将能容纳12组高带宽存储器（HBM）、两组垂直堆叠的逻辑芯片组件，以及两个I/O接口。 从圆到方，一张面板能多装多少芯片？ 过去几年，伴随英伟达AI",
+    "publishedAt": "2026-12-28",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-pmma-1798463607000",
+    "title": "仁信新材上市三年半再融资，押注光学PMMA突围",
+    "link": "https://www.tmtpost.com/8255771.html",
+    "summary": "短期内公司的业绩还指望不上新的投资项目。",
+    "publishedAt": "2026-12-28",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-what-s-next-in-space-for-2027-1798452000000",
+    "title": "What’s next in space for 2027",
+    "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+    "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only&#8230;",
+    "publishedAt": "2026-12-28",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-energy-storage-had-a-big-2026-its-future-looks-even-brighter-1798466640000",
+    "title": "Energy storage had a big 2026. Its future looks even brighter.",
+    "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+    "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+    "publishedAt": "2026-12-28",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-introducing-hr-dive-europe-1798047360000",
+    "title": "Introducing HR Dive Europe",
+    "link": "https://www.hrdive.com/news/introducing-hr-dive-europe/886634/",
+    "summary": "Informa TechTarget has expanded our HR Dive brand into Europe, and we&rsquo;re ready to bring you a daily digest of unmissable HR news and industry opinions from across the pond.",
+    "publishedAt": "2026-12-23",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-openjiuwen-jiuwenrouter-1798441336000",
+    "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+    "link": "https://www.qbitai.com/2026/12/519915.html",
+    "summary": "成本节省率最高达66.5%",
+    "publishedAt": "2026-12-28",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-ai-1798470410000",
+    "title": " 中国大陆首次披露，全球金融系统遭遇AI攻击潮 ",
+    "link": "https://www.huxiu.com/article/4917829.html?f=rss",
+    "summary": "本文来自微信公众号： 大橘财经 ，作者：王一 人工智能（AI）技术正在成为网络黑客手中的新工具，一场针对全球金融系统的网络攻击浪潮正持续蔓延。 中国大陆近日报告了自今年9月底以来的首起相关案例。据央广网等中国媒体报道，50多家第三方支付机构的银企直连业务端口结算账户遭到黑客利用AI工具发起的攻击，部分企业账户资金被非法划转，个别企业损失达到数百万元人民币，最近一波攻击发生在12月24日晚间。 类似事件也在海外上演。27日，马来亚银行（Maybank）新加坡分行在其网站上发布公告称，约有1160名个人客户账户24日受到网络安全事件影响，其中138人遭遇总额22.7万新加坡元（约合117万元人民币）的未经授权资金转账。此前，日本、韩国等多个国家和地区也报告遭到不同程度的网络攻击。 其中大部分事件都与AI有关。在AI帮助下，攻击者能够快速识别潜在系统漏洞、寻找防护薄弱环节，将原本需要大量人工参与的攻击流程自动化、规模化，金融机构面临的网络安全风险随之上升。 这给金融机构带来新的难题：一方面，AI有望通过自动化和智能化应用帮助银行降低运营成本；另一方面，AI也在降低网络攻击门槛，迫使企业和金融机构投入更多资源升级防御系统。新增的网络安全开支甚至可能抵消AI带来的成本节约，成为一项长期且沉重的负担。 全球金融系统拉响警报 中国业内人士透露，此次攻击中，黑客利用AI工具寻找企业系统漏洞，进而侵",
+    "publishedAt": "2026-12-28",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news--1798458045000",
+    "title": "孙正义到底在害怕什么？",
+    "link": "https://www.tmtpost.com/8254711.html",
+    "summary": "最近，AI 板块估值集体回调，英伟达股价近乎腰斩，软银自身市值自今夏以来跌去过半，市场开始质疑动辄千亿级的 AI 投入能否兑现回报？这一轮 AI 热潮，会不会只是重演 2000 年的互联网泡沫？",
+    "publishedAt": "2026-12-28",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
     "id": "news-tiny-trackers-are-unlocking-the-lives-of-insects-1798192800000",
     "title": "Tiny trackers are unlocking the lives of insects",
     "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
@@ -27,24 +186,25 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-7-state-and-local-updates-to-know-from-2026-1798047360000",
-    "title": "7 state and local updates to know from 2026",
-    "link": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/",
-    "summary": "Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
+    "id": "news-employers-scale-food-budgets-to-meet-rising-attendance-1798047300000",
+    "title": "Employers scale food budgets to meet rising attendance",
+    "link": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/",
+    "summary": "The average food investment per employee per day held steady at $10.85 in the third quarter, even as attendance climbed, Crafty said.",
     "publishedAt": "2026-12-23",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
-      "workforce"
+      "workforce",
+      "ai"
     ]
   },
   {
-    "id": "news-2026-1798346102000",
-    "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-    "link": "https://www.qbitai.com/2026/12/519794.html",
-    "summary": "AI正式进入许愿创作时代",
-    "publishedAt": "2026-12-27",
+    "id": "news-minimax-ai-bunny-20-1798437117000",
+    "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+    "link": "https://www.qbitai.com/2026/12/519897.html",
+    "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+    "publishedAt": "2026-12-28",
     "source": "量子位",
     "tags": [
       "china",
@@ -53,10 +213,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2027-3-4-1798432395000",
-    "title": " 2027年全球市场最密集的考验，就在3月中旬至4月底 ",
-    "link": "https://www.huxiu.com/article/4917577.html?f=rss",
-    "summary": "本文来自微信公众号： 华尔街见闻 ，作者：李佳 2027年全球市场将迎来一系列关键风险事件，货币政策转向、美国财政僵局、欧洲政治变局与贸易政策调整相互交织。尤其是年初数月，多项重要政策节点和政治事件密集到来，可能成为左右全球金融市场走势的关键变量。 英国宏观研究机构TS Lombard策略师Christopher Granville与Grace Fan在最新报告中梳理了2027年可能冲击市场的关键日期，并特别警告，3月中旬至4月底的六周将是全年最需要警惕的风险窗口。 据报告，这段时间内，市场将接连迎来两次美联储议息会议、美国政府资金耗尽、法国总统选举首轮与决选，以及针对法国总统选举领跑者的司法裁决。多项重大事件密集叠加，可能显著放大市场波动。 报告指出，多数风险事件最终可能以“虚惊一场”收场：停火协议获得延长、政府停摆得到化解、债务上限最终提高。但这并不意味着市场可以掉以轻心。尤其是上述六周窗口内的部分事件，很难通过临时谈判推迟，其影响也可能相互传导。 市场已经开始为部分风险定价。德意志银行预计，美国债务上限可能在2月中下旬触及约束，并持续僵持至10月，导致国库券供应先紧后松，年末十周内可能集中发行超过1万亿美元国库券。 一月：关税听证会启动，贸易政策再添变数 原定1月10日到期的贸易休战协议，在最后关头被延长至7月10日，为双方争取了六个月的缓冲期。不过，芯片管制并未随之松动，相",
+    "id": "news--1798469752000",
+    "title": " 美国不允许古巴存在，不是因为古巴做错了什么 ",
+    "link": "https://www.huxiu.com/article/4917827.html?f=rss",
+    "summary": "本文来自微信公众号： 新潮沉思录 ，作者：潮思 “美帝国主义者很傲慢，凡是可以不讲理的地方就一定不讲理，要是讲一点理的话，那是被逼得不得已了。” ——《抗美援朝的伟大胜利和今后的任务》，一九五三年九月十二日 2026年12月28日，特朗普在海湖庄园下令，美军出动大批战机入侵古巴领空，F-35战斗机发射32枚精确制导炸弹，击中了哈瓦那港的海军造船厂和四处仓库。特朗普指责古巴“秘密采购、组装、储存和测试攻击无人机”，空袭哈瓦那是为了避免古巴武器“可能直接威胁美国”。宣布摧毁古巴所有进攻性武器之后，特朗普警告如果古巴采取任何进攻性行动，“将遭到更强大、更严厉的打击”。 要理解美国为什么突然攻击古巴，我们必须先看目前的古巴已经处于什么状态。 一直有人在说，古巴捧着金饭碗要饭吃，明明有一块好地，都怪卡斯特罗不好，害得老百姓饿肚子。现在美军来了，又有人开始当复读机，叫起来“天亮了”“人民觉醒了。” 说实话这种人的大脑不如放转转上回收算了，明明身体生活在21世纪，大脑却仿佛活在古代。国内舆论经常抱怨食品添加剂和预制菜，有机蔬菜能卖出普通蔬菜好几倍的价格，这本身就说明了工业对于农业增产的作用。有几个国家的农业是能离开化肥、农药和农业机械的？ 美国已经单方面制裁古巴长达66年：让船东不敢接单，让保险公司不敢承保，让银行不敢结算，让第三国的炼油厂不敢卖油。没有任何联合国授权和国际法支持的美国单方面制裁",
     "publishedAt": "2026-12-28",
     "source": "虎嗅",
     "tags": [
@@ -66,10 +226,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2026-1798430047000",
-    "title": "年度复盘，2026年酒店业的八个转向",
-    "link": "https://www.tmtpost.com/8254694.html",
-    "summary": "站在岁末眺望2027年，变革仍将继续。",
+    "id": "news--1798458043000",
+    "title": "迈瑞、南微、时代天使：中国医械龙头，如何完成从“中国制造”向“全球品牌”的惊险一跃？",
+    "link": "https://www.tmtpost.com/8254758.html",
+    "summary": "中国医械龙头正在重构增长引擎，探索穿越周期的全球化路径。",
     "publishedAt": "2026-12-28",
     "source": "钛媒体",
     "tags": [
@@ -105,25 +265,26 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-introducing-hr-dive-europe-1798047360000",
-    "title": "Introducing HR Dive Europe",
-    "link": "https://www.hrdive.com/news/introducing-hr-dive-europe/886634/",
-    "summary": "Informa TechTarget has expanded our HR Dive brand into Europe, and we&rsquo;re ready to bring you a daily digest of unmissable HR news and industry opinions from across the pond.",
+    "id": "news-responsibility-without-power-the-glass-cliff-in-practice-1798047300000",
+    "title": "Responsibility without power: The glass cliff in practice",
+    "link": "https://www.hrdive.com/news/responsibility-without-power-the-glass-cliff-in-practice/886338/",
+    "summary": "The Nvidia scandal is an example of women being expected to fix a company crisis but without resources or long-term gain, writes a leadership coach.",
     "publishedAt": "2026-12-23",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
       "workforce",
-      "ai"
+      "ai",
+      "organization"
     ]
   },
   {
-    "id": "news-237-openai-ai-1798345958000",
-    "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-    "link": "https://www.qbitai.com/2026/12/519778.html",
-    "summary": "神经网络只是通向AGI的「脚手架」吗？",
-    "publishedAt": "2026-12-27",
+    "id": "news-360-ai-1798430379000",
+    "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+    "link": "https://www.qbitai.com/2026/12/519893.html",
+    "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+    "publishedAt": "2026-12-28",
     "source": "量子位",
     "tags": [
       "china",
@@ -132,23 +293,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798432282000",
-    "title": " 从坐商到行商，广州千行百业，都在疯狂出海 ",
-    "link": "https://www.huxiu.com/article/4917576.html?f=rss",
-    "summary": "本文来自微信公众号： 城市战争 ，作者：孙不熟，原文标题：《从坐商到行商！广州千行百业，都在疯狂出海》 以前的广州是“坐地经商”，守着档口，等着全世界的客商来采购。 而今，从名创优品到希音，再到千千万万档口的老板们，都在主动走向全球。 广东和浙江，是中国民营经济最强的两个省份，也是中国最出名的两大商帮——粤商和浙商的大本营。 同样是做生意的高手，两地的商业文化，却有一些很有意思的差异。 过去有一种说法，浙商是“行商”，走千山万水、吃千辛万苦、想千方百计，到全世界找生意。 而以广州为代表的粤商，更多是“坐商”，守千年商埠、聚八方货源、织贸易网络，守着自己的档口，就有全世界的客商上门采购。 一个擅长满世界找生意，一个擅长把全世界的生意引过来。 这种说法虽然有些刻板印象，但也道出了两地商业文化的某些特点。 不过，最近跟随广州市商务局组织的经贸团，到中东考察了一个星期，我有一个非常强烈的感受： 广州的老板们，也开始积极闯世界了，而且，战果相当不错。 01 广州老板闯中东，带回12亿元意向订单 12月14日晚，近百名广州专业市场的档口老板、批发商、品牌主理人，集体登上了前往卡塔尔多哈的包机。 此行由广州市政府副秘书长高裕跃带队，78家专业市场及商户，先后在多哈、迪拜举办两场“PROMARKET走全球”经贸对接会，这也是广州近年来规模最大的一次企业出访包机团。 现场有多火爆？有的老板第一站就把",
+    "id": "news--1798469732000",
+    "title": " 千亿之后，短剧杀入“动荡”新年 ",
+    "link": "https://www.huxiu.com/article/4917825.html?f=rss",
+    "summary": "本文来自微信公众号： 娱乐资本论 ，作者：娱子酱团队 2025年末，彼时AI漫剧刚刚兴起，小娱便对这一产业的未来做出四大预测：漫剧会直接进入卷审美的车轮战；AI漫剧潜在竞争远高于短剧；AI漫剧是“被动迭代”，将加速劳动力淘汰；平台和技术方将吃掉90%以上的利润和话语权。如今看来，四大预测一一应验，新生的庞然大物正在冲击着AI漫剧、短剧、影视剧乃至整个注意力消费板块。 2027年，短剧的大船又将驶向何方？小娱再次做出四大预测： 1）AI漫剧市场规模仍未见顶，2027将是供需两端同步扩张的一年，不是没机会，但对还没有赚到钱的人来说，明年想分一杯羹会变得更加困难。 2）真人短剧已经进入存量竞争时代，作为新兴产物的独特性必然随着时间和竞争褪色，随着长剧短剧化、中剧兴起与短剧马太效应增强三个趋势，真人剧内部将复刻出一个“小内娱生态”，逆天改命的路径几乎已经堵死。 3）商业模式创新将是全行业未来两年关注的重点，短剧的赚钱方式在短剧之外。AI+IP的叙事吹了一整年，如何做到观众心坎里和钱包里，是行业能不能走向长远的关键。 4）怎么赚钱？新平台的早期红利可以吃，出海可以试、爆款可以赌；AI漫剧做短、做快、做小体量，真人剧做好成本控制；核心在于了解自己的抗风险能力，切忌梭哈。 监管：2026“雷神之锤” 2026年广电总局对于真人短剧与AI漫剧的表述可谓是天差地别，多次提出“扶持真人微短剧，规范AI",
     "publishedAt": "2026-12-28",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news--1798430045000",
-    "title": "老铺黄金：一门天然的杠杆生意",
-    "link": "https://www.tmtpost.com/8254962.html",
-    "summary": "毛利率回升靠金价，估值跌六成也赖金价",
+    "id": "news--1798458042000",
+    "title": "有线耳机，“文艺复兴”？",
+    "link": "https://www.tmtpost.com/8254806.html",
+    "summary": "到底是什么，让年轻人重新爱上了有线耳机？",
     "publishedAt": "2026-12-28",
     "source": "钛媒体",
     "tags": [
@@ -185,165 +347,6 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-employers-scale-food-budgets-to-meet-rising-attendance-1798047300000",
-    "title": "Employers scale food budgets to meet rising attendance",
-    "link": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/",
-    "summary": "The average food investment per employee per day held steady at $10.85 in the third quarter, even as attendance climbed, Crafty said.",
-    "publishedAt": "2026-12-23",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-claude-code-agent-rag-harness-1798338008000",
-    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-    "link": "https://www.qbitai.com/2026/12/519770.html",
-    "summary": "终极目标是亲手下架Claude Code",
-    "publishedAt": "2026-12-27",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1798431612000",
-    "title": " 《后会友期》嘉宾轮番被骂，越回应越坐实？ ",
-    "link": "https://www.huxiu.com/article/4917575.html?f=rss",
-    "summary": "本文来自微信公众号： 印客美学 ，作者：小印 《后会友期》播出前，嘉宾们可能都没想到自己会被网暴的这么厉害。 许飞刚被骂完，又轮到了厉娜、马天宇。 《后会友期》嘉宾被轮着网暴？ 节目刚开播的那段时间，厉娜是全网心疼的受害者。 许飞被指责冷漠，一些微表情也被解读为心虚。 结果在后续的节目播出后，厉娜因为多次指控拿不出证据，口碑180度大反转。 网友们指责她虚伪、沉浸在自己的世界里。 全网喊话让她道歉。 随后厉娜方报案，称遭遇大量不实言论与侮辱攻击，部分恶劣行为公安已立案。 许飞早在《浪姐》播出期间，她就挨过一轮网暴。 节目结束后，她在家待了两年没怎么出门，每天在网上刷骂自己的内容，刷到觉得自己像被诅咒的人，熟悉的地方待不下去，又不知道自己还能去哪儿。 后来去参加《后会友期》，她是做好了被网暴的准备去的。 播出后，她确确实实又遭到了网暴，黑料、旧账、断章取义的解读一波接一波地涌上来。 有人说她就是告密者，害得厉娜没有了经济收入；也有人骂她在节目上只想澄清当年的事，不顾厉娜真实想法。 最后收官的时候直言现在的自己不想和过去的厉娜做朋友，又遭到了一轮大规模的网暴。 还有文吉儿。 从3万元写序费用开始，观众对她的批判声就没停止。 雪山对谈等关键画面在正片中消失后，网友们更是通过各种细节来推理。从她的外表、做人做事、日常习惯等等方面抨击她。 就连王子璇在个人平台教大家如何卷发，都被骂“发暗广”",
-    "publishedAt": "2026-12-28",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-35-1798428562000",
-    "title": "奥动新能源：九年累计亏超35亿，自营换电站持续负毛利",
-    "link": "https://www.tmtpost.com/8249203.html",
-    "summary": "报告期内，奥动新能源营收持续下滑，由2023年11.55亿元降至2025年6.77亿元，两年近乎腰斩，同时公司亏损亦持续发生，2023年至2026年4月合计亏损约14.73亿元，并且剔除股改调整因素后，这家2016年成立的企业九年累计亏损超35亿元，扭亏压力突出。",
-    "publishedAt": "2026-12-28",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-see-the-data-behind-our-investigation-of-deaths-at-the-borde-1798045200000",
-    "title": "See the data behind our investigation of deaths at the border",
-    "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this information could be broadly useful to a variety of&#8230;",
-    "publishedAt": "2026-12-23",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-google-says-it-s-adding-guardrails-to-prevent-gemini-from-we-1798399942000",
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-    "publishedAt": "2026-12-27",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-responsibility-without-power-the-glass-cliff-in-practice-1798047300000",
-    "title": "Responsibility without power: The glass cliff in practice",
-    "link": "https://www.hrdive.com/news/responsibility-without-power-the-glass-cliff-in-practice/886338/",
-    "summary": "The Nvidia scandal is an example of women being expected to fix a company crisis but without resources or long-term gain, writes a leadership coach.",
-    "publishedAt": "2026-12-23",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai",
-      "organization"
-    ]
-  },
-  {
-    "id": "news-openai-1798337714000",
-    "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-    "link": "https://www.qbitai.com/2026/12/519757.html",
-    "summary": "张量的欧几里得几何",
-    "publishedAt": "2026-12-27",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1798431461000",
-    "title": " 颜值促成下单，体验决定推荐：小米用户契合链的长板与断点 ",
-    "link": "https://www.huxiu.com/article/4917572.html?f=rss",
-    "summary": "本文来自微信公众号： 车市睿见 ，编辑：杨朔，作者：王琳 一群家里已有车、驾龄较长的用户，为什么还会为一台新车下单？小米SU7/YU7的调研数据给出的答案，并不是单一的性价比或性能。外观和品牌先降低了尝试门槛，座舱、加速和操控再把使用期待兑现成满意度；驾驶辅助、后排座椅、售后与品控，则让一部分满意没有继续变成推荐。 ▍多车增购群体，先被造型和品牌打动 小米车主平均年龄为30.6岁，81.6%的人驾龄在5年以上。50.0%的车主属于增购，31.6%属于置换，首购占18.4%；47.4%的家庭月收入在2万元及以上，47.4%来自一线和新一线城市。家庭另有2辆车的比例为50.0%，比非小米纯电车主高30.0个百分点。 这些用户大多已有用车经验，也具备横向比较的基础。多车和增购条件可能降低首次购车的预算约束，却不能单独证明价格不再重要。它更直接的含义是，小米需要给已有车的用户一个新增或换购理由，而造型、品牌和智能化体验更容易承担这个理由。 战败组的画像也没有拉开明显差距，战败组平均年龄为30.7岁，增购比例为46.0%，本科及以上学历比例为54.0%。这意味着小米面对的竞争不只是争取另一类人群，也包括相似预算和用车经验用户的最终选择。 关注端的数据也呈现相同方向，产品质量、安全和纯电续航仍是共同基础，提及率分别为83.3%、81.2%和77.6%。小米车主对车机、语音、动力、操控和外观的关",
-    "publishedAt": "2026-12-28",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-ai-1798427660000",
-    "title": "何伟文：芯片铁幕和美国AI三大风险",
-    "link": "https://www.tmtpost.com/8254979.html",
-    "summary": "12月21日美众院331-0通过《2026年出口管制现代化法》，全面阻断对华先进芯片与算力服务，强制盟友150天对齐；中方坚决反对反制，法案将反噬美国AI投资。",
-    "publishedAt": "2026-12-28",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-federal-surveillance-video-could-reveal-the-truth-about-bord-1798045200000",
-    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
-    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;",
-    "publishedAt": "2026-12-23",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-vodafone-says-cyberattack-affected-limited-information-about-1798391929000",
-    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-    "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-    "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-    "publishedAt": "2026-12-27",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
     "id": "news-stitch-fix-onetrust-bring-on-new-cpos-in-december-1798047240000",
     "title": "Stitch Fix, OneTrust bring on new CPOs in December",
     "link": "https://www.hrdive.com/news/stitch-fix-onetrust-bring-on-new-cpos-in-december/886658/",
@@ -358,11 +361,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798293045000",
-    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-    "link": "https://www.qbitai.com/2026/12/519737.html",
-    "summary": "一场AI之外的创业潮，已悄然展开",
-    "publishedAt": "2026-12-26",
+    "id": "news-20-80-token-1798426689000",
+    "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+    "link": "https://www.qbitai.com/2026/12/519889.html",
+    "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+    "publishedAt": "2026-12-28",
     "source": "量子位",
     "tags": [
       "china",
@@ -371,10 +374,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-67-1798431310000",
-    "title": " 67 亿到手，长安把智驾 “卖” 了出去 ",
-    "link": "https://www.huxiu.com/article/4917570.html?f=rss",
-    "summary": "本文来自微信公众号： 赛博商人 ，作者：赛博商人，原文标题：《67 亿到手，长安把智驾 “卖” 了出去》 12月25日晚，长安汽车发布公告，天枢科技增资扩股尘埃落定。 在公开挂牌阶段，一共征集到10家外部投资方，合计出资38亿；同时，长安的间接控股股东中国长安出资26亿，控股股东辰致科技出资3亿，这两家关联方合计29亿。总规模67亿，天枢科技的注册资本从9000万增加到1.87亿。 这67亿里，差不多有一半是长安自己出的。 增资完成后，长安的持股比例从100%降到48.07%，不再控制天枢科技，也不再把它纳入合并报表，改按权益法核算。 公告里还有一句很关键的话：这次交易产生的利润，预计占公司最近一个会计年度经审计净利润的50%以上。 把这句话对照长安今年的成绩单，意思就很清楚了。 长安三季度单季营收362.5亿，归母净亏损7.58亿；前三季度营收1018.84亿，归母净利润只剩0.59亿，同比跌了98%，经营现金流是-113.78亿。 这笔融资交易，一方面是给智驾业务找钱、换机制，另一方面是把一块还在亏钱的资产从合并报表里挪出去。 用大白话说就是：车本身不赚钱，先把智驾这块业务“重估”一次。 一这67亿，投的是什么 天枢科技成立于2022年12月，原名重庆长安科技，是长安“北斗天枢”智能化计划的核心载体，依托SDA数字化平台，负责智驾、座舱、底盘三块共性技术。 从财报数字能看出它前",
+    "id": "news-2027-ces-261-1798468396000",
+    "title": " 2027美国CES，中国展商多了261家 ",
+    "link": "https://www.huxiu.com/article/4917824.html?f=rss",
+    "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：|黄大路，作者：推动新汽车向前进 2026年12月28日，离迎来创办60周年的CES在拉斯维加斯开幕还有九天。美国总统特朗普宣布，美军打击了古巴哈瓦那港的军事设施和海军造船厂。 这一年快要结束的时候，世界又紧了一扣。 对中国车企来说，绳子在十一天前就收紧了。12月17日，美国国会两院通过了《2026年联网汽车安全法案》。如果法案按现有文本生效，2027年1月1日起，受限的中国车企原则上既不能在美国卖车，也不能在美国造车。 但是，翻开将于2027年1月6日开幕的美国CES展商名录，4527家展商中，有1437家来自中国。差不多每三家就有一家。 上届1176家，这届多了261家。全球一共净增350家，中国占了近四分之三。 门正在关上，门口的人却多了起来。 中国展商逆势增长 早在2018年，就有1551家中国企业参加CES。此后先是贸易摩擦，再是疫情，2022年只剩159家。据韩联社当时统计，2025年中国展商恢复到1339家。 2026年，中国大陆展商又跌破千家。有人想去，签证却没办下来。 这届的1437家里，中国大陆1166家，香港125家，台湾146家。大陆比上届多了228家，增幅24.3%。香港和台湾合计多了33家，增幅13.9%。 ExpoSheet据CES名录统计，单位为家。上届取最终名录，本届截至2026年12月26日。历年统计口",
     "publishedAt": "2026-12-28",
     "source": "虎嗅",
     "tags": [
@@ -384,10 +387,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798426321000",
-    "title": "影石失去了什么？增速不及大疆三分之一",
-    "link": "https://www.tmtpost.com/8254663.html",
-    "summary": "竞争格局生变",
+    "id": "news-2027-1798458041000",
+    "title": "2027年，泡泡玛特们出海的第四道坎",
+    "link": "https://www.tmtpost.com/8254893.html",
+    "summary": "四段路的努力，最后都将落在估值上",
     "publishedAt": "2026-12-28",
     "source": "钛媒体",
     "tags": [
@@ -972,28 +975,6 @@ export const generatedJobs: JobPosting[] = [
     "isNew": true
   },
   {
-    "id": "job-remoteok-1139424",
-    "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
-    "company": "Red Hat",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "About the Job Red Hatâs Global Sales Go-To-Market (GTM) team is looking for a high-impact Senior Data Scientist to bridge the gap between complex data architecture and executive strategy",
-      "This isnât a \"maintenance\" roleâyou will be an architect of change, leveraging AI, advanced statistics, an"
-    ],
-    "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "Kubernetes",
-      "SQL"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424",
-    "postedAt": "2026-12-22",
-    "isNew": true
-  },
-  {
     "id": "job-remoteok-1139421",
     "title": "Manager, AI Implementation (Firm Library & Integrations)",
     "company": "Thomson Reuters",
@@ -1071,7 +1052,24 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
     "postedAt": "2026-12-22",
     "isNew": true
+  },
+  {
+    "id": "job-remoteok-1139387",
+    "title": "Senior UX Researcher",
+    "company": "Blink UX",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "Blink is the user experience firm for the world’s leading companies",
+      "We use evidence-driven design to create products that people use, love and remember",
+      "With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy"
+    ],
+    "skills": [],
+    "location": "All Locations",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387",
+    "postedAt": "2026-12-22",
+    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-28T04:36:36.296Z';
+export const dataFetchedAt = '2026-12-28T15:29:47.876Z';
