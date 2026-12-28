@@ -14,17 +14,16 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-elizabeth-holmes-has-a-new-legal-team-1798404397000",
-    "title": "Elizabeth Holmes has a new legal team",
-    "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-    "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+    "id": "news-trump-warns-republicans-that-chip-export-bill-would-make-att-1798409700000",
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
     "publishedAt": "2026-12-27",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai",
-      "organization"
+      "ai"
     ]
   },
   {
@@ -54,25 +53,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798406572000",
-    "title": " 从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价 ",
-    "link": "https://www.huxiu.com/article/4917468.html?f=rss",
-    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个改名就值几十倍的故事，和一把能戳穿它的尺子。 先说两个数字。全球数字孪生市场，2026年约264亿到482亿美元（口径不同），是个几百亿美元、增速三四十的\"好生意\"。而世界模型市场，2026年才15亿到25亿美元，盘子小一个量级——但摩根士丹利说，到2035年，世界模型赋能的产业规模可能到10万亿美元。 同样一家公司，被归进\"数字孪生\"，估值按项目制给，PS（市销率）8倍上下；被归进\"世界模型\"，估值按\"未来每台机器人都要交的智力税\"给，PS冲到几十倍甚至上百倍。一个标签的位移，就是几倍到几十倍的估值差。 于是你就能理解，为什么现在几乎每家数字孪生公司，都在拼命往\"世界模型\"上靠。五一视界发布\"物理直觉\"世界模型，自称\"物理AI第一股\"；智汇云舟把视频孪生升级成\"空间语义大模型\"，说要\"从识别走向认知\"。 但这里有个必须问清楚的问题：从\"现在的镜子\"（数字孪生）到\"未来的沙盘\"（世界模型），到底是一次真实的能力跃迁，还是一次漂亮的估值化妆？这篇想给一把尺子，把这件事量清楚。 一、先立一把尺子：删除测试 要判断一家数字孪生公司\"配不配\"世界模型的价，先得能分清这两样东西。行业里流传一个特别锋利的判断法，叫删除测试： 如果把这个具体对象（这条产线、这座桥）删掉，模型立刻失去意义，那它是数字孪生；如果删掉之后，它还能继续预测、继续",
-    "publishedAt": "2026-12-27",
+    "id": "news-2027-3-4-1798432395000",
+    "title": " 2027年全球市场最密集的考验，就在3月中旬至4月底 ",
+    "link": "https://www.huxiu.com/article/4917577.html?f=rss",
+    "summary": "本文来自微信公众号： 华尔街见闻 ，作者：李佳 2027年全球市场将迎来一系列关键风险事件，货币政策转向、美国财政僵局、欧洲政治变局与贸易政策调整相互交织。尤其是年初数月，多项重要政策节点和政治事件密集到来，可能成为左右全球金融市场走势的关键变量。 英国宏观研究机构TS Lombard策略师Christopher Granville与Grace Fan在最新报告中梳理了2027年可能冲击市场的关键日期，并特别警告，3月中旬至4月底的六周将是全年最需要警惕的风险窗口。 据报告，这段时间内，市场将接连迎来两次美联储议息会议、美国政府资金耗尽、法国总统选举首轮与决选，以及针对法国总统选举领跑者的司法裁决。多项重大事件密集叠加，可能显著放大市场波动。 报告指出，多数风险事件最终可能以“虚惊一场”收场：停火协议获得延长、政府停摆得到化解、债务上限最终提高。但这并不意味着市场可以掉以轻心。尤其是上述六周窗口内的部分事件，很难通过临时谈判推迟，其影响也可能相互传导。 市场已经开始为部分风险定价。德意志银行预计，美国债务上限可能在2月中下旬触及约束，并持续僵持至10月，导致国库券供应先紧后松，年末十周内可能集中发行超过1万亿美元国库券。 一月：关税听证会启动，贸易政策再添变数 原定1月10日到期的贸易休战协议，在最后关头被延长至7月10日，为双方争取了六个月的缓冲期。不过，芯片管制并未随之松动，相",
+    "publishedAt": "2026-12-28",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news--1798371565000",
-    "title": "比亚迪和吉利的第二战场，打到了新能源轻卡",
-    "link": "https://www.tmtpost.com/8254454.html",
-    "summary": "对物流企业而言，沿着运输线路分布的十座可用充电站，可能比一座城市拥有数百把闪充枪更重要。",
-    "publishedAt": "2026-12-27",
+    "id": "news-2026-1798430047000",
+    "title": "年度复盘，2026年酒店业的八个转向",
+    "link": "https://www.tmtpost.com/8254694.html",
+    "summary": "站在岁末眺望2027年，变革仍将继续。",
+    "publishedAt": "2026-12-28",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -94,10 +92,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-google-says-it-s-adding-guardrails-to-prevent-gemini-from-we-1798399942000",
-    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "id": "news-tired-of-doomscrolling-try-these-apps-instead-1798408800000",
+    "title": "Tired of doomscrolling? Try these apps instead",
+    "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+    "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
     "publishedAt": "2026-12-27",
     "source": "TechCrunch",
     "tags": [
@@ -134,11 +132,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798405657000",
-    "title": " 一盒益生菌，两把尺：量爆款的，量不出菌株 ",
-    "link": "https://www.huxiu.com/article/4917466.html?f=rss",
-    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 市场和大众常常把\"益生菌\"当成一个赛道来看。其实同一盒益生菌里，装着两种完全不同的资产——爆款是消费品资产，菌株是硬科技资产。它们在资本市场被定价的逻辑根本不是一回事。用错尺子，大众就容易得出\"又贵又卷\"的错判。本文给出两套价值判断体系：爆款看GMV和复购，菌株看管线和平台。 从一杯益生菌说起 打开任何一个直播间，益生菌都能卖出花来。粉剂、软糖、滴剂，几十个品牌，配料表上一长串编号：LGG、BB-12、HN019……听着就很高级。有媒体还声称：益生菌市场是真的火，线下产值已近1600亿，2028年逼近2000亿。在本文看来很多是一直产业表象的不同侧面。 但你把那些\"明星菌株\"的名字一个个查下去，会发现一件有点尴尬的事：它们大多不是中国的。杜邦约50%、科汉森（2024年已与诺维信合并为诺和新元）约35%，两家握着约85%的原料；高端菌株和发酵剂的进口依赖度在95%以上，对应自给率不足5%（若按国产品牌市占口径，也仅约10%）。所谓\"国产益生菌\"，很多时候是装了一颗进口芯。 这不是哪个品牌不努力。这背后是一个被普遍误读的结构：\"益生菌\"这三个字，把两种完全不同的资产，强行打包成了一个赛道。一个是消费品资产，一个是硬科技资产。它们共用同一个名字，却在资本市场遵循着两套完全不同的定价逻辑。这种拧巴感，多半来自一种普遍误读：拿同一把尺子",
-    "publishedAt": "2026-12-27",
+    "id": "news--1798432282000",
+    "title": " 从坐商到行商，广州千行百业，都在疯狂出海 ",
+    "link": "https://www.huxiu.com/article/4917576.html?f=rss",
+    "summary": "本文来自微信公众号： 城市战争 ，作者：孙不熟，原文标题：《从坐商到行商！广州千行百业，都在疯狂出海》 以前的广州是“坐地经商”，守着档口，等着全世界的客商来采购。 而今，从名创优品到希音，再到千千万万档口的老板们，都在主动走向全球。 广东和浙江，是中国民营经济最强的两个省份，也是中国最出名的两大商帮——粤商和浙商的大本营。 同样是做生意的高手，两地的商业文化，却有一些很有意思的差异。 过去有一种说法，浙商是“行商”，走千山万水、吃千辛万苦、想千方百计，到全世界找生意。 而以广州为代表的粤商，更多是“坐商”，守千年商埠、聚八方货源、织贸易网络，守着自己的档口，就有全世界的客商上门采购。 一个擅长满世界找生意，一个擅长把全世界的生意引过来。 这种说法虽然有些刻板印象，但也道出了两地商业文化的某些特点。 不过，最近跟随广州市商务局组织的经贸团，到中东考察了一个星期，我有一个非常强烈的感受： 广州的老板们，也开始积极闯世界了，而且，战果相当不错。 01 广州老板闯中东，带回12亿元意向订单 12月14日晚，近百名广州专业市场的档口老板、批发商、品牌主理人，集体登上了前往卡塔尔多哈的包机。 此行由广州市政府副秘书长高裕跃带队，78家专业市场及商户，先后在多哈、迪拜举办两场“PROMARKET走全球”经贸对接会，这也是广州近年来规模最大的一次企业出访包机团。 现场有多火爆？有的老板第一站就把",
+    "publishedAt": "2026-12-28",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -147,11 +145,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798371560000",
-    "title": "老外开始组团来中国看病了",
-    "link": "https://www.tmtpost.com/8254413.html",
-    "summary": "大厂抢外国人的挂号单，医疗旅游反向出海了。",
-    "publishedAt": "2026-12-27",
+    "id": "news--1798430045000",
+    "title": "老铺黄金：一门天然的杠杆生意",
+    "link": "https://www.tmtpost.com/8254962.html",
+    "summary": "毛利率回升靠金价，估值跌六成也赖金价",
+    "publishedAt": "2026-12-28",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -173,16 +171,17 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-vodafone-says-cyberattack-affected-limited-information-about-1798391929000",
-    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-    "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-    "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+    "id": "news-elizabeth-holmes-has-a-new-legal-team-1798404397000",
+    "title": "Elizabeth Holmes has a new legal team",
+    "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+    "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
     "publishedAt": "2026-12-27",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai"
+      "ai",
+      "organization"
     ]
   },
   {
@@ -213,25 +212,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798395731000",
-    "title": " 国模配国芯，国产算力正在迎来“换道时刻” ",
-    "link": "https://www.huxiu.com/article/4917464.html?f=rss",
-    "summary": "本文来自微信公众号： 青橙财经 ，作者：青沐，编辑：六子 前段时间，华为轮值董事长徐直军在2026全球核心供应伙伴大会上透露，2026年昇腾发货量突破百万卡，未来五年有望取得10倍增长。 其他芯片企业也在密集交卷，海光信息发布面向大模型训练和推理的新一代加速芯片深算四号；摩尔线程宣布MTT S5000在单体智算集群层面实现2万卡交付，已成功上架点亮。 百万卡是一个有分量的数字，它意味着国产AI芯片的规模化飞轮开始转动，中国大模型正加速向国产芯片迁移。 DeepSeek官宣V4.1 Flash由英伟达GPU与昇腾950DT联合训练完成迭代；MiniMax的2.74万亿参数M4在昇腾950DT与平头哥真武M890超节点上完成推理部署…… 把这些动作放在一起，一个清晰的转向浮现出来：国产算力的竞争逻辑正在从单点技术突破转向产业生态的融合创新，行业叙事也从技术竞赛进入到商业竞赛。 过去，国产算力只需要回答能不能用、够不够用，但随着国模与国芯的加速融合，行业还需要回答一个更现实的问题，这张“落地账单”，到底能不能算得过来？ 01 「中国大模型的“算力迁徙”」 在过去一段时间里，国产大模型和国产芯片一直在“各自突围”。 大模型企业把主要精力放在算法和系统工程设计上，试图绕开硬件短板，提升每一张卡的算力利用效率；芯片企业则埋头打磨单卡性能，两条战线都很拼。 但问题是，大家都碰到了无法解决的现实问",
-    "publishedAt": "2026-12-27",
+    "id": "news--1798431612000",
+    "title": " 《后会友期》嘉宾轮番被骂，越回应越坐实？ ",
+    "link": "https://www.huxiu.com/article/4917575.html?f=rss",
+    "summary": "本文来自微信公众号： 印客美学 ，作者：小印 《后会友期》播出前，嘉宾们可能都没想到自己会被网暴的这么厉害。 许飞刚被骂完，又轮到了厉娜、马天宇。 《后会友期》嘉宾被轮着网暴？ 节目刚开播的那段时间，厉娜是全网心疼的受害者。 许飞被指责冷漠，一些微表情也被解读为心虚。 结果在后续的节目播出后，厉娜因为多次指控拿不出证据，口碑180度大反转。 网友们指责她虚伪、沉浸在自己的世界里。 全网喊话让她道歉。 随后厉娜方报案，称遭遇大量不实言论与侮辱攻击，部分恶劣行为公安已立案。 许飞早在《浪姐》播出期间，她就挨过一轮网暴。 节目结束后，她在家待了两年没怎么出门，每天在网上刷骂自己的内容，刷到觉得自己像被诅咒的人，熟悉的地方待不下去，又不知道自己还能去哪儿。 后来去参加《后会友期》，她是做好了被网暴的准备去的。 播出后，她确确实实又遭到了网暴，黑料、旧账、断章取义的解读一波接一波地涌上来。 有人说她就是告密者，害得厉娜没有了经济收入；也有人骂她在节目上只想澄清当年的事，不顾厉娜真实想法。 最后收官的时候直言现在的自己不想和过去的厉娜做朋友，又遭到了一轮大规模的网暴。 还有文吉儿。 从3万元写序费用开始，观众对她的批判声就没停止。 雪山对谈等关键画面在正片中消失后，网友们更是通过各种细节来推理。从她的外表、做人做事、日常习惯等等方面抨击她。 就连王子璇在个人平台教大家如何卷发，都被骂“发暗广”",
+    "publishedAt": "2026-12-28",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-evtol-1798371554000",
-    "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
-    "link": "https://www.tmtpost.com/8238826.html",
-    "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
-    "publishedAt": "2026-12-27",
+    "id": "news-35-1798428562000",
+    "title": "奥动新能源：九年累计亏超35亿，自营换电站持续负毛利",
+    "link": "https://www.tmtpost.com/8249203.html",
+    "summary": "报告期内，奥动新能源营收持续下滑，由2023年11.55亿元降至2025年6.77亿元，两年近乎腰斩，同时公司亏损亦持续发生，2023年至2026年4月合计亏损约14.73亿元，并且剔除股改调整因素后，这家2016年成立的企业九年累计亏损超35亿元，扭亏压力突出。",
+    "publishedAt": "2026-12-28",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -253,10 +251,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-asia-pacific-ends-2026-on-high-cyber-alert-1798390800000",
-    "title": "Asia-Pacific ends 2026 on high cyber alert",
-    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "id": "news-google-says-it-s-adding-guardrails-to-prevent-gemini-from-we-1798399942000",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
     "publishedAt": "2026-12-27",
     "source": "TechCrunch",
     "tags": [
@@ -294,25 +292,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-dirty-word-1798392157000",
-    "title": " 用户黏性是个dirty word ",
-    "link": "https://www.huxiu.com/article/4917460.html?f=rss",
-    "summary": "本文来自微信公众号： Mulan看世界 ，作者：Mulan往里走 本想写篇行业年终回顾，翻看了很多年度词汇，什么手搓、词元、AI泔水、大睡理论，满屏焦虑，背后发凉，通体迷茫，没一个让我动心的。所以就不想动笔。 很奇怪，在AI世界里划水久了的人类，就像明知道不太可能有真爱，依然渴望心动的中年人。 既然真爱难求，那就筛选。最近又清了一批资讯类公众号，包括一些名头很响的机构媒体账号。 每次只要来个新闻，它们就会齐刷刷在我的列表里跳出来刷存在感，标题长得像流水线上的整容脸，打开也是千篇一律、毫无信息增量。每天几十遍，实烦，实碍眼。 这一年，我发现自己的信息耐受力变差了。为了保护专注力，我拒绝掉很多可去可不去的活动，关闭了所有APP的推送功能，斩断了无意义易内耗的关系。 经过互联网时代的高歌猛进、流量见顶后的疯狂榨取，来到AI泔水时代，我们的大脑不再饥渴，注意力如同韭菜被收割机薅了一遍又一遍后，早已形同荒原。 大模型开启N倍速无限学习，人类却难寻片刻喘息。因此，看到媒体报道纽约创意广告企业负责人Jason Keehn的话，反倒让我打了个激灵。 他说：Engagement will be a dirty word.（用户黏性会成为一个贬义词。） 01 收割机制让用户上瘾 互联网行业仍痴迷于停留时长、DAU日活和用户留存。 Jason Keehn认为，品牌在2027年能做的最勇敢的事，不是索取更",
-    "publishedAt": "2026-12-27",
+    "id": "news--1798431461000",
+    "title": " 颜值促成下单，体验决定推荐：小米用户契合链的长板与断点 ",
+    "link": "https://www.huxiu.com/article/4917572.html?f=rss",
+    "summary": "本文来自微信公众号： 车市睿见 ，编辑：杨朔，作者：王琳 一群家里已有车、驾龄较长的用户，为什么还会为一台新车下单？小米SU7/YU7的调研数据给出的答案，并不是单一的性价比或性能。外观和品牌先降低了尝试门槛，座舱、加速和操控再把使用期待兑现成满意度；驾驶辅助、后排座椅、售后与品控，则让一部分满意没有继续变成推荐。 ▍多车增购群体，先被造型和品牌打动 小米车主平均年龄为30.6岁，81.6%的人驾龄在5年以上。50.0%的车主属于增购，31.6%属于置换，首购占18.4%；47.4%的家庭月收入在2万元及以上，47.4%来自一线和新一线城市。家庭另有2辆车的比例为50.0%，比非小米纯电车主高30.0个百分点。 这些用户大多已有用车经验，也具备横向比较的基础。多车和增购条件可能降低首次购车的预算约束，却不能单独证明价格不再重要。它更直接的含义是，小米需要给已有车的用户一个新增或换购理由，而造型、品牌和智能化体验更容易承担这个理由。 战败组的画像也没有拉开明显差距，战败组平均年龄为30.7岁，增购比例为46.0%，本科及以上学历比例为54.0%。这意味着小米面对的竞争不只是争取另一类人群，也包括相似预算和用车经验用户的最终选择。 关注端的数据也呈现相同方向，产品质量、安全和纯电续航仍是共同基础，提及率分别为83.3%、81.2%和77.6%。小米车主对车机、语音、动力、操控和外观的关",
+    "publishedAt": "2026-12-28",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-23-1798371514000",
-    "title": "一个月砸超23亿连投两大电池厂，小米下的什么棋？",
-    "link": "https://www.tmtpost.com/8254202.html",
-    "summary": "在车企们向愈发多元化的电池厂商敞开怀抱之际，小米最近一个月内接连出手，增持两大电池厂商。",
-    "publishedAt": "2026-12-27",
+    "id": "news-ai-1798427660000",
+    "title": "何伟文：芯片铁幕和美国AI三大风险",
+    "link": "https://www.tmtpost.com/8254979.html",
+    "summary": "12月21日美众院331-0通过《2026年出口管制现代化法》，全面阻断对华先进芯片与算力服务，强制盟友150天对齐；中方坚决反对反制，法案将反噬美国AI投资。",
+    "publishedAt": "2026-12-28",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -334,10 +331,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-21-top-consumer-edtech-and-social-impact-startups-from-d-1798387200000",
-    "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-    "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "id": "news-vodafone-says-cyberattack-affected-limited-information-about-1798391929000",
+    "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+    "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+    "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
     "publishedAt": "2026-12-27",
     "source": "TechCrunch",
     "tags": [
@@ -374,25 +371,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-agent-1798389585000",
-    "title": " 垂类互联网公司，要做怎样的Agent ",
-    "link": "https://www.huxiu.com/article/4917455.html?f=rss",
-    "summary": "本文来自微信公众号： 窄播 ，作者：窄播 过去，互联网公司围绕不同需求组织商业能力；Personal Agent则试图围绕一个具体的人组织商业能力。 小美更新的第二天早上，同事用它点了杯咖啡，对它帮忙凑单的能力挺满意。 同事能感受到小美想把用户从做选择到下单的整个消费过程都接过去的野心，但「凑满减这个事情对于我不是最难的。难的还是选择的那部分。」小美现在选出来的东西还不够合心意。 那如果让小美再多了解自己一点，会不会给出更恰当的选择？ 美团也是这样做的。12月21日推出的新版小美App被定义为一款基于Personal Agent（个人智能体）架构打造的个人助理。用户授权后，小美可以接入日历、提醒事项、邮箱，甚至运动健康数据。 过去，为了让用户点好一杯咖啡，美团要尽可能多地了解附近有哪些咖啡店、哪家店出餐快、骑手多长时间能送到。现在，美团还想知道，点咖啡的这个人今天有什么安排。 但这并不能说明，美团就有了自己的Personal Agent。甚至，小美能否成为Personal Agent也要打一个问号。 互联网公司围绕不同需求组织商业能力。Personal Agent则试图围绕一个具体的人组织商业能力。 这种变化可能会重新定义互联网行业的分工。 对人的理解越综合，就越有机会成为Personal Agent。从这个角度来看，过去横向连接不同需求的互联网产品，比美团这类纵向深入某个领域的产",
-    "publishedAt": "2026-12-27",
+    "id": "news-67-1798431310000",
+    "title": " 67 亿到手，长安把智驾 “卖” 了出去 ",
+    "link": "https://www.huxiu.com/article/4917570.html?f=rss",
+    "summary": "本文来自微信公众号： 赛博商人 ，作者：赛博商人，原文标题：《67 亿到手，长安把智驾 “卖” 了出去》 12月25日晚，长安汽车发布公告，天枢科技增资扩股尘埃落定。 在公开挂牌阶段，一共征集到10家外部投资方，合计出资38亿；同时，长安的间接控股股东中国长安出资26亿，控股股东辰致科技出资3亿，这两家关联方合计29亿。总规模67亿，天枢科技的注册资本从9000万增加到1.87亿。 这67亿里，差不多有一半是长安自己出的。 增资完成后，长安的持股比例从100%降到48.07%，不再控制天枢科技，也不再把它纳入合并报表，改按权益法核算。 公告里还有一句很关键的话：这次交易产生的利润，预计占公司最近一个会计年度经审计净利润的50%以上。 把这句话对照长安今年的成绩单，意思就很清楚了。 长安三季度单季营收362.5亿，归母净亏损7.58亿；前三季度营收1018.84亿，归母净利润只剩0.59亿，同比跌了98%，经营现金流是-113.78亿。 这笔融资交易，一方面是给智驾业务找钱、换机制，另一方面是把一块还在亏钱的资产从合并报表里挪出去。 用大白话说就是：车本身不赚钱，先把智驾这块业务“重估”一次。 一这67亿，投的是什么 天枢科技成立于2022年12月，原名重庆长安科技，是长安“北斗天枢”智能化计划的核心载体，依托SDA数字化平台，负责智驾、座舱、底盘三块共性技术。 从财报数字能看出它前",
+    "publishedAt": "2026-12-28",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-195-5-1798371501000",
-    "title": "超195亿元注册资本，三峡、华电、国家电投等5家央企密集落子，风光储氢全面铺开",
-    "link": "https://www.tmtpost.com/8254365.html",
-    "summary": "能源央企正在通过怎样的组织调整，争夺下一轮大型能源项目开发和综合能源服务市场？",
-    "publishedAt": "2026-12-27",
+    "id": "news--1798426321000",
+    "title": "影石失去了什么？增速不及大疆三分之一",
+    "link": "https://www.tmtpost.com/8254663.html",
+    "summary": "竞争格局生变",
+    "publishedAt": "2026-12-28",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -1075,24 +1071,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
     "postedAt": "2026-12-22",
     "isNew": true
-  },
-  {
-    "id": "job-remoteok-1139387",
-    "title": "Senior UX Researcher",
-    "company": "Blink UX",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Blink is the user experience firm for the world’s leading companies",
-      "We use evidence-driven design to create products that people use, love and remember",
-      "With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy"
-    ],
-    "skills": [],
-    "location": "All Locations",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387",
-    "postedAt": "2026-12-22",
-    "isNew": true
   }
 ];
 
-export const dataFetchedAt = '2026-12-27T21:51:31.576Z';
+export const dataFetchedAt = '2026-12-28T04:36:36.296Z';
