@@ -2,6 +2,140 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-30-auto",
+    "date": "2026-12-30",
+    "session": "auto",
+    "title": "2026-12-30 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-30-auto-1",
+        "emoji": "💡",
+        "title": "How will we know when we&#8217;ve found life beyond Earth?",
+        "summary": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;",
+        "detail": "来源: MIT Technology Review。MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;",
+        "priority": "low",
+        "tags": [
+          "ai",
+          "ai-hr"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+      },
+      {
+        "id": "sig-2026-12-30-auto-2",
+        "emoji": "💡",
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "detail": "来源: TechCrunch。XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "priority": "low",
+        "tags": [
+          "ai-hr"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      },
+      {
+        "id": "sig-2026-12-30-auto-3",
+        "emoji": "💡",
+        "title": "DOL finalizes rule restricting joint employment liability",
+        "summary": "The rule revives an ill-fated regulatory effort from the first Trump administration.",
+        "detail": "来源: HR Dive。The rule revives an ill-fated regulatory effort from the first Trump administration.",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+      },
+      {
+        "id": "sig-2026-12-30-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：Reelvolve: Recursively Self-Evolving Code-Video Agents...",
+        "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of un",
+        "detail": "作者: Merrick Lei, Yujia Zhang, Longbin Ji。Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encodi",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.45391v1"
+      },
+      {
+        "id": "sig-2026-12-30-auto-5",
+        "emoji": "💼",
+        "title": "PDI Technologies 正在招募 Senior Director of Engineering, Security Solutions (AI-First)",
+        "summary": "岗位类型：业务+AI 复合岗。At PDI Technologies, we empower some of the world's leading convenience retail and petroleum brands with cutting-edge technology solutions that drive growth and operational efficiency",
+        "detail": "技能要求: Python, RAG, Agent, AWS, OpenAI, LangChain。At PDI Technologies, we empower some of the world's leading convenience retail and petroleum brands with cutting-edge technology solutions that drive growth and operational efficiency By âConnecting Convenienceâ across the globe, we empower businesses to increase productivity, make more informe",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "PDI Technologies"
+        ],
+        "sourceType": "tech",
+        "sourceName": "PDI Technologies",
+        "link": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-30-1",
+        "priority": "low",
+        "action": "关注「How will we know when we&#8217;ve found 」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-30-2",
+        "priority": "low",
+        "action": "关注「XPeng CEO says humanoid robots could bec」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-30-3",
+        "priority": "low",
+        "action": "关注「DOL finalizes rule restricting joint emp」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-30-4",
+        "priority": "medium",
+        "action": "关注「研究速递：Reelvolve: Recursively Self-Evolvin」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-30-5",
+        "priority": "medium",
+        "action": "关注「PDI Technologies 正在招募 Senior Director of」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "PDI Technologies"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 62,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-30 生成，聚合了 30 条新闻、20 篇论文、12 个岗位。",
+    "fetchWindow": "2026-12-30 00:00 - 2026-12-30 23:59"
+  },
+  {
     "id": "report-2026-12-29-auto",
     "date": "2026-12-29",
     "session": "auto",

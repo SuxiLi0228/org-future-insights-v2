@@ -14,11 +14,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-8217-s-gift-to-workers-in-2027-could-be-more-security-hol-1798497028000",
-    "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
-    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-    "publishedAt": "2026-12-28",
+    "id": "news-xpeng-ceo-says-humanoid-robots-could-become-more-profitable--1798575300000",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+    "publishedAt": "2026-12-29",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -40,10 +40,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-360-ai-1798537432000",
-    "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-    "link": "https://www.qbitai.com/2026/12/520070.html",
-    "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+    "id": "news-sand-ai-magi-2-1798526856000",
+    "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+    "link": "https://www.qbitai.com/2026/12/520025.html",
+    "summary": "国产算力快速适配",
     "publishedAt": "2026-12-29",
     "source": "量子位",
     "tags": [
@@ -53,23 +53,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-c-1798553766000",
-    "title": " 茅台带头，头部酒企高喊“全面向C”，传统经销商正被边缘化？ ",
-    "link": "https://www.huxiu.com/article/4918202.html?f=rss",
-    "summary": "本文来自微信公众号： 湾酒观察 ，作者：张海霞等，原文标题：《茅台带头！头部酒企高喊“全面向C”，传统经销商正被边缘化？》 编者按 2026年，酒水行业仍在深度调整，但比调整本身更值得记录的，是行业正在发生的变化。 这一年，烟酒零售额仍在增长，酒类消费量还在，价格尚未修复。这一年，“产品跌价”的声音弱化了,白酒批价企稳，大促没有击穿底价，但千元带、次高端和大众带各走各的曲线，分化比涨跌更值得留意。 同样在这一年，酒水渠道发生重大变化。压货模式失效，经销商打款收缩，渠道去社会库存取得成效，头部酒企把重心从“向经销商压货”转向“向消费者运营”。 资本市场兜兜转转，退市、摘帽、资产抄底、算力跨界，企业在报表与生存之间各自寻找出口；黄酒忽然成了业界眼中的“香饽饽”，大商进场，颇有当年白酒高峰的发展势头；啤酒从高端化变革转入缩量博弈，赚钱不再看高价产品有多少，而看能从同行手中拿下多少份额；葡萄酒初现见底曙光；威士忌国产化越来越近。回顾2026年，这是影响深远、不同寻常的一年。 2026年酒水行业到底发生了哪些深刻变化?南都湾财社-酒水新消费指数课题组正进行盘点观察。 2026年，白酒行业的关键词不再是“增长”。 今年前三季度，19家上市酒企合计营收2609亿元，同比下滑7.4%，净利润下滑约8.9%。在行业规模收缩背景下，头部酒企都在今年完成了同一种转向：考核的指挥棒，从“向渠道要回款”切换",
+    "id": "news-ai-1798583207000",
+    "title": " AI和我们重新分工的这一年 ",
+    "link": "https://www.huxiu.com/article/4918236.html?f=rss",
+    "summary": "本文来自微信公众号： 快刀青衣 ，作者：快刀青衣，原文标题：《年度AI盘点：AI和我们重新分工的这一年》 AI接过更多活儿，人得接住最后的判断。 年底了，各种年度盘点陆续出来了。说到AI领域，大多数盘点比的是今年哪个模型最强、哪个产品最火。 说实话，这个角度我不太想聊，因为在AI这个领域，模型和产品往往来得快，去得也快。 今年最典型的例子，大家都知道，就在3月，龙虾OpenClaw突然走红，深圳腾讯大厦楼下专门设了安装站，近千人排队。那会儿，咱们学习圈也专门教大家怎么把OpenClaw装起来。 腾讯自己当时也做了一款龙虾助手，QClaw，3月上线，用户量暴涨。结果就在12月24日，这款产品正式关服了，连一年都没熬过去，这在以前是很难想象的。 我相信大家都有一个感觉，就是「装龙虾」这个词，听起来已经像是远古时代的名词了。可实际上，翻翻日历，也就过去了9个月。AI发展得这么快，连我们对时间流逝的感知都变了。 美国未来学家罗伊·阿玛拉有句话：「我们往往高估一项技术的短期影响，低估它的长期影响。」像「装龙虾」这样某个产品瞬间火爆的热闹，很容易让我们高估一款产品的影响。 容易被低估的，反而是热闹背后，人和AI之间的分工正在发生的变化。 前几天，我在自己的视频号「快刀青衣学AI」里录了一条短视频，盘点了我心目中2026年AI的十大拐点时刻。 那条短视频里，我配了大量的数据动态视频。先不说里边的",
     "publishedAt": "2026-12-29",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news--1798546964000",
-    "title": "重构增长价值链，雅迪给出了穿越周期的方法论",
-    "link": "https://www.tmtpost.com/8255028.html",
-    "summary": "以用户为中心，以科技能力回应用户期待，雅迪用样本答案，拆解出一套可落地的方法论，给出了新需求下，穿越周期，重构增长的新路径。",
+    "id": "news-60-1798557029000",
+    "title": "股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解",
+    "link": "https://www.tmtpost.com/8257061.html",
+    "summary": "难消市场疑虑",
     "publishedAt": "2026-12-29",
     "source": "钛媒体",
     "tags": [
@@ -93,11 +94,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-can-a-word-guessing-game-keep-ai-under-control-1798493220000",
-    "title": "Can a word-guessing game keep AI under control?",
-    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-    "publishedAt": "2026-12-28",
+    "id": "news-spacex-made-future-ventures-8217-investors-a-lot-of-money-no-1798573470000",
+    "title": "SpaceX made Future Ventures&#8217; investors a lot of money. Now they want more.",
+    "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+    "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+    "publishedAt": "2026-12-29",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -119,10 +120,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-a-alphafold2-claude-1798536050000",
-    "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
-    "link": "https://www.qbitai.com/2026/12/520049.html",
-    "summary": "连夜换上DeepSeek",
+    "id": "news-iphone-app-openai-mac-1798520162000",
+    "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+    "link": "https://www.qbitai.com/2026/12/520014.html",
+    "summary": "OpenAI又把编程门槛打下来了！",
     "publishedAt": "2026-12-29",
     "source": "量子位",
     "tags": [
@@ -132,10 +133,90 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2027-1798553445000",
-    "title": " 关于2027年教培行业的几点预测 ",
-    "link": "https://www.huxiu.com/article/4918201.html?f=rss",
-    "summary": "本文来自微信公众号： 独立思考 ，作者：潘大叔 1、回首过去的2026年，教培行业相比2025年是非常稳健的变得更难了。这是一个不可逆的趋势，所以2027年继续变得更难也是必然的。唯一的变量就是AI，但是也不可能在2027年改变整个教培行业的商业模式和竞争态势。 2、幼儿园、托育和大多数早教相关的业务就没有再继续讨论的必要性了。几年前我就劝相关业务的公司早日抽身而退的，也不知道到底有多少人看了我当年的文章真的早退了的。 3、K12，随着各地不间断的查处和两办《关于深入推进基础教育高质量发展的意见》中还要继续统筹推进“双减”的表态，现在应该没有人再幻想“双减”松绑了吧？当然，我也并不觉得会更严，就是起一个“警钟长鸣”的作用，再时不时的真查真罚的敲打敲打。总之，不想合规的继续“小黑班”，想合规的合规成本还会继续变高。 4、随着初中在校生在2026年达峰以及越来越多城市开始“免中考”试点，显而易见小初阶段的培训业务在2027年将面临更严重的挑战。高中在校生虽然在2032年达峰，但是也不能说还有什么最后的红利期，只能说日子比小初相对好一些。 5、教培行业很多人都在说现在是存量市场竞争，我不知道他们怎么定义的所谓增量或是存量。其实是随着新生儿数量的减少，每年的潜在增量远低于过往；而之前已经参培的学生就是存量，这个存量的参培意愿可能在降低，也就是存量在减少。总体看，整个K12的参培人数同比看只",
+    "id": "news--1798574293000",
+    "title": " 谁在为这道墙掏钱，图什么 ",
+    "link": "https://www.huxiu.com/article/4918235.html?f=rss",
+    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 AI能在几个月里算出一个近乎完美的酶，量子计算把能量计算压到亚秒级，设计端卷到了原子级；可一个在电脑里近乎完美的分子，进了几十吨的发酵罐就可能不干活，制造端仍是一片蛮荒。当所有人都在为设计端的算力故事兴奋时，真正嗅觉灵敏的钱正悄悄挪向“墙”的两端，它们图什么。读懂这个“图什么”，比列出一长串公司名更重要，它决定了下一阶段的钱和议价权到底会沉淀在哪一端。 钱的迁移 过去两年，合成生物融资的叙事主线是“AI设计平台”，谁的模型更大、命中率更高、量子故事更性感。可当设计端算力开始过剩、死亡之谷与数据饥荒成为落地共识，钱的判断标准变了。 变在哪？Amyris、Zymergen、Ginkgo这三具尸体把教训钉死：造得出来，不等于造得便宜、造得稳、有人要。资本被教育过一轮，问题就从“你能设计出多牛的分子”，换成了“你能不能把设计的东西在工业规模上稳定造出来”。顺着这个新问题往下追会发现，钱不是散着撒的，它沿着一条清晰的逻辑链在流：先解决“能不能放大”，再是“放大的数据归谁”，最后落到“数据怎么实时拿到”。三个环节，三种下注，一条链。 一条链上的三种下注 第一环是能不能放大，一批钱因此扎进中试这段最脏最重的死亡之谷。这是离产业变现最远、却是整条链上工程化最关键的第一步。过去每家公司只能自己撞，如今它被当成基础设施来修。信号最强的是官方下场：美",
+    "publishedAt": "2026-12-29",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news--1798546964000",
+    "title": "重构增长价值链，雅迪给出了穿越周期的方法论",
+    "link": "https://www.tmtpost.com/8255028.html",
+    "summary": "以用户为中心，以科技能力回应用户期待，雅迪用样本答案，拆解出一套可落地的方法论，给出了新需求下，穿越周期，重构增长的新路径。",
+    "publishedAt": "2026-12-29",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-this-invisible-light-could-make-indoor-air-safer-1798452000000",
+    "title": "This invisible light could make indoor air safer",
+    "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;",
+    "publishedAt": "2026-12-28",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-why-nuclear-startups-are-supersizing-their-small-modular-rea-1798561020000",
+    "title": "Why nuclear startups are supersizing their small modular reactors",
+    "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+    "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+    "publishedAt": "2026-12-29",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-introducing-hr-dive-europe-1798047360000",
+    "title": "Introducing HR Dive Europe",
+    "link": "https://www.hrdive.com/news/introducing-hr-dive-europe/886634/",
+    "summary": "Informa TechTarget has expanded our HR Dive brand into Europe, and we&rsquo;re ready to bring you a daily digest of unmissable HR news and industry opinions from across the pond.",
+    "publishedAt": "2026-12-23",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-roboscience-dodopod-1798514250000",
+    "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+    "link": "https://www.qbitai.com/2026/12/519999.html",
+    "summary": "教机器人新本领，只需三步",
+    "publishedAt": "2026-12-29",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1798574172000",
+    "title": " 把“合肥模式”抄成“追觅模式”：是青春期躁动，还是一次成长探索 ",
+    "link": "https://www.huxiu.com/article/4918234.html?f=rss",
+    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 先说个数字：长鑫科技一上科创板，合肥国资账面浮盈最高摸到过万亿。 万亿是什么概念？差不多等于这座城市一整年的财政收入。一笔投资，赚出一座城。 从那天起，“股权财政”这四个字就变了味——它不再是学术期刊里的冷词，而成了各地招商会上人人挂在嘴边的作业模板。全国近15万亿的政府引导基金，心里揣的是同一个念头：我也要造一个合肥。 就在这时，追觅登场了。 天空工场底下管着几十只基金，认缴规模两百多亿、往上是四百多亿，地方国资认缴占六成还多。玩法总结成一句话就是：“两成自己出、八成地方出”。两百多个BU在货架上排开，像自助餐，地方想要什么,伸手就能夹什么。合肥当年用那根叫“以小博大”的杠杆去撬一条产业链，追觅拿它去撬上百个项目。 舆论当场就炸了：这不就是把“合肥模式”，抄成了“追觅模式”？ 但“像不像、抄偏没抄偏”其实是个浅问题。真正该掰扯的是另一件事——当一整座城、一整个一级市场都在拿杠杆豪赌硬科技，这股劲儿，到底是什么？是一种该被按住的青春期躁动，还是一个产业和一群地方政府，在摸黑里蹚出来的新活法？ 一、先说发烧的一面：四个症状 把追觅放回2025到2026这轮硬科技热里看，它身上确实带着一股子青春期味儿。 什么叫青春期躁动？一句话：把成长的动静，当成了成长本身。动静大，不等于在长个儿。 症状一：估值跑在交付前头。 AI公司一敲钟就上千",
     "publishedAt": "2026-12-29",
     "source": "虎嗅",
     "tags": [
@@ -160,10 +241,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-this-invisible-light-could-make-indoor-air-safer-1798452000000",
-    "title": "This invisible light could make indoor air safer",
-    "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-    "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;",
+    "id": "news-what-s-next-in-space-for-2027-1798452000000",
+    "title": "What’s next in space for 2027",
+    "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+    "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only&#8230;",
     "publishedAt": "2026-12-28",
     "source": "MIT Technology Review",
     "tags": [
@@ -172,11 +253,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-megaspeed-now-faces-criminal-charges-in-singapore-1798493077000",
-    "title": "Megaspeed now faces criminal charges in Singapore",
-    "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-    "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
-    "publishedAt": "2026-12-28",
+    "id": "news-nvidia-8217-s-biggest-startup-bets-since-2023-from-ai-labs-t-1798560300000",
+    "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "publishedAt": "2026-12-29",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -185,10 +266,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-introducing-hr-dive-europe-1798047360000",
-    "title": "Introducing HR Dive Europe",
-    "link": "https://www.hrdive.com/news/introducing-hr-dive-europe/886634/",
-    "summary": "Informa TechTarget has expanded our HR Dive brand into Europe, and we&rsquo;re ready to bring you a daily digest of unmissable HR news and industry opinions from across the pond.",
+    "id": "news-employers-scale-food-budgets-to-meet-rising-attendance-1798047300000",
+    "title": "Employers scale food budgets to meet rising attendance",
+    "link": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/",
+    "summary": "The average food investment per employee per day held steady at $10.85 in the third quarter, even as attendance climbed, Crafty said.",
     "publishedAt": "2026-12-23",
     "source": "HR Dive",
     "tags": [
@@ -199,10 +280,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openai-1798531100000",
-    "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
-    "link": "https://www.qbitai.com/2026/12/520043.html",
-    "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+    "id": "news-deepseek-1798512681000",
+    "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+    "link": "https://www.qbitai.com/2026/12/519988.html",
+    "summary": "“Agent一天，地上一年”",
     "publishedAt": "2026-12-29",
     "source": "量子位",
     "tags": [
@@ -212,10 +293,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-3-3-1798553340000",
-    "title": " 爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了 ",
-    "link": "https://www.huxiu.com/article/4918197.html?f=rss",
-    "summary": "本文来自微信公众号： 超聚焦foci ，作者：古德曼 12月28日晚间，爱美客公告控股子公司韩国REGEN被深圳国际仲裁院裁决，需向达透医疗赔偿约3.31亿元，理由是REGEN2025年7月发出的《解约函》无效，构成违约。 达透医疗是AestheFill（艾塑菲）童颜针在中国大陆的独家经销商。2022年拿到代理权，2024年产品获批上市，8个月给江苏吴中贡献了超3亿元营收，医美生科板块收入同比增长4225.65%。 眼看这是块大肥肉，2025年3月爱美客以1.90亿美元收购REGEN 85%股权，溢价率约1344%。收购完成后，REGEN立刻向达透发出解约函，理由是达透的控股股东江苏吴中及高管存在证券违规、品牌声誉受损。 达透不服仲裁，索赔金额从16亿一路加到29.16亿。 仲裁庭的裁决颇有些各打五十大板的意味，达透的实际损失核定为4.13亿，但达透自身在履约中也不规范，自行承担20%，爱美客赔3.31亿。 达透赢了钱，失去了代理权，爱美客赔了钱，却拿回了产品。AestheFill在中国大陆的销售，实质上已经由爱美客接手。 爱美客花了3.3亿，买了份排他性的明星产品，然而现在满大街的童颜针，可能让这笔钱成了“买椟还珠”的亏本买卖。 01 3.3亿买回“满大街同款” 医美行业过去十年的核心商业逻辑，很大程度建立在三类医疗器械注册证稀缺性带来的定价权，审批周期通常三到五年，获批后还受适",
+    "id": "news--1798572947000",
+    "title": " 废塑料变蛋白：最先买单的可能不是人，是猪 ",
+    "link": "https://www.huxiu.com/article/4918232.html?f=rss",
+    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 MIT把一根蛋白棒摆上了台面。但真正会为这件事掏钱的，可能连筷子都不会用。 一、台面上是一根蛋白棒，台面下是一吨脏塑料 先说台面上那根棒。 燕麦压得实实的，混着糖，再加一点点\"从塑料袋里长出来的蛋白\"。MIT的团队把它举到镜头前，quietly讲了一个特别顺的故事：你手里的薯片袋吃完，剩下的那层膜，可以变成你下一根蛋白棒的配料。闭环、性感、碳中和，每个词都长在风口的审美上。 再说台面下那一吨。 它一点都不上镜。是揉皱的、沾着油的外卖盒，是撕不开的复合膜，里面夹着铝箔、PVC、染料、增塑剂，还有一串你连名字都念不全的添加剂。要把这一堆变成\"能吃的东西\"，中间挡着的不是一道工序，是四道关：毒理、营养、监管，以及最后那道最软也最硬的关——一个消费者看着它，问一句\"你敢吃，我就敢卖吗\"。 所以这件事真正的悬念，从来不是\"塑料能不能变成蛋白\"。技术上，早就能了。 真正的悬念是：谁先愿意为它付钱？ 答案有点扫兴：大概率不是举着蛋白棒的人，是猪场里那群对成本敏感、对故事无感的猪。 二、三笔账，把\"浪漫\"翻译成\"人民币\" 塑料变蛋白这件事，浪漫在终点，昂贵在沿途。沿途有三笔账，一笔比一笔不性感。 第一笔：解聚账——菌种还没开饭，原料钱先烧掉一截。 细菌吃不动整块的塑料，得先把塑料\"拆\"成它能下咽的小分子。聚乙烯要泡进强酸里熬成二羧酸，PET要么",
     "publishedAt": "2026-12-29",
     "source": "虎嗅",
     "tags": [
@@ -239,86 +320,6 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-what-s-next-in-space-for-2027-1798452000000",
-    "title": "What’s next in space for 2027",
-    "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-    "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only&#8230;",
-    "publishedAt": "2026-12-28",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in--1798489981000",
-    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-    "publishedAt": "2026-12-28",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai",
-      "strategy"
-    ]
-  },
-  {
-    "id": "news-employers-scale-food-budgets-to-meet-rising-attendance-1798047300000",
-    "title": "Employers scale food budgets to meet rising attendance",
-    "link": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/",
-    "summary": "The average food investment per employee per day held steady at $10.85 in the third quarter, even as attendance climbed, Crafty said.",
-    "publishedAt": "2026-12-23",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-sand-ai-magi-2-1798526856000",
-    "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-    "link": "https://www.qbitai.com/2026/12/520025.html",
-    "summary": "国产算力快速适配",
-    "publishedAt": "2026-12-29",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1798553324000",
-    "title": " 美国打击古巴推升地缘风险，能源市场会受到多大冲击？ ",
-    "link": "https://www.huxiu.com/article/4918199.html?f=rss",
-    "summary": "本文来自微信公众号： 界面新闻 ，作者：田鹤琪 美国对古巴发动军事打击，令加勒比海地缘政治局势再起波澜，也引发市场对能源运输安全的关注。 据央视新闻消息，当地时间12月28日，美国总统特朗普表示，美国军方已对古巴发动精确打击，已摧毁哈瓦那港的军事设施和海军造船厂。 美国声称，此次空袭是对古巴“大量囤积”武器的回应，行动不涉及地面部队。特朗普同时警告，古巴若采取报复行动，将遭到前所未见的“毁灭性”打击。 此次军事行动发生在美古长期对立的背景下。美国对古巴的全面经济、商业和金融封锁始于1962年，至今已持续64年。 消息传出后，全球金融市场避险情绪有所升温，美元走强，黄金与比特币同步承压，原油则在短暂冲高后回吐地缘政治溢价。 截至12月28日收盘，WTI原油期货报79.89美元/桶，跌幅1.29%；布伦特原油期货报90.15美元/桶，跌幅0.72%。 古巴是原油进口国，并非全球重要的石油生产和消费国，此次军事行动对全球原油供需格局的直接影响较为有限，但航运风险值得关注。 能源数据分析机构Kpler指出，实际上古巴海运原油进口自今年3月起已基本停止，其他石油进口量平均仅约2000桶/日。此次美方打击目标主要为军事设施和海军造船厂，并未涉及能源资产。 金联创原油分析师奚佳蕊对界面新闻解释称，古巴的原油产量及进口量均约4万桶/日，仅占全球日产量/日消费量的0.004%，因此对原油市场的基本面",
-    "publishedAt": "2026-12-29",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-230-1798545657000",
-    "title": "又双叒叕折价“甩卖”不动产，230亿“防水茅”怎么了？",
-    "link": "https://www.tmtpost.com/8255765.html",
-    "summary": "频频折价“卖房”之际，东方雨虹在业绩层面正面临着“增收不增利”的尴尬局面。",
-    "publishedAt": "2026-12-29",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
     "id": "news-tiny-trackers-are-unlocking-the-lives-of-insects-1798192800000",
     "title": "Tiny trackers are unlocking the lives of insects",
     "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
@@ -331,11 +332,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-1798486870000",
-    "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-    "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
-    "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-    "publishedAt": "2026-12-28",
+    "id": "news-the-18-top-logistics-and-industrial-startups-from-disrupt-st-1798560000000",
+    "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+    "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "publishedAt": "2026-12-29",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -359,11 +360,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-iphone-app-openai-mac-1798520162000",
-    "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-    "link": "https://www.qbitai.com/2026/12/520014.html",
-    "summary": "OpenAI又把编程门槛打下来了！",
-    "publishedAt": "2026-12-29",
+    "id": "news--1798458595000",
+    "title": "刚刚，中国第一家年销百万的新势力诞生了",
+    "link": "https://www.qbitai.com/2026/12/519965.html",
+    "summary": "在慢行业里做确定的事",
+    "publishedAt": "2026-12-28",
     "source": "量子位",
     "tags": [
       "china",
@@ -372,23 +373,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798553098000",
-    "title": " 《美顺与长生》，谁在为“嫁傻子”感动？ ",
-    "link": "https://www.huxiu.com/article/4918195.html?f=rss",
-    "summary": "本文来自微信公众号： 开水与白面包 ，作者：开水与白面包 他们是真不知道人民群众爱看什么对吗？ 12月28日，34集的《美顺与长生》在湖南卫视和芒果平台开播。本剧由黄轩演长生，刘浩存演美顺，李路执导，耿旭红编剧，改编自毛建军的同名长篇小说。 据说开播前的看片会，放了近一小时的片花，现场观众看得眼泪哗哗，工作人员还给大家发纸巾。 有去了这个现场的吗？说说情况？ 不要告诉我现场观众都是亲友团，或者哪家老年大学的热情学员好吗？ 因为和现场看片会的反馈相反，开播刚一天，“刘浩存新剧被指美化未成年嫁傻子”热搜疯狂上分，讨论量超千万，微博剧集话题阅读量超8900万。 根据原著小说，美顺16岁，家里为了给两个哥哥凑彩礼，把年龄虚报成22，她到登记处才第一次见长生，长生心智停在七八岁。彩礼被拿去给哥哥娶亲了，美顺新婚夜想过跑，但退路已经被钱和人情堵死。 婆婆怕她跑，不给她办户口，让她住破屋子，像防贼一样防着她；丈夫的心智无法正常沟通。但美顺无私地照顾长生，家里一无所有也不离不弃，不断改善婆媳关系，最终被这个家庭接纳。 一个受害者，通过付出与牺牲，终于获得了欺骗她的人的认可。 美顺和长生历经艰险，过上了平淡的生活，找到了幸福的真谛。 写完上面这些我都气笑了。 我电视都打开了你给我看这个？ 真没招了，要不你们上两集《法治进行时》补补课吧。 是希望看惯了霸总扇耳光重生之我在豪门当太太之类的观众回归现实看",
+    "id": "news--1798572928000",
+    "title": " 虚拟细胞：它正在重走合成生物学的老路 ",
+    "link": "https://www.huxiu.com/article/4918231.html?f=rss",
+    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 先说一句容易招骂的话：“虚拟细胞”这个名字确实被吹大了。它承诺的是一整台能在屏幕里运转的细胞，可翻开宣传册最后一页，被反复演示的其实是一件窄得多的事——扰动响应预测：给一个基因敲低或一种药，让它猜表达谱会怎么变。预报一场雨，和造出一整套气候，中间隔着的数量级，没人愿意在融资PPT里标出来。 但“名字被吹大”不是这篇文章真正想说的话。这个名字为什么偏偏在此时被吹大、被需要，以及更重要的——它接下来大概率会怎么走，其实十年前已经有人替我们演过一遍。那个人叫合成生物学。合成生物这十年，走的是一段很规整的三步：先造神，再祛魅，最后留下几个闷声挣钱的朴素玩家。看懂这三步，就等于拿到一张预判虚拟细胞走向的地图——下文就照着这张地图走。 一、这不是第一个“硅基跨到湿基”的故事 今天围着虚拟细胞打转的每一种兴奋，你都能在十年前的合成生物学热潮里找到对应物：一套能“在电脑里设计生命”的软件平台，一个足够性感的总叙事，一批带着重金入场、被叫作“平台型公司”的明星，以及一句被反复念诵的咒语——一旦跑通，它将改写整个行业。 那批明星里的两位主角，叫Amyris和Zymergen。它们做的其实不是虚拟细胞，而是更早一代的“AI+菌株工程”：用算法和自动化加速菌株设计，让微生物变成生产目标分子的“活工厂”。Amyris的自动化菌株工程平台（ASE）当年宣称",
     "publishedAt": "2026-12-29",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news--1798545139000",
-    "title": "互联网医疗三巨头退回货架",
-    "link": "https://www.tmtpost.com/8255691.html",
-    "summary": "三家公司即便仍能靠卖药和履约赚取利润，在产业链里的位置也正在退回货架。",
+    "id": "news-230-1798545657000",
+    "title": "又双叒叕折价“甩卖”不动产，230亿“防水茅”怎么了？",
+    "link": "https://www.tmtpost.com/8255765.html",
+    "summary": "频频折价“卖房”之际，东方雨虹在业绩层面正面临着“增收不增利”的尴尬局面。",
     "publishedAt": "2026-12-29",
     "source": "钛媒体",
     "tags": [
@@ -1009,24 +1011,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
     "postedAt": "2026-12-22",
     "isNew": false
-  },
-  {
-    "id": "job-remoteok-1139387",
-    "title": "Senior UX Researcher",
-    "company": "Blink UX",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Blink is the user experience firm for the world’s leading companies",
-      "We use evidence-driven design to create products that people use, love and remember",
-      "With studios in Boston, New York, San Diego, San Francisco, and Seattle, Blink brings two decades of experience to research, design, and strategy"
-    ],
-    "skills": [],
-    "location": "All Locations",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387",
-    "postedAt": "2026-12-22",
-    "isNew": false
   }
 ];
 
-export const dataFetchedAt = '2026-12-29T14:29:06.701Z';
+export const dataFetchedAt = '2026-12-29T23:01:37.465Z';
