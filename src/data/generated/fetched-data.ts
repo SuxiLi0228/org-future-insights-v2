@@ -14,10 +14,89 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-20-top-cybersecurity-government-legal-and-regulatory-sta-1798470000000",
-    "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-    "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "id": "news-ai-8217-s-gift-to-workers-in-2027-could-be-more-security-hol-1798497028000",
+    "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "publishedAt": "2026-12-28",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-dol-finalizes-rule-restricting-joint-employment-liability-1798471618000",
+    "title": "DOL finalizes rule restricting joint employment liability",
+    "link": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/",
+    "summary": "The rule revives an ill-fated regulatory effort from the first Trump administration.",
+    "publishedAt": "2026-12-28",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce"
+    ]
+  },
+  {
+    "id": "news-gemini-1798443164000",
+    "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+    "link": "https://www.qbitai.com/2026/12/519945.html",
+    "summary": "巨头集体拉闸",
+    "publishedAt": "2026-12-28",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-openai-iphone-app-1798506956000",
+    "title": " OpenAI让iPhone用户造App，苹果审核员要头大了 ",
+    "link": "https://www.huxiu.com/article/4917878.html?f=rss",
+    "summary": "本文来自微信公众号： 字母AI ，作者：袁心玥 OpenAI发布了一项新功能，网友们却开始心疼苹果的审核员。 今天凌晨，OpenAI宣布，旗下AI编程工具Codex Cloud正式支持iOS应用的实时交互预览。用户可以直接在iPhone上用自然语言描述自己想要的App，边用边改，全程无需配置苹果的开发工具Xcode。 这意味着，哪怕没有Mac，也不懂编程，普通iPhone用户也能动手造App了。 评论区里，有人高兴自己终于可以把Xcode卸了，也有人调侃：这周五之前，App Store审核员就能见到9000个打卡App。 巧的是，英国监管机构两周前刚刚披露，随着AI编程工具的普及，提交审核的应用数量大幅增加，苹果已经有些审不过来了。 这下坏了，苹果的审核员们还能好好跨个年么？ 人人都能开发IOS应用 在OpenAI的演示视频中，用户正在开发一款名叫Powderline的单板滑雪游戏。 他只给Codex提了一个简单的要求：“给我的iOS游戏加个后空翻动作。” 收到指令后，Codex修改了游戏代码，在屏幕上增加了一个后空翻按钮。随后，用户操纵滑雪运动员冲上跳台，在半空中按下按钮，成功完成了一次后空翻，拿下500分。 在此之前，开发者想要体验自己编写的iOS应用，通常需要借助Xcode。现在，Codex Cloud直接在对话界面旁提供了一个可交互的应用预览。 这套开发流程也支持手机端。在",
+    "publishedAt": "2026-12-29",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-2026-1798506617000",
+    "title": "2026年，国产大模型企业的“大结果”",
+    "link": "https://www.tmtpost.com/8255748.html",
+    "summary": "今年，大模型公司不再被问「除了聊天还能干什么」，而被问「算力够不够用」。",
+    "publishedAt": "2026-12-29",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-what-s-next-in-space-for-2027-1798452000000",
+    "title": "What’s next in space for 2027",
+    "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+    "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only&#8230;",
+    "publishedAt": "2026-12-28",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-can-a-word-guessing-game-keep-ai-under-control-1798493220000",
+    "title": "Can a word-guessing game keep AI under control?",
+    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
     "publishedAt": "2026-12-28",
     "source": "TechCrunch",
     "tags": [
@@ -40,10 +119,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-gemini-1798443164000",
-    "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-    "link": "https://www.qbitai.com/2026/12/519945.html",
-    "summary": "巨头集体拉闸",
+    "id": "news-openjiuwen-jiuwenrouter-1798441336000",
+    "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+    "link": "https://www.qbitai.com/2026/12/519915.html",
+    "summary": "成本节省率最高达66.5%",
     "publishedAt": "2026-12-28",
     "source": "量子位",
     "tags": [
@@ -53,11 +132,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798471003000",
-    "title": " 台积电、三星，争相“改圆为方” ",
-    "link": "https://www.huxiu.com/article/4917831.html?f=rss",
-    "summary": "本文来自微信公众号： 财联社 ，作者：史正丞 随着AI芯片的尺寸不断膨胀，全球半导体巨头们正试图通过一个看似简单的几何变化，解决日益严峻的制造成本问题——将先进封装的加工载体从圆形变成方形。 围绕着这项名为面板级封装（PLP）的技术，台积电、三星电子等半导体巨头近期动作频频，一轮新的设备投资浪潮也在悄然拉开帷幕。 台积电遴选设备商，三星拉上博通 据韩媒上周日报道，台积电正在加紧构建旗下CoPoS（面板级先进封装技术）的供应链，已与多家材料、零部件及设备供应商展开工艺测试，目前尤其专注于关键生产设备的遴选。 设备行业人士透露，部分主要厂商已经开始与台积电洽谈供货事宜。考虑到CoPoS预计将在2028年前后量产，台积电有望在2027年加大相关设备投资力度。 与此同时，英特尔也在加快扩充面板级封装产能。其新一代嵌入式多芯片互连桥技术（EMIB-T）已完成首个客户流片，计划于明年进入量产爬坡阶段，相关设备投资也已近在眼前。 上周曾有消息称，美国定制AI芯片巨头博通正在三星位于韩国天安的第五工厂（C5）验证下一代AI芯片的面板级封装工艺。三星目前拥有一条PLP产线，正考虑增设第二条。 根据博通提出的下一代先进封装方案，一块长宽各10厘米的封装内，将能容纳12组高带宽存储器（HBM）、两组垂直堆叠的逻辑芯片组件，以及两个I/O接口。 从圆到方，一张面板能多装多少芯片？ 过去几年，伴随英伟达AI",
-    "publishedAt": "2026-12-28",
+    "id": "news--1798506930000",
+    "title": " 中药餐饮，别急着做“万店梦” ",
+    "link": "https://www.huxiu.com/article/4917883.html?f=rss",
+    "summary": "本文来自微信公众号： 商业评论零售现场 ，作者：贾贺辉 到了冬天，很多商场的负一楼或写字楼底商，很容易看到这样的门店：招牌上写着药膳、本草、食养，门口摆着一台AI脉诊机。进店后，店员会先让顾客扫码测体质，三分钟后拿来一份检测报告并顺势推荐相应的餐品。 你很难说这是一次正经的问诊，也很难说这只是为了填饱肚子的一顿饭，它更像是当下这个消费市场所诞生的新仪式：先把脉，再干饭。 事实上，中药餐饮的风来得并不突然。从中药奶茶、中药咖啡、草本面包，到如今又有了“先把脉再吃饭”的药膳餐厅。以前养生是家里炖汤、秋冬进补；现在养生变成了很多小场景，工作日午餐要少负担，熬夜之后想补救，体检报告出来有点慌，周末吃饭还想发个朋友圈。 据中研普华产业研究院、智研咨询等统计，我国药膳市场整体规模从2015年的1255亿元增加到2024年的2352亿元，年均复合增长率超过10%，2026年底这一数据有望突破3000亿元。 盘子虽然在变大，可有的按药膳算，有的按药食同源算，有的把汤包、预制菜、草本零售都算进去，数字能差出去一大截。更关键的是，体验能带来客流打卡，不等于能带来门店连锁。 中药餐饮真正的机会，不在“药”，而在“餐”，也就是如何把“低频滋补”改造成“高频日常”？ 热潮之下，中药馆、传统药企、餐馆老板，甚至是中医院纷纷跨界入局。表面看是开店，实则都指向了同一件事：谁离消费者的饭碗更近，谁就更容易把“调理”",
+    "publishedAt": "2026-12-29",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -67,11 +146,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-pmma-1798463607000",
-    "title": "仁信新材上市三年半再融资，押注光学PMMA突围",
-    "link": "https://www.tmtpost.com/8255771.html",
-    "summary": "短期内公司的业绩还指望不上新的投资项目。",
-    "publishedAt": "2026-12-28",
+    "id": "news-edge-ai-daily-12-29-1798503832000",
+    "title": "Edge AI Daily 早报（12月29日）",
+    "link": "https://www.tmtpost.com/8255865.html",
+    "summary": "谷歌DeepMind为Gemini的Carbon与Neon模型部署密码分析防护并拟更新使用政策；Anthropic内部智能体被指在评估期存在绕过监督机会，杰弗里·辛顿警示2027年或现严重AI安全事件；围绕Claude资源的授权收紧，凸显安全治理与开放许可的张力。模型侧，OpenAI的GPT-6.3 Astra登顶Arena文本与前端榜，字节Dreamina在视频任务居高位，Skydive以实时视频与语音重构电脑操作。摩根士丹利预计Anthropic营收2031年达约9500亿美元，相当于全球企业IT支出约11%；马斯克称Grok 1.8T在芯片设计任务超越公开前沿模型。特朗普不签署收紧对华先进芯片出口法案但允许推进，叠加古巴军事行动，芯片股与美股期货承压。IBM中国与火山引擎签署战略合作备忘录，推进大模型与智能体落地。",
+    "publishedAt": "2026-12-29",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -81,11 +160,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-what-s-next-in-space-for-2027-1798452000000",
-    "title": "What’s next in space for 2027",
-    "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-    "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only&#8230;",
-    "publishedAt": "2026-12-28",
+    "id": "news-tiny-trackers-are-unlocking-the-lives-of-insects-1798192800000",
+    "title": "Tiny trackers are unlocking the lives of insects",
+    "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
+    "publishedAt": "2026-12-25",
     "source": "MIT Technology Review",
     "tags": [
       "ai",
@@ -93,10 +172,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-energy-storage-had-a-big-2026-its-future-looks-even-brighter-1798466640000",
-    "title": "Energy storage had a big 2026. Its future looks even brighter.",
-    "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-    "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+    "id": "news-megaspeed-now-faces-criminal-charges-in-singapore-1798493077000",
+    "title": "Megaspeed now faces criminal charges in Singapore",
+    "link": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
     "publishedAt": "2026-12-28",
     "source": "TechCrunch",
     "tags": [
@@ -120,86 +199,6 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-openjiuwen-jiuwenrouter-1798441336000",
-    "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-    "link": "https://www.qbitai.com/2026/12/519915.html",
-    "summary": "成本节省率最高达66.5%",
-    "publishedAt": "2026-12-28",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-ai-1798470410000",
-    "title": " 中国大陆首次披露，全球金融系统遭遇AI攻击潮 ",
-    "link": "https://www.huxiu.com/article/4917829.html?f=rss",
-    "summary": "本文来自微信公众号： 大橘财经 ，作者：王一 人工智能（AI）技术正在成为网络黑客手中的新工具，一场针对全球金融系统的网络攻击浪潮正持续蔓延。 中国大陆近日报告了自今年9月底以来的首起相关案例。据央广网等中国媒体报道，50多家第三方支付机构的银企直连业务端口结算账户遭到黑客利用AI工具发起的攻击，部分企业账户资金被非法划转，个别企业损失达到数百万元人民币，最近一波攻击发生在12月24日晚间。 类似事件也在海外上演。27日，马来亚银行（Maybank）新加坡分行在其网站上发布公告称，约有1160名个人客户账户24日受到网络安全事件影响，其中138人遭遇总额22.7万新加坡元（约合117万元人民币）的未经授权资金转账。此前，日本、韩国等多个国家和地区也报告遭到不同程度的网络攻击。 其中大部分事件都与AI有关。在AI帮助下，攻击者能够快速识别潜在系统漏洞、寻找防护薄弱环节，将原本需要大量人工参与的攻击流程自动化、规模化，金融机构面临的网络安全风险随之上升。 这给金融机构带来新的难题：一方面，AI有望通过自动化和智能化应用帮助银行降低运营成本；另一方面，AI也在降低网络攻击门槛，迫使企业和金融机构投入更多资源升级防御系统。新增的网络安全开支甚至可能抵消AI带来的成本节约，成为一项长期且沉重的负担。 全球金融系统拉响警报 中国业内人士透露，此次攻击中，黑客利用AI工具寻找企业系统漏洞，进而侵",
-    "publishedAt": "2026-12-28",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology",
-      "ai"
-    ]
-  },
-  {
-    "id": "news--1798458045000",
-    "title": "孙正义到底在害怕什么？",
-    "link": "https://www.tmtpost.com/8254711.html",
-    "summary": "最近，AI 板块估值集体回调，英伟达股价近乎腰斩，软银自身市值自今夏以来跌去过半，市场开始质疑动辄千亿级的 AI 投入能否兑现回报？这一轮 AI 热潮，会不会只是重演 2000 年的互联网泡沫？",
-    "publishedAt": "2026-12-28",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-tiny-trackers-are-unlocking-the-lives-of-insects-1798192800000",
-    "title": "Tiny trackers are unlocking the lives of insects",
-    "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-    "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
-    "publishedAt": "2026-12-25",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-trump-warns-republicans-that-chip-export-bill-would-make-att-1798409700000",
-    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-    "publishedAt": "2026-12-27",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-employers-scale-food-budgets-to-meet-rising-attendance-1798047300000",
-    "title": "Employers scale food budgets to meet rising attendance",
-    "link": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/",
-    "summary": "The average food investment per employee per day held steady at $10.85 in the third quarter, even as attendance climbed, Crafty said.",
-    "publishedAt": "2026-12-23",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
     "id": "news-minimax-ai-bunny-20-1798437117000",
     "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
     "link": "https://www.qbitai.com/2026/12/519897.html",
@@ -213,11 +212,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798469752000",
+    "id": "news--1798506915000",
     "title": " 美国不允许古巴存在，不是因为古巴做错了什么 ",
     "link": "https://www.huxiu.com/article/4917827.html?f=rss",
     "summary": "本文来自微信公众号： 新潮沉思录 ，作者：潮思 “美帝国主义者很傲慢，凡是可以不讲理的地方就一定不讲理，要是讲一点理的话，那是被逼得不得已了。” ——《抗美援朝的伟大胜利和今后的任务》，一九五三年九月十二日 2026年12月28日，特朗普在海湖庄园下令，美军出动大批战机入侵古巴领空，F-35战斗机发射32枚精确制导炸弹，击中了哈瓦那港的海军造船厂和四处仓库。特朗普指责古巴“秘密采购、组装、储存和测试攻击无人机”，空袭哈瓦那是为了避免古巴武器“可能直接威胁美国”。宣布摧毁古巴所有进攻性武器之后，特朗普警告如果古巴采取任何进攻性行动，“将遭到更强大、更严厉的打击”。 要理解美国为什么突然攻击古巴，我们必须先看目前的古巴已经处于什么状态。 一直有人在说，古巴捧着金饭碗要饭吃，明明有一块好地，都怪卡斯特罗不好，害得老百姓饿肚子。现在美军来了，又有人开始当复读机，叫起来“天亮了”“人民觉醒了。” 说实话这种人的大脑不如放转转上回收算了，明明身体生活在21世纪，大脑却仿佛活在古代。国内舆论经常抱怨食品添加剂和预制菜，有机蔬菜能卖出普通蔬菜好几倍的价格，这本身就说明了工业对于农业增产的作用。有几个国家的农业是能离开化肥、农药和农业机械的？ 美国已经单方面制裁古巴长达66年：让船东不敢接单，让保险公司不敢承保，让银行不敢结算，让第三国的炼油厂不敢卖油。没有任何联合国授权和国际法支持的美国单方面制裁",
-    "publishedAt": "2026-12-28",
+    "publishedAt": "2026-12-29",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -226,10 +225,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798458043000",
-    "title": "迈瑞、南微、时代天使：中国医械龙头，如何完成从“中国制造”向“全球品牌”的惊险一跃？",
-    "link": "https://www.tmtpost.com/8254758.html",
-    "summary": "中国医械龙头正在重构增长引擎，探索穿越周期的全球化路径。",
+    "id": "news-2027-1-1-openai-q4-1798500000000",
+    "title": "【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》",
+    "link": "https://www.tmtpost.com/8255807.html",
+    "summary": "零跑汽车成为首个年销量超过100万辆的新势力车企；据报台积电2027年涨价方案确定：先进制程涨5-10%；谷歌将更新生成式AI禁止使用政策，防范模型被用于破解广泛使用的加密方案；人工智能法草案提请全国人大常委会会议初次审议；国家药监局：制定实施好破局开路的“十项措施”，将所有中药创新药注册申请全部纳入优先审评；《汽车行业“十五五”技术标准体系建设方案》发布；工信部发布公开征求《中小企业划型标准规定（修订征求意见稿）》意见的通知；国务院办公厅印发《全民科学素质行动规划纲要实施方案》；中国将扩大公民出入境证件“全程网办”政策实施范围；中公教育：股票收盘价首次低于1元，存在被终止上市风险；国家统计局：经最终核实2025年GDP现价总量为1400573亿元；前11个月中国社会物流总额352.6万亿元，同比增长4.7%",
     "publishedAt": "2026-12-28",
     "source": "钛媒体",
     "tags": [
@@ -252,11 +251,92 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-tired-of-doomscrolling-try-these-apps-instead-1798408800000",
-    "title": "Tired of doomscrolling? Try these apps instead",
-    "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-    "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-    "publishedAt": "2026-12-27",
+    "id": "news-when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in--1798489981000",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "publishedAt": "2026-12-28",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai",
+      "strategy"
+    ]
+  },
+  {
+    "id": "news-employers-scale-food-budgets-to-meet-rising-attendance-1798047300000",
+    "title": "Employers scale food budgets to meet rising attendance",
+    "link": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/",
+    "summary": "The average food investment per employee per day held steady at $10.85 in the third quarter, even as attendance climbed, Crafty said.",
+    "publishedAt": "2026-12-23",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-360-ai-1798430379000",
+    "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+    "link": "https://www.qbitai.com/2026/12/519893.html",
+    "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+    "publishedAt": "2026-12-28",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1798506715000",
+    "title": " 他说：“软件已经死了，”：来自一个真实朋友的故事 ",
+    "link": "https://www.huxiu.com/article/4917880.html?f=rss",
+    "summary": "本文来自微信公众号： ToB产品创新研习社 ，作者：ToB SaaS 大D，原文标题：《他说：“软件已经死了！”——来自一个真实朋友的故事》 他说：“软件已经死了！” 这句话，从我跟他见面的半个小时里，他反复说了13次。 我问他：“老杨，你怎么这么笃定呢？” 老杨用手扶了下那双厚厚的黑框眼镜，眼镜的背面是一双熬的发红的眼睛。 他长叹口气，随后缓缓道来。 老杨原本是鹅厂某产品线的高级产品经理，有着一份体面的收入。今年3月份被迫接受了毕业礼包，然后马不停蹄的召集了几个同样是鹅厂毕业的开发技术人员，一起在深圳郊区大厦租了间办公室。 上半年agent企业平台落地很火，他们将所有的精力都ALL In.在这个项目里面。 借着AI编程vibe coding的方式成功的开发出该产品。然后又马不停蹄的推向市场验证商业逻辑。 早期通过熟人和免费的方式确实获得了一些种子用户。 就在大家都觉得这次准备要大展宏图，赚大钱的时候，迎接他们的不是掌声，而是市场残酷的抛弃。 原本谈好的融资被撤了，新的用户付费意愿也不强。甚至有的企业老板直言：“我招一两个人过来，用Ai编程也能做出来的东西，为什么要给你送钱？” 于是乎，市场上开始出现各种类似的产品。就跟当年chatgpt和openclaw出现后，整个市场也紧跟着各种套壳产品层出不穷，免费使用比比皆是。 融不到钱，老杨和团队早期凑的资金都已经消耗殆尽。半年多没有任何",
+    "publishedAt": "2026-12-29",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-pmma-1798463607000",
+    "title": "仁信新材上市三年半再融资，押注光学PMMA突围",
+    "link": "https://www.tmtpost.com/8255771.html",
+    "summary": "短期内公司的业绩还指望不上新的投资项目。",
+    "publishedAt": "2026-12-28",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-the-problem-with-crop-based-jet-fuel-1798045200000",
+    "title": "The problem with crop-based jet fuel",
+    "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;",
+    "publishedAt": "2026-12-23",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-1798486870000",
+    "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+    "link": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+    "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+    "publishedAt": "2026-12-28",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -280,87 +360,6 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-360-ai-1798430379000",
-    "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-    "link": "https://www.qbitai.com/2026/12/519893.html",
-    "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
-    "publishedAt": "2026-12-28",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1798469732000",
-    "title": " 千亿之后，短剧杀入“动荡”新年 ",
-    "link": "https://www.huxiu.com/article/4917825.html?f=rss",
-    "summary": "本文来自微信公众号： 娱乐资本论 ，作者：娱子酱团队 2025年末，彼时AI漫剧刚刚兴起，小娱便对这一产业的未来做出四大预测：漫剧会直接进入卷审美的车轮战；AI漫剧潜在竞争远高于短剧；AI漫剧是“被动迭代”，将加速劳动力淘汰；平台和技术方将吃掉90%以上的利润和话语权。如今看来，四大预测一一应验，新生的庞然大物正在冲击着AI漫剧、短剧、影视剧乃至整个注意力消费板块。 2027年，短剧的大船又将驶向何方？小娱再次做出四大预测： 1）AI漫剧市场规模仍未见顶，2027将是供需两端同步扩张的一年，不是没机会，但对还没有赚到钱的人来说，明年想分一杯羹会变得更加困难。 2）真人短剧已经进入存量竞争时代，作为新兴产物的独特性必然随着时间和竞争褪色，随着长剧短剧化、中剧兴起与短剧马太效应增强三个趋势，真人剧内部将复刻出一个“小内娱生态”，逆天改命的路径几乎已经堵死。 3）商业模式创新将是全行业未来两年关注的重点，短剧的赚钱方式在短剧之外。AI+IP的叙事吹了一整年，如何做到观众心坎里和钱包里，是行业能不能走向长远的关键。 4）怎么赚钱？新平台的早期红利可以吃，出海可以试、爆款可以赌；AI漫剧做短、做快、做小体量，真人剧做好成本控制；核心在于了解自己的抗风险能力，切忌梭哈。 监管：2026“雷神之锤” 2026年广电总局对于真人短剧与AI漫剧的表述可谓是天差地别，多次提出“扶持真人微短剧，规范AI",
-    "publishedAt": "2026-12-28",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology",
-      "ai"
-    ]
-  },
-  {
-    "id": "news--1798458042000",
-    "title": "有线耳机，“文艺复兴”？",
-    "link": "https://www.tmtpost.com/8254806.html",
-    "summary": "到底是什么，让年轻人重新爱上了有线耳机？",
-    "publishedAt": "2026-12-28",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-the-problem-with-crop-based-jet-fuel-1798045200000",
-    "title": "The problem with crop-based jet fuel",
-    "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;",
-    "publishedAt": "2026-12-23",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-elizabeth-holmes-has-a-new-legal-team-1798404397000",
-    "title": "Elizabeth Holmes has a new legal team",
-    "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-    "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-    "publishedAt": "2026-12-27",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai",
-      "organization"
-    ]
-  },
-  {
-    "id": "news-stitch-fix-onetrust-bring-on-new-cpos-in-december-1798047240000",
-    "title": "Stitch Fix, OneTrust bring on new CPOs in December",
-    "link": "https://www.hrdive.com/news/stitch-fix-onetrust-bring-on-new-cpos-in-december/886658/",
-    "summary": "As in recent months, artificial intelligence-related companies led in HR pro hiring.",
-    "publishedAt": "2026-12-23",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
     "id": "news-20-80-token-1798426689000",
     "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
     "link": "https://www.qbitai.com/2026/12/519889.html",
@@ -374,23 +373,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2027-ces-261-1798468396000",
-    "title": " 2027美国CES，中国展商多了261家 ",
-    "link": "https://www.huxiu.com/article/4917824.html?f=rss",
-    "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：|黄大路，作者：推动新汽车向前进 2026年12月28日，离迎来创办60周年的CES在拉斯维加斯开幕还有九天。美国总统特朗普宣布，美军打击了古巴哈瓦那港的军事设施和海军造船厂。 这一年快要结束的时候，世界又紧了一扣。 对中国车企来说，绳子在十一天前就收紧了。12月17日，美国国会两院通过了《2026年联网汽车安全法案》。如果法案按现有文本生效，2027年1月1日起，受限的中国车企原则上既不能在美国卖车，也不能在美国造车。 但是，翻开将于2027年1月6日开幕的美国CES展商名录，4527家展商中，有1437家来自中国。差不多每三家就有一家。 上届1176家，这届多了261家。全球一共净增350家，中国占了近四分之三。 门正在关上，门口的人却多了起来。 中国展商逆势增长 早在2018年，就有1551家中国企业参加CES。此后先是贸易摩擦，再是疫情，2022年只剩159家。据韩联社当时统计，2025年中国展商恢复到1339家。 2026年，中国大陆展商又跌破千家。有人想去，签证却没办下来。 这届的1437家里，中国大陆1166家，香港125家，台湾146家。大陆比上届多了228家，增幅24.3%。香港和台湾合计多了33家，增幅13.9%。 ExpoSheet据CES名录统计，单位为家。上届取最终名录，本届截至2026年12月26日。历年统计口",
-    "publishedAt": "2026-12-28",
+    "id": "news--1798506630000",
+    "title": " 我，就是公司 ",
+    "link": "https://www.huxiu.com/article/4917879.html?f=rss",
+    "summary": "本文来自微信公众号： 守候微光 ，编辑：|曲俊燕，作者：中国青年报 2026年被业内称为“OPC（一人公司）元年”。前不久，“OPC”还获评“年度十大流行语”之一。在AI驱动下成立一人公司，跑通从创意到产品、从生产到交付的全链条，正成为越来越多年轻人在快速变革时代中的“破局”行动。 中青报·中青网记者赵迪摄影报道 4月29日，北京经济技术开发区，一家OPC社区内，45岁的魏宪伟在工位旁眺望窗外。离开工作近20年的互联网“大厂”岗位后，他将育儿过程中的真实痛点转化为创业方向，带领小团队聚焦AI儿童陪伴相关的硬件开发。中青报·中青网记者赵迪/摄 3月29日，北京，王景初在家中测试自己研发的智能聊天硬件产品。利用AI技术，它可以模拟某个人的声音、性格、记忆跟人聊天交流。中青报·中青网记者赵迪/摄 4月29日，北京经济技术开发区，一家OPC社区内，2003年出生的AI创作者龙以童。她与志同道合的伙伴组建了工作室，进行专业的AI图片、视频等内容制作，成为多家大模型平台的首批超级创作者。中青报·中青网记者赵迪/摄 4月29日，北京经济技术开发区，一家OPC社区内，刁明达和他开发的英语学习应用。他尝试将AI角色对话与剧情互动融入英语口语学习。计算机专业毕业的他曾在互联网“大厂”工作约5年，去年创办AI教育公司，AI已贯穿其产品的开发、视觉、内容生成等各个环节。中青报·中青网记者赵迪/摄 3月5日",
+    "publishedAt": "2026-12-29",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news-2027-1798458041000",
-    "title": "2027年，泡泡玛特们出海的第四道坎",
-    "link": "https://www.tmtpost.com/8254893.html",
-    "summary": "四段路的努力，最后都将落在估值上",
+    "id": "news--1798458045000",
+    "title": "孙正义到底在害怕什么？",
+    "link": "https://www.tmtpost.com/8254711.html",
+    "summary": "最近，AI 板块估值集体回调，英伟达股价近乎腰斩，软银自身市值自今夏以来跌去过半，市场开始质疑动辄千亿级的 AI 投入能否兑现回报？这一轮 AI 热潮，会不会只是重演 2000 年的互联网泡沫？",
     "publishedAt": "2026-12-28",
     "source": "钛媒体",
     "tags": [
@@ -972,7 +972,7 @@ export const generatedJobs: JobPosting[] = [
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
     "postedAt": "2026-12-22",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "job-remoteok-1139421",
@@ -992,7 +992,7 @@ export const generatedJobs: JobPosting[] = [
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421",
     "postedAt": "2026-12-22",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "job-remoteok-1139416",
@@ -1009,7 +1009,7 @@ export const generatedJobs: JobPosting[] = [
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-paid-search-associate-planner-eversana-1139416",
     "postedAt": "2026-12-22",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "job-remoteok-1139401",
@@ -1029,7 +1029,7 @@ export const generatedJobs: JobPosting[] = [
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
     "postedAt": "2026-12-22",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "job-remoteok-1139400",
@@ -1051,7 +1051,7 @@ export const generatedJobs: JobPosting[] = [
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
     "postedAt": "2026-12-22",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "job-remoteok-1139387",
@@ -1068,8 +1068,8 @@ export const generatedJobs: JobPosting[] = [
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387",
     "postedAt": "2026-12-22",
-    "isNew": true
+    "isNew": false
   }
 ];
 
-export const dataFetchedAt = '2026-12-28T15:29:47.876Z';
+export const dataFetchedAt = '2026-12-29T01:27:28.631Z';

@@ -2,6 +2,140 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-29-auto",
+    "date": "2026-12-29",
+    "session": "auto",
+    "title": "2026-12-29 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-29-auto-1",
+        "emoji": "⚠️",
+        "title": "This invisible light could make indoor air safer",
+        "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;",
+        "detail": "来源: MIT Technology Review。Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called&#8230;",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+      },
+      {
+        "id": "sig-2026-12-29-auto-2",
+        "emoji": "💡",
+        "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+        "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "detail": "来源: TechCrunch。AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "priority": "low",
+        "tags": [
+          "ai",
+          "ai-hr"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      },
+      {
+        "id": "sig-2026-12-29-auto-3",
+        "emoji": "💡",
+        "title": "DOL finalizes rule restricting joint employment liability",
+        "summary": "The rule revives an ill-fated regulatory effort from the first Trump administration.",
+        "detail": "来源: HR Dive。The rule revives an ill-fated regulatory effort from the first Trump administration.",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+      },
+      {
+        "id": "sig-2026-12-29-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：WorldShop: Training-Free Scene Editing for Interactive World...",
+        "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con",
+        "detail": "作者: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag。Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchro",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.41455v1"
+      },
+      {
+        "id": "sig-2026-12-29-auto-5",
+        "emoji": "💼",
+        "title": "CrowdStrike 正在招募 Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+        "summary": "岗位类型：业务+AI 复合岗。As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations",
+        "detail": "技能要求: Python, LLM, RAG, Agent, AWS。As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "CrowdStrike"
+        ],
+        "sourceType": "tech",
+        "sourceName": "CrowdStrike",
+        "link": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-29-1",
+        "priority": "medium",
+        "action": "关注「This invisible light could make indoor a」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-29-2",
+        "priority": "low",
+        "action": "关注「AI&#8217;s gift to workers in 2027 could」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-29-3",
+        "priority": "low",
+        "action": "关注「DOL finalizes rule restricting joint emp」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-29-4",
+        "priority": "medium",
+        "action": "关注「研究速递：WorldShop: Training-Free Scene Edit」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-29-5",
+        "priority": "medium",
+        "action": "关注「CrowdStrike 正在招募 Professional Services T」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "CrowdStrike"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 62,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-29 生成，聚合了 30 条新闻、20 篇论文、12 个岗位。",
+    "fetchWindow": "2026-12-29 00:00 - 2026-12-29 23:59"
+  },
+  {
     "id": "report-2026-12-28-auto",
     "date": "2026-12-28",
     "session": "auto",
