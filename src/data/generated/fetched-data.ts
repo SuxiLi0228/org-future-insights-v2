@@ -14,11 +14,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-xpeng-ceo-says-humanoid-robots-could-become-more-profitable--1798575300000",
-    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-    "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-    "publishedAt": "2026-12-29",
+    "id": "news-meta-has-been-selling-a-sunny-story-about-ai-but-in-private--1798588946000",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "publishedAt": "2026-12-30",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -53,11 +53,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1798583207000",
-    "title": " AI和我们重新分工的这一年 ",
-    "link": "https://www.huxiu.com/article/4918236.html?f=rss",
-    "summary": "本文来自微信公众号： 快刀青衣 ，作者：快刀青衣，原文标题：《年度AI盘点：AI和我们重新分工的这一年》 AI接过更多活儿，人得接住最后的判断。 年底了，各种年度盘点陆续出来了。说到AI领域，大多数盘点比的是今年哪个模型最强、哪个产品最火。 说实话，这个角度我不太想聊，因为在AI这个领域，模型和产品往往来得快，去得也快。 今年最典型的例子，大家都知道，就在3月，龙虾OpenClaw突然走红，深圳腾讯大厦楼下专门设了安装站，近千人排队。那会儿，咱们学习圈也专门教大家怎么把OpenClaw装起来。 腾讯自己当时也做了一款龙虾助手，QClaw，3月上线，用户量暴涨。结果就在12月24日，这款产品正式关服了，连一年都没熬过去，这在以前是很难想象的。 我相信大家都有一个感觉，就是「装龙虾」这个词，听起来已经像是远古时代的名词了。可实际上，翻翻日历，也就过去了9个月。AI发展得这么快，连我们对时间流逝的感知都变了。 美国未来学家罗伊·阿玛拉有句话：「我们往往高估一项技术的短期影响，低估它的长期影响。」像「装龙虾」这样某个产品瞬间火爆的热闹，很容易让我们高估一款产品的影响。 容易被低估的，反而是热闹背后，人和AI之间的分工正在发生的变化。 前几天，我在自己的视频号「快刀青衣学AI」里录了一条短视频，盘点了我心目中2026年AI的十大拐点时刻。 那条短视频里，我配了大量的数据动态视频。先不说里边的",
-    "publishedAt": "2026-12-29",
+    "id": "news-nature-ai-1798605274000",
+    "title": " Nature：华人团队发现，AI幻觉已导致大量虚假论文引用，人类知识大厦面临坍塌危险 ",
+    "link": "https://www.huxiu.com/article/4918346.html?f=rss",
+    "summary": "本文来自微信公众号： 生物世界 ，编辑：王多鱼，作者：生物世界 大语言模型（LLM）以“幻觉”（Hallucinate）现象著称，即生成看似合理但实则虚假的信息。当这些幻觉内容出现在被后续工作所引用的文档中时，它们会被纳入下游产出，从而可能侵蚀高风险决策的事实基础。近期研究已记录了令人警惕的实例——幻觉信息进入医学证据、政府政策报告、法院文件及科学出版物，引发了关于AI工具监管与合理使用的广泛讨论。 这种日益增长的担忧凸显了对“真实世界幻觉现象普遍性”进行审计的必要性。然而，这一现象研究起来颇具挑战——既缺乏事实基准，人工审计又难以规模化，自动化评估本身也可能因幻觉而引入错误。科学引文为理解真实世界中的幻觉现象提供了可操作的真实基准。 2026年12月23日，康奈尔大学殷裔安团队（Zhenyue Zhao、Yihe Wang为论文共同第一作者）在国际顶尖学术期刊Nature上发表了题为：Large language model use distorts the scientific record with hallucinated citations（大语言模型的使用会因幻觉引文而扭曲科学记录）的研究论文。 该研究对四个科学论文数据库arXiv、bioRxiv、SSRN和PubMed Central的550万篇论文进行分析，结果显示，自2022年底ChatGPT等大语言模型（LLM",
+    "publishedAt": "2026-12-30",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -67,11 +67,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-60-1798557029000",
-    "title": "股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解",
-    "link": "https://www.tmtpost.com/8257061.html",
-    "summary": "难消市场疑虑",
-    "publishedAt": "2026-12-29",
+    "id": "news--1798602986000",
+    "title": "原力灵机临界点签约共研，回应大模型冲击",
+    "link": "https://www.tmtpost.com/8257564.html",
+    "summary": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。",
+    "publishedAt": "2026-12-30",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -94,10 +94,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-spacex-made-future-ventures-8217-investors-a-lot-of-money-no-1798573470000",
-    "title": "SpaceX made Future Ventures&#8217; investors a lot of money. Now they want more.",
-    "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-    "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+    "id": "news-we-dug-we-pestered-we-published-our-favorite-scoops-of-2026-1798586636000",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
     "publishedAt": "2026-12-29",
     "source": "TechCrunch",
     "tags": [
@@ -133,25 +133,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798574293000",
-    "title": " 谁在为这道墙掏钱，图什么 ",
-    "link": "https://www.huxiu.com/article/4918235.html?f=rss",
-    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 AI能在几个月里算出一个近乎完美的酶，量子计算把能量计算压到亚秒级，设计端卷到了原子级；可一个在电脑里近乎完美的分子，进了几十吨的发酵罐就可能不干活，制造端仍是一片蛮荒。当所有人都在为设计端的算力故事兴奋时，真正嗅觉灵敏的钱正悄悄挪向“墙”的两端，它们图什么。读懂这个“图什么”，比列出一长串公司名更重要，它决定了下一阶段的钱和议价权到底会沉淀在哪一端。 钱的迁移 过去两年，合成生物融资的叙事主线是“AI设计平台”，谁的模型更大、命中率更高、量子故事更性感。可当设计端算力开始过剩、死亡之谷与数据饥荒成为落地共识，钱的判断标准变了。 变在哪？Amyris、Zymergen、Ginkgo这三具尸体把教训钉死：造得出来，不等于造得便宜、造得稳、有人要。资本被教育过一轮，问题就从“你能设计出多牛的分子”，换成了“你能不能把设计的东西在工业规模上稳定造出来”。顺着这个新问题往下追会发现，钱不是散着撒的，它沿着一条清晰的逻辑链在流：先解决“能不能放大”，再是“放大的数据归谁”，最后落到“数据怎么实时拿到”。三个环节，三种下注，一条链。 一条链上的三种下注 第一环是能不能放大，一批钱因此扎进中试这段最脏最重的死亡之谷。这是离产业变现最远、却是整条链上工程化最关键的第一步。过去每家公司只能自己撞，如今它被当成基础设施来修。信号最强的是官方下场：美",
-    "publishedAt": "2026-12-29",
+    "id": "news-80-1798605076000",
+    "title": " 抢滩，华润、招商、上实等豪掷80亿杀入新赛道 ",
+    "link": "https://www.huxiu.com/article/4918344.html?f=rss",
+    "summary": "本文来自微信公众号： 风财讯 ，作者：W=T=T，原文标题：《抢滩！华润、招商、上实等豪掷80亿杀入新赛道》 *多家巨头涌入学生公寓，抢滩新商机 12月23日，华润隆地宣布以4.39亿港元收购香港葵涌两项酒店物业，330间客房将改造成为学生公寓，预计2027年二季度起招租。 加上此前华润在青山公路、圳边街、嘉庆路发展的项目，华润学生公寓在葵涌的宿位规模将超1230个，实现从单个项目转向连片经营。 12月17日，上海实业旗下上实城开主导的香港首个学生公寓项目“阡舍”开工。项目由伟晴轩酒店改造，楼高21层，配置147间客房、188个床位，预计2027年下半年投入运营。 12月7日，宜必思香港中上环酒店启动翻新，将改建为学生宿舍。该物业由凯德集团在今年收购，是香港学生公寓领域的案例型交易，改造后或交由雅诗阁“雅遇”品牌运营。 2026年8月，招商局商业房托以约5.285亿港元收购红磡CM+U学生公寓，新增超过200个宿位。而早在1月，其已经以2.06亿港元收购尖沙咀原酒店，改造85个床位，8月开业后迅速满租。 较早一些，7月，京东旗下主体以约7.5亿港元收购油麻地海景丝丽酒店，计划将268间房转为学生宿舍。交易附带三年返租及管理安排，卖方承诺每年约4500万港元收入，对应年化收益率约6%。 据仲量联行统计，2026年年内已有近80亿港元资本流入香港学生公寓业务。需求端，香港非本地学生预计",
+    "publishedAt": "2026-12-30",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news--1798546964000",
-    "title": "重构增长价值链，雅迪给出了穿越周期的方法论",
-    "link": "https://www.tmtpost.com/8255028.html",
-    "summary": "以用户为中心，以科技能力回应用户期待，雅迪用样本答案，拆解出一套可落地的方法论，给出了新需求下，穿越周期，重构增长的新路径。",
-    "publishedAt": "2026-12-29",
+    "id": "news-3-3-1798601100000",
+    "title": "爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了",
+    "link": "https://www.tmtpost.com/8257472.html",
+    "summary": "赔钱拿回代理权，市场已翻了天。",
+    "publishedAt": "2026-12-30",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -173,10 +172,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-why-nuclear-startups-are-supersizing-their-small-modular-rea-1798561020000",
-    "title": "Why nuclear startups are supersizing their small modular reactors",
-    "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-    "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+    "id": "news-xpeng-ceo-says-humanoid-robots-could-become-more-profitable--1798575300000",
+    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
     "publishedAt": "2026-12-29",
     "source": "TechCrunch",
     "tags": [
@@ -213,25 +212,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798574172000",
-    "title": " 把“合肥模式”抄成“追觅模式”：是青春期躁动，还是一次成长探索 ",
-    "link": "https://www.huxiu.com/article/4918234.html?f=rss",
-    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 先说个数字：长鑫科技一上科创板，合肥国资账面浮盈最高摸到过万亿。 万亿是什么概念？差不多等于这座城市一整年的财政收入。一笔投资，赚出一座城。 从那天起，“股权财政”这四个字就变了味——它不再是学术期刊里的冷词，而成了各地招商会上人人挂在嘴边的作业模板。全国近15万亿的政府引导基金，心里揣的是同一个念头：我也要造一个合肥。 就在这时，追觅登场了。 天空工场底下管着几十只基金，认缴规模两百多亿、往上是四百多亿，地方国资认缴占六成还多。玩法总结成一句话就是：“两成自己出、八成地方出”。两百多个BU在货架上排开，像自助餐，地方想要什么,伸手就能夹什么。合肥当年用那根叫“以小博大”的杠杆去撬一条产业链，追觅拿它去撬上百个项目。 舆论当场就炸了：这不就是把“合肥模式”，抄成了“追觅模式”？ 但“像不像、抄偏没抄偏”其实是个浅问题。真正该掰扯的是另一件事——当一整座城、一整个一级市场都在拿杠杆豪赌硬科技，这股劲儿，到底是什么？是一种该被按住的青春期躁动，还是一个产业和一群地方政府，在摸黑里蹚出来的新活法？ 一、先说发烧的一面：四个症状 把追觅放回2025到2026这轮硬科技热里看，它身上确实带着一股子青春期味儿。 什么叫青春期躁动？一句话：把成长的动静，当成了成长本身。动静大，不等于在长个儿。 症状一：估值跑在交付前头。 AI公司一敲钟就上千",
-    "publishedAt": "2026-12-29",
+    "id": "news-22-1798605025000",
+    "title": " “碎片化信息，导致我22岁就得了痛风和高血糖” ",
+    "link": "https://www.huxiu.com/article/4918342.html?f=rss",
+    "summary": "本文来自微信公众号： 雷叔说事 ，作者：小林 最近有一个笔记很火。 博主说被高血糖并发症和痛风折磨得痛不欲生，都怪自己太自律了。 因为口渴了，她就觉得要控糖，每天只吃50克碳水，两年后确诊糖尿病； 要吃对代谢好且不吸收的东西了，一周就吃800克香菇，一个月后确诊痛风； 要少吃脂肪，每天只吃一点点油，确诊胆固醇超标。 不得不说执行力很强。 22岁的她这么做都是因为网上告诉她的，所以她觉得问题就出在自己轻信了网友的话。 信网友说的低碳和粗粮绝对不会得糖尿病，信网友说的女生怎么吃都不会痛风，结果一次一次不幸中招。 她这才知道每个人情况不一样，开始好好接受医生的建议。 就像所有的警世恒言一样，笔记最后她感叹：“如果能穿越回两年口渴的时候该多好。” 但我们知道，在健康这事上，人是很难逆转时空。 至少博主很难逆转，因为她每次都极端操作。 比如我们知道普通健康年轻人一天大概要吃200–350克碳水，因为年轻人代谢快、活动量大，碳水恰恰又是大脑和运动最直接的燃料。 好了，你每天压到100-150克已经算控得挺严。 我们的博主怎么做呢？ 健身时还一丝不苟地长期压到50克，这就真的有点少了。 更何况她的50克还可能不是净重50克，而是毛重。而50克红薯的碳水含量才差不多10克左右。 也就是说她可能碳水摄入不足了。 同样，普通健康年轻人一周吃香菇吃个200克差不多可以了。我们的博主一狠心，一周吃800克",
+    "publishedAt": "2026-12-30",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news--1798546922000",
-    "title": "年销百万后，零跑让造车的人去卖车",
-    "link": "https://www.tmtpost.com/8256174.html",
-    "summary": "零跑选择在此时主动求变，恰恰是“领跑”二字更值得琢磨的地方。",
-    "publishedAt": "2026-12-29",
+    "id": "news-12-21-12-27-1798600735000",
+    "title": "基金市场概况与资产配置观点（12.21—12.27）",
+    "link": "https://www.tmtpost.com/8257584.html",
+    "summary": "在基金市场，新发基金募集份额合计257.27亿份，其中纯债型基金占比七成，22只基金产品发生清盘。权益市场震荡回落，汽车等板块领涨，混合型、股票型等主流权益类基金中仅两成实现正收益。债市整体震荡上行，受市场环境影响，八成纯债型基金实现正收益。",
+    "publishedAt": "2026-12-30",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -253,10 +251,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-nvidia-8217-s-biggest-startup-bets-since-2023-from-ai-labs-t-1798560300000",
-    "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
-    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "id": "news-spacex-made-future-ventures-8217-investors-a-lot-of-money-no-1798573470000",
+    "title": "SpaceX made Future Ventures&#8217; investors a lot of money. Now they want more.",
+    "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+    "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
     "publishedAt": "2026-12-29",
     "source": "TechCrunch",
     "tags": [
@@ -293,11 +291,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798572947000",
-    "title": " 废塑料变蛋白：最先买单的可能不是人，是猪 ",
-    "link": "https://www.huxiu.com/article/4918232.html?f=rss",
-    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 MIT把一根蛋白棒摆上了台面。但真正会为这件事掏钱的，可能连筷子都不会用。 一、台面上是一根蛋白棒，台面下是一吨脏塑料 先说台面上那根棒。 燕麦压得实实的，混着糖，再加一点点\"从塑料袋里长出来的蛋白\"。MIT的团队把它举到镜头前，quietly讲了一个特别顺的故事：你手里的薯片袋吃完，剩下的那层膜，可以变成你下一根蛋白棒的配料。闭环、性感、碳中和，每个词都长在风口的审美上。 再说台面下那一吨。 它一点都不上镜。是揉皱的、沾着油的外卖盒，是撕不开的复合膜，里面夹着铝箔、PVC、染料、增塑剂，还有一串你连名字都念不全的添加剂。要把这一堆变成\"能吃的东西\"，中间挡着的不是一道工序，是四道关：毒理、营养、监管，以及最后那道最软也最硬的关——一个消费者看着它，问一句\"你敢吃，我就敢卖吗\"。 所以这件事真正的悬念，从来不是\"塑料能不能变成蛋白\"。技术上，早就能了。 真正的悬念是：谁先愿意为它付钱？ 答案有点扫兴：大概率不是举着蛋白棒的人，是猪场里那群对成本敏感、对故事无感的猪。 二、三笔账，把\"浪漫\"翻译成\"人民币\" 塑料变蛋白这件事，浪漫在终点，昂贵在沿途。沿途有三笔账，一笔比一笔不性感。 第一笔：解聚账——菌种还没开饭，原料钱先烧掉一截。 细菌吃不动整块的塑料，得先把塑料\"拆\"成它能下咽的小分子。聚乙烯要泡进强酸里熬成二羧酸，PET要么",
-    "publishedAt": "2026-12-29",
+    "id": "news-800-1798604850000",
+    "title": " 中国第三个800公里地铁城市，来了 ",
+    "link": "https://www.huxiu.com/article/4918341.html?f=rss",
+    "summary": "本文来自微信公众号： 国民经略 ，作者：凯风 地铁建设，迎来转折点。 01 地铁10强市，又变了。 刚刚，广州12号线、13号线全线打通，地铁运营里程达814公里，成为继北京、上海之后第三座800公里地铁城市。 这还只是地铁统计口径。如果加上“大号地铁”城际铁路、有轨电车等，广州城市轨道交通路网总里程已超1400公里。 不只广州，今年以来，近半城市都有新线开通，北京、武汉、重庆、长春新增里程更是超过50公里。 随着新线开通，全国地铁10强市为之一变： 北京、上海、广州、成都、深圳、武汉、重庆、南京、杭州、西安。 最大的变化，当属广州站上800公里，直追上海；武汉站上600公里，直逼深圳。 重庆连超南京、杭州，跃居第七；天津多线齐开，距离第10城西安只有一步之遥。 未来，谁有望率先晋级1000公里俱乐部？ 就在几天前，随着京冀首条跨省地铁开通，北京地铁运营里程增至987公里，稳居全国第一。 上海今年没有新线开通。但2027年是集中交付大年，多条线路即将开通，届时运营里程有望逼近1000公里。 不只是京沪，广州、深圳、成都、重庆均有挑战1000公里地铁的可能。 广深的扩张，更多来自客流的支撑。 据交通部数据，全国共有50多城开通轨道交通，但客流强度破1万人次/公里·日的只有8个，广深稳居最前列。 成都、重庆更多来自体量的支撑。 作为广域型城市，成渝分别下辖20个、38个区县，面积远超同",
+    "publishedAt": "2026-12-30",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -306,11 +304,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798546435000",
-    "title": "智元姚卯青：没有人比我们更懂部署，规模化已成护城河",
-    "link": "https://www.tmtpost.com/8255718.html",
-    "summary": "技术叙事主导着2026年上半年整个具身智能行业，那时大家关心的还是技术路线的分歧和优劣：架构的创新、数据的优化、训练的投入、世界模型的引入等等。",
-    "publishedAt": "2026-12-29",
+    "id": "news-top5-12-21-12-27-1798600721000",
+    "title": "上市公司TOP5济安评估（12月21日至12月27日）",
+    "link": "https://www.tmtpost.com/8257573.html",
+    "summary": "本周机构调研热度较上周相比有所降温，单家公司接待的机构数量也同步下滑，头部标的的扎堆调研效应有所减弱。调研数据不仅反映了资金关注方向，也折射出当前行业景气度的变化趋势。谁是本周最受机构青睐的公司？",
+    "publishedAt": "2026-12-30",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -332,10 +330,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-18-top-logistics-and-industrial-startups-from-disrupt-st-1798560000000",
-    "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-    "link": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "id": "news-why-nuclear-startups-are-supersizing-their-small-modular-rea-1798561020000",
+    "title": "Why nuclear startups are supersizing their small modular reactors",
+    "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+    "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
     "publishedAt": "2026-12-29",
     "source": "TechCrunch",
     "tags": [
@@ -373,11 +371,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798572928000",
-    "title": " 虚拟细胞：它正在重走合成生物学的老路 ",
-    "link": "https://www.huxiu.com/article/4918231.html?f=rss",
-    "summary": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 先说一句容易招骂的话：“虚拟细胞”这个名字确实被吹大了。它承诺的是一整台能在屏幕里运转的细胞，可翻开宣传册最后一页，被反复演示的其实是一件窄得多的事——扰动响应预测：给一个基因敲低或一种药，让它猜表达谱会怎么变。预报一场雨，和造出一整套气候，中间隔着的数量级，没人愿意在融资PPT里标出来。 但“名字被吹大”不是这篇文章真正想说的话。这个名字为什么偏偏在此时被吹大、被需要，以及更重要的——它接下来大概率会怎么走，其实十年前已经有人替我们演过一遍。那个人叫合成生物学。合成生物这十年，走的是一段很规整的三步：先造神，再祛魅，最后留下几个闷声挣钱的朴素玩家。看懂这三步，就等于拿到一张预判虚拟细胞走向的地图——下文就照着这张地图走。 一、这不是第一个“硅基跨到湿基”的故事 今天围着虚拟细胞打转的每一种兴奋，你都能在十年前的合成生物学热潮里找到对应物：一套能“在电脑里设计生命”的软件平台，一个足够性感的总叙事，一批带着重金入场、被叫作“平台型公司”的明星，以及一句被反复念诵的咒语——一旦跑通，它将改写整个行业。 那批明星里的两位主角，叫Amyris和Zymergen。它们做的其实不是虚拟细胞，而是更早一代的“AI+菌株工程”：用算法和自动化加速菌株设计，让微生物变成生产目标分子的“活工厂”。Amyris的自动化菌株工程平台（ASE）当年宣称",
-    "publishedAt": "2026-12-29",
+    "id": "news--1798604645000",
+    "title": " 十几家巨头，抢着掏钱 ",
+    "link": "https://www.huxiu.com/article/4918340.html?f=rss",
+    "summary": "本文来自微信公众号： 小饭桌 ，作者：小饭桌，编辑：张丽娟 科技产业链占据了相当大的比重。 一级市场的出资人名单里，上市公司正在重新变得活跃。 12月以来，多家A股上市公司密集披露参与产业基金、创业投资基金的公告。从复星医药、通富微电，到领益智造、厦门国贸，再到勤上股份、高新发展，一批上市公司及其旗下子公司接连出手。 这轮出资的金额并不小。 复星医药旗下控股企业拟出资5.88亿元，参与设立一只总规模20亿元的生物医药产业基金；勤上股份旗下全资子公司拟出资2.695亿元，参与一只总认缴规模5.4亿元的产业基金；高新发展则拟出资2.25亿元，参与成都高新区相关基金。 与此同时，通富微电、领益智造、厦门国贸等公司也纷纷拿出数千万元，投向GPU、AI算力、半导体、机器人、商业航天等热门领域。 上市公司出手，动辄几亿元 如果把12月这批公告放在一起看，最直观的感受就是上市公司出资的力度不小。 其中，复星医药的动作颇具代表性。 12月1日，复星医药披露，其控股企业苏州君明拟以5.88亿元认缴成都蓉复生物医药产业股权投资基金份额。该基金计划募集规模为20亿元，主要投向四川省生物医药、医疗器械、医疗服务及数字医疗等领域。 5.88亿元意味着什么？ 按照基金计划募集规模计算，苏州君明的拟出资额接近基金总规模的三成。这已经不是简单的财务配置，而是一笔具有相当分量的产业资本投入。 更重要的是，复星医药本",
+    "publishedAt": "2026-12-30",
     "source": "虎嗅",
     "tags": [
       "china",
@@ -387,11 +385,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-230-1798545657000",
-    "title": "又双叒叕折价“甩卖”不动产，230亿“防水茅”怎么了？",
-    "link": "https://www.tmtpost.com/8255765.html",
-    "summary": "频频折价“卖房”之际，东方雨虹在业绩层面正面临着“增收不增利”的尴尬局面。",
-    "publishedAt": "2026-12-29",
+    "id": "news--1798600560000",
+    "title": "互联网大厂，全面重资产化",
+    "link": "https://www.tmtpost.com/8257444.html",
+    "summary": "大厂换骨，算力入表。",
+    "publishedAt": "2026-12-30",
     "source": "钛媒体",
     "tags": [
       "china",
@@ -404,374 +402,383 @@ export const generatedNews: NewsItem[] = [
 
 export const generatedPapers: ArxivPaper[] = [
   {
-    "id": "arxiv-2612.45391v1",
-    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "id": "arxiv-2612.47086v1",
+    "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
     "authors": [
-      "Merrick Lei",
-      "Yujia Zhang",
-      "Longbin Ji",
-      "Kaifei Wang",
-      "Xiaodi Li",
-      "Le Wang",
-      "Quande Liu",
-      "Xi Chen"
+      "Zida Liang",
+      "Wencai Ye",
+      "Wenjin Wu",
+      "Peng Jiang"
     ],
-    "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encodi",
-    "link": "http://arxiv.org/abs/2612.45391v1",
-    "publishedAt": "2026-12-28",
+    "summary": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map $z_t = Wx_t + b$. Using strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader, we bridge frozen models across distinct families, tokenizers, attention architectures, and scales up to 31B parameters without updating either backbone. Unlike prior stitches limited to perplexity or multiple-choice scoring, our relays generate autonomous",
+    "link": "http://arxiv.org/abs/2612.47086v1",
+    "publishedAt": "2026-12-29",
     "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47085v1",
+    "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+    "authors": [
+      "Xianquan Yan",
+      "Kehan Liu",
+      "Hakan Akgün",
+      "Kenji Kawaguchi",
+      "Ching Hua Lee"
+    ],
+    "summary": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the prompt proposes the intermediate value. We call a true first-step relation about another entity that matches an incorrect suggestion a false witness. Our equal-function test changes whether this relation is present while preserving every entity's correct final answer. Across 16 two-layer transformers trained from different seeds and tested halfway through training, adding a false witness raises the mean rate of following the incorrect suggestion, from 20.1% to 4",
+    "link": "http://arxiv.org/abs/2612.47085v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47083v1",
+    "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+    "authors": [
+      "Darpan Aswal"
+    ],
+    "summary": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representation that is disentangled from input confounds such as prompt register, concentrated for easy control, shared across benchmarks to generalise to unfamiliar environments, and causally used by the model. We test this against register controls, which mimic the benchmarks' surface contrasts without evaluation vocabulary. Across two reasoning-model families, the controls rival the benchmarks in monitoring, geometry and, partly, steering, and benchmarks align more with them than with",
+    "link": "http://arxiv.org/abs/2612.47083v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.CL",
       "cs.AI"
     ]
   },
   {
-    "id": "arxiv-2612.45387v1",
-    "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "id": "arxiv-2612.47078v1",
+    "title": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
     "authors": [
-      "Yu-Yang Sheng",
-      "Chang-Hsun Wu",
-      "Kuei-Chun Wang",
-      "Hung-Kai Chung",
-      "Sheng-Yu Huang",
-      "Chi-Pin Huang",
-      "Yu-Chiang Frank Wang"
+      "Dario Garigliotti",
+      "Bjarte Johansen",
+      "Jakob Vigerust Kallestad",
+      "Jan Arne Telle"
     ],
-    "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots' observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D feature",
-    "link": "http://arxiv.org/abs/2612.45387v1",
-    "publishedAt": "2026-12-28",
+    "summary": "A highly increasing interest for exploiting Generative AI has placed large language models (LLMs) at the center of many current solutions to a variety of information access and cognitive offloading tasks. Although these models seem to exhibit advanced capabilities in solving many of these needs, the limitations of LLMs sustain a comparable level of research interest. The implications of these drawbacks extend to domains of application where the strict quality of the predictions generated by LLMs becomes crucial for risk-averse decision making. Within this space of problems, we propose a plug-and-play framework to study the performance of LLMs for a rich ensemble of prompting strategies when approaching self-supported question answering, aimed at reducing the exposure to the risk associated",
+    "link": "http://arxiv.org/abs/2612.47078v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47064v1",
+    "title": "Discovering Efficient Formulas from Code World Models",
+    "authors": [
+      "Kai Ruan",
+      "Hao Sun"
+    ],
+    "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from ",
+    "link": "http://arxiv.org/abs/2612.47064v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47059v1",
+    "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+    "authors": [
+      "Jikai Wang",
+      "Mingliang Zhang",
+      "Haolin Chu",
+      "Zixv Jiang",
+      "Tianyu Liu",
+      "Jiacheng Li",
+      "Jianchao Tan",
+      "Fengcun Li",
+      "Jiaqi Zhang",
+      "Kefeng Zhang",
+      "Yuchen Xie",
+      "Xunliang Cai"
+    ],
+    "summary": "Speculative decoding accelerates large language model inference by pairing a lightweight drafter with parallel target verification. In long-context scenarios, high acceptance depends on distant context, creating a memory-context trade-off: O(1) sliding-window drafters discard long-range evidence, whereas full-history drafters maintain an O(L) key-value (KV) cache that crowds out concurrent GPU requests or requires host offloading. To resolve this trade-off, we introduce BIFOCAL, which keeps an O(1) private ring for nearby tokens and reads distant KV directly from the target cache using one target layer as a parameter-free selector. For multi-head latent attention (MLA) targets, an MLA BIFOCAL drafter shares one compressed layout across near and far states. However, MLA drafting can increas",
+    "link": "http://arxiv.org/abs/2612.47059v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.CL"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47049v1",
+    "title": "Unlocking Precomputation for Temporal Link Prediction",
+    "authors": [
+      "Xiaoteng Fan",
+      "Meng Liu"
+    ],
+    "summary": "A temporal graph model can retrieve a node's past interactions once and still spend most of its training time processing them repeatedly. We ask which comparisons between a query and its history can be computed once before fitting a predictor. LightTGL constructs node activity, pair history, indirect links, and attribute matches in chronological order and scores the full feature set with a boosted tree. Although expanding the feature set improves average ranking, it also reverses a fraction of correct decisions. We therefore pair the detailed tree with a second predictor operating on a compact 122-column subset, and add lightweight neural branches to match candidates against recent interactions and neighbor attributes. Across 14 graphs, the two base predictors alone achieve a mean inductiv",
+    "link": "http://arxiv.org/abs/2612.47049v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47047v1",
+    "title": "Clew: Using Predicted Flag Effects to Reduce Code Size",
+    "authors": [
+      "Reza Sajjadinasab",
+      "Xiteng Yao",
+      "Sanjay Arora",
+      "Ulrich Drepper",
+      "Martin Herbordt"
+    ],
+    "summary": "Compiled code is replicated on every machine that executes it, so each byte removed reduces the storage and transfer costs of every copy. To reduce code size, GCC provides -Oz, which applies the same optimization flags to all programs. A separate selection of flags for each program can reduce code size further. Autotuning performs this selection by search, but searching typically requires tens to hundreds of builds. Learned selectors avoid these builds. Trained on other programs, they adopt the highest-ranked flag configuration, but a prediction error can determine which configuration ranks first. We find that individual flag changes from -Oz have nearly additive effects on code size, so Clew, the flag selector we present, can decide on each flag independently and make just those changes p",
+    "link": "http://arxiv.org/abs/2612.47047v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.PL",
+      "cs.LG",
+      "cs.PF"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47046v1",
+    "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+    "authors": [
+      "Pei Ke",
+      "Jingye Wang",
+      "Maolin Sun",
+      "Lan Wang",
+      "Haitao Peng",
+      "Bosi Wen",
+      "Enping Hu",
+      "Ruyi Luo",
+      "Minlie Huang",
+      "Ke Qin"
+    ],
+    "summary": "Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains lacking, which hinders researchers from model selection for specific domains and tasks. To address this challenge, we propose a comprehensive evaluation suite called DyBenchEval, including a novel seed dataset across 4 domains and 7 tasks as well as multi-aspect evaluation metrics. A cross data filling method is utilized for high-quality data augmentation with domain/task-level similarity, aiming to overcome the data scarcity problem. For automatic metrics, we consider coherence, correctness, and divers",
+    "link": "http://arxiv.org/abs/2612.47046v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47041v1",
+    "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+    "authors": [
+      "Chafik Moucharaf",
+      "Ashish Gupta",
+      "Prayush Adhikari"
+    ],
+    "summary": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixture-of-Experts weights alone misses the bigger problem: 87.7% of the bytes read per token are non-MoE, while Python overhead, KV-cache growth, and recurrent-state rollback keep the GPU waiting. We present ZeroLattice, a standalone C++20 and CUDA engine that keeps the entire 95B model inside 32 GB of VRAM with zero host weight offload under a locked 420 W power cap. It combines mixed-precision compression with two-stream execution, fast vocabulary screening, 2-bit sparse KV compression backed by Linux hugepage and NVMe tiers, and a compressed speculative d",
+    "link": "http://arxiv.org/abs/2612.47041v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.NE",
+      "cs.CL",
+      "cs.DC"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47039v1",
+    "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+    "authors": [
+      "Anubhav Pandey"
+    ],
+    "summary": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O(1) FP32 state), built around four components: a scale-invariant 10-level L2 + book-delta (ΔB_t) spatial encoder; a Bounded-Drive Oscillatory ZOH block pairing real exponential and 2x2 damped rotary complex modes under a convex tanh drive that provably guarantees |s_t^{(r)}| <= 1 and ||z_t^{(c)}||_2 <= \\sqrt{2} (cutting unseen-asset peak state norm 10.1x from 9.63 to 0.96); a residual hybrid GRU w",
+    "link": "http://arxiv.org/abs/2612.47039v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "q-fin.TR",
+      "cs.AI",
+      "cs.LG",
+      "q-fin.RM"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47037v1",
+    "title": "When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data",
+    "authors": [
+      "Tawsik Jawad",
+      "Vikram Ravindra"
+    ],
+    "summary": "Many sequential processes share an early course and then split into distinct branches. Algorithms that learn such branching structure are widely used, but it is not known how much data they need, or when a learned split could have been told apart from a single unbranched course. We answer this in the setting where each observation's position along the progression (its progression time) is known. We show that a matched-filter summary loses no information, so that the timing of observations matters only through a single per-unit exposure $R$, and the problem is governed by the signal-to-noise ratio $β^2=δ^2R/σ^2$, where $δ$ is the branch separation and $σ$ the noise level. Learning the structure then splits into three tasks with different thresholds: detecting a branch needs $β^2=Θ(\\sqrt{p/n",
+    "link": "http://arxiv.org/abs/2612.47037v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47036v1",
+    "title": "On JEPA Isotropy",
+    "authors": [
+      "Thomas Y. L. Lin",
+      "Han Liu",
+      "Jerry Yao-Chieh Hu"
+    ],
+    "summary": "We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA) and identify its key conditions for optimality. By casting the embedding bottleneck as a rank constraint, we formulate JEPA as a reduced-rank regression problem and study ERM via standard oracle inequality. We show that JEPA's oracle risk decreases as its encoder retains more features until it saturates at the bottleneck. Complementarily, JEPA's excess risk is governed by the spectrum of its predictions. JEPA thus reaches optimality at a flat prediction spectrum without requiring an isotropic embedding. We term these conditions predictive isotropy and encoder isotropy, respectively. We establish that the former, enforced by a regularizer, subsumes canonical JEPA designs based on the latt",
+    "link": "http://arxiv.org/abs/2612.47036v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "stat.ML"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47032v1",
+    "title": "Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles",
+    "authors": [
+      "Trishit Mondal",
+      "Ameya D. Jagtap"
+    ],
+    "summary": "Legged robots that share space with people must cross difficult terrain, keep clear of moving objects and, in some tasks, carry an object along as they walk. Here we show that a single learned planner can serve two such skills on a quadruped: navigating obstacle courses and dribbling a soccer ball through them. The planner is a transformer that reads a short memory of onboard observations (terrain, surrounding moving objects, and the robot's own state) and outputs a timed path that specifies where to go and how fast. For navigation, a follower policy executes the path by acting in the latent space of a motion variational autoencoder trained on a gait library, which keeps every movement natural. For dribbling, a separate policy moves the ball along the path. Moving objects are perceived wit",
+    "link": "http://arxiv.org/abs/2612.47032v1",
+    "publishedAt": "2026-12-29",
     "categories": [
       "cs.RO",
-      "cs.CV",
       "cs.LG"
     ]
   },
   {
-    "id": "arxiv-2612.45385v1",
-    "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+    "id": "arxiv-2612.47028v1",
+    "title": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
     "authors": [
-      "Woomin Song",
-      "JB Kim",
-      "Daewon Choi",
-      "Saket Dingliwal",
-      "Jinwoo Shin",
-      "Aram Galstyan"
+      "Useok Choi",
+      "Seungjoon Lee",
+      "MyeongAh Cho"
     ],
-    "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddings into the frozen backbone through context-dependent gating. Predictable lexical addressing enables early prefetching and fine-grained CPU-GPU transfers, while sparse access and deferred optimizer updates enable efficient training with the embedding bank residing in CPU memory. On a synthetic biography benchmark, expanding the lexical bank from 4K to 128K entries improves QA ",
-    "link": "http://arxiv.org/abs/2612.45385v1",
-    "publishedAt": "2026-12-28",
+    "summary": "Diffusion models have demonstrated remarkable performance across a wide range of generative tasks; however, their high sampling cost remains a critical bottleneck. To address this, Consistency Distillation was proposed, offering a reduction in sampling cost by distilling a pretrained diffusion model. However, achieving generative quality comparable to diffusion models requires extensive training for distillation process, posing a substantial computational challenge. In this paper, we introduce Variance-Reduced Consistency Learning (vrCL), a novel distillation technique that enables stable and efficient training of consistency models without relying on teacher model evaluations. By leveraging student-guided sample pair, vrCL ensures training stability while significantly reducing computatio",
+    "link": "http://arxiv.org/abs/2612.47028v1",
+    "publishedAt": "2026-12-29",
     "categories": [
+      "cs.LG",
+      "cs.CV"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47027v1",
+    "title": "Orbit: State Tracking with Orthogonal and Triangular State-Space Models",
+    "authors": [
+      "Dennis Rochau"
+    ],
+    "summary": "We study state tracking where tokens name group elements and targets depend on their running product. We prove that some continuous stack of $d$ linear-recurrent layers with given block sizes decides a finite group if and only if it has a subgroup chain of length $d$ whose successive coset actions are quotients of finite groups of orthogonal matrices with these block sizes; uniformly decaying blocks add nothing, and simultaneously triangularizable transitions, such as Mamba-3's commuting ones, leave exactly the solvable groups of derived length at most $d$. For rigid motions the least number of triangular levels of an exact tracker with a write is one for the start seen from the moving frame, two for the world-frame position. Orbit layers have one level of rotation blocks (Orbit-O) or two ",
+    "link": "http://arxiv.org/abs/2612.47027v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.LG",
       "cs.CL",
-      "cs.AI"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45380v1",
-    "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-    "authors": [
-      "Kinga Tshering",
-      "Sumon Das",
-      "Shahriyar Zaman Ridoy",
-      "Md. Samiul Alim",
-      "Azmine Toushik Wasi",
-      "Dong-Kyu Chae",
-      "Mohammad Ali Moni"
-    ],
-    "summary": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce the Paired Acceptance-Correctness Audit (PACA), which pairs responses before and after SFT and tracks acceptance and correctness separately. Auditing 15 checkpoints (270M-8B) on three English benchmarks with 300 questions, and five of them on 600 further questions, we find that most of the measured gain is acceptance, which rises by 38.37 points against 7.84 for accuracy. Because part of the newly accepted output is wrong, accepted errors rise by 23.17 points",
-    "link": "http://arxiv.org/abs/2612.45380v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.CL"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45376v1",
-    "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-    "authors": [
-      "Ely Sheikh"
-    ],
-    "summary": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its words up if it scored above average and down if below, so we can separate them again and see what was really rewarded. The clearest case: we trained four 30B models on one log claiming twelve penalties and really applied all of them, none, or half. The log cannot tell them apart; the weights got every claim right, 48 of 48. The check held on 8B math full fine-tuning across AdamW, Hybrid Muon, averaged checkpoints and PPO, and broke when Pure",
-    "link": "http://arxiv.org/abs/2612.45376v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45373v1",
-    "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-    "authors": [
-      "Yilun Hua",
-      "Yoav Artzi"
-    ],
-    "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the router and the student constantly adapting. The process trades off the overall performance of the system and the autonomy of the small model, which reflects the privacy of the computation. We treat routing as a contextual bandit problem, and experiment with several non-stationary data stream distributions. Experiments demonstrate the effectiveness of our method, and show that c",
-    "link": "http://arxiv.org/abs/2612.45373v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.LG",
-      "cs.AI"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45361v1",
-    "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
-    "authors": [
-      "Winfried Ripken",
-      "Michael Plainer",
-      "Gregor Lied",
-      "J. Thorben Frank",
-      "Max Eissler",
-      "Oliver T. Unke",
-      "Frank Noé",
-      "Klaus-Robert Müller",
-      "Stefan Chmiela"
-    ],
-    "summary": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep molecular propagator, without generating reference trajectories. Our approach learns universal Hamiltonian flow maps (UHFMs) by combining instantaneous force matching with temporal self-consistency across integration timesteps. Trained on nearly four million static structures and quantum-mechanical force labels, a single UHFM generalizes across molecular systems, conformations and a continuous range of integration timesteps without per-system fine-tuning. A",
-    "link": "http://arxiv.org/abs/2612.45361v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "physics.chem-ph",
-      "cs.LG",
-      "physics.comp-ph",
-      "q-bio.BM"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45359v1",
-    "title": "A predictive framework for non-stationary change-point detection",
-    "authors": [
-      "Alex Huang",
-      "Jonghyeok Lee",
-      "Yao Xie"
-    ],
-    "summary": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation. For each candidate change point, the detector maintains a separate predictor based on either plug-in estimation or Bayesian posterior prediction. We use the supermartingale property of the predictive likelihood ratios under the no-change law to bound the average run length to false alarm from below. We then bound the worst-case detection delay in terms of cumulative prediction regret. When the time required to accumulate a given amount of information is asymptotically the same across change points, we derive a matching minimax lower bound. Under suitable regularity conditions, each pro",
-    "link": "http://arxiv.org/abs/2612.45359v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.LG",
-      "math.ST",
-      "stat.ME"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45357v1",
-    "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
-    "authors": [
-      "Jeremias Shadbolt",
-      "Henri Hansen",
-      "Juho Kanniainen"
-    ],
-    "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and vary only the input. We introduce RISTO (Relative Invariant Structured Tokenization for Order Books), a factored tokenizer that combines discrete embeddings with continuous residuals, and compare it with a LOBERT-style joint-vocabulary encoding and a DeepLOB-style raw order book tensor. To isolate memory, we fix RISTO and compare eight models, from stateless attention and recurrence to cross-window stateful recurrence, attention-based r",
-    "link": "http://arxiv.org/abs/2612.45357v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.CE",
-      "cs.AI"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45354v1",
-    "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
-    "authors": [
-      "Jiakun Fan",
-      "Min Xiao",
-      "Jiahao Liu",
-      "Zhichao Liu",
-      "Neiwen Ling",
-      "Zhihao Jia",
-      "Dimitrios S. Nikolopoulos",
-      "Zijun Wei"
-    ],
-    "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation. We show that a small subset of target attention heads preferentially attends to positions whose subsequent tokens match the upcoming continuation. This signal is available before drafting begins. Building on this observation, we introduce DSparse, a parallel speculative drafter that augments local hidden-state conditioning with sparse retrieval from the target model's existing key-value (KV) cache. Four attention heads selected offline l",
-    "link": "http://arxiv.org/abs/2612.45354v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.CL",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45350v1",
-    "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
-    "authors": [
-      "Alex Saraev",
-      "John K. Delaney",
-      "Martin C. Fischer",
-      "Shira Faigenbaum-Golovin"
-    ],
-    "summary": "We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion. Infrared reflectography, widely used in cultural heritage imaging, reveals artists' preparatory sketches through reduced absorption and scattering of paint in the near and shortwave infrared. Comparing the underdrawing with the painted surface requires precise alignment, which is challenging because cross-modal contrast differences make conventional feature matching unreliable. Moreover, hundreds of overlapping small infrared images (tiles) must be aligned to sub-pixel precision to the color image. We propose a fully automatic, coarse-to-fine registration framework with three contributions. First, we investigate representations from the pretrained vi",
-    "link": "http://arxiv.org/abs/2612.45350v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.CV",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45349v1",
-    "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
-    "authors": [
-      "Li Weigang",
-      "Felipe Ofugi Hara",
-      "Ana Sofia Schweizer Silvestre",
-      "Jaqueline Vasconcelos Braga",
-      "Claudio Reis Rodrigues",
-      "Wellington Jonathan de Souza Rodrigues"
-    ],
-    "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit, writing each compound as a tree of operators; with its character-level counterpart SWPC-BNF, it gives Chinese a recursive representation that is interpretable and computable. We present the complete v2.2 formalism, with 29 operators in four layers. In earlier work, commercial LLMs applied the grammar from a single prompt, and a pipeline with human verification annotated 3,000 high-frequency words with it. Here we ask whether a small open model can internalize the grammar in its weights. We fine",
-    "link": "http://arxiv.org/abs/2612.45349v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.CL",
-      "cs.AI"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45348v1",
-    "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-    "authors": [
-      "Yunqiao Yang",
-      "Yuhao Liu",
-      "Jiale Yuan",
-      "Rongjin Guo",
-      "Dong Liang",
-      "Yanghao Wang",
-      "Ka Chun Leung",
-      "Yiling Kuang",
-      "Hongrui Wang",
-      "Rui Liu",
-      "Hongsheng Li"
-    ],
-    "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video separately for task satisfaction and fidelity to the guide. Our evaluation covers 12 coding agent configurations and ten video generators. For the six generators that support direct generation, the pi",
-    "link": "http://arxiv.org/abs/2612.45348v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.CL"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45343v1",
-    "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
-    "authors": [
-      "Erfan Darzi",
-      "Aliasghar Pourghani",
-      "Shahab Rahimirad",
-      "Sheng He"
-    ],
-    "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline. Many loops stop when progress stalls, yet stalled runs gain as much in the next round as runs that just improved. We prove that if versions, the initial one included, arrive in random order, waiting for improvements cannot beat the best fixed number of candidates (proposed rewrites). The best share of calls for improvement is set by the elasticity of accuracy (its percentage gain per 1\\% more ch",
-    "link": "http://arxiv.org/abs/2612.45343v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.LG",
-      "cs.AI"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45342v1",
-    "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
-    "authors": [
-      "Suyu Zhang",
-      "Pengtao Ma",
-      "Jinlin Yu",
-      "Junhao Feng",
-      "Yakun Hu",
-      "Wanru Zhang",
-      "Runlong Li",
-      "Yi Liu",
-      "Weichong Yin",
-      "Dianhai Yu"
-    ],
-    "summary": "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve long-context capabilities. In this work, we introduce the Frequency-band Selection Gain (FSG), a distance-resolved measure that quantifies how individual RoPE frequency bands contribute to distinguishing attended keys from other keys at the same relative distance. Across multiple LLMs, we find that low-frequency bands consistently exhibit dominant FSG at long distances, and that the boundary separating the active low-frequency and high-frequency regions can b",
-    "link": "http://arxiv.org/abs/2612.45342v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.CL"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45337v1",
-    "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
-    "authors": [
-      "Adam Y. Shavit"
-    ],
-    "summary": "The same phonological deficit may lead to dyslexia in one writing system but not another. The granularity-and-transparency hypothesis predicts this from the size of written units and how consistently they map to sounds. We formalize this account as a cost readers minimize by choosing a grain size, the unit size used to pronounce every word. A grain's cost adds three parts: uncertainty about pronunciation, a cost per stored unit, and a cost per link that rises with deficit severity. A link joins two units when a word is sounded out, so smaller units need more links. Reading fails if every grain costs more than a threshold. For this cost we prove four results at any severity, threshold and cost per stored unit. A greater deficit never makes the best grain smaller. A reader who succeeds in on",
-    "link": "http://arxiv.org/abs/2612.45337v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "q-bio.NC",
-      "cs.CL",
-      "stat.AP"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45335v1",
-    "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
-    "authors": [
-      "Maxwell Nickell",
-      "Zhi Tu",
-      "Jimson Huang",
-      "Tianyi Zhang"
-    ],
-    "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertainty, while methods that keep perceptions uncertain follow a fixed evidence collection strategy. We introduce PROVE (Probabilistic Reasoning Over Visual Evidence), a training-free neuro-symbolic framework for compositional visual question answering that adaptively collects uncertain visual evidence. PROVE preserves perception uncertainty with calibrated probabilistic logic facts that define a Bayesian network, then answers the query by exact inference with ProbLog. Under matched components on five benchmarks, PROVE o",
-    "link": "http://arxiv.org/abs/2612.45335v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.CV",
-      "cs.AI",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45328v1",
-    "title": "AcceleGrad#: Adaptive Geometry-Aware Acceleration",
-    "authors": [
-      "Hanka Goralija",
-      "Francesco Tonin",
-      "Kimon Antonakopoulos",
-      "Alp Yurtsever",
-      "Volkan Cevher"
-    ],
-    "summary": "Modern neural-network optimizers occupy a three-way design space: online adaptivity, architecture-aware geometry, and acceleration. We introduce AcceleGrad#, an accelerated linear-coupling template that couples an adaptive anchor with a norm-induced sharp, mirror, or linear-minimization geometry branch. The scalar-anchor specialization recovers the accelerated $O(1/K^2)$ rate for smooth convex objectives, while the diagonal-AdaGrad clipped-LMO training variant admits local $μ$-Kurdyka-Lojasiewicz certificates: a generic conservative $O(K^{-1/4})$ rate and, in a SCION cross-entropy regime, a $O(K^{-1/3})$ last-iterate rate to a self-bounded mini-batch noise level. On image classification and language modeling, the training variant improves over Euclidean AcceleGrad and remains competitive w",
-    "link": "http://arxiv.org/abs/2612.45328v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45322v1",
-    "title": "CoDiet: What went wrong? A methodological retrospective",
-    "authors": [
-      "Vyacheslav Kungurtsev"
-    ],
-    "summary": "CoDiet undertook to develop causal models from its initial study and use them to guide personalised nutrition. A search through 28 December 2026 found no paper identifying the effect of a specified dietary change on a biological or disease endpoint from the observational pilot. The project's own reports explain the failure. The investigators fitted graphical models to 16 sleep, activity and food-recall variables in 30 five-day records from fewer than 30 people. They interpreted an arrow from sleep efficiency to sleep duration as causal, although duration enters the definition of efficiency. The team developing recommendations deferred reinforcement learning and used an external cohort for prediction. I reconstruct these decisions and ask which ones a competent research design would have ru",
-    "link": "http://arxiv.org/abs/2612.45322v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "stat.ML",
-      "cs.LG"
-    ]
-  },
-  {
-    "id": "arxiv-2612.45316v1",
-    "title": "Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games",
-    "authors": [
-      "Xuheng Li",
-      "Qiwei Di",
-      "Qingyue Zhao",
-      "Quanquan Gu"
-    ],
-    "summary": "We study online reinforcement learning in episodic two-player zero-sum Markov games with linear function approximation, where the transition kernel and the reward function are linear in a known $d$-dimensional feature map. For $K$ episodes of horizon $H$, the best known computationally efficient algorithm has $\\tilde{O}(d^{3/2}H^2\\sqrt{K})$ regret, which is a factor of $\\sqrt{dH}$ larger than the lower bound $Ω(d\\sqrt{H^3K})$. In single-agent linear Markov decision processes, this gap has been closed by variance-weighted regression (He et al., 2023; Agarwal et al., 2023), which requires variance weights fixed in each episode to upper-bound the conditional variances of future value-estimation residuals and is commonly realized through monotone value estimates. In Markov games, however, we s",
-    "link": "http://arxiv.org/abs/2612.45316v1",
-    "publishedAt": "2026-12-28",
-    "categories": [
-      "cs.LG",
-      "cs.GT",
-      "math.OC",
+      "cs.FL",
       "stat.ML"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47026v1",
+    "title": "Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity",
+    "authors": [
+      "Ankita Agarwal"
+    ],
+    "summary": "Machine-learning models trained on electronic health records can inherit and amplify demographic disparities present in the data, raising concerns when such models inform clinical decisions. We present a method that removes demographic information from a text classifier trained on patient diagnostic codes to predict length of stay, while aiming to preserve its predictive utility. Our approach combines two complementary mechanisms in a single objective: adversarial representation learning, in which auxiliary networks attempt to recover protected attributes from the encoder representation, and a fairness-aware supervised contrastive loss that discourages the encoder from clustering patients by demographic group. Crucially, we assign an independent adversarial weight to each protected attribu",
+    "link": "http://arxiv.org/abs/2612.47026v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.LG"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47016v1",
+    "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
+    "authors": [
+      "Haomin Luo",
+      "Ersha Li"
+    ],
+    "summary": "Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumulative attention, or prototype merging without isolating write rules from spatio-temporal granularity, readout formatting, and frozen decoder ceilings. We formulate post-projector visual-token memory under a hard dual-budget contract (<= 2.00 MiB persistent state, 139:1 compression on 1,112-frame 224x224 streams; active readout B <= 512 tokens) and introduce Set-Conditioned Event-Evidence Utility Memory (SEU-Mem), pairing an uncompressed recent FIFO with a discrete event bank, 16-byte four-scalar headers, bounded [0,1]^8 set features, and non-blending BoundaryKeep linking. Across >280,000 evaluati",
+    "link": "http://arxiv.org/abs/2612.47016v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47009v1",
+    "title": "Russian and Brazilian draughts are solved",
+    "authors": [
+      "Victor Naumik",
+      "Vasily Naumik"
+    ],
+    "summary": "We prove that both Russian and Brazilian draughts, two relatives of checkers, are draws: From the starting position, neither player can force a win. For each game, a computer search linked the starting position to tables of solved endgames with more than 600 billion positions. We generated certificates with over a billion small claims, each checkable by looking one move ahead. Several verifying programs checked all certificates and endgame tables. One of them, written in Lean, has a formally verified proof that it can accept only if the game is a draw. Anyone can repeat these checks without repeating the search.",
+    "link": "http://arxiv.org/abs/2612.47009v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.AI",
+      "cs.LO",
+      "math.CO"
+    ]
+  },
+  {
+    "id": "arxiv-2612.47006v1",
+    "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+    "authors": [
+      "Jingxian Shuai",
+      "Xiaobin Tan",
+      "Qirui Chen",
+      "Xufei Su",
+      "Quanxu Zhou",
+      "Dianmo Sheng",
+      "Shuangwu Chen"
+    ],
+    "summary": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We call this retained state memory residue. The MemResidue Test follows three tasks in Answer and Execution tracks, hides the original source after the first task, and pairs branches that retain or remove a generated memory carrier before retrieval. With the original scoring configuration (18 models, 191 cases), Formation averages 65.1% in Answer and 32.6% in Execution. Retaining the carrier increases Gen2 residue by 12.2 and 5.8 percentage points, respectively; behavioral effects are larger in Answer and smaller and more heterogeneous in Execution. Human reconstruction, lineage controls, and carrier-",
+    "link": "http://arxiv.org/abs/2612.47006v1",
+    "publishedAt": "2026-12-29",
+    "categories": [
+      "cs.AI"
     ]
   }
 ];
 
 export const generatedJobs: JobPosting[] = [
+  {
+    "id": "job-remoteok-1139563",
+    "title": "Product Manager - AI Inference & Model Serving",
+    "company": "Mirantis",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "By combining open source innovation with deep expertise in Kub"
+    ],
+    "skills": [
+      "LLM",
+      "RAG",
+      "Kubernetes",
+      "AWS"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+    "postedAt": "2026-12-29",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1139562",
+    "title": "Product Manager, AI Inference Infrastructure",
+    "company": "Mirantis",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "We’re hiring a Product Manager to own AI inference and model ser"
+    ],
+    "skills": [
+      "LLM",
+      "RAG",
+      "Kubernetes"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+    "postedAt": "2026-12-29",
+    "isNew": true
+  },
   {
     "id": "job-remoteok-1139541",
     "title": "Senior Director of Engineering, Security Solutions (AI-First)",
@@ -894,7 +901,7 @@ export const generatedJobs: JobPosting[] = [
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-research-analyst-nielseniq-1139477",
     "postedAt": "2026-12-23",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "job-remoteok-1139468",
@@ -914,7 +921,7 @@ export const generatedJobs: JobPosting[] = [
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
     "postedAt": "2026-12-23",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "job-remoteok-1139454",
@@ -934,7 +941,7 @@ export const generatedJobs: JobPosting[] = [
     "source": "company_career",
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
     "postedAt": "2026-12-23",
-    "isNew": true
+    "isNew": false
   },
   {
     "id": "job-remoteok-1139431",
@@ -1014,4 +1021,4 @@ export const generatedJobs: JobPosting[] = [
   }
 ];
 
-export const dataFetchedAt = '2026-12-29T23:01:37.465Z';
+export const dataFetchedAt = '2026-12-30T04:48:51.038Z';
