@@ -2,6 +2,139 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2026-12-31-auto",
+    "date": "2026-12-31",
+    "session": "auto",
+    "title": "2026-12-31 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2026-12-31-auto-1",
+        "emoji": "💡",
+        "title": "Job titles of the future: Neural implant trainer",
+        "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;",
+        "detail": "来源: MIT Technology Review。One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/"
+      },
+      {
+        "id": "sig-2026-12-31-auto-2",
+        "emoji": "💡",
+        "title": "Is Kalshi stacked against the little guy?",
+        "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+        "detail": "来源: TechCrunch。Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+        "priority": "low",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
+      },
+      {
+        "id": "sig-2026-12-31-auto-3",
+        "emoji": "💡",
+        "title": "DOL finalizes rule restricting joint employment liability",
+        "summary": "The rule revives an ill-fated regulatory effort from the first Trump administration.",
+        "detail": "来源: HR Dive。The rule revives an ill-fated regulatory effort from the first Trump administration.",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/"
+      },
+      {
+        "id": "sig-2026-12-31-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：Bridging Perceptual and Analytic Dynamics via Function Align...",
+        "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi",
+        "detail": "作者: Yuxuan Wu, Gus Xia。Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics fr",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.47187v1"
+      },
+      {
+        "id": "sig-2026-12-31-auto-5",
+        "emoji": "💼",
+        "title": "Mirantis 正在招募 Product Manager - AI Inference & Model Serving",
+        "summary": "岗位类型：业务+AI 复合岗。By combining open source innovation with deep expertise in Kub",
+        "detail": "技能要求: LLM, RAG, Kubernetes, AWS。By combining open source innovation with deep expertise in Kub",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "Mirantis"
+        ],
+        "sourceType": "tech",
+        "sourceName": "Mirantis",
+        "link": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2026-12-31-1",
+        "priority": "low",
+        "action": "关注「Job titles of the future: Neural implant」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2026-12-31-2",
+        "priority": "low",
+        "action": "关注「Is Kalshi stacked against the little guy」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2026-12-31-3",
+        "priority": "low",
+        "action": "关注「DOL finalizes rule restricting joint emp」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2026-12-31-4",
+        "priority": "medium",
+        "action": "关注「研究速递：Bridging Perceptual and Analytic Dy」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2026-12-31-5",
+        "priority": "medium",
+        "action": "关注「Mirantis 正在招募 Product Manager - AI Infer」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "Mirantis"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 62,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2026-12-31 生成，聚合了 30 条新闻、20 篇论文、12 个岗位。",
+    "fetchWindow": "2026-12-31 00:00 - 2026-12-31 23:59"
+  },
+  {
     "id": "report-2026-12-30-auto",
     "date": "2026-12-30",
     "session": "auto",

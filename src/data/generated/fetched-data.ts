@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-meta-has-been-selling-a-sunny-story-about-ai-but-in-private--1798588946000",
-    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "id": "news-is-kalshi-stacked-against-the-little-guy-1798656586000",
+    "title": "Is Kalshi stacked against the little guy?",
+    "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+    "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
     "publishedAt": "2026-12-30",
     "source": "TechCrunch",
     "tags": [
@@ -40,6 +40,164 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
+    "id": "news--1798637526000",
+    "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+    "link": "https://www.qbitai.com/2026/12/520243.html",
+    "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+    "publishedAt": "2026-12-30",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-3-17-717-1798667390000",
+    "title": " 手机少卖 3.17 亿台，行业却多收了 717 亿美元 ",
+    "link": "https://www.huxiu.com/article/4918617.html?f=rss",
+    "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣，原文标题：《手机少卖 3.17 亿台，行业却多收了 717 亿美元》 12月2日，IDC把2027年全球智能手机出货量预测下调到9.53亿台，同比再降12.6%，这是2012年以来全球手机年出货量第一次跌破10亿台。同一份预测里还写着另一个数：2027年全球智能手机行业收入6,500亿美元，比2026年还多1.9%。两年里少卖3.17亿台手机，行业收入反而往上走，这两个数摆在一起，账得从头算一遍。 少卖3.17亿台，多收717亿，账是怎么平的？ 先把IDC给的数摆齐。出货量三年是12.7亿台、10.9亿台、9.53亿台，2026年降14.0%，2027年再降12.6%；均价这边，2026年586美元，同比涨28.7%，2027年682美元，再涨16.5%，2026年四季度会冲到736美元，同比涨42.1%，历史最高。用586美元倒推回去，2025年的均价是455美元，一台手机两年贵了227美元，涨了一半。 出货量乘均价，三年的行业收入就出来了：2025年约5,782亿美元，2026年约6,387亿，2027年约6,500亿，和IDC自己给的2027年收入正好对上。两套算法对得上，说明IDC的6,500亿本来就是这么乘出来的，也说明差在哪儿可以拆开看：2027年比2025年少卖3.17亿台，按2025年的均价算少收1,44",
+    "publishedAt": "2026-12-30",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-nex-t-2026-ai-1798640298000",
+    "title": "硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇",
+    "link": "https://www.tmtpost.com/8258506.html",
+    "summary": "NEX-T峰会由总部位于硅谷的NextFin.AI和钛媒体集团联合主办，汇聚了科技和风险投资领域的多位领军人物，包括谷歌创新实验室Google X的创始人、自动驾驶之父Sebastian Thrun；投资于埃隆·马斯克旗下特斯拉和SpaceX的知名风险投资人Steve Jurvetson；以及哥伦比亚大学法学教授、以研究科技监管和全球竞争而闻名的Anu Bradford。",
+    "publishedAt": "2026-12-30",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-here-are-the-climate-highs-and-lows-of-2026-1798624800000",
+    "title": "Here are the climate highs and lows of 2026",
+    "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+    "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in&#8230;",
+    "publishedAt": "2026-12-30",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-the-worst-hacks-breaches-and-cyberattacks-of-2026-1798650300000",
+    "title": "The worst hacks, breaches, and cyberattacks of 2026",
+    "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+    "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+    "publishedAt": "2026-12-30",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai",
+      "organization"
+    ]
+  },
+  {
+    "id": "news-7-state-and-local-updates-to-know-from-2026-1798047360000",
+    "title": "7 state and local updates to know from 2026",
+    "link": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/",
+    "summary": "Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
+    "publishedAt": "2026-12-23",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce"
+    ]
+  },
+  {
+    "id": "news-gpu-1798631516000",
+    "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+    "link": "https://www.qbitai.com/2026/12/520127.html",
+    "summary": "10余款新品齐发，开发者突破100万",
+    "publishedAt": "2026-12-30",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1798647509000",
+    "title": " 电动皮卡市场，要把爆发了？ ",
+    "link": "https://www.huxiu.com/article/4918609.html?f=rss",
+    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 12月29日，国家发改委、财政部发布2027年“两新”政策，首次将新能源皮卡纳入全国性汽车消费补贴范围，与新能源乘用车享受相同的补贴标准。 个人消费者直接新购新能源皮卡，可以获得车价6%的补贴，最高1.3万元。置换更新和报废更新分别补贴车价的8%和12%，最高补贴1.5万元和2万元。 27天前，比亚迪刚刚将在海外销售了两年多的插电混动皮卡SHARK引入中国市场，纳入方程豹品牌，售价21.68万元。 按照这个价格计算，符合条件的个人消费者直接购买，恰好可以拿满1.3万元补贴。 比亚迪将这款车的国内上市地点选在了成都。就在发布会前一天，成都正式放宽皮卡通行限制，登记为轻型多用途货车的皮卡，可以正常通行城市高架和隧道，新能源号牌皮卡还不受尾号限行措施的约束。 郑州日产的动作更快。12月1日零时，新政生效，郑州日产锋坦车队随即驶入成都城区，成为解禁后首批进城的皮卡车队。 与汽车企业密集布局新能源皮卡形成反差的，是国内皮卡市场持续两年的销量下滑。 2026年前11个月，国内皮卡终端销量只有20.7万辆，同比下降11%。与此同时，中国汽车企业已经向海外市场出口了近40万辆皮卡。 一个在海外迅速扩张、在国内持续萎缩的汽车品类，能否借助电动化打开新的消费市场？ 01中国生产的皮卡，六成卖给了外国人 国家发改委、财政部公布汽车消费补贴政策的前一",
+    "publishedAt": "2026-12-30",
+    "source": "虎嗅",
+    "tags": [
+      "china",
+      "business",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-5-1798637772000",
+    "title": "盟升电子复牌跌5%：四川国资接盘，商誉压力待考",
+    "link": "https://www.tmtpost.com/8258607.html",
+    "summary": "川发引领资本进一步入主",
+    "publishedAt": "2026-12-30",
+    "source": "钛媒体",
+    "tags": [
+      "china",
+      "technology",
+      "business",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-roundtables-unveiling-the-10-breakthrough-technologies-of-20-1798624800000",
+    "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+    "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+    "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at&#8230;",
+    "publishedAt": "2026-12-30",
+    "source": "MIT Technology Review",
+    "tags": [
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-geothermal-promises-to-start-reshaping-the-grid-in-2027-1798649100000",
+    "title": "Geothermal promises to start reshaping the grid in 2027",
+    "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+    "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+    "publishedAt": "2026-12-30",
+    "source": "TechCrunch",
+    "tags": [
+      "technology",
+      "startup",
+      "ai"
+    ]
+  },
+  {
+    "id": "news-introducing-hr-dive-europe-1798047360000",
+    "title": "Introducing HR Dive Europe",
+    "link": "https://www.hrdive.com/news/introducing-hr-dive-europe/886634/",
+    "summary": "Informa TechTarget has expanded our HR Dive brand into Europe, and we&rsquo;re ready to bring you a daily digest of unmissable HR news and industry opinions from across the pond.",
+    "publishedAt": "2026-12-23",
+    "source": "HR Dive",
+    "tags": [
+      "hr",
+      "ai-hr",
+      "workforce",
+      "ai"
+    ]
+  },
+  {
     "id": "news-5000-1798625608000",
     "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
     "link": "https://www.qbitai.com/2026/12/520116.html",
@@ -53,10 +211,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798637322000",
-    "title": " 中国国新的新角色，\"央企常态化稳市的战略资本力量\"意味着什么？专家解读 ",
-    "link": "https://www.huxiu.com/article/4918571.html?f=rss",
-    "summary": "本文来自微信公众号： 财联社 ，作者：郭松峤，原文标题：《中国国新的新角色！\"央企常态化稳市的战略资本力量\"意味着什么？专家解读》 12月30日晚间，财联社记者从中国国新、中国诚通获悉，两家国有资本运营公司均表示坚定看好中国资本市场发展前景。 中国国新表示，2025年4月以来，中国国新旗下国新投资有限公司相关主体已累计运用股票回购增持专项再贷款及自有资金增持近700亿元，重点投向战略性新兴产业和战略安全领域关键环节的央企上市公司。中国国新此次还提出\"坚决当好央企常态化稳市的战略资本力量\"的新定位，引发市场关注。 中国诚通表示已累计使用股票回购增持再贷款资金增持上市公司股票超600亿元。 两家国有资本运营公司齐发声有哪些关注点？新提法背后有何深意？财联社记者第一时间采访了多位国资专家解读。 “稳市正从过去的应急出手，转向制度化、常态化职能” 中国企业改革与发展研究会研究员吴刚梁对财联社记者表示，中国国新的公告表述是对国有资本运营公司功能定位的进一步延伸。过去强调长期资本、耐心资本和战略资本，主要是从国有资本的属性以及国企战略使命来界定其功能；现在提出\"央企常态化稳市的战略资本力量\"，则进一步明确了其在资本市场中的功能使命。 清华大学中国现代国有企业研究院研究主任周丽莎在接受财联社记者采访时表示，“央企常态化稳市的战略资本力量”这一新提法，是功能定位的进一步明确，标志着稳市场转向国有资",
+    "id": "news--1798647060000",
+    "title": " 印尼急了，开始挖越南工厂的墙角 ",
+    "link": "https://www.huxiu.com/article/4918603.html?f=rss",
+    "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 今年，印度尼西亚中爪哇省省长艾哈迈德·卢特菲，专程跑了一趟越南招商。 在越南待了三天，他拿到了9.7万亿印尼盾的投资承诺。其中，接近一半来自一家中国企业。 12月14日，这笔投资有了新进展。全球最大的针织服装制造商之一申洲国际，在印尼中爪哇省肯达尔工业园举行了新工厂的奠基仪式。 这家来自浙江宁波的企业，计划在当地投资2.5亿美元，创造约1万个就业岗位。全面达产后，工厂每天可以生产30万件服装。 申洲国际是耐克、阿迪达斯、优衣库等国际品牌的重要供应商，也是较早在越南大规模投资建厂的中国服装制造企业。 对印尼地方政府来说，越南已经成了一个值得专程前往的招商目的地。那里聚集着大量拥有海外建厂经验、国际品牌订单和成熟生产管理体系的中国企业。 为了争取这些企业的下一座工厂，印尼政府还准备了一份颇有分量的招商礼物。 11月21日，经过近十年的谈判，印尼与欧盟正式签署全面经济伙伴关系协定（CEPA）。据《南华早报》12月23日报道，协定将于2027年1月1日起实施，欧盟将立即取消90.4%印尼商品税目的进口关税，未来15年，这一比例将提高至98.4%。 越南在六年多前就已经获得了类似的待遇。 2025年，欧盟从印尼进口了187亿欧元的商品，从越南进口的商品则达到约639亿欧元。 印尼的经济体量接近越南的三倍，人口接近越南的三倍，对欧",
     "publishedAt": "2026-12-30",
     "source": "虎嗅",
     "tags": [
@@ -80,164 +238,6 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-here-are-the-climate-highs-and-lows-of-2026-1798624800000",
-    "title": "Here are the climate highs and lows of 2026",
-    "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-    "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in&#8230;",
-    "publishedAt": "2026-12-30",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-we-dug-we-pestered-we-published-our-favorite-scoops-of-2026-1798586636000",
-    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-    "publishedAt": "2026-12-29",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-7-state-and-local-updates-to-know-from-2026-1798047360000",
-    "title": "7 state and local updates to know from 2026",
-    "link": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/",
-    "summary": "Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
-    "publishedAt": "2026-12-23",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce"
-    ]
-  },
-  {
-    "id": "news-abot-sim-0-90-1798618157000",
-    "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-    "link": "https://www.qbitai.com/2026/12/520106.html",
-    "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-    "publishedAt": "2026-12-30",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-2026-ai-1798636391000",
-    "title": " 2026年度盘点：AI手机百花齐放，答案还在路上 ",
-    "link": "https://www.huxiu.com/article/4918567.html?f=rss",
-    "summary": "本文来自微信公众号： 师天浩观察 ，作者：浅茗，原文标题：《2026年度盘点：AI手机百花齐放，答案还在路上》 2026年的AI手机，上半年忙着把智能体装进系统，下半年开始面对应用、用户和成本的约束。2月，谷歌测试跨应用多步任务；6月，苹果发布Siri AI，荣耀预告Agentic OS完整技术框架；9月，国产手机厂商的新一代操作系统集中亮相。发布会上的能力清单越拉越长，应用授权、用户留存和成本回收也越来越具体。 年末的两件事，把这些难题集中摆到了台面上。 2026年12月14日晚10点，豆包手机助手下线系统级智能体服务，涉及努比亚M153和NaviX Ultra。AI读取屏幕、模拟点击、跨应用办事的能力被停用，豆包App和语音助手仍然保留。NaviX Ultra在9月16日才正式发售，起售价5999元，这次调整距离上市只有约90天。 第二天，苹果宣布Apple iOS 27.3等系统更新。国行用户可以用上实时翻译、写作工具、视觉智能和照片消除，Siri、写作工具及视觉智能还接入了阿里千问。苹果同时说明，新一代Siri AI不在本次更新里。 一家把最激进的功能收了回去，一家用较晚的时间补上基础功能。上半年的密集发布、9月的系统升级和年末豆包、苹果一收一补连起来，才更能概括AI手机的2026年。模型已经能回答问题，也开始尝试替人操作手机；接下来拉开差距的，是应用是否授权、用户是否反复",
-    "publishedAt": "2026-12-30",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology",
-      "ai"
-    ]
-  },
-  {
-    "id": "news--1798633746000",
-    "title": "沃客非凡：九成收入来自印尼，巨额赎回负债高悬",
-    "link": "https://www.tmtpost.com/8249940.html",
-    "summary": "沃客非凡收入高度依赖印尼市场，每年至少九成收入来自该区域。依托印尼市场，报告期公司业绩持续增长，三年半合计实现年内利润11142万元，但拉长时间看，自2014年成立十余年来，公司累计经营亏损仍接近4000万元。",
-    "publishedAt": "2026-12-30",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-roundtables-unveiling-the-10-breakthrough-technologies-of-20-1798624800000",
-    "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-    "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
-    "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at&#8230;",
-    "publishedAt": "2026-12-30",
-    "source": "MIT Technology Review",
-    "tags": [
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-xpeng-ceo-says-humanoid-robots-could-become-more-profitable--1798575300000",
-    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-    "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-    "publishedAt": "2026-12-29",
-    "source": "TechCrunch",
-    "tags": [
-      "technology",
-      "startup",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-introducing-hr-dive-europe-1798047360000",
-    "title": "Introducing HR Dive Europe",
-    "link": "https://www.hrdive.com/news/introducing-hr-dive-europe/886634/",
-    "summary": "Informa TechTarget has expanded our HR Dive brand into Europe, and we&rsquo;re ready to bring you a daily digest of unmissable HR news and industry opinions from across the pond.",
-    "publishedAt": "2026-12-23",
-    "source": "HR Dive",
-    "tags": [
-      "hr",
-      "ai-hr",
-      "workforce",
-      "ai"
-    ]
-  },
-  {
-    "id": "news-xiaomi-robotics-2-1798617129000",
-    "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-    "link": "https://www.qbitai.com/2026/12/520099.html",
-    "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-    "publishedAt": "2026-12-30",
-    "source": "量子位",
-    "tags": [
-      "china",
-      "ai",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-2027-1798636055000",
-    "title": " 李建杰：2027中国宏观经济的亮点与风险 ",
-    "link": "https://www.huxiu.com/article/4918565.html?f=rss",
-    "summary": "本文来自微信公众号： IPP评论 ，编辑：刘深，作者：李建杰，原文标题：《李建杰：2027中国宏观经济的亮点与风险｜展望2027》 【导语】随着2026年中央经济工作会议落下帷幕，2027年中国宏观经济的走势成为各方关注焦点。过去一年，房地产政策定位发生关键转变，新质生产力在外部封锁骤紧中继续扩张，服务业“需求旺、投资弱”的温差扩大，外贸则在高位运行之余累积了新的隐忧。如何看待这些亮点与风险，直接关系到市场的预期与来年的政策着力点。 针对这一情况，IPP助理研究员李建杰围绕房地产发展新模式、新旧动能转换、服务业固定资产投资与出口高位回落四条主线，对2026年的结构性变化作出梳理，并对2027年的走势与应对提出判断。作者认为，房地产被移入“推动经济转型发展”项下，旧模式加速退出与新机会萌芽同时发生，但投资收缩与房企出清尚未结束；新动能对经济增长的贡献率已超过40%，却面临外部算力打压与就业替代的双重约束，推进过快或过慢皆成两难；服务业投资持续下行，既有统计覆盖不全的技术原因，也暴露出旧投资模式不可持续、隐性壁垒仍待破除；前11个月进出口总值达49.8万亿元的外贸高景气，则受价格因素支撑，并受贸易围堵与内需联动减弱的制约。李建杰认为，2027年，中国经济既要直面风险点，更要以可感知、可验证的新增长叙事稳定预期，内外并举、内外联动，为经济发展找到确定性。 经济形势，从来不只是一个时期若干",
-    "publishedAt": "2026-12-30",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news--1798633689000",
-    "title": "车位比车多，为什么小区楼下还是找不到车位",
-    "link": "https://www.tmtpost.com/8258534.html",
-    "summary": "车位多于车辆，老小区仍一位难求。12月多地开放共享车位，几乎不新增投入，为何推行多年仍冷热不均？",
-    "publishedAt": "2026-12-30",
-    "source": "钛媒体",
-    "tags": [
-      "china",
-      "technology",
-      "business",
-      "ai"
-    ]
-  },
-  {
     "id": "news-how-will-we-know-when-we-8217-ve-found-life-beyond-earth-1798538400000",
     "title": "How will we know when we&#8217;ve found life beyond Earth?",
     "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
@@ -250,11 +250,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-spacex-made-future-ventures-8217-investors-a-lot-of-money-no-1798573470000",
-    "title": "SpaceX made Future Ventures&#8217; investors a lot of money. Now they want more.",
-    "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-    "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
-    "publishedAt": "2026-12-29",
+    "id": "news-treating-yourself-after-the-holidays-how-oura-ring-5-and-rin-1798645398000",
+    "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+    "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+    "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+    "publishedAt": "2026-12-30",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -277,10 +277,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-b-ai-00-1798611208000",
-    "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-    "link": "https://www.qbitai.com/2026/12/520088.html",
-    "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+    "id": "news-abot-sim-0-90-1798618157000",
+    "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+    "link": "https://www.qbitai.com/2026/12/520106.html",
+    "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
     "publishedAt": "2026-12-30",
     "source": "量子位",
     "tags": [
@@ -290,24 +290,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-iphone-app-openai-1798635924000",
-    "title": " iPhone 上五分钟自制App，OpenAI 想让你告别应用商店 ",
-    "link": "https://www.huxiu.com/article/4918564.html?f=rss",
-    "summary": "本文来自微信公众号： 极客公园 ，作者：张勇毅，编辑：靖宇，原文标题：《iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店》 OpenAI想让每个人都变成全栈开发者。 一直以来，关于AI手机的构想有很多，但其中有一个非常经典的，也是最古老的构想是，现有的应用商店，这套范式将不复存在，取而代之的是，AI将根据每个人的需求，一句话帮你生成App。 这种看似乌托邦的设想，其实一直有一个假设前提，手机厂商会主动开放生态给AI能力供应商。现实也确实卡在了这一点，目前，手机厂商对于第三方侧载应用基本上都处于严防死守的状态，尤其是素有封闭生态花园之称的iOS与App Store生态，这一点直接决定了几乎所有iOS用户都不可能体验到类似安卓上那样快速构建APP、快速迭代的体验；用手机直接编辑、生成自己独属的APP，更是天方夜谭。 但这一点随着OpenAI的新功能发布，似乎迎来了一些转机。 12月29日凌晨，OpenAI的开发者账号OpenAI Developers放出了一项新功能，可以直接在你的iPhone上构建并预览iPhone App。 OpenAI公告里的功能演示画面｜图片来源：OpenAI 现在，只要在手机或电脑上用文字描述想做的应用，ChatGPT里负责写代码的Codex就会接手，聊天窗口旁边直接给出实时预览，能边聊边改，不用先去配置苹果的开发工具Xcode。 消息发出",
+    "id": "news--1798646973000",
+    "title": " 孔子没说的那一半 ",
+    "link": "https://www.huxiu.com/article/4918605.html?f=rss",
+    "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：知止斋主 人走了，她留下的问题没有跟着走。 调查还在进行，是非曲直终会有认定，本文不判个案。只想问一件不必等结论的事：我们教会了孩子答题、抵达、相信回报，为什么没人教过她，尺子被没收的时候、退路太贵的时候、一句贬损迎面砸来的时候，该怎么办？ 《论语》里有一段人人会背的话，课本只取了上半句。这篇文章，想把下半句读出来。 事实分三堆 2026年12月21日，华为一名22岁的女员工在深圳员工宿舍坠亡。她叫许艺馨，香港中文大学（深圳）会计学专业2026届毕业生，9月入职华为财经，定级14A，一个许多应届硕士才拿得到的职级。 事发时，她还在试用期。12月25日晚，深圳龙岗警方发布通报：排除刑事案件可能，相关情况仍在调查中。 家属随后公开了她生前的备忘录与聊天记录，指控带教长期打压：三个多月只给过两次实质辅导，请教代码被甩来几百页文档，得到的答复是“新来的都会了，你还不会呀”。 这些是家属的单方陈述，调查尚无结论。与此同时，“买咖啡缓和关系却无人敢收”之类的细节正在全网流传，未见可靠证实。 事实其实分三堆：已证实的，指控待核的，无从查证的。热搜不做分拣，它把三堆倒进同一口锅，熬出一个情绪浓稠的故事。而写字的人第一件功课，恰恰是把三堆重新分开。 这不是冷漠，是对一个已经无法开口的人，最后的公道。 一把尺子的失效 入职华为之前，许艺馨的人生是一份标准答案。",
     "publishedAt": "2026-12-30",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-12-4-1798633579000",
-    "title": "知易生物：成立12年无产品商业化，累计烧钱超4亿元",
-    "link": "https://www.tmtpost.com/8256214.html",
-    "summary": "知易生物拥有核心产品SK08、关键产品SK10及多款临床前候选药物，但至今没有产品实现商业化。同时，报告期内公司收入微薄，仅来自研发服务与原料销售，两年合计亏损超1.33亿元，并且剔除股改影响，自2013年成立以来累计投入超4亿元。",
+    "id": "news--1798633746000",
+    "title": "沃客非凡：九成收入来自印尼，巨额赎回负债高悬",
+    "link": "https://www.tmtpost.com/8249940.html",
+    "summary": "沃客非凡收入高度依赖印尼市场，每年至少九成收入来自该区域。依托印尼市场，报告期公司业绩持续增长，三年半合计实现年内利润11142万元，但拉长时间看，自2014年成立十余年来，公司累计经营亏损仍接近4000万元。",
     "publishedAt": "2026-12-30",
     "source": "钛媒体",
     "tags": [
@@ -331,11 +330,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-why-nuclear-startups-are-supersizing-their-small-modular-rea-1798561020000",
-    "title": "Why nuclear startups are supersizing their small modular reactors",
-    "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-    "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
-    "publishedAt": "2026-12-29",
+    "id": "news-how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away-1798644420000",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "publishedAt": "2026-12-30",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -359,10 +358,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-qwen-audio-4-1798610788000",
-    "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-    "link": "https://www.qbitai.com/2026/12/520085.html",
-    "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+    "id": "news-xiaomi-robotics-2-1798617129000",
+    "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+    "link": "https://www.qbitai.com/2026/12/520099.html",
+    "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
     "publishedAt": "2026-12-30",
     "source": "量子位",
     "tags": [
@@ -372,24 +371,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798635906000",
-    "title": " 具身智能的本质是娱乐业 ",
-    "link": "https://www.huxiu.com/article/4918563.html?f=rss",
-    "summary": "本文来自微信公众号： 山上 ，作者：山上团队 服务生产力。 作者I何简 编辑I王彬 封面I智元 我们具身智能企业似乎总面临着偏见。总有一些不怀好意之徒拿着放大镜挑刺，却忽略我们为整个社会做出的大贡献。 那些连本体都没有的AI公司们悄摸摸上线一个新模型，就能引起某些冒充数字生命的碳基生物震惊瘫坐奴才式地高呼大人，动不动又是哪个行业被取代了，搞得人心惶惶社会不安。 而我们具身智能企业每每开完发布会，都能让广大劳动人民吃下一颗定心丸。不管我们是走猫步还是后空翻，都被人挑刺中看不中用，除了耍宝卖艺一无是处。 曾经我也是其中一员，看不透具身智能的大本质。直到昨天看完智元机器人的新品发布会，才终于幡然醒悟——具身智能其实是个娱乐产业。 昨日（12月29日），智元机器人正式发布了他们口中的“全球首个具身偶像”——NORA（诺拉）。智元合伙人、高级副总裁王闯说自己就是经纪人，宣称NORA“为全拟人而生”，他们要“打造人机共生的高阶智能文明”。 和其他歪瓜裂枣的机器人不同，NORA最突出的在于它更纤细的身材和更网红的脸庞。王闯在发布会上不住赞叹，“如此纤细的、优雅的、鲜活的、细腻的机器人。”按照王总的说法，NORA实在是太像真人了，即便明知道它是机器人，但你在它面前还是会在意自己的站姿和表情管理。 可惜发布会上的NORA全程皮笑肉不笑，动作僵硬机械，还带着些音画不同步和恐怖谷效应，实在配不上王总的激",
+    "id": "news-2026-1798646973000",
+    "title": " 2026，中国细胞治疗产业迎来历史性转折｜年度观察 ",
+    "link": "https://www.huxiu.com/article/4918598.html?f=rss",
+    "summary": "本文来自微信公众号： 医线Insight ，制图：医线Insight，作者：雨山，原文标题：《2026，中国细胞治疗产业迎来历史性转折｜年度观察》 2026年，注定是中国细胞治疗产业发展史上值得记录的一年。 5月1日，国务院第818号令正式施行；6月22日，全球首款实体瘤CAR-T产品在中国获批上市。 11月14日，首款CAR-T产品进入国家基本医保目录；12月4日，国家药监局发布优化细胞与基因治疗药品审评审批的新政。 四个标志性事件，分别指向监管、技术、支付与产业化四个关键环节。 过去十余年，中国细胞治疗产业经历过资本狂热、监管整顿、技术突围，也经历过商业化不及预期、融资困难与企业经营承压。 在资本市场上，细胞治疗曾经是最具想象力的医疗赛道之一。 在临床端，细胞治疗被寄予攻克癌症、修复组织器官、治疗难治性疾病的厚望；在消费市场上，干细胞抗衰、免疫细胞存储等概念又衍生出庞大的商业想象空间。 然而，中国细胞治疗产业真正缺乏的是一条从实验室走向临床、从临床走向支付、从支付走向规模化商业应用的完整路径。 2026年，这条路径正在逐渐清晰。 01 双轨并行 产业底层逻辑重构 如果要为2026年的中国细胞治疗产业选择一个年度关键词，818号令无疑是最重要的。 同时，5月1日正式施行的《生物医学新技术临床研究和临床转化应用管理条例》，为符合条件的生物医学新技术建立了区别于传统药品注册上市的临床",
     "publishedAt": "2026-12-30",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-11-3-96-1798629869000",
-    "title": "11亿购入标的3.96亿置出，四创电子资产置换难解连亏困局",
-    "link": "https://www.tmtpost.com/8258437.html",
-    "summary": "关联置换甩包袱，昔日11亿估值标的九年缩水超六成。",
+    "id": "news--1798633689000",
+    "title": "车位比车多，为什么小区楼下还是找不到车位",
+    "link": "https://www.tmtpost.com/8258534.html",
+    "summary": "车位多于车辆，老小区仍一位难求。12月多地开放共享车位，几乎不新增投入，为何推行多年仍冷热不均？",
     "publishedAt": "2026-12-30",
     "source": "钛媒体",
     "tags": [
@@ -873,24 +871,6 @@ export const generatedJobs: JobPosting[] = [
     "isNew": true
   },
   {
-    "id": "job-remoteok-1139529",
-    "title": "Program Manager, Customer Data & AI Enablement",
-    "company": "Thomson Reuters",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Key Responsibilities: Program leadership: Ow"
-    ],
-    "skills": [
-      "Agent",
-      "AWS"
-    ],
-    "location": "Canada Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-program-manager-customer-data-ai-enablement-thomson-reuters-1139529",
-    "postedAt": "2026-12-25",
-    "isNew": true
-  },
-  {
     "id": "job-remoteok-1139508",
     "title": "AI/ML Engineer",
     "company": "Solvative",
@@ -1024,29 +1004,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-paid-search-associate-planner-eversana-1139416",
     "postedAt": "2026-12-22",
     "isNew": false
-  },
-  {
-    "id": "job-remoteok-1139400",
-    "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
-    "company": "CrowdStrike",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations",
-      "Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform"
-    ],
-    "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "Agent",
-      "Deep Learning"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
-    "postedAt": "2026-12-22",
-    "isNew": false
   }
 ];
 
-export const dataFetchedAt = '2026-12-30T13:37:19.679Z';
+export const dataFetchedAt = '2026-12-30T23:14:24.510Z';
