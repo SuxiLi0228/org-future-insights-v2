@@ -14,11 +14,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-is-kalshi-stacked-against-the-little-guy-1798656586000",
-    "title": "Is Kalshi stacked against the little guy?",
-    "link": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-    "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-    "publishedAt": "2026-12-30",
+    "id": "news-ai-is-coming-up-with-math-that-even-experts-find-strange-1798745278000",
+    "title": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "publishedAt": "2026-12-31",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -27,11 +27,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-dol-finalizes-rule-restricting-joint-employment-liability-1798471618000",
-    "title": "DOL finalizes rule restricting joint employment liability",
-    "link": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/",
-    "summary": "The rule revives an ill-fated regulatory effort from the first Trump administration.",
-    "publishedAt": "2026-12-28",
+    "id": "news-icims-has-been-down-for-weeks-what-should-hr-do-now-1798729920000",
+    "title": "ICIMS has been down for weeks. What should HR do now?",
+    "link": "https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/",
+    "summary": "The suite of talent acquisition tools was taken offline Dec. 17 in response to a security incident.",
+    "publishedAt": "2026-12-31",
     "source": "HR Dive",
     "tags": [
       "hr",
@@ -40,24 +40,36 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-appso-sleeper2-1798723899000",
-    "title": " APPSO 发布“睡觉大模型”Sleeper2，首次支持人类离线 ",
-    "link": "https://www.huxiu.com/article/4918958.html?f=rss",
-    "summary": "本文来自微信公众号： APPSO ，作者：发布明日产品的，原文标题：《刚刚，APPSO 发布「睡觉大模型」Sleeper 2，首次支持人类离线｜年终特刊》 2026年进入倒计时，最后一个重磅「大模型」突然炸场。 今天，APPSO正式发布第二代睡觉大模型「回笼觉」（Sleeper 2）。 今年所有的模型发布，都在讲SOTA，讲斩杀线，讲怎么通向AGI。这次的「回笼觉」模型，则只关心一个问题： 给AI派活儿的你们，睡得怎么样？。 睡个觉，怎么还得点「继续」？ 先请出友商DeepSleep-R0。我打开这个恶搞网页，敲了一句。 「帮我写份年终总结，写完我就睡。」 它倒好，自己先睡了。等我忍不住又敲了一句「在吗」，突然有点理解我们领导了。 友商解决了AI怎么睡的问题。我们研究的是，人应该怎么睡。 我们发布了一篇非顶刊「论文」《Sleep Is All You Need》，研究靠「多觉睡意力」「相加并打呼」，预测你明早爬不爬得起来。 后来发现，第一代模型有个很大的问题。它真以为我说完「我去睡了」，就能安稳睡到天亮。 昨晚11点40分，我让AI把拆鲁班锁的录屏剪成动图，插进明天要发的稿子。原片留好，发之前等我确认。说完「我去睡了」，我就钻进了被窝。 凌晨1点13分，手机亮了。动图太大，能不能降点帧率？我闭着眼点了「继续」，还回了句「以后你自己看着办」。 可下一条要是弹窗问「文章已排好，是否群发",
+    "id": "news-200-89-gpt-ada-1798688483000",
+    "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+    "link": "https://www.qbitai.com/2026/12/520277.html",
+    "summary": "",
+    "publishedAt": "2026-12-31",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1798750802000",
+    "title": " 全球第二大智能戒指公司，如何把三星挤下去？ ",
+    "link": "https://www.huxiu.com/article/4918969.html?f=rss",
+    "summary": "出品 | 虎嗅科技组 作者 | 梁卡尔 编辑 | 苗正卿 头图 | 虎嗅拍摄 两年内，它的全球市场份额从2%涨到14%，扩大了七倍。 这家公司叫玖治科技，产品叫RingConn。Omdia数据显示，2026年上半年全球智能戒指出货量中，它占到14%，排名第二，仅次于做了十三年戒指的芬兰公司Oura的77%。在国内，它是出货量最大的智能戒指品牌。知道这件事的人并不多。 在与这家公司多位业务负责人见面前一周，我在机场的数码店见过一个展示台。一圈戒指插在上面，路过的时候，伸手摘了一枚试试，看自己戴几号。当时没多想。 在深圳，我又见到了它。和机场柜台上一样的展板，排着几十枚戒指，官方把这个称为&ldquo;量指套装&rdquo;。公司首席产品官郝琳把它搬到会议室，让我试了一圈尺寸。然后，他告诉我，要一直带一个星期。如果适应了，就可以下单他们的产品了。 一家做了八年的中国公司，怎么把一枚戒指卖到349美元，追上了一家之前准备IPO的芬兰公司Oura？ &ldquo;很多行业的坑，我们已经踩掉了&rdquo;，王敏说。他是玖治科技的早期员工，是我交流的第四个公司员工，他从学生时代就追随公司创始人，加入公司后从硬件研发一路做到市场营销。 第三方研究机构Omdia统计显示，这家公司的份额在2024年还只有2%，2025年上升到8%，2026年上半年到了14%。同一段时间，三星从16%跌到2%，Ou",
     "publishedAt": "2026-12-31",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-4-98-1798714625000",
-    "title": "4.98亿收编四家疏散企业，青鸟智控更名后首笔并购落子",
-    "link": "https://www.tmtpost.com/8259557.html",
-    "summary": "无业绩承诺的家族资产包，现金底线替代对赌风控。",
+    "id": "news-2027-1798737678000",
+    "title": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
+    "link": "https://www.tmtpost.com/8259736.html",
+    "summary": "2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。",
     "publishedAt": "2026-12-31",
     "source": "钛媒体",
     "tags": [
@@ -80,25 +92,24 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-worst-hacks-breaches-and-cyberattacks-of-2026-1798650300000",
-    "title": "The worst hacks, breaches, and cyberattacks of 2026",
-    "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-    "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
-    "publishedAt": "2026-12-30",
+    "id": "news-the-ai-graveyard-a-running-list-of-projects-and-startups-tha-1798741800000",
+    "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "publishedAt": "2026-12-31",
     "source": "TechCrunch",
     "tags": [
       "technology",
       "startup",
-      "ai",
-      "organization"
+      "ai"
     ]
   },
   {
-    "id": "news-7-state-and-local-updates-to-know-from-2026-1798047360000",
-    "title": "7 state and local updates to know from 2026",
-    "link": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/",
-    "summary": "Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
-    "publishedAt": "2026-12-23",
+    "id": "news-dol-finalizes-rule-restricting-joint-employment-liability-1798471618000",
+    "title": "DOL finalizes rule restricting joint employment liability",
+    "link": "https://www.hrdive.com/news/dol-finalizes-rule-restricting-joint-employment-liability/886782/",
+    "summary": "The rule revives an ill-fated regulatory effort from the first Trump administration.",
+    "publishedAt": "2026-12-28",
     "source": "HR Dive",
     "tags": [
       "hr",
@@ -107,10 +118,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2027cny-1798723726000",
-    "title": " 2027CNY，“潮汕叙事”成为品牌差异化胜负手 ",
-    "link": "https://www.huxiu.com/article/4918957.html?f=rss",
-    "summary": "本文来自微信公众号： TopMarketing ，作者：TOP君 “人头马一开，好事自然来。”曾经凭借好彩头的广告创意牢牢占据华南宴请心智的人头马，如今正面临竞争对手的强攻。 最近，轩尼诗发布冬至广告片——《时年八节·冬至》，不同于以往高端酒水品牌宏大的节日叙事，这支片子以纪实剧的方式深入潮汕文化，借潮汕民俗节日，深耕中国礼赠市场，赢得消费者更进一步的信赖与认同，为春节大促做提前预热。 其实，不止轩尼诗，百草味、爱慕、华为终端等不同赛道品牌，最近几年都陆续把镜头对准潮汕，以方言短片、非遗民俗、情义故事，把潮汕逐渐打造成了品牌春节差异化叙事的新方向。 过去很长时间，北方乡村、落雪、大院团圆、春运列车这套“归途叙事”统治着品牌叙事主场。而最近几年，潮汕凭借保存完整的活态民俗体系、短视频流量红利，以及宗族、拼搏文化的全新情感母题，慢慢成为品牌新叙事阵地。 品牌春节地域叙事“南迁”，本质上是对春节营销同质化的一种回应与选择。 但问题也随之而来：潮汕叙事，究竟会成为品牌长期的内容方向，还是只是一轮短期的流量风口？ 2026，品牌集体抢滩潮汕 潮汕文化成为品牌叙事符号，最早可追溯到2021年奈雪的茶所做的新品推广。 2021年夏季，奈雪的茶配合新品宣传，推出广告片《回甘的夏天》。由于油柑、橄榄等原料与潮汕地区存在紧密关联，潮汕就自然出现在品牌的表达之中。 讲述原产地与农户故事，是较早把潮汕地域",
+    "id": "news-day-0-sand-ai-magi-2-ai-1798687013000",
+    "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+    "link": "https://www.qbitai.com/2026/12/520260.html",
+    "summary": "让前沿模型真正服务于生产",
+    "publishedAt": "2026-12-31",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1798737505000",
+    "title": " 日本寿险大减值 ",
+    "link": "https://www.huxiu.com/article/4919000.html?f=rss",
+    "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 日本经济新闻8月17日公布的调查显示，回复问卷的13家主要寿险公司截至6月末持有国内债券浮亏合计30.869万亿日元，同比增长60%，比同期国内股票浮盈30.0318万亿还多8,372亿。四大寿险4月至9月卖出低利率时期买入的国内债券，合计录得逾1.2万亿日元实亏。而计入利润表的日本国债减值，2025财年可核到的只有日本生命约700亿日元。 日本寿险的国债浮亏已大到必须卖债、卖资产，而满期保有摊余成本、其他有价证券50%自定线、10月16日新规排除其他有价证券这三层分类，把绝大部分浮亏挡在利润表之外；已核的五家主要寿险中只有索尼生命改划了7,933亿日元满期保有债券，并用卖总部大楼的2,700亿日元配合债券置换。 浮亏账：13家30.869万亿 日本经济新闻对14家主要寿险的调查收回13份答复。6月末国内债券浮亏30.869万亿日元，比上年同期增60%；同期国内股票浮盈30.0318万亿，增48%。两项相减，债券浮亏超出股票浮盈8,372亿日元，这是2023年7月末之后的方向反转。 该调查同时列出2016年以后发行的97只10年以上国债，其中18只价格较发行时下跌超过50%。2020年初发行、票息0.4%的30年期国债到2026年10月浮亏54.7%；2023年初发行、票息1.6%的同期限券浮亏40.7%；2026年初发",
     "publishedAt": "2026-12-31",
     "source": "虎嗅",
     "tags": [
@@ -120,10 +144,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798713733000",
-    "title": "大疆与拓竹都存在竞业协议，但各有商业计算",
-    "link": "https://www.tmtpost.com/8259577.html",
-    "summary": "把大疆、拓竹的做法放在一起看，一个容易被忽略的事实是：不只大疆有竞业协议，拓竹也有。但两家公司在协议设计、启动频次和实际执行上，算的并不是同一笔账。",
+    "id": "news-31-61-1798724751000",
+    "title": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
+    "link": "https://www.tmtpost.com/8259607.html",
+    "summary": "算力大单是否能转化为业绩，还要看后面几个交付节点。",
     "publishedAt": "2026-12-31",
     "source": "钛媒体",
     "tags": [
@@ -146,11 +170,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-geothermal-promises-to-start-reshaping-the-grid-in-2027-1798649100000",
-    "title": "Geothermal promises to start reshaping the grid in 2027",
-    "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-    "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-    "publishedAt": "2026-12-30",
+    "id": "news-elizabeth-holmes-heads-into-2027-still-fighting-her-convicti-1798740803000",
+    "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+    "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+    "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+    "publishedAt": "2026-12-31",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -159,24 +183,36 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-introducing-hr-dive-europe-1798047360000",
-    "title": "Introducing HR Dive Europe",
-    "link": "https://www.hrdive.com/news/introducing-hr-dive-europe/886634/",
-    "summary": "Informa TechTarget has expanded our HR Dive brand into Europe, and we&rsquo;re ready to bring you a daily digest of unmissable HR news and industry opinions from across the pond.",
+    "id": "news-7-state-and-local-updates-to-know-from-2026-1798047360000",
+    "title": "7 state and local updates to know from 2026",
+    "link": "https://www.hrdive.com/news/7-state-and-local-updates-to-know-from-2026/886589/",
+    "summary": "Not every effort to change policy last year was successful, but they all reflected the directions in which some jurisdictions are moving.",
     "publishedAt": "2026-12-23",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
-      "workforce",
-      "ai"
+      "workforce"
     ]
   },
   {
-    "id": "news-gucci-ceo-1798723252000",
-    "title": " Gucci母公司CEO得罪了谁？ ",
-    "link": "https://www.huxiu.com/article/4918956.html?f=rss",
-    "summary": "本文来自微信公众号： LADYMAX ，作者：Drizzie，原文标题：《深度 | Gucci母公司CEO得罪了谁？》 极致的混乱或许是开云走向重生付出的代价 Luca de Meo道歉了。 社交媒体连续流出Gucci母公司内部员工会视频片段，彻底搅动了奢侈品行业本应平淡的年底，先是12月20日发布的片段中，开云集团CEO Luca de Meo指责Gucci员工士气低迷，引发集团内部员工和公开市场不满，次日Luca de Meo发布内部信澄清，却因全文没有道歉字眼继续引发不满。 另一条Gucci CEO Francesca Bellettini承认品牌通过降低生产成本宰客的视频很快接踵而至，将原本局限于内部管理层面的争议进一步推向公共舆论场，消费者积压已久的不满随之被点燃。 事情远没有结束，再到两天前的最新视频中，Luca de Meo将少数顶级客户比作可以被榨干的疯狂奶牛，让舆论彻底失控。 过去一年，开云同步更换集团CEO与Gucci创意总监，市场一度期待新管理层带来业绩反转与体系重构，但第一季度的短暂曙光过后，改革迟迟未见突破，又叠加奢侈品行业整体承压，开云的复苏前景再度蒙上阴影，股价年内近乎腰斩，押注转型的资本也开始失去耐心。 在此背景下，12月4日发生的闭门员工会十分关键，这场由Luca de Meo和Francesca Bellettini联合主持的大会，本应是两名高管",
+    "id": "news--1798637526000",
+    "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+    "link": "https://www.qbitai.com/2026/12/520243.html",
+    "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+    "publishedAt": "2026-12-30",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1798733764000",
+    "title": " 希望，就是我们自己 ",
+    "link": "https://www.huxiu.com/article/4918998.html?f=rss",
+    "summary": "本文来自微信公众号： 版面之外 ，作者：画画、版君 2026年，有些告别来得很突然。 12月1日，沃伦·巴菲特去世，96岁。 12月22日，克林特·伊斯特伍德去世，96岁。 两个几乎不可能产生交集的名字，却在同一个冬天，先后走到了人生的终点。 一个在漫长的投资生涯里，影响了几代人理解商业和财富。一个用几十年的时间，在银幕上留下了关于勇气、衰老、暴力与宽恕的故事。 而就在这一年即将结束的时候，世界又传来了另一种令人不安的消息。 12月28日，美国对古巴发动军事打击，哈瓦那的军事设施和海军造船厂遭到袭击。 距离佛罗里达州只有约90英里的古巴，再一次被推到了大国冲突的前沿。 一个漫长的时代正在落幕，另一些熟悉的历史阴影却重新浮现。 人们曾经以为已经远去的战争、对抗与强权逻辑，依然可能在某个清晨突然回到眼前。 把这些事情放在一起，心里难免有点复杂。时间会带走很多东西，也会留下很多东西。 而我们总要在这样的日子里，继续生活，观察，向前。 一、时间自有答案 巴菲特的一生，几乎就是一部关于时间的投资史。 他很早就开始投资，经历过无数次市场波动，也见证了美国经济和全球商业格局的几轮变化。人们记住他的财富，也记住他关于能力圈、复利和长期主义的许多判断。 但比起那些投资收益数字，更值得回味的，是他对时间的态度。 他愿意花几十年持有一家公司，也愿意承认自己看不懂某些新事物。他的投资生涯里，有过成功，也有",
     "publishedAt": "2026-12-31",
     "source": "虎嗅",
     "tags": [
@@ -186,10 +222,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-1798712879000",
-    "title": "中国拟立AI法，大厂迎来新考验",
-    "link": "https://www.tmtpost.com/8259269.html",
-    "summary": "中国拟立AI法，大厂迎来新考验",
+    "id": "news-4-98-1798714625000",
+    "title": "4.98亿收编四家疏散企业，青鸟智控更名后首笔并购落子",
+    "link": "https://www.tmtpost.com/8259557.html",
+    "summary": "无业绩承诺的家族资产包，现金底线替代对赌风控。",
     "publishedAt": "2026-12-31",
     "source": "钛媒体",
     "tags": [
@@ -212,11 +248,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-treating-yourself-after-the-holidays-how-oura-ring-5-and-rin-1798645398000",
-    "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-    "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-    "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-    "publishedAt": "2026-12-30",
+    "id": "news-the-next-wave-of-fusion-power-startups-promises-to-do-it-che-1798733400000",
+    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+    "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+    "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+    "publishedAt": "2026-12-31",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -225,10 +261,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-employers-scale-food-budgets-to-meet-rising-attendance-1798047300000",
-    "title": "Employers scale food budgets to meet rising attendance",
-    "link": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/",
-    "summary": "The average food investment per employee per day held steady at $10.85 in the third quarter, even as attendance climbed, Crafty said.",
+    "id": "news-introducing-hr-dive-europe-1798047360000",
+    "title": "Introducing HR Dive Europe",
+    "link": "https://www.hrdive.com/news/introducing-hr-dive-europe/886634/",
+    "summary": "Informa TechTarget has expanded our HR Dive brand into Europe, and we&rsquo;re ready to bring you a daily digest of unmissable HR news and industry opinions from across the pond.",
     "publishedAt": "2026-12-23",
     "source": "HR Dive",
     "tags": [
@@ -239,23 +275,37 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-anthropic-1798722750000",
-    "title": " Anthropic，在美遭付费用户起诉 ",
-    "link": "https://www.huxiu.com/article/4918954.html?f=rss",
-    "summary": "本文来自微信公众号： 财联社 ，作者：李莹 Anthropic旗下Claude桌面应用内置设备检测程序一事持续发酵。尽管公司已叫停相关测试并着手删除数据，但围绕用户隐私及订阅权益的争议已延伸至法庭。 据媒体当地时间周四报道，两名Claude付费用户已向美国加利福尼亚北区联邦地区法院提起诉讼，并寻求代表全美其他符合条件的用户提起集体诉讼。 代理此案的美国律师事务所Hall Attorneys和Cutter Law于当地时间周三宣布了这一消息。长达56页的起诉书共列出11项诉因，包括侵犯隐私、未经授权访问计算机、欺诈性隐瞒及不正当竞争等。 此前，据媒体报道，Claude桌面应用被曝内置一款名为“Umber Finch”的设备检测程序，用于打击批量注册及违规转售账号的行为。 Anthropic随后披露，此次反欺诈测试于12月15日至27日开展，涉及同期使用Claude桌面应用的个人账号总数的不到10%。 公司承认，相关代码的访问能力超出了测试所需范围，但强调并未读取用户的聊天记录、文档或输入内容。 未被实际检测也能索赔？ 据诉状，Anthropic通过常规软件更新分发上述程序，既未在更新说明中披露相关功能，也未向用户提供拒绝检测的选项。 原告认为，同意安装软件更新并不意味着授权公司检查电脑。即使检测程序从未运行，未经告知安装该程序也可能使用户购买的订阅服务价值缩水。 得克萨斯州原告Rya",
+    "id": "news-gpu-1798631516000",
+    "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+    "link": "https://www.qbitai.com/2026/12/520127.html",
+    "summary": "10余款新品齐发，开发者突破100万",
+    "publishedAt": "2026-12-30",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news-2027-1798733554000",
+    "title": " 祝愿腾讯，在2027年找到大航海时代的答案 ",
+    "link": "https://www.huxiu.com/article/4918993.html?f=rss",
+    "summary": "本文来自微信公众号： AI超维度 ，作者：北京汉·索罗 一个多月前，腾讯28岁生日那天，腾讯总办给员工上了一堂历史课。 “大航海时代，不进则退；工业革命，落后就挨打。” “陆战变海战，陆军变海军，大家都要搬运物资，转变技能，迅速上船应战。” 照腾讯方面的解释，一半人继续当陆军，守住现有的核心业务，想办法提效。另一半人当海军，出海去做AI新业务。 一个多月过去了，腾讯员工对这堂历史课的领会，似乎出现了一点偏差。 总办说的是，陆军变海军。 而此刻甚嚣尘上的，却是陆军打海军。 几天前，网上疯狂流传一张帖子截图，据称出自脉脉的腾讯同事圈。有人提议，用AI把混元这两年高薪招进来的年轻人发过的论文扫一遍，看看有没有造假的。 恰好，腾讯混元和浙江大学等团队合作的一篇发表在计算机视觉顶会ECCV上的论文Stream3D-VLM就在GitHub上受到了质疑。有人挑出288道题重考，视频和问法都不变，只把要考的那几秒换成同一段视频里的另外几秒，答得一字不差的比例就从98%掉到了11%。质疑者认为应是测试题进了训练集，这可是AI研究的大忌。 11个小时后，第一作者就公开致歉，承认划分数据时出了差错，部分测试数据混进了训练集。团队已正式向ECCV申请撤稿。 我们并不知道质疑论文的人是不是腾讯员工，也不知道这篇论文与脉脉上的那则帖子有什么关系。但是网上已经有人把这笔战功记到了腾讯“陆军”头上。 X上有人发帖",
     "publishedAt": "2026-12-31",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology"
+      "technology",
+      "ai"
     ]
   },
   {
-    "id": "news--1798712476000",
-    "title": "大疆的人才，大疆的对手",
-    "link": "https://www.tmtpost.com/8259189.html",
-    "summary": "两家公司的路径不同，却都让大疆面临一个新问题：今天的竞争对手，究竟应该如何定义？",
+    "id": "news--1798713733000",
+    "title": "大疆与拓竹都存在竞业协议，但各有商业计算",
+    "link": "https://www.tmtpost.com/8259577.html",
+    "summary": "把大疆、拓竹的做法放在一起看，一个容易被忽略的事实是：不只大疆有竞业协议，拓竹也有。但两家公司在协议设计、启动频次和实际执行上，算的并不是同一笔账。",
     "publishedAt": "2026-12-31",
     "source": "钛媒体",
     "tags": [
@@ -278,11 +328,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away-1798644420000",
-    "title": "How to get the AI pop-ups in your Google Docs to go away",
-    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-    "publishedAt": "2026-12-30",
+    "id": "news-nearly-190-new-unicorns-were-minted-in-2026-here-they-are-1798732800000",
+    "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+    "link": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+    "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+    "publishedAt": "2026-12-31",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -291,39 +341,50 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-responsibility-without-power-the-glass-cliff-in-practice-1798047300000",
-    "title": "Responsibility without power: The glass cliff in practice",
-    "link": "https://www.hrdive.com/news/responsibility-without-power-the-glass-cliff-in-practice/886338/",
-    "summary": "The Nvidia scandal is an example of women being expected to fix a company crisis but without resources or long-term gain, writes a leadership coach.",
+    "id": "news-employers-scale-food-budgets-to-meet-rising-attendance-1798047300000",
+    "title": "Employers scale food budgets to meet rising attendance",
+    "link": "https://www.hrdive.com/news/employers-scale-food-budgets-to-meet-rising-attendance/886508/",
+    "summary": "The average food investment per employee per day held steady at $10.85 in the third quarter, even as attendance climbed, Crafty said.",
     "publishedAt": "2026-12-23",
     "source": "HR Dive",
     "tags": [
       "hr",
       "ai-hr",
       "workforce",
-      "ai",
-      "organization"
+      "ai"
     ]
   },
   {
-    "id": "news-magi-2-965-gb-1798722714000",
-    "title": " MAGI-2 开放 965 GB 权重，营利公司拷进内网就算商用 ",
-    "link": "https://www.huxiu.com/article/4918951.html?f=rss",
-    "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣，原文标题：《MAGI-2 开放 965 GB 权重，营利公司拷进内网就算商用》 摘要12月28日深夜到29日凌晨，Sand.ai把MAGI-2的965 GB主干权重推上Hugging Face，同一仓库的许可从三个月前的Apache 2.0换成自拟文本：不设营收、用户数、调用次数或使用规模门槛，却把营利组织的任何使用（含内部评测）算作商用，须先拿到书面授权。官方README同时给出把显存压进80 GB卡的量化旁路，而许可第IV、V.2条把量化衍生与再分发锁在非商业一侧。门槛没有抬高或放低，它把「能不能跑」和「跑出来能不能算数」分给了两拨人。 12月28日深夜到29日凌晨，Sand.ai把MAGI-2的权重推上Hugging Face，仓库第一次提交的编号是43a3c12，说明只写了MAGI-2 model weights，许可文首印的发布日期是12月29日。模型4820亿参数，每个词元激活约270亿，主干965 GB，加上文本编码器、音视频VAE与解码器共1,024.8 GB。同一仓库的LICENSE叫MAGI Model Community License Agreement v1.0：个人学习、个人非商业创作、非营利教学、学术研究、非营利开源项目可免费下载运行；其余一律算商用，须先邮件opensource@sand.",
+    "id": "news-5000-1798625608000",
+    "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+    "link": "https://www.qbitai.com/2026/12/520116.html",
+    "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+    "publishedAt": "2026-12-30",
+    "source": "量子位",
+    "tags": [
+      "china",
+      "ai",
+      "technology"
+    ]
+  },
+  {
+    "id": "news--1798733448000",
+    "title": " 本田在印度越来越卖不动，却越来越离不开印度 ",
+    "link": "https://www.huxiu.com/article/4918989.html?f=rss",
+    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2026年12月3日，本田在印度拉贾斯坦邦的Tapukara工厂，正式投产了旗下首款印度制造的纯电动SUV。 这款名为Alpha的汽车，搭载51.3千瓦时磷酸铁锂电池，印度认证续航里程502公里，起售价189.9万印度卢比，约合人民币14万元。 按照本田的规划，2027年1月，Alpha将在印度开始交付，3月底前向日本、欧洲及其他亚洲市场出口。全球销售的这款纯电动汽车，将全部由印度工厂生产。 为了在印度生产Alpha，本田投入了120亿印度卢比，约合1.3亿美元。 九个月前，本田刚刚做出了公司历史上代价最为高昂的战略调整之一。 3月12日，本田宣布取消原定在北美生产的Honda 0 SUV、Honda 0 Saloon和讴歌RSX三款纯电车型的开发与上市计划。 截至2026年3月底的财年，本田确认电动汽车相关损失1.58万亿日元，集团营业亏损4143亿日元。5月，本田进一步宣布，将美国俄亥俄州汽车工厂的剩余产能重新分配给燃油汽车和混合动力汽车。 同样属于本田新一代纯电汽车产品体系，原计划在北美生产的两款主力车型被取消，定位入门级的Alpha却在印度顺利投产。 早在2025年10月，本田就已经确定将印度作为Alpha的全球制造基地。此后经历了一轮大规模电动汽车业务调整，这项投资依然保留了下来。 更让人意外的是，印度恰好是本田近年",
     "publishedAt": "2026-12-31",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news-astra-1798712474000",
-    "title": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？",
-    "link": "https://www.tmtpost.com/8259191.html",
-    "summary": "与李瑞聊：从MIT到纬钛机器人的十年",
+    "id": "news-ai-1798712879000",
+    "title": "中国拟立AI法，大厂迎来新考验",
+    "link": "https://www.tmtpost.com/8259269.html",
+    "summary": "中国拟立AI法，大厂迎来新考验",
     "publishedAt": "2026-12-31",
     "source": "钛媒体",
     "tags": [
@@ -686,6 +747,41 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1139602",
+    "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+    "company": "CrowdStrike",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations",
+      "Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform"
+    ],
+    "skills": [
+      "RAG",
+      "Agent"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602",
+    "postedAt": "2026-12-30",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1139594",
+    "title": "Senior COBOL Programmer, zOS Mainframe",
+    "company": "Unisys",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "What success looks like in this role: Senior COBOL developer supporting legacy manufacturing applications (AMAPS and MSS, including MSS Aftermarket) on IBM z/OS",
+      "The role is the most experienced technical voice on the Unisys team: it absorbs knowledge from long-tenured subject matter experts, captur"
+    ],
+    "skills": [],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-senior-cobol-programmer-zos-mainframe-unisys-1139594",
+    "postedAt": "2026-12-30",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1139563",
     "title": "Product Manager - AI Inference & Model Serving",
     "company": "Mirantis",
@@ -868,24 +964,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
     "postedAt": "2026-12-23",
     "isNew": false
-  },
-  {
-    "id": "job-remoteok-1139431",
-    "title": "Audit/Accounting AI Solutions Specialist",
-    "company": "Thomson Reuters",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "Audit/Accounting AI Solutions Specialist Job Description: We are building the next generation of AI-powered platforms for tax, audit, and accounting professiona"
-    ],
-    "skills": [
-      "AWS"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
-    "postedAt": "2026-12-22",
-    "isNew": false
   }
 ];
 
-export const dataFetchedAt = '2026-12-31T13:51:07.422Z';
+export const dataFetchedAt = '2026-12-31T23:06:33.364Z';

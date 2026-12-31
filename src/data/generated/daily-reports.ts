@@ -2,6 +2,139 @@ import type { DailyReport } from '@/types';
 
 export const generatedDailyReports: DailyReport[] = [
   {
+    "id": "report-2027-01-01-auto",
+    "date": "2027-01-01",
+    "session": "auto",
+    "title": "2027-01-01 自动日报 · AI 与 HR 情报聚合",
+    "signals": [
+      {
+        "id": "sig-2027-01-01-auto-1",
+        "emoji": "💡",
+        "title": "How Copenhagen charts a path forward for clean shipping",
+        "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.&#160; Waves spray up the sides of the banana-yellow electric ferry as&#8230;",
+        "detail": "来源: MIT Technology Review。Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.&#160; Waves spray up the sides of the banana-yellow electric ferry as&#8230;",
+        "priority": "low",
+        "tags": [],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "MIT Technology Review",
+        "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
+      },
+      {
+        "id": "sig-2027-01-01-auto-2",
+        "emoji": "⚠️",
+        "title": "AI is coming up with math that even experts find strange",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "detail": "来源: TechCrunch。AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "priority": "medium",
+        "tags": [
+          "ai"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "tech",
+        "sourceName": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      },
+      {
+        "id": "sig-2027-01-01-auto-3",
+        "emoji": "💡",
+        "title": "ICIMS has been down for weeks. What should HR do now?",
+        "summary": "The suite of talent acquisition tools was taken offline Dec. 17 in response to a security incident.",
+        "detail": "来源: HR Dive。The suite of talent acquisition tools was taken offline Dec. 17 in response to a security incident.",
+        "priority": "low",
+        "tags": [
+          "ai-hr"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "hr_media",
+        "sourceName": "HR Dive",
+        "link": "https://www.hrdive.com/news/icims-has-been-down-for-weeks-what-should-hr-do-now/886817/"
+      },
+      {
+        "id": "sig-2027-01-01-auto-4",
+        "emoji": "📄",
+        "title": "研究速递：AnthroVLA: Towards Human-Like Whole-Body Intelligence...",
+        "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory d",
+        "detail": "作者: Xuchuan Chen, Zekun Qi, Yintianrun Zhang。Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human m",
+        "priority": "medium",
+        "tags": [
+          "ai",
+          "research"
+        ],
+        "relatedCompanies": [],
+        "sourceType": "academic",
+        "sourceName": "arXiv",
+        "link": "http://arxiv.org/abs/2612.49157v1"
+      },
+      {
+        "id": "sig-2027-01-01-auto-5",
+        "emoji": "💼",
+        "title": "CrowdStrike 正在招募 Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+        "summary": "岗位类型：业务+AI 复合岗。As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations",
+        "detail": "技能要求: RAG, Agent。As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform",
+        "priority": "medium",
+        "tags": [
+          "ai-hr",
+          "talent"
+        ],
+        "relatedCompanies": [
+          "CrowdStrike"
+        ],
+        "sourceType": "tech",
+        "sourceName": "CrowdStrike",
+        "link": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602"
+      }
+    ],
+    "actionPlan": [
+      {
+        "id": "action-2027-01-01-1",
+        "priority": "low",
+        "action": "关注「How Copenhagen charts a path forward for」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "MIT Technology Review"
+      },
+      {
+        "id": "action-2027-01-01-2",
+        "priority": "medium",
+        "action": "关注「AI is coming up with math that even expe」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "TechCrunch"
+      },
+      {
+        "id": "action-2027-01-01-3",
+        "priority": "low",
+        "action": "关注「ICIMS has been down for weeks. What shou」对 HR 组织人才的影响",
+        "timeWindow": "持续关注",
+        "basis": "HR Dive"
+      },
+      {
+        "id": "action-2027-01-01-4",
+        "priority": "medium",
+        "action": "关注「研究速递：AnthroVLA: Towards Human-Like Whole」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "arXiv"
+      },
+      {
+        "id": "action-2027-01-01-5",
+        "priority": "medium",
+        "action": "关注「CrowdStrike 正在招募 Sr. Principal Engineer,」对 HR 组织人才的影响",
+        "timeWindow": "两周内",
+        "basis": "CrowdStrike"
+      }
+    ],
+    "sourceCoverage": {
+      "total": 61,
+      "types": [
+        "tech",
+        "academic"
+      ],
+      "baseline": 5,
+      "passed": true
+    },
+    "content": "本报告由自动化脚本于 2027-01-01 生成，聚合了 30 条新闻、20 篇论文、11 个岗位。",
+    "fetchWindow": "2027-01-01 00:00 - 2027-01-01 23:59"
+  },
+  {
     "id": "report-2026-12-31-auto",
     "date": "2026-12-31",
     "session": "auto",
