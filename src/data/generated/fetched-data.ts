@@ -14,10 +14,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-government-squeezes-in-one-more-startup-stake-before-202-1798763233000",
-    "title": "The government squeezes in one more startup stake before 2027",
-    "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-    "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+    "id": "news-how-to-regain-control-of-your-feed-if-you-re-sticking-with-s-1798826400000",
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
     "publishedAt": "2027-01-01",
     "source": "TechCrunch",
     "tags": [
@@ -53,24 +53,23 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2027-1798812784000",
-    "title": " 阵容之外，2027跨年晚会在比什么？ ",
-    "link": "https://www.huxiu.com/article/4919151.html?f=rss",
-    "summary": "本文来自微信公众号： 毒眸 ，编辑：刘南豆，作者：毒眸编辑部 从线上到线下，跨年还有什么新增量？ 跨年晚会的参与者，越来越多元了。 在昨晚刚结束的几场跨年晚会中，除了歌手和影视演员这些传统选项之外，综艺嘉宾、短剧演员、电竞选手、AI艺人、高校合唱团、民族乐团等也纷纷登台。 跨界表演在跨年晚会的历史上并不鲜见。值得注意的是，如今一档综艺中的人物关系，或者一部作品里为人熟知的情节，都能单独构成一场表演的看点，甚至比单纯的明星阵容和歌单更能撬动观众。各家卫视和平台在日常内容生产上形成的差异，也就延续到了跨年夜的竞争里。 这种差异也来自举办演出的城市。地方文旅与跨年晚会的合作，正从场地和配套服务延伸到演出运营、节目创作。一座城市可以借跨年晚会吸引游客，也可以用当地独有的文化资源丰富晚会的内容。与此同时，一些原本是卫视跨年晚会常客的歌手，也在通过个人演唱会的直播，争夺同一时段的观众。 对于跨年晚会来说，两条战线的竞争都并不轻松。 同样的阵容，如何做出不同的节目？ 以“歌手＋金曲”为主的跨年晚会，最难解决的问题之一就是阵容趋同。几家卫视争取的是同一批头部歌手，热门曲目也难免重合。在艺人和歌曲都不具备独家性的情况下，节目本身的创意就显得尤为重要。 最出圈的方式其实是“搞抽象”，邓超的“中国人能飞”几乎是所有跨晚节目里霸占热搜最久的一个。逻辑也不难理解，抽象本就是最符合当下年轻人精神状态的一点，但",
+    "id": "news--1798825918000",
+    "title": " 算力美元：美元霸权的新形态，私人信用的新风险 ",
+    "link": "https://www.huxiu.com/article/4919170.html?f=rss",
+    "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 按2027年1月2日计，距美国商务部产业安全局给既有远程访问数据中心留下的90天逐案授权窗口关闭，还有46天。同一段时间里，SpaceX签下的GPU租赁融资以约440亿美元优先及次级票据完成定价，穆迪给的暂定评级只比承租人高一个子级；真正的风险不在图形处理器，在租约付款义务能否穿过许可中断那一天。本文把这类以美元计价、由超大规模厂商表外承诺与买方付款合同转换投资级、并由出口许可与不可抗力划出现金流边界的算力基础设施债权称为算力美元。石油美元把贸易顺差送进美国国债，芯片美元把顺差送进美国股票，算力美元则由少数超大规模厂商的表外承诺与买方付款合同转换出投资级债务，交给保险公司、私募信贷与资产管理机构持有，再由出口许可与不可抗力条款划出这笔现金流能否成立的边界。国际清算银行第140号公报已经写明私人信用的集中、互联与不透明，本文新增的是许可中断时付款义务存续的确定性成为这一形态的新制度锚。 一、46天后的一道门，和一笔只比承租人高一个子级的租约 SpaceX签下了阿波罗全球管理公司与高盛所称的迄今规模最大的GPU租赁融资（据两家公司2026年11月20日公告，截至11月）。穆迪11月17日给这批票据的暂定评级，只比承租人SpaceX的Baa1发行人评级高一个子级；真正的风险不在图形处理器，在租约付款义务。而这道付款义务，正撞上",
     "publishedAt": "2027-01-01",
     "source": "虎嗅",
     "tags": [
       "china",
       "business",
-      "technology",
-      "ai"
+      "technology"
     ]
   },
   {
-    "id": "news--1798798566000",
-    "title": "量子计算产业从“投技术路线”到“投工程能力”",
-    "link": "https://www.tmtpost.com/8238821.html",
-    "summary": "是泡沫还是新定价模式？",
+    "id": "news--1798817073000",
+    "title": "西方石油：便宜的二叠纪标的，也是潜在的收购对象",
+    "link": "https://www.tmtpost.com/8260216.html",
+    "summary": "该股票目前的交易价格仅相当于预计2026年收益的7倍。",
     "publishedAt": "2027-01-01",
     "source": "钛媒体",
     "tags": [
@@ -93,11 +92,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-ai-is-coming-up-with-math-that-even-experts-find-strange-1798745278000",
-    "title": "AI is coming up with math that even experts find strange",
-    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-    "publishedAt": "2026-12-31",
+    "id": "news-spacs-are-back-and-robot-makers-are-lining-up-to-use-them-1798822800000",
+    "title": "SPACs are back, and robot makers are lining up to use them",
+    "link": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+    "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+    "publishedAt": "2027-01-01",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -132,10 +131,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2027-1798811228000",
-    "title": " 2027，疯狂的日常 ",
-    "link": "https://www.huxiu.com/article/4919146.html?f=rss",
-    "summary": "本文来自微信公众号： AIGC从0到1 ，作者：王零壹 我们担心追不上AI，却可能先追不上彼此。 — 2027年到来之际，OpenAI研究员Noam Brown决定押注九年前的自己是错的。 2017年12月，他还在研究扑克AI。有人在Reddit上问他，未来十年，有什么事情是人工智能仍然无法做到的？ 他的回答是，独立创作一部具有原创性、思想深度，并且足以赢得重要文学奖项的小说。 九年过去了。GPT-1诞生，大语言模型开始解决复杂的数学问题，但依然无法独立完成这样一部小说。 距离十年期限只剩一年。 Brown却改变了自己的判断。他的新年预测是：2027年底，大语言模型将具备独立创作这种小说的能力。 与此同时，游戏主播xQc正在直播使用Grok 5开发游戏。 他在新年发布的模型评测中，对比了Grok、Claude和GPT的计算资源、虚拟机、开发速度、美术风格、音乐匹配及自主补全需求的能力。 半个月前，这位游戏主播甚至开始为自己的AI开发团队建造一间虚拟办公室。 而另一群开发者正在分享自己的年度Token消费报告，就像过去人们分享Spotify年度听歌报告一样。 2027年就这样到来了。 在AI行业，这似乎已经是一个再正常不过的开年。 01 我们终于活在了那些疯狂的预言里 2024年6月，刚刚离开OpenAI的Leopold Aschenbrenner发表了一份长篇报告：《Situati",
+    "id": "news--1798820944000",
+    "title": " 造车六年，富士康交了多少学费？ ",
+    "link": "https://www.huxiu.com/article/4919167.html?f=rss",
+    "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 2027年1月6日即将在拉斯维加斯开幕的CES上，富士康将首次以集团身份参展，安排了两个展位：北馆展示AI基础设施、机器人和数字医疗，西馆专门留给汽车。 12月28日，旗下富智康公布了即将亮相的车载展品，包括集成智能座舱、辅助驾驶、自动泊车和车身控制的中央计算平台，以及面向L4级自动驾驶的车载通信设备。 在CES亮相之前，富士康的汽车业务刚刚经历了一个密集的签约与上市周期。12月1日，由旗下鸿华先进开发的三菱纯电动车ASX VR-e在澳大利亚和新西兰上市。 12月16日，富士康与波兰国资支持的汽车企业ElectroMobility Poland签下合资协议，计划组建资本规模约18亿欧元的汽车公司，富士康拟出资6亿欧元、持股32.6%，共同开发生产面向欧洲市场的电动汽车。 再往前推一两个月，富士康与三菱扶桑各持股50%组建的巴士合资公司Fuso Bus在日本正式运营，集团还宣布斥资1150亿日元收购三菱电机旗下车载业务子公司50%的股权。 如果只看这串年底动作，富士康的汽车版图似乎正在快速铺开。但拉回六年的时间跨度，这条路走得远比预想曲折。 2020年发布MIH开放平台正式进军电动车后，董事长刘扬伟曾在2022年股东大会上定下目标：到2025年拿下全球电动汽车市场5%的份额，相关业务年营收达到1万亿新台币，年出货50万至75万辆",
     "publishedAt": "2027-01-01",
     "source": "虎嗅",
     "tags": [
@@ -146,10 +145,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798798562000",
-    "title": "中国能建参与投资建设，哈萨克斯坦最大光储项目并网",
-    "link": "https://www.tmtpost.com/8260048.html",
-    "summary": "中亚市场中国企业还要抢什么？",
+    "id": "news--1798798566000",
+    "title": "量子计算产业从“投技术路线”到“投工程能力”",
+    "link": "https://www.tmtpost.com/8238821.html",
+    "summary": "是泡沫还是新定价模式？",
     "publishedAt": "2027-01-01",
     "source": "钛媒体",
     "tags": [
@@ -172,11 +171,11 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-ai-graveyard-a-running-list-of-projects-and-startups-tha-1798741800000",
-    "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
-    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-    "publishedAt": "2026-12-31",
+    "id": "news-the-government-squeezes-in-one-more-startup-stake-before-202-1798763233000",
+    "title": "The government squeezes in one more startup stake before 2027",
+    "link": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+    "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+    "publishedAt": "2027-01-01",
     "source": "TechCrunch",
     "tags": [
       "technology",
@@ -211,10 +210,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-2027-1798810975000",
-    "title": " 字缝里的2027 ",
-    "link": "https://www.huxiu.com/article/4919144.html?f=rss",
-    "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：|黄大路，作者：推动新汽车向前进 ——细读车企新年献词—— 新年献词是车企最高规格的政治文本，字面越四平八稳，藏在措辞变化、刻意留白和前后对照里的信息量越大。 截至2027年1月1日发稿，吉利李书福、奇瑞尹同跃、北汽张建勇、小鹏何小鹏、零跑朱江明、金龙陈锋、小米雷军等车企掌门人，以及一汽、东风、长安、上汽、长城、一汽解放、一汽-大众等整车集团或合资企业，连同航盛、瑞立科密等供应链企业，已陆续发布2027年新年献词或内部信。 广汽冯兴亚与赛力斯张兴海通过岁末媒体专访谈及了2027年规划，蔚来李斌则在元旦开启东北市场考察并披露区域布局。当然，还有一些车企估计要节后上班才发布新年献词。 现在，《汽车商业评论》把2027年这批献词拆开细读，真正有锐度的，不是那些写在明面上的口号，而是藏在字缝里的“微言大义”。 何小鹏： 国内少卖的，海外补回来 2027年元旦，小鹏汽车董事长何小鹏在微博上用八个字给2027年定调：“行稳破局，经营向上。”再往下读，他希望今年的海外销量至少再翻一番。 海外为什么要翻得这么急？算一笔减法就明白了。 2026年，小鹏全球交付454897辆，比上年多出25452辆，增幅约6%。单看海外，交付量从2025年的45008辆涨到10万辆以上，同比增长123%，多卖了约5.5万辆。 换言之，小鹏去年在国内少卖了近3万辆，光是为了保",
+    "id": "news--1798820688000",
+    "title": " 古巴的咖啡产业，为什么输给了蔗糖？ ",
+    "link": "https://www.huxiu.com/article/4919164.html?f=rss",
+    "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 1827年，西班牙殖民当局在古巴做了一次全岛经济普查。 普查结果和今天大多数人的印象完全相反。那一年，古巴全岛有1000座甘蔗糖厂、5534座烟草农场，以及2067座咖啡种植园。咖啡种植园的数量，是糖厂的两倍还多。 十九世纪二十年代末，古巴是全球数得上的咖啡出口地。哈瓦那以西的平原上，成片连着法式风格的咖啡庄园。 道路两旁栽着果树和棕榈，庄园主在石砌的晒豆场边上盖起宽敞的宅子。当时路过古巴的欧洲旅行家，常把这座岛写成一个富足的咖啡王国。 三十五年过去，1862年的全岛普查拿出了一组截然不同的数字：咖啡种植园从2067座掉到了782座，而且大多缩在东部偏远的马埃斯特腊山区。 同一时间，甘蔗糖厂涨到了1521座，单厂规模成倍放大，像当时出名的“古巴之花”糖厂，一座厂里就养着超过550名劳工。 古巴彻底坐实了“世界糖罐”的名头，咖啡退回到只够岛内自己喝的边缘位置。 同样的热带岛屿，同样的气候条件，起步更早、铺开更大的古巴咖啡，怎么在二十来年间就输给了甘蔗？顺着十九世纪大西洋的贸易数据往回看，这场农作物更替的脉络很清楚：国际行情变了，手里的钱、地和人，都要往来钱更快的地方挪。 01海地乱局送来的风口，种在了太好的地上 古巴咖啡最早起势，沾了隔壁海地的光。 1791年，法属圣多明各（也就是今天的海地）爆发黑奴起义。出事之前，全球",
     "publishedAt": "2027-01-01",
     "source": "虎嗅",
     "tags": [
@@ -224,10 +223,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798791556000",
-    "title": "从「中国科技大航海」到「智能涌现·价值考验」",
-    "link": "https://www.tmtpost.com/8260039.html",
-    "summary": "2027年的考验不再是投什么，而是怎么退、以什么价退。",
+    "id": "news--1798798562000",
+    "title": "中国能建参与投资建设，哈萨克斯坦最大光储项目并网",
+    "link": "https://www.tmtpost.com/8260048.html",
+    "summary": "中亚市场中国企业还要抢什么？",
     "publishedAt": "2027-01-01",
     "source": "钛媒体",
     "tags": [
@@ -250,10 +249,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-elizabeth-holmes-heads-into-2027-still-fighting-her-convicti-1798740803000",
-    "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-    "link": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-    "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+    "id": "news-ai-is-coming-up-with-math-that-even-experts-find-strange-1798745278000",
+    "title": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
     "publishedAt": "2026-12-31",
     "source": "TechCrunch",
     "tags": [
@@ -290,10 +289,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news--1798809649000",
-    "title": " 尚界的“灵魂”，上汽要拿回来了？ ",
-    "link": "https://www.huxiu.com/article/4919142.html?f=rss",
-    "summary": "本文来自微信公众号： 经观感知 ，作者：DongX 上汽与华为在尚界上的分工，或迎来重新界定。 一份署名“尚界汽车”、落款2027年1月1日的说明截图在网上流传。 按照截图内容，尚界将在鸿蒙智行合作框架下探索新合作模式，产品定义、产品设计、品牌营销、渠道零售和服务体系由上汽集团主导，引望与华为终端参与赋能。尚界仍是鸿蒙智行成员，现有用户权益及后续服务不受影响。 目前，这份说明的官方出处尚待核实。 如果消息属实，上汽在尚界上的角色将发生变化。从决定一款车如何开发，到决定它如何进入市场，上汽将拥有更多自主权。华为继续参与，但尚界的产品方向和经营结果，将与上汽自己的判断联系得更紧。 上汽主导 2025年4月，上汽与华为联合发布尚界品牌时，明确采用华为智选车模式。双方的合作涵盖产品定义、造型设计、智舱智驾、生产制造和销售服务，远超零部件采购。 2026年9月，问界先行调整合作方式，产品定义、设计、品牌营销、渠道零售和服务体系改由赛力斯主导。鸿蒙智行当时特意说明，尚界等其余四个品牌仍采用华为全流程主导的合作模式。 此次网传“小作文”，最值得关注的也正是产品定义和设计的主导权。 上汽若主导产品定义，尚界的车型定位、价格区间和配置取舍，将更多体现上汽对市场与用户的判断。集团现有的平台技术、供应链和制造能力，也可以在产品规划阶段得到更充分的统筹。这些前期判断，将直接影响尚界后续的研发投入、成本控制",
+    "id": "news--1798819540000",
+    "title": " 交通运维进入结果付费时代，但合同还没完全跑通 ",
+    "link": "https://www.huxiu.com/article/4919163.html?f=rss",
+    "summary": "本文来自微信公众号： 路演时间 ，作者：马建伟 在线率、修复时长和重复故障正在进入付款条款，但数据、回款、备件与长期成本，决定这套模式能否成立。 一台信号机坏了，过去采购方先看有没有派人、换没换件；现在合同还要回答，它坏了多久、在线率是多少、同一部件重复故障几次，以及这些数字是否足以扣款。考核分对应付款比例，履约保函、质保金和财政拨付前提可能同时出现在一份文件里。这是部分采购合同中的付款安排，不代表所有项目都采用相同条款，也不意味着财政资金已经按期拨付。 先把\"结果\"这个词收窄。本文说的是设备可用率、响应与修复时效、重复故障、数据质量等可考核的运行指标与过程责任，以及由此触发的扣款、解约和付款条件，不是按客流、票款或乘客最终满意度付费。国内采购从\"购买人员、工时、耗材\"转向\"购买可计量、可扣款、可交接的运行结果\"，这个判断成立；但合同条款只能证明采购方设计了结果付费机制，不能证明扣款已经实际发生、金额和责任归属没有争议、财政资金已经按期拨付，也不能证明企业已经形成稳定利润或现金流、预测性维护已经普遍降低总成本。 一、KPI不是数字，是计量规则 指标怎么算，是这一层的全部问题。 北京市公安局交通管理局\"2026—2027年执法监测系统维护项目（第一包上端平台维护）\"合同，甲方为北京市公安局交通管理局，乙方为富盛科技股份有限公司，合同总价349.82万元、服务期一年、按季度结算，原则上",
     "publishedAt": "2027-01-01",
     "source": "虎嗅",
     "tags": [
@@ -303,10 +302,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-23-5-1798791224000",
-    "title": "23.5亿元落子内蒙古，中国中煤织起煤、路、电、新能源一体化棋局。",
-    "link": "https://www.tmtpost.com/8260036.html",
-    "summary": "从内蒙古出发，传统煤炭央企加快转型。",
+    "id": "news--1798791556000",
+    "title": "从「中国科技大航海」到「智能涌现·价值考验」",
+    "link": "https://www.tmtpost.com/8260039.html",
+    "summary": "2027年的考验不再是投什么，而是怎么退、以什么价退。",
     "publishedAt": "2027-01-01",
     "source": "钛媒体",
     "tags": [
@@ -329,10 +328,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-the-next-wave-of-fusion-power-startups-promises-to-do-it-che-1798733400000",
-    "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-    "link": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-    "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+    "id": "news-the-ai-graveyard-a-running-list-of-projects-and-startups-tha-1798741800000",
+    "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
     "publishedAt": "2026-12-31",
     "source": "TechCrunch",
     "tags": [
@@ -369,23 +368,10 @@ export const generatedNews: NewsItem[] = [
     ]
   },
   {
-    "id": "news-7-1798808935000",
-    "title": " 别再说吃面容易胖了，教你7招（转给爱吃面的朋友 ",
-    "link": "https://www.huxiu.com/article/4919141.html?f=rss",
-    "summary": "本文来自微信公众号： 食栗派ChestnutMates ，作者：超爱面食的小栗子，原文标题：《别再说吃面容易胖了！教你7招（转给爱吃面的朋友》 爱吃面食的人，比爱吃米饭的人更容易胖。 这事儿，真被研究“实锤”过。 这个研究，我们之前也给大家介绍过—— 研究人员分析了我国西北地区10万多人的数据发现，和偏爱米饭的人相比，偏爱面食的人更容易出现腹型肥胖。[1] 当然，这也跟大家平时吃什么面食、吃多少、怎么吃有关系。 那怎么办呢？ 让一个从小吃面长大的人，为了减肥，把面戒了？ 好消息是，来自山西的专家们专门牵头制定了一份「面食偏好人群控体重」专家共识。 这份共识足足写了21页，研究得相当细致。 原料怎么选？ 哪种发酵方式更好 软的好，还是筋道的好？ 浇头怎么选…… 《共识》都给出了建议。 我们仔细读完了这份共识，从专家们提出的30条建议中挑出了一些强重推荐、且适合日常操作的，整理成了7个技巧。 爱吃面食的朋友，可以收藏起来照做了！ 技巧1:白面加点料 更饱腹、更控糖 精白面粉做的面食，通常消化吸收得比较快，吃多了容易引起餐后血糖和胰岛素水平大幅波动。 自己会做面食的朋友，可以考虑在白面里掺点全谷物、杂豆、或者抗性淀粉，既能提升饱腹感，也有助于控糖。 ✅加全谷物 比如全麦粉、荞麦粉、燕麦粉、全玉米粉等，也可以直接加入一些燕麦片、碎谷粒。 有些朋友可能比较过白面包和全麦米纳包的热量，发现两者",
-    "publishedAt": "2027-01-01",
-    "source": "虎嗅",
-    "tags": [
-      "china",
-      "business",
-      "technology"
-    ]
-  },
-  {
-    "id": "news-2026-1798785551000",
-    "title": "造车新势力晒2026年成绩单，集体押注新一年海外市场增长",
-    "link": "https://www.tmtpost.com/8260083.html",
-    "summary": "造车新势力晒2026年成绩单，集体押注新一年海外市场增长",
+    "id": "news-23-5-1798791224000",
+    "title": "23.5亿元落子内蒙古，中国中煤织起煤、路、电、新能源一体化棋局。",
+    "link": "https://www.tmtpost.com/8260036.html",
+    "summary": "从内蒙古出发，传统煤炭央企加快转型。",
     "publishedAt": "2027-01-01",
     "source": "钛媒体",
     "tags": [
@@ -775,6 +761,48 @@ export const generatedPapers: ArxivPaper[] = [
 
 export const generatedJobs: JobPosting[] = [
   {
+    "id": "job-remoteok-1139624",
+    "title": "Applied AI Solution Architect (Remote Opportunity)",
+    "company": "VetsEZ",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "We are currently looking for an Applied AI Solution Architect for a 100% remote position supporting a large federal government healthcare modernization project",
+      "This role designs, develops, and operationalizes AI-powered solutions across the Department of Veterans Affairs (VA) CCDSO portfolio"
+    ],
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "Agent",
+      "AWS",
+      "OpenAI",
+      "MLOps"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+    "postedAt": "2026-12-31",
+    "isNew": true
+  },
+  {
+    "id": "job-remoteok-1139622",
+    "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+    "company": "NVIDIA",
+    "category": "hybrid_ai",
+    "responsibilities": [
+      "NVIDIAâs Enterprise Products Group (EPG) is looking for a Cybersecurity AI Product Software Engineer to turn advances in AI into valuable new cybersecurity products, research, and field initiatives",
+      "You will combine hands-on software engineering, deep cybersecurity expertise, and product judgment"
+    ],
+    "skills": [
+      "Agent"
+    ],
+    "location": "US Only",
+    "source": "company_career",
+    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+    "postedAt": "2026-12-31",
+    "isNew": true
+  },
+  {
     "id": "job-remoteok-1139602",
     "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
     "company": "CrowdStrike",
@@ -972,27 +1000,7 @@ export const generatedJobs: JobPosting[] = [
     "sourceUrl": "https://remoteOK.com/remote-jobs/remote-6k-monthly-customer-service-agent-labottega-usa-1139468",
     "postedAt": "2026-12-23",
     "isNew": false
-  },
-  {
-    "id": "job-remoteok-1139454",
-    "title": "VP, AI Safety",
-    "company": "CrowdStrike",
-    "category": "hybrid_ai",
-    "responsibilities": [
-      "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations",
-      "Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform"
-    ],
-    "skills": [
-      "LLM",
-      "RAG",
-      "Agent"
-    ],
-    "location": "US Only",
-    "source": "company_career",
-    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
-    "postedAt": "2026-12-23",
-    "isNew": false
   }
 ];
 
-export const dataFetchedAt = '2027-01-01T14:27:27.624Z';
+export const dataFetchedAt = '2027-01-01T23:13:46.729Z';
